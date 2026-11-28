@@ -6583,6 +6583,29 @@ EXTRA_UI.deskLayoutScreens = { fr: "Écrans en colonnes", en: "Screens in column
 EXTRA_UI.deskLayoutScreensDesc = { fr: "Touchez un écran pour l'afficher en colonnes ou sur une seule colonne.", en: "Tap a screen to show it in columns or in a single column.", es: "Toque una pantalla para verla en columnas o en una sola columna.", pt: "Toque num ecrã para o ver em colunas ou numa só coluna.", de: "Tippen Sie auf einen Bildschirm, um ihn in Spalten oder einspaltig anzuzeigen.", it: "Toccate una schermata per vederla a colonne o su una sola colonna.", nl: "Tik op een scherm om het in kolommen of in één kolom te tonen.", pl: "Dotknij ekranu, aby wyświetlić go w kolumnach lub w jednej kolumnie.", ru: "Нажмите на экран, чтобы показывать его в колонках или в одну колонку.", tr: "Bir ekranı sütunlu veya tek sütun göstermek için ona dokunun.", ar: "المسوا شاشة لعرضها في أعمدة أو في عمود واحد.", hi: "किसी स्क्रीन को कॉलम में या एक कॉलम में दिखाने के लिए उसे छुएँ।", bn: "কোনো স্ক্রিন কলামে বা এক কলামে দেখাতে সেটি চাপুন।", ur: "کسی اسکرین کو کالموں یا ایک کالم میں دکھانے کے لیے اسے چھوئیں۔", ta: "ஒரு திரையை நெடுவரிசைகளில் அல்லது ஒரே நெடுவரிசையில் காட்ட அதைத் தொடுங்கள்.", te: "తెరను వరుసల్లో లేదా ఒకే వరుసలో చూపడానికి దాన్ని తాకండి.", th: "แตะหน้าจอเพื่อแสดงเป็นหลายคอลัมน์หรือคอลัมน์เดียว", zh: "点按页面即可切换多栏或单栏显示。", ja: "画面をタップすると列表示と1列表示を切り替えます。", ko: "화면을 눌러 여러 열 또는 한 열로 바꾸세요.", id: "Sentuh layar untuk menampilkannya dalam kolom atau satu kolom.", vi: "Chạm vào một màn hình để hiển thị nhiều cột hoặc một cột.", tl: "Pindutin ang screen para ipakita ito nang naka-column o isang column.", sw: "Gusa skrini kuionyesha kwa safu au safu moja.", ha: "Taɓa allo don nuna shi da ginshiƙai ko ginshiƙi ɗaya.", yo: "Ẹ tẹ ojú-ìwé kan láti fi hàn ní ọ̀wọ̀n tàbí ọ̀wọ̀n kan.", zu: "Thintani isikrini ukuze sibonise ngamakholomu noma ikholomu eyodwa.", am: "ገጹን በዓምዶች ወይም በአንድ ዓምድ ለማሳየት ይንኩት።", bm: "Aw ka ɲɛ dɔ digi walasa a ka jira kolɔnw na walima kolɔn kelen na.", wo: "Bësleen ci écran ngir wone ko ci ay kolon walla benn kolon." };
 EXTRA_UI.deskResizeHint = { fr: "Dans Vente, faites glisser le bord gauche du panier avec la souris pour l'élargir ou l'amincir. La taille est gardée.", en: "In Sale, drag the cart's left edge with the mouse to widen or narrow it. The size is kept.", es: "En Venta, arrastre el borde izquierdo del carrito con el ratón para ensancharlo o estrecharlo. El tamaño se guarda.", pt: "Em Venda, arraste a borda esquerda do carrinho com o rato para o alargar ou estreitar. O tamanho fica guardado.", de: "Ziehen Sie unter Verkauf den linken Rand des Warenkorbs mit der Maus, um ihn breiter oder schmaler zu machen. Die Größe bleibt gespeichert.", it: "In Vendita, trascinate il bordo sinistro del carrello con il mouse per allargarlo o restringerlo. La larghezza viene salvata.", nl: "Sleep bij Verkoop de linkerrand van de winkelwagen met de muis om hem breder of smaller te maken. De breedte wordt bewaard.", pl: "W Sprzedaży przeciągnij myszą lewą krawędź koszyka, aby go poszerzyć lub zwęzić. Rozmiar zostanie zapamiętany.", ru: "В разделе Продажа потяните мышью левый край корзины, чтобы сделать её шире или уже. Размер сохраняется.", tr: "Satış ekranında sepetin sol kenarını fareyle sürükleyerek genişletin veya daraltın. Boyut kaydedilir.", ar: "في شاشة البيع، اسحبوا حافة السلة بالفأرة لتوسيعها أو تضييقها. يُحفظ الحجم.", hi: "बिक्री में, टोकरी का बायाँ किनारा माउस से खींचकर उसे चौड़ा या पतला करें। आकार सहेजा रहता है।", bn: "বিক্রিতে, মাউস দিয়ে ঝুড়ির বাঁ কিনারা টেনে চওড়া বা সরু করুন। আকার সংরক্ষিত থাকে।", ur: "فروخت میں، ٹوکری کا کنارہ ماؤس سے کھینچ کر اسے چوڑا یا پتلا کریں۔ سائز محفوظ رہتا ہے۔", ta: "விற்பனையில், கூடையின் இடது ஓரத்தை மவுஸால் இழுத்து அகலமாக்கவோ குறுக்கவோ செய்யுங்கள். அளவு சேமிக்கப்படும்.", te: "అమ్మకంలో, బుట్ట ఎడమ అంచును మౌస్‌తో లాగి వెడల్పు చేయండి లేదా తగ్గించండి. పరిమాణం భద్రమవుతుంది.", th: "ในหน้าขาย ลากขอบซ้ายของตะกร้าด้วยเมาส์เพื่อขยายหรือย่อ ระบบจะจำขนาดไว้", zh: "在销售页面，用鼠标拖动购物车左边缘即可加宽或变窄，宽度会被保存。", ja: "販売画面でカートの左端をマウスでドラッグすると幅を変えられます。幅は保存されます。", ko: "판매 화면에서 장바구니 왼쪽 가장자리를 마우스로 끌어 넓히거나 좁히세요. 크기는 저장됩니다.", id: "Di Penjualan, seret tepi kiri keranjang dengan mouse untuk melebarkan atau menyempitkannya. Ukurannya disimpan.", vi: "Trong Bán hàng, kéo mép trái của giỏ bằng chuột để mở rộng hoặc thu hẹp. Kích thước được lưu lại.", tl: "Sa Benta, hilahin ang kaliwang gilid ng basket gamit ang mouse para palaparin o paliitin. Nase-save ang laki.", sw: "Kwenye Mauzo, buruta ukingo wa kushoto wa kikapu kwa kipanya kukipanua au kukipunguza. Ukubwa huhifadhiwa.", ha: "A Sayarwa, ja gefen hagu na kwando da linzami don faɗaɗa ko rage shi. Ana adana girman.", yo: "Nínú Títà, ẹ fa etí òsì agbọ̀n pẹ̀lú àsín láti mú un fẹ̀ tàbí dín in kù. A ó pa ìwọ̀n náà mọ́.", zu: "Ku-Ukuthengisa, donsa umphetho wesobunxele wenqola ngegundane ukuze uyandise noma uyinciphise. Usayizi uyagcinwa.", am: "በሽያጭ ገጽ የቅርጫቱን የግራ ጠርዝ በመዳፊት ጎትተው ያስፉ ወይም ያጥብቡ። መጠኑ ይቀመጣል።", bm: "Feereli kɔnɔ, aw ka sɛgɛ numanyanfan da sama ni sourisi ye walasa k'a bonya walima k'a dɔgɔya. A bonya bɛ mara.", wo: "Ci Njaay, xiirleen wetu càmmoñ bu panye bi ak souris bi ngir yaatal ko walla xatsal ko. Dañuy denc dayo bi." };
 EXTRA_UI.deskResizeHandle = { fr: "Glisser pour élargir ou amincir", en: "Drag to widen or narrow", es: "Arrastre para ensanchar o estrechar", pt: "Arraste para alargar ou estreitar", de: "Ziehen zum Verbreitern oder Verschmälern", it: "Trascinate per allargare o restringere", nl: "Sleep om breder of smaller te maken", pl: "Przeciągnij, aby poszerzyć lub zwęzić", ru: "Потяните, чтобы расширить или сузить", tr: "Genişletmek veya daraltmak için sürükleyin", ar: "اسحبوا للتوسيع أو التضييق", hi: "चौड़ा या पतला करने के लिए खींचें", bn: "চওড়া বা সরু করতে টানুন", ur: "چوڑا یا پتلا کرنے کے لیے کھینچیں", ta: "அகலமாக்க அல்லது குறுக்க இழுக்கவும்", te: "వెడల్పు లేదా సన్నగా చేయడానికి లాగండి", th: "ลากเพื่อขยายหรือย่อ", zh: "拖动以加宽或变窄", ja: "ドラッグで幅を変更", ko: "끌어서 넓히거나 좁히기", id: "Seret untuk melebarkan atau menyempitkan", vi: "Kéo để mở rộng hoặc thu hẹp", tl: "Hilahin para palaparin o paliitin", sw: "Buruta kupanua au kupunguza", ha: "Ja don faɗaɗa ko rage", yo: "Ẹ fà láti fẹ̀ tàbí dín kù", zu: "Donsa ukuze wandise noma unciphise", am: "ለማስፋት ወይም ለማጥበብ ይጎትቱ", bm: "Aw ka sama ka bonya walima ka dɔgɔya", wo: "Xiirleen ngir yaatal walla xatsal" };
+EXTRA_UI.obStepLblShop = { fr: "Votre commerce", en: "Your business", es: "Su negocio", pt: "O seu negócio", de: "Ihr Geschäft", it: "La vostra attività", nl: "Uw zaak", pl: "Twój biznes", ru: "Ваш бизнес", tr: "İşletmeniz", ar: "نشاطكم التجاري", hi: "आपका व्यवसाय", bn: "আপনার ব্যবসা", ur: "آپ کا کاروبار", ta: "உங்கள் வணிகம்", te: "మీ వ్యాపారం", th: "ธุรกิจของคุณ", zh: "您的生意", ja: "お店の情報", ko: "내 사업장", id: "Usaha Anda", vi: "Cửa hàng của bạn", tl: "Inyong negosyo", sw: "Biashara yenu", ha: "Kasuwancinku", yo: "Òwò yín", zu: "Ibhizinisi lenu", am: "ንግድዎ", bm: "Aw ka jago", wo: "Seen njaay" };
+EXTRA_UI.obStepLblQuestions = { fr: "Quelques questions", en: "A few questions", es: "Unas preguntas", pt: "Algumas perguntas", de: "Ein paar Fragen", it: "Qualche domanda", nl: "Een paar vragen", pl: "Kilka pytań", ru: "Несколько вопросов", tr: "Birkaç soru", ar: "بعض الأسئلة", hi: "कुछ सवाल", bn: "কয়েকটি প্রশ্ন", ur: "چند سوالات", ta: "சில கேள்விகள்", te: "కొన్ని ప్రశ్నలు", th: "คำถามสั้นๆ", zh: "几个问题", ja: "かんたんな質問", ko: "몇 가지 질문", id: "Beberapa pertanyaan", vi: "Vài câu hỏi", tl: "Ilang tanong", sw: "Maswali machache", ha: "Wasu tambayoyi", yo: "Àwọn ìbéèrè díẹ̀", zu: "Imibuzo embalwa", am: "ጥቂት ጥያቄዎች", bm: "Ɲininkali dɔw", wo: "Ay laaj" };
+EXTRA_UI.obStepLblRecap = { fr: "Récapitulatif", en: "Summary", es: "Resumen", pt: "Resumo", de: "Übersicht", it: "Riepilogo", nl: "Overzicht", pl: "Podsumowanie", ru: "Итог", tr: "Özet", ar: "الملخص", hi: "सारांश", bn: "সারসংক্ষেপ", ur: "خلاصہ", ta: "சுருக்கம்", te: "సారాంశం", th: "สรุป", zh: "确认信息", ja: "確認", ko: "요약", id: "Ringkasan", vi: "Tóm tắt", tl: "Buod", sw: "Muhtasari", ha: "Taƙaitawa", yo: "Àkópọ̀", zu: "Isifinyezo", am: "ማጠቃለያ", bm: "Kuma surun", wo: "Gàttal" };
+EXTRA_UI.obSideTitle = { fr: "Votre commerce prêt en une minute", en: "Your business ready in one minute", es: "Su negocio listo en un minuto", pt: "O seu negócio pronto num minuto", de: "Ihr Geschäft in einer Minute startklar", it: "La vostra attività pronta in un minuto", nl: "Uw zaak klaar in één minuut", pl: "Twój biznes gotowy w minutę", ru: "Ваш бизнес готов за минуту", tr: "İşletmeniz bir dakikada hazır", ar: "نشاطكم جاهز في دقيقة واحدة", hi: "एक मिनट में आपका व्यवसाय तैयार", bn: "এক মিনিটে আপনার ব্যবসা প্রস্তুত", ur: "ایک منٹ میں آپ کا کاروبار تیار", ta: "ஒரே நிமிடத்தில் உங்கள் வணிகம் தயார்", te: "ఒక్క నిమిషంలో మీ వ్యాపారం సిద్ధం", th: "ธุรกิจของคุณพร้อมใน 1 นาที", zh: "一分钟开好您的店", ja: "1分でお店の準備完了", ko: "1분이면 사업장 준비 완료", id: "Usaha Anda siap dalam satu menit", vi: "Cửa hàng sẵn sàng trong một phút", tl: "Handa ang inyong negosyo sa isang minuto", sw: "Biashara yenu tayari kwa dakika moja", ha: "Kasuwancinku a shirye cikin minti ɗaya", yo: "Òwò yín ti ṣetán ní ìṣẹ́jú kan", zu: "Ibhizinisi lenu lilungile ngomzuzu owodwa", am: "ንግድዎ በአንድ ደቂቃ ዝግጁ", bm: "Aw ka jago bɛ labɛn miniti kelen kɔnɔ", wo: "Seen njaay pare ci benn simili" };
+EXTRA_UI.obSurveyTitle = { fr: "Quelques questions rapides", en: "A few quick questions", es: "Unas preguntas rápidas", pt: "Algumas perguntas rápidas", de: "Ein paar kurze Fragen", it: "Qualche domanda veloce", nl: "Een paar korte vragen", pl: "Kilka szybkich pytań", ru: "Несколько быстрых вопросов", tr: "Birkaç kısa soru", ar: "بعض الأسئلة السريعة", hi: "कुछ छोटे सवाल", bn: "কয়েকটি ছোট প্রশ্ন", ur: "چند مختصر سوالات", ta: "சில விரைவான கேள்விகள்", te: "కొన్ని చిన్న ప్రశ్నలు", th: "คำถามสั้นๆ ไม่กี่ข้อ", zh: "几个简单问题", ja: "かんたんな質問", ko: "간단한 질문 몇 가지", id: "Beberapa pertanyaan singkat", vi: "Vài câu hỏi nhanh", tl: "Ilang mabilis na tanong", sw: "Maswali machache ya haraka", ha: "Wasu tambayoyi masu sauri", yo: "Àwọn ìbéèrè kíákíá díẹ̀", zu: "Imibuzo esheshayo embalwa", am: "ጥቂት ፈጣን ጥያቄዎች", bm: "Ɲininkali teliman dɔw", wo: "Ay laaj yu gaaw" };
+EXTRA_UI.obSurveyDesc = { fr: "Facultatif : vos réponses nous aident à améliorer Boutipro.", en: "Optional: your answers help us improve Boutipro.", es: "Opcional: sus respuestas nos ayudan a mejorar Boutipro.", pt: "Opcional: as suas respostas ajudam-nos a melhorar o Boutipro.", de: "Freiwillig: Ihre Antworten helfen uns, Boutipro zu verbessern.", it: "Facoltativo: le vostre risposte ci aiutano a migliorare Boutipro.", nl: "Optioneel: uw antwoorden helpen ons Boutipro te verbeteren.", pl: "Opcjonalnie: Twoje odpowiedzi pomagają nam ulepszać Boutipro.", ru: "Необязательно: ваши ответы помогают нам улучшать Boutipro.", tr: "İsteğe bağlı: yanıtlarınız Boutipro'yu geliştirmemize yardımcı olur.", ar: "اختياري: تساعدنا إجاباتكم على تحسين Boutipro.", hi: "वैकल्पिक: आपके जवाब Boutipro को बेहतर बनाने में मदद करते हैं।", bn: "ঐচ্ছিক: আপনার উত্তর Boutipro উন্নত করতে সাহায্য করে।", ur: "اختیاری: آپ کے جوابات Boutipro کو بہتر بنانے میں مدد دیتے ہیں۔", ta: "விருப்பமானது: உங்கள் பதில்கள் Boutipro-வை மேம்படுத்த உதவும்.", te: "ఐచ్ఛికం: మీ సమాధానాలు Boutipro మెరుగుపడటానికి సహాయపడతాయి.", th: "ไม่บังคับ: คำตอบของคุณช่วยให้เราพัฒนา Boutipro", zh: "可选：您的回答能帮助我们改进 Boutipro。", ja: "任意：ご回答は Boutipro の改善に役立ちます。", ko: "선택 사항: 답변은 Boutipro 개선에 도움이 됩니다.", id: "Opsional: jawaban Anda membantu kami meningkatkan Boutipro.", vi: "Không bắt buộc: câu trả lời giúp chúng tôi cải thiện Boutipro.", tl: "Opsyonal: nakatutulong ang inyong sagot para mapabuti ang Boutipro.", sw: "Si lazima: majibu yenu yanatusaidia kuboresha Boutipro.", ha: "Ba dole ba: amsoshinku na taimaka mana inganta Boutipro.", yo: "Kò pọn dandan: ìdáhùn yín ń ràn wá lọ́wọ́ láti mú Boutipro dára sí i.", zu: "Akuphoqelekile: izimpendulo zenu zisisiza ukuthuthukisa i-Boutipro.", am: "አማራጭ፡ መልሶችዎ Boutiproን ለማሻሻል ይረዱናል።", bm: "A tɛ wajibi ye: aw ka jaabiw bɛ an dɛmɛ ka Boutipro ɲɛ.", wo: "Du lu war: seeni tontu dañuy dimbali ñu gën a rafetal Boutipro." };
+EXTRA_UI.obSurveySkip = { fr: "Passer cette étape", en: "Skip this step", es: "Omitir este paso", pt: "Saltar este passo", de: "Diesen Schritt überspringen", it: "Salta questo passaggio", nl: "Deze stap overslaan", pl: "Pomiń ten krok", ru: "Пропустить этот шаг", tr: "Bu adımı atla", ar: "تخطي هذه الخطوة", hi: "यह चरण छोड़ें", bn: "এই ধাপ বাদ দিন", ur: "یہ مرحلہ چھوڑیں", ta: "இந்தப் படியைத் தவிர்க்கவும்", te: "ఈ దశను దాటవేయండి", th: "ข้ามขั้นตอนนี้", zh: "跳过此步", ja: "この手順をスキップ", ko: "이 단계 건너뛰기", id: "Lewati langkah ini", vi: "Bỏ qua bước này", tl: "Laktawan ang hakbang na ito", sw: "Ruka hatua hii", ha: "Tsallake wannan mataki", yo: "Fo ìgbésẹ̀ yìí", zu: "Yeqa lesi sinyathelo", am: "ይህን ደረጃ ዝለል", bm: "Nin taabolo in jɛ", wo: "Tëb tappa bii" };
+EXTRA_UI.obQSource = { fr: "Comment avez-vous connu Boutipro ?", en: "How did you hear about Boutipro?", es: "¿Cómo conoció Boutipro?", pt: "Como conheceu o Boutipro?", de: "Wie haben Sie von Boutipro erfahren?", it: "Come avete conosciuto Boutipro?", nl: "Hoe heeft u Boutipro leren kennen?", pl: "Skąd dowiedziałeś się o Boutipro?", ru: "Как вы узнали о Boutipro?", tr: "Boutipro'yu nereden duydunuz?", ar: "كيف تعرّفتم على Boutipro؟", hi: "आपको Boutipro के बारे में कैसे पता चला?", bn: "Boutipro সম্পর্কে কীভাবে জানলেন?", ur: "آپ کو Boutipro کا کیسے پتا چلا؟", ta: "Boutipro பற்றி எப்படி தெரிந்துகொண்டீர்கள்?", te: "Boutipro గురించి ఎలా తెలుసుకున్నారు?", th: "คุณรู้จัก Boutipro จากที่ไหน?", zh: "您是如何知道 Boutipro 的？", ja: "Boutipro を何で知りましたか？", ko: "Boutipro를 어떻게 알게 되셨나요?", id: "Dari mana Anda tahu Boutipro?", vi: "Bạn biết đến Boutipro qua đâu?", tl: "Paano ninyo nalaman ang Boutipro?", sw: "Mlijuaje kuhusu Boutipro?", ha: "Ta yaya kuka san Boutipro?", yo: "Báwo lẹ ṣe gbọ́ nípa Boutipro?", zu: "Nizwe kanjani nge-Boutipro?", am: "Boutiproን እንዴት አወቁት?", bm: "Aw ye Boutipro dɔn cogo di?", wo: "Naka ngeen xame Boutipro?" };
+EXTRA_UI.obQTeam = { fr: "Combien de personnes travaillent dans votre commerce ?", en: "How many people work in your business?", es: "¿Cuántas personas trabajan en su negocio?", pt: "Quantas pessoas trabalham no seu negócio?", de: "Wie viele Personen arbeiten in Ihrem Geschäft?", it: "Quante persone lavorano nella vostra attività?", nl: "Hoeveel mensen werken in uw zaak?", pl: "Ile osób pracuje w Twoim biznesie?", ru: "Сколько человек работает в вашем бизнесе?", tr: "İşletmenizde kaç kişi çalışıyor?", ar: "كم شخصًا يعمل في نشاطكم؟", hi: "आपके व्यवसाय में कितने लोग काम करते हैं?", bn: "আপনার ব্যবসায় কতজন কাজ করেন?", ur: "آپ کے کاروبار میں کتنے لوگ کام کرتے ہیں؟", ta: "உங்கள் வணிகத்தில் எத்தனை பேர் வேலை செய்கிறார்கள்?", te: "మీ వ్యాపారంలో ఎంతమంది పనిచేస్తారు?", th: "มีคนทำงานในร้านกี่คน?", zh: "您的店里有几个人工作？", ja: "お店で何人働いていますか？", ko: "사업장에서 몇 명이 일하나요?", id: "Berapa orang yang bekerja di usaha Anda?", vi: "Có bao nhiêu người làm việc ở cửa hàng?", tl: "Ilan ang nagtatrabaho sa inyong negosyo?", sw: "Watu wangapi wanafanya kazi kwenye biashara yenu?", ha: "Mutum nawa ke aiki a kasuwancinku?", yo: "Èèyàn mélòó ló ń ṣiṣẹ́ nínú òwò yín?", zu: "Bangaki abantu abasebenza ebhizinisini lenu?", am: "በንግድዎ ስንት ሰዎች ይሠራሉ?", bm: "Mɔgɔ joli bɛ baara kɛ aw ka jago la?", wo: "Ñaata nit ñooy liggéey ci seen njaay?" };
+EXTRA_UI.obQMethod = { fr: "Comment notez-vous vos ventes aujourd'hui ?", en: "How do you record your sales today?", es: "¿Cómo anota sus ventas hoy?", pt: "Como regista as suas vendas hoje?", de: "Wie erfassen Sie Ihre Verkäufe heute?", it: "Come annotate le vostre vendite oggi?", nl: "Hoe noteert u uw verkopen nu?", pl: "Jak dziś zapisujesz sprzedaż?", ru: "Как вы сейчас записываете продажи?", tr: "Satışlarınızı bugün nasıl kaydediyorsunuz?", ar: "كيف تسجّلون مبيعاتكم حاليًا؟", hi: "आज आप अपनी बिक्री कैसे लिखते हैं?", bn: "এখন বিক্রি কীভাবে লিখে রাখেন?", ur: "آج آپ اپنی فروخت کیسے لکھتے ہیں؟", ta: "இப்போது உங்கள் விற்பனையை எப்படி பதிவு செய்கிறீர்கள்?", te: "ప్రస్తుతం అమ్మకాలను ఎలా నమోదు చేస్తున్నారు?", th: "ตอนนี้คุณจดยอดขายอย่างไร?", zh: "您现在如何记录销售？", ja: "今は売上をどう記録していますか？", ko: "지금은 판매를 어떻게 기록하나요?", id: "Bagaimana Anda mencatat penjualan saat ini?", vi: "Hiện bạn ghi chép doanh số bằng cách nào?", tl: "Paano ninyo itinatala ang benta ngayon?", sw: "Mnaandikaje mauzo yenu leo?", ha: "Ta yaya kuke rubuta sayarwarku yanzu?", yo: "Báwo lẹ ṣe ń kọ títà yín sílẹ̀ báyìí?", zu: "Nikubhala kanjani ukuthengisa kwenu namuhla?", am: "ሽያጭዎን አሁን እንዴት ይመዘግባሉ?", bm: "Aw bɛ aw ka feereliw sɛbɛn cogo di sisan?", wo: "Naka ngeen di bindee seen njaay léegi?" };
+EXTRA_UI.obQGoal = { fr: "Qu'attendez-vous le plus de Boutipro ?", en: "What do you expect most from Boutipro?", es: "¿Qué espera sobre todo de Boutipro?", pt: "O que espera mais do Boutipro?", de: "Was erwarten Sie am meisten von Boutipro?", it: "Cosa vi aspettate di più da Boutipro?", nl: "Wat verwacht u het meest van Boutipro?", pl: "Czego najbardziej oczekujesz od Boutipro?", ru: "Чего вы больше всего ждёте от Boutipro?", tr: "Boutipro'dan en çok ne bekliyorsunuz?", ar: "ما أكثر ما تنتظرونه من Boutipro؟", hi: "Boutipro से आप सबसे ज़्यादा क्या चाहते हैं?", bn: "Boutipro থেকে সবচেয়ে বেশি কী চান?", ur: "Boutipro سے آپ سب سے زیادہ کیا چاہتے ہیں؟", ta: "Boutipro-விடம் நீங்கள் அதிகம் எதிர்பார்ப்பது என்ன?", te: "Boutipro నుండి మీరు ఎక్కువగా ఏమి ఆశిస్తున్నారు?", th: "คุณคาดหวังอะไรจาก Boutipro มากที่สุด?", zh: "您最希望 Boutipro 帮您做什么？", ja: "Boutipro に一番期待することは？", ko: "Boutipro에 가장 기대하는 것은?", id: "Apa yang paling Anda harapkan dari Boutipro?", vi: "Bạn mong đợi điều gì nhất ở Boutipro?", tl: "Ano ang pinakaaasahan ninyo sa Boutipro?", sw: "Mnatarajia nini zaidi kutoka Boutipro?", ha: "Me kuka fi sa rai daga Boutipro?", yo: "Kí lẹ ń retí jù lọ láti ọ̀dọ̀ Boutipro?", zu: "Yini enikulindele kakhulu ku-Boutipro?", am: "ከBoutipro በብዛት ምን ይጠብቃሉ?", bm: "Aw bɛ mun de makɔnɔ kosɛbɛ Boutipro fɛ?", wo: "Lan ngeen gën a séentu ci Boutipro?" };
+EXTRA_UI.obASrcFriend = { fr: "Un ami ou la famille", en: "A friend or family", es: "Un amigo o la familia", pt: "Um amigo ou família", de: "Freunde oder Familie", it: "Un amico o la famiglia", nl: "Een vriend of familie", pl: "Znajomy lub rodzina", ru: "Друг или семья", tr: "Bir arkadaş veya aile", ar: "صديق أو العائلة", hi: "दोस्त या परिवार", bn: "বন্ধু বা পরিবার", ur: "دوست یا گھر والے", ta: "நண்பர் அல்லது குடும்பம்", te: "స్నేహితుడు లేదా కుటుంబం", th: "เพื่อนหรือครอบครัว", zh: "朋友或家人", ja: "友人・家族", ko: "친구나 가족", id: "Teman atau keluarga", vi: "Bạn bè hoặc gia đình", tl: "Kaibigan o pamilya", sw: "Rafiki au familia", ha: "Aboki ko iyali", yo: "Ọ̀rẹ́ tàbí ẹbí", zu: "Umngane noma umndeni", am: "ጓደኛ ወይም ቤተሰብ", bm: "Teri walima somɔgɔ", wo: "Xarit walla mbokk" };
+EXTRA_UI.obASrcSearch = { fr: "Recherche sur internet", en: "Internet search", es: "Búsqueda en internet", pt: "Pesquisa na internet", de: "Internetsuche", it: "Ricerca su internet", nl: "Zoeken op internet", pl: "Wyszukiwarka", ru: "Поиск в интернете", tr: "İnternet araması", ar: "البحث على الإنترنت", hi: "इंटरनेट पर खोज", bn: "ইন্টারনেটে খোঁজ", ur: "انٹرنیٹ پر تلاش", ta: "இணையத் தேடல்", te: "ఇంటర్నెట్ శోధన", th: "ค้นหาในอินเทอร์เน็ต", zh: "网上搜索", ja: "ネット検索", ko: "인터넷 검색", id: "Pencarian internet", vi: "Tìm kiếm trên mạng", tl: "Paghahanap sa internet", sw: "Utafutaji mtandaoni", ha: "Bincike a intanet", yo: "Ìwádìí lórí ayélujára", zu: "Ukusesha ku-inthanethi", am: "የኢንተርኔት ፍለጋ", bm: "Ɲinini ɛntɛrinɛti kan", wo: "Seet ci internet" };
+EXTRA_UI.obAOther = { fr: "Autre", en: "Other", es: "Otro", pt: "Outro", de: "Andere", it: "Altro", nl: "Anders", pl: "Inne", ru: "Другое", tr: "Diğer", ar: "أخرى", hi: "अन्य", bn: "অন্যান্য", ur: "دیگر", ta: "பிற", te: "ఇతర", th: "อื่นๆ", zh: "其他", ja: "その他", ko: "기타", id: "Lainnya", vi: "Khác", tl: "Iba pa", sw: "Nyingine", ha: "Wani", yo: "Òmíràn", zu: "Okunye", am: "ሌላ", bm: "Wɛrɛ", wo: "Leneen" };
+EXTRA_UI.obATeamMe = { fr: "Juste moi", en: "Just me", es: "Solo yo", pt: "Só eu", de: "Nur ich", it: "Solo io", nl: "Alleen ik", pl: "Tylko ja", ru: "Только я", tr: "Sadece ben", ar: "أنا فقط", hi: "सिर्फ़ मैं", bn: "শুধু আমি", ur: "صرف میں", ta: "நான் மட்டும்", te: "నేను మాత్రమే", th: "แค่ฉันคนเดียว", zh: "只有我", ja: "自分だけ", ko: "저 혼자", id: "Hanya saya", vi: "Chỉ mình tôi", tl: "Ako lang", sw: "Mimi tu", ha: "Ni kaɗai", yo: "Èmi nìkan", zu: "Mina kuphela", am: "እኔ ብቻ", bm: "Ne dama", wo: "Man rekk" };
+EXTRA_UI.obATeamMore = { fr: "Plus de 10", en: "More than 10", es: "Más de 10", pt: "Mais de 10", de: "Mehr als 10", it: "Più di 10", nl: "Meer dan 10", pl: "Ponad 10", ru: "Больше 10", tr: "10'dan fazla", ar: "أكثر من 10", hi: "10 से ज़्यादा", bn: "১০ জনের বেশি", ur: "10 سے زیادہ", ta: "10-க்கு மேல்", te: "10 కంటే ఎక్కువ", th: "มากกว่า 10", zh: "10 人以上", ja: "10人以上", ko: "10명 이상", id: "Lebih dari 10", vi: "Hơn 10", tl: "Higit sa 10", sw: "Zaidi ya 10", ha: "Fiye da 10", yo: "Ju 10 lọ", zu: "Abangaphezu kwe-10", am: "ከ10 በላይ", bm: "Ka tɛmɛ 10 kan", wo: "Lu ëpp 10" };
+EXTRA_UI.obAMethNotebook = { fr: "Un cahier", en: "A notebook", es: "Un cuaderno", pt: "Um caderno", de: "Ein Heft", it: "Un quaderno", nl: "Een schrift", pl: "Zeszyt", ru: "Тетрадь", tr: "Bir defter", ar: "دفتر", hi: "एक कॉपी", bn: "খাতা", ur: "ایک کاپی", ta: "ஒரு நோட்டுப் புத்தகம்", te: "నోట్‌బుక్", th: "สมุดจด", zh: "记账本", ja: "ノート", ko: "공책", id: "Buku catatan", vi: "Sổ tay", tl: "Kuwaderno", sw: "Daftari", ha: "Littafin rubutu", yo: "Ìwé àkọsílẹ̀", zu: "Incwadi yokubhala", am: "ደብተር", bm: "Kaye", wo: "Kayit" };
+EXTRA_UI.obAMethApp = { fr: "Une autre application", en: "Another app", es: "Otra aplicación", pt: "Outra aplicação", de: "Eine andere App", it: "Un'altra app", nl: "Een andere app", pl: "Inna aplikacja", ru: "Другое приложение", tr: "Başka bir uygulama", ar: "تطبيق آخر", hi: "कोई दूसरा ऐप", bn: "অন্য অ্যাপ", ur: "کوئی اور ایپ", ta: "வேறு செயலி", te: "మరో యాప్", th: "แอปอื่น", zh: "其他应用", ja: "別のアプリ", ko: "다른 앱", id: "Aplikasi lain", vi: "Ứng dụng khác", tl: "Ibang app", sw: "Programu nyingine", ha: "Wata manhaja", yo: "Áàpù míì", zu: "Olunye uhlelo lokusebenza", am: "ሌላ መተግበሪያ", bm: "Porogaramu wɛrɛ", wo: "Beneen aplikaasiyoŋ" };
+EXTRA_UI.obAMethNone = { fr: "Rien pour l'instant", en: "Nothing yet", es: "Nada por ahora", pt: "Nada por agora", de: "Noch nichts", it: "Niente per ora", nl: "Nog niets", pl: "Na razie nic", ru: "Пока никак", tr: "Henüz hiçbir şey", ar: "لا شيء حاليًا", hi: "अभी कुछ नहीं", bn: "এখনো কিছু না", ur: "ابھی کچھ نہیں", ta: "இப்போது எதுவும் இல்லை", te: "ఇప్పటికి ఏమీ లేదు", th: "ยังไม่ได้จด", zh: "暂时没有", ja: "まだ何も", ko: "아직 없음", id: "Belum ada", vi: "Chưa có gì", tl: "Wala pa", sw: "Hakuna kwa sasa", ha: "Babu komai yanzu", yo: "Kò sí nǹkan báyìí", zu: "Akukho okwamanje", am: "እስካሁን ምንም", bm: "Foyi fɔlɔ", wo: "Dara ba léegi" };
+EXTRA_UI.obAGoalSales = { fr: "Suivre ventes et bénéfices", en: "Track sales and profit", es: "Seguir ventas y beneficios", pt: "Acompanhar vendas e lucros", de: "Verkäufe und Gewinn verfolgen", it: "Seguire vendite e profitti", nl: "Verkopen en winst volgen", pl: "Śledzić sprzedaż i zysk", ru: "Следить за продажами и прибылью", tr: "Satış ve kârı takip etmek", ar: "متابعة المبيعات والأرباح", hi: "बिक्री और मुनाफ़ा देखना", bn: "বিক্রি ও লাভ দেখা", ur: "فروخت اور منافع دیکھنا", ta: "விற்பனை, லாபத்தைக் கண்காணித்தல்", te: "అమ్మకాలు, లాభం చూడటం", th: "ติดตามยอดขายและกำไร", zh: "掌握销售和利润", ja: "売上と利益の把握", ko: "판매와 이익 확인", id: "Memantau penjualan dan laba", vi: "Theo dõi doanh số và lợi nhuận", tl: "Subaybayan ang benta at kita", sw: "Kufuatilia mauzo na faida", ha: "Bin diddigin sayarwa da riba", yo: "Títọpa títà àti èrè", zu: "Ukulandelela ukuthengisa nenzuzo", am: "ሽያጭና ትርፍ መከታተል", bm: "Feereliw ni tɔnɔ kɔlɔsi", wo: "Topp njaay ak tono" };
+EXTRA_UI.obAGoalStock = { fr: "Gérer mon stock", en: "Manage my stock", es: "Gestionar mi stock", pt: "Gerir o meu stock", de: "Meinen Bestand verwalten", it: "Gestire le scorte", nl: "Mijn voorraad beheren", pl: "Zarządzać magazynem", ru: "Управлять складом", tr: "Stoğumu yönetmek", ar: "إدارة المخزون", hi: "स्टॉक संभालना", bn: "স্টক সামলানো", ur: "اسٹاک سنبھالنا", ta: "இருப்பை நிர்வகித்தல்", te: "స్టాక్ నిర్వహణ", th: "จัดการสต็อก", zh: "管理库存", ja: "在庫管理", ko: "재고 관리", id: "Mengelola stok", vi: "Quản lý tồn kho", tl: "Pamahalaan ang stock", sw: "Kusimamia stoo", ha: "Gudanar da kaya", yo: "Ṣíṣàkóso ọjà", zu: "Ukuphatha isitoko", am: "ክምችት ማስተዳደር", bm: "Minɛnw ɲɛminɛ", wo: "Saytu sama stock" };
+EXTRA_UI.obAGoalDebts = { fr: "Suivre les crédits clients", en: "Track customer credit", es: "Seguir los créditos de clientes", pt: "Acompanhar fiado dos clientes", de: "Kundenschulden verfolgen", it: "Seguire i crediti dei clienti", nl: "Klantkrediet volgen", pl: "Śledzić długi klientów", ru: "Следить за долгами клиентов", tr: "Müşteri veresiyelerini takip etmek", ar: "متابعة ديون الزبائن", hi: "ग्राहकों का उधार देखना", bn: "ক্রেতাদের বাকি দেখা", ur: "گاہکوں کا ادھار دیکھنا", ta: "வாடிக்கையாளர் கடன்களைக் கண்காணித்தல்", te: "కస్టమర్ బాకీలు చూడటం", th: "ติดตามลูกค้าที่ค้างจ่าย", zh: "记录客户赊账", ja: "お客様の掛け売り管理", ko: "고객 외상 관리", id: "Memantau utang pelanggan", vi: "Theo dõi khách nợ", tl: "Subaybayan ang utang ng customer", sw: "Kufuatilia madeni ya wateja", ha: "Bin diddigin bashin abokan ciniki", yo: "Títọpa gbèsè oníbàárà", zu: "Ukulandelela izikweletu zamakhasimende", am: "የደንበኞችን ዕዳ መከታተል", bm: "Sannikɛlaw ka juruw kɔlɔsi", wo: "Topp bor kiliyaan yi" };
+EXTRA_UI.obAGoalStaff = { fr: "Surveiller mes employés", en: "Keep an eye on my staff", es: "Supervisar a mis empleados", pt: "Acompanhar os meus funcionários", de: "Meine Mitarbeiter im Blick behalten", it: "Controllare i dipendenti", nl: "Mijn personeel in de gaten houden", pl: "Kontrolować pracowników", ru: "Контролировать сотрудников", tr: "Çalışanlarımı takip etmek", ar: "مراقبة الموظفين", hi: "कर्मचारियों पर नज़र रखना", bn: "কর্মীদের নজরে রাখা", ur: "ملازمین پر نظر رکھنا", ta: "ஊழியர்களைக் கண்காணித்தல்", te: "ఉద్యోగులను గమనించడం", th: "ดูแลพนักงาน", zh: "管好员工", ja: "従業員の管理", ko: "직원 관리", id: "Mengawasi karyawan", vi: "Giám sát nhân viên", tl: "Bantayan ang mga empleyado", sw: "Kusimamia wafanyakazi", ha: "Kula da ma'aikata", yo: "Mímójútó àwọn òṣìṣẹ́", zu: "Ukuqapha abasebenzi", am: "ሠራተኞችን መከታተል", bm: "Baarakɛlaw kɔlɔsi", wo: "Topp sama liggéeykat yi" };
 EXTRA_UI.empTodaySalesLabel = { fr: "Ventes du jour", en: "Today's sales", es: "Ventas de hoy", pt: "Vendas de hoje", de: "Heutige Verkäufe", it: "Vendite di oggi", nl: "Verkopen van vandaag", pl: "Dzisiejsza sprzedaż", ru: "Продажи за сегодня", tr: "Bugünkü satışlar", ar: "مبيعات اليوم", hi: "आज की बिक्री", bn: "আজকের বিক্রয়", ur: "آج کی فروخت", ta: "இன்றைய விற்பனை", te: "నేటి అమ్మకాలు", th: "ยอดขายวันนี้", zh: "今日销售额", ja: "本日の売上", ko: "오늘 판매", id: "Penjualan hari ini", vi: "Doanh số hôm nay", tl: "Benta ngayong araw", sw: "Mauzo ya leo", ha: "Siyar da yau", yo: "Títà òní", zu: "Ukuthengisa kwanamuhla", am: "የዛሬ ሽያጭ", bm: "Bi feerew", wo: "Jaaywu tey" };
 EXTRA_UI.empActionLogShow = { fr: "Afficher le journal", en: "Show the log", es: "Mostrar el registro", pt: "Mostrar o registo", de: "Protokoll anzeigen", it: "Mostra il registro", nl: "Logboek tonen", pl: "Pokaż dziennik", ru: "Показать журнал", tr: "Günlüğü göster", ar: "إظهار السجل", hi: "लॉग दिखाएँ", bn: "লগ দেখান", ur: "لاگ دکھائیں", ta: "பதிவைக் காட்டு", te: "లాగ్‌ను చూపించు", th: "แสดงบันทึก", zh: "显示日志", ja: "ログを表示", ko: "로그 표시", id: "Tampilkan log", vi: "Hiện nhật ký", tl: "Ipakita ang log", sw: "Onyesha kumbukumbu", ha: "Nuna rajista", yo: "Fi àkọsílẹ̀ hàn", zu: "Bonisa ilogi", am: "መዝገቡን አሳይ", bm: "Sɛbɛnni jira", wo: "Won rapport bi" };
 EXTRA_UI.empActionLogHide = { fr: "Masquer le journal", en: "Hide the log", es: "Ocultar el registro", pt: "Ocultar o registo", de: "Protokoll ausblenden", it: "Nascondi il registro", nl: "Logboek verbergen", pl: "Ukryj dziennik", ru: "Скрыть журнал", tr: "Günlüğü gizle", ar: "إخفاء السجل", hi: "लॉग छिपाएँ", bn: "লগ লুকান", ur: "لاگ چھپائیں", ta: "பதிவை மறை", te: "లాగ్‌ను దాచు", th: "ซ่อนบันทึก", zh: "隐藏日志", ja: "ログを非表示", ko: "로그 숨기기", id: "Sembunyikan log", vi: "Ẩn nhật ký", tl: "Itago ang log", sw: "Ficha kumbukumbu", ha: "Ɓoye rajista", yo: "Fi àkọsílẹ̀ pamọ́", zu: "Fihla ilogi", am: "መዝገቡን ደብቅ", bm: "Sɛbɛnni dogo", wo: "Nëbb rapport bi" };
@@ -9426,6 +9449,10 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
   const [screen, setScreen] = useState(startInGoogleOnboarding ? "onboarding" : "login");
   const [isGoogleFlow, setIsGoogleFlow] = useState(!!startInGoogleOnboarding);
   const [obStep, setObStep] = useState(1);
+  // Questions facultatives de l'étape « Quelques questions » (comment l'utilisateur a connu
+  // l'app, taille de l'équipe…). Enregistrées dans shop_data.data.signupSurvey si au moins
+  // une réponse est donnée ; rien n'est obligatoire.
+  const [obSurvey, setObSurvey] = useState({});
   const totalSteps = 4; // recap (étape 5) n'est pas comptée dans la barre de progression, comme avant
   // ---- login state ----
   const [username, setUsername] = useState("");
@@ -9767,10 +9794,12 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
     if (!validateObStep(obStep)) return;
     // Flux Google : l'email/mot de passe (étapes 2-3) n'ont pas de sens, Google
     // gère déjà l'identité — on saute directement de l'étape 1 au récap final.
-    if (isGoogleFlow && obStep === 1) { setObStep(4); return; }
+    if (isGoogleFlow && obStep === 1) { setObStep(5); return; }
+    // Étape 5 (questions facultatives) : toujours juste avant le récapitulatif.
+    if (obStep === 5) { setObStep(4); return; }
     // Inscription par e-mail raccourcie : le code PIN de verrouillage (ancienne étape 3)
     // se choisit dans le récapitulatif (facultatif) ou plus tard dans Paramètres.
-    if (!isGoogleFlow && obStep === 2) { setObSkipPin(true); setObStep(4); return; }
+    if (!isGoogleFlow && obStep === 2) { setObSkipPin(true); setObStep(5); return; }
     if (obStep < totalSteps) { setObStep(obStep + 1); return; } // l'étape récap est totalSteps (4) ; au-delà, on passe à la soumission finale
     // final submit — l'utilisateur est déjà connecté et confirmé via Supabase Auth à ce stade
     // (voir verifyObEmailCode, ou déjà via Google pour isGoogleFlow). On complète maintenant son profil boutique.
@@ -9794,6 +9823,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
           ownerName: `${obPrenom.trim()} ${obNom.trim()}`.trim(),
           phone: (obPhone || "").replace(/\D/g, "").length > (COUNTRY_DIAL_CODE[obPays] || "").replace(/\D/g, "").length ? obPhone.trim() : "",
           sector: obSecteur,
+          ...(Object.values(obSurvey).some(Boolean) ? { signupSurvey: { ...obSurvey, at: new Date().toISOString() } } : {}),
           country: obPays,
           lang: obLang,
           ...(obSkipPin || !obLockPin.trim() ? {} : { lockPin: await hashPin(obLockPin) }),
@@ -9834,7 +9864,8 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
     setBusy(false);
   };
   const obBack = () => {
-    if (obStep === 4) { setObStep(isGoogleFlow ? 1 : 2); return; }
+    if (obStep === 4) { setObStep(5); return; }
+    if (obStep === 5) { setObStep(isGoogleFlow ? 1 : 2); return; }
     if (obStep > 1) setObStep(obStep - 1);
   };
   // ---- Bouton retour du téléphone pendant l'inscription / la connexion ----
@@ -9848,7 +9879,8 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
   authBackHandlerRef.current = () => {
     if (screen === "employee-scan") { setScreen("login"); return true; }
     if (screen === "onboarding") {
-      if (obStep === 4) { setObStep(isGoogleFlow ? 1 : 2); return true; }
+      if (obStep === 4) { setObStep(5); return true; }
+      if (obStep === 5) { setObStep(isGoogleFlow ? 1 : 2); return true; }
       if (obStep > 1) { setObStep(obStep - 1); return true; }
       // Étape 1 : il n'y a plus d'étape précédente dans le formulaire, donc on ferme
       // l'inscription et on revient à l'écran de connexion (comme le bouton ✕ existant).
@@ -10227,30 +10259,80 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
     );
   }
   // ================= ONBOARDING SCREEN =================
+  // Même habillage que l'écran de connexion : panneau bleu nuit avec les étapes à gauche
+  // sur ordinateur, bandeau bleu nuit avec les étapes en haut sur téléphone.
+  const obOrder = isGoogleFlow ? [1, 5, 4] : [1, 2, 5, 4];
+  const obIdx = Math.max(0, obOrder.indexOf(obStep === 3 ? 2 : obStep));
+  const obStepLabel = (id) => (id === 1 ? tx(lang, "obStepLblShop") : id === 2 ? t(lang, "emailLabel") : id === 5 ? tx(lang, "obStepLblQuestions") : tx(lang, "obStepLblRecap"));
+  const OB_BRAND_BG = "radial-gradient(130% 110% at 0% 0%, #2a3a8f 0%, #1e2a6e 35%, #0f172a 100%)";
+  const obLogo = (
+    <div className="flex items-center gap-2">
+      <svg width="22" height="22" viewBox="0 0 26 26"><rect x="3" y="4" width="4" height="18" rx="2" fill="#8B85F2"/><rect x="11" y="9" width="4" height="13" rx="2" fill="#8B85F2"/><rect x="19" y="1" width="4" height="21" rx="2" fill="#4F46E5"/></svg>
+      <span className="font-bold text-sm tracking-wide text-white">{t(lang, "appName")}</span>
+    </div>
+  );
+  const obDot = (k, size) => {
+    const done = k < obIdx, cur = k === obIdx;
+    return (
+      <div className="flex items-center justify-center rounded-full font-extrabold shrink-0" style={{ width: size, height: size, fontSize: size * 0.42, background: done ? "#22c55e" : cur ? "#ffffff" : "rgba(255,255,255,0.1)", color: done ? "white" : cur ? "#1e2a6e" : "rgba(255,255,255,0.55)", border: cur ? "none" : done ? "none" : "1.5px solid rgba(255,255,255,0.25)", boxShadow: cur ? "0 0 0 5px rgba(255,255,255,0.14)" : "none", transition: "all .3s" }}>
+        {done ? "✓" : k + 1}
+      </div>
+    );
+  };
   return (
-    <div className="min-h-screen flex items-center justify-center p-4 md:p-8" style={{ background: AT.bg }}>
-      <div data-kbscroll="true" className="w-full max-w-lg md:max-w-2xl rounded-3xl p-7 md:p-10 relative shadow-xl max-h-[90vh] overflow-y-auto" style={{ background: AT.card, WebkitOverflowScrolling: "touch", overscrollBehavior: "contain" }}>
-        <button onClick={() => setScreen("login")} className="absolute top-4 right-4 w-8 h-8 rounded-full flex items-center justify-center text-sm" style={{ background: AT.input, color: AT.muted }}>✕</button>
-        <div className="flex items-center gap-2 mb-4">
-          <svg width="18" height="18" viewBox="0 0 26 26"><rect x="3" y="4" width="4" height="18" rx="2" fill="#8B85F2"/><rect x="11" y="9" width="4" height="13" rx="2" fill="#8B85F2"/><rect x="19" y="1" width="4" height="21" rx="2" fill="#4F46E5"/></svg>
-          <span className="font-bold text-sm">{t(lang, "appName")}</span>
+    <div className={isDesktop ? "h-screen w-screen flex items-stretch" : "min-h-screen flex items-center justify-center p-3 md:p-8"} style={{ background: isDesktop ? AT.card : AT.bg }}>
+      {isDesktop && (
+        <div className="w-2/5 px-16 text-white flex flex-col justify-center" style={{ background: OB_BRAND_BG }}>
+          <div className="mb-6">{obLogo}</div>
+          <p className="text-2xl font-extrabold leading-snug mb-10" style={{ maxWidth: 420 }}>{tx(lang, "obSideTitle")}</p>
+          <div className="flex flex-col">
+            {obOrder.map((id, k) => (
+              <div key={id} className="flex gap-4">
+                <div className="flex flex-col items-center">
+                  {obDot(k, 38)}
+                  {k < obOrder.length - 1 && <div style={{ width: 2, height: 34, margin: "4px 0", borderRadius: 2, background: k < obIdx ? "#22c55e" : "rgba(255,255,255,0.18)", transition: "all .3s" }} />}
+                </div>
+                <div className="pt-2">
+                  <p className="text-[15px] font-bold" style={{ color: k <= obIdx ? "white" : "rgba(255,255,255,0.55)" }}>{obStepLabel(id)}</p>
+                  {id === 5 && <p className="text-xs mt-0.5" style={{ color: "rgba(255,255,255,0.55)" }}>{tx(lang, "obOptional")}</p>}
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className="space-y-2 mt-12" style={{ fontSize: 14, fontWeight: 600, color: "rgba(255,255,255,0.8)" }}>
+            <p>✓ {tx(lang, "authPerk1")}</p>
+            <p>✓ {tx(lang, "authPerk3")}</p>
+          </div>
         </div>
-        <div className="flex gap-3 items-end mb-2" style={{ height: 24 }}>
-          {(isGoogleFlow ? [1, 4] : [1, 2, 4]).map((i) => (
-            <div key={i} style={{ width: 4, height: i <= obStep ? 22 : 12, borderRadius: 3, background: i <= obStep ? (i === obStep ? AT.text : INDIGO) : AT.border, transition: "all .3s" }} />
-          ))}
-        </div>
-        <p className="text-[11px] font-semibold uppercase tracking-wide mb-6" style={{ color: AT.muted }}>
-          {isGoogleFlow
-            ? t(lang, "othEtapeObstepSurTotalsteps").replace("{obStep}", obStep === 1 ? "1" : "2").replace("{totalSteps}", "2")
-            : obStep < totalSteps
-              ? t(lang, "othEtapeObstepSurTotalsteps").replace("{obStep}", obStep).replace("{totalSteps}", "2")
-              : t(lang, "obStep3Title")}
-        </p>
+      )}
+      <div data-kbscroll="true" className={isDesktop ? "w-3/5 overflow-y-auto relative" : "w-full max-w-lg md:max-w-2xl rounded-3xl relative shadow-xl max-h-[94vh] overflow-y-auto"} style={{ background: AT.card, WebkitOverflowScrolling: "touch", overscrollBehavior: "contain", ...(isDesktop ? { maxHeight: "100vh" } : { boxShadow: "0 24px 60px -24px rgba(20,21,50,.35)" }) }}>
+        <button onClick={() => setScreen("login")} className="absolute top-4 end-4 w-8 h-8 rounded-full flex items-center justify-center text-sm z-10" style={isDesktop ? { background: AT.input, color: AT.muted } : { background: "rgba(255,255,255,0.14)", color: "white" }}>✕</button>
+        {!isDesktop && (
+          <div className="px-6 pt-6 pb-5 text-white" style={{ background: OB_BRAND_BG }}>
+            {obLogo}
+            <div className="flex items-center mt-5">
+              {obOrder.map((id, k) => (
+                <React.Fragment key={id}>
+                  {obDot(k, 30)}
+                  {k < obOrder.length - 1 && <div className="flex-1" style={{ height: 2, margin: "0 6px", borderRadius: 2, background: k < obIdx ? "#22c55e" : "rgba(255,255,255,0.2)", transition: "all .3s" }} />}
+                </React.Fragment>
+              ))}
+            </div>
+            <p className="text-[11px] font-semibold uppercase tracking-wide mt-3" style={{ color: "rgba(255,255,255,0.7)" }}>
+              {t(lang, "othEtapeObstepSurTotalsteps").replace("{obStep}", String(obIdx + 1)).replace("{totalSteps}", String(obOrder.length))} · {obStepLabel(obOrder[obIdx])}
+            </p>
+          </div>
+        )}
+        <div className={isDesktop ? "w-full max-w-xl mx-auto px-10 py-14" : "px-6 py-6 md:px-10"}>
+        {isDesktop && (
+          <p className="text-[11px] font-bold uppercase tracking-wide mb-3" style={{ color: "#2563eb" }}>
+            {t(lang, "othEtapeObstepSurTotalsteps").replace("{obStep}", String(obIdx + 1)).replace("{totalSteps}", String(obOrder.length))}
+          </p>
+        )}
         {/* STEP 1 — Boutique */}
         {obStep === 1 && (
           <div>
-            <h2 className="text-lg font-bold mb-1" style={{ fontFamily: "serif", color: AT.text }}>{t(lang, "obStep1Title")}</h2>
+            <h2 className="text-xl font-extrabold mb-1" style={{ color: AT.text }}>{t(lang, "obStep1Title")}</h2>
             <p className="text-xs mb-5" style={{ color: AT.muted }}>{t(lang, "obStep1Desc")}</p>
             <div className="grid grid-cols-2 gap-3 mb-3">
               <div>
@@ -10375,14 +10457,14 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
               <p className="text-xs mt-3" style={{ color: CLAY }}>{t(lang, "othRemplisCorrectementTousLesChamps")}</p>
             )}
             <div className="flex gap-3 mt-6">
-              <button onClick={obNext} className="flex-1 py-3 rounded-xl text-white font-semibold text-sm" style={{ background: "#4F46E5" }}>{t(lang, "continueBtn")}</button>
+              <button onClick={obNext} className="flex-1 py-3 rounded-xl text-white font-semibold text-sm" style={{ background: "linear-gradient(135deg, #2563eb, #4f46e5)" }}>{t(lang, "continueBtn")}</button>
             </div>
           </div>
         )}
         {/* STEP 2 — Email */}
         {obStep === 2 && (
           <div>
-            <h2 className="text-lg font-bold mb-1" style={{ fontFamily: "serif", color: AT.text }}>{obEmailCodeSent ? t(lang, "obStepEmailTitleVerify") : t(lang, "obStepEmailTitle")}</h2>
+            <h2 className="text-xl font-extrabold mb-1" style={{ color: AT.text }}>{obEmailCodeSent ? t(lang, "obStepEmailTitleVerify") : t(lang, "obStepEmailTitle")}</h2>
             <p className="text-xs mb-5" style={{ color: AT.muted }}>{obEmailCodeSent ? t(lang, "obStepEmailDescVerify") : t(lang, "obStepEmailDesc")}</p>
             <div className="mb-1">
               <label className="text-xs font-semibold block mb-1.5" style={{ color: AT.muted }}>{t(lang, "emailLabel")}</label>
@@ -10427,7 +10509,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
                   style={{ background: AT.input, color: AT.text, ...fieldStyle(obErrors.emailCode) }}
                 />
                 {obErrors.emailCode && <p className="text-xs mt-2" style={{ color: CLAY }}>{t(lang, "wrongEmailCode")}</p>}
-                <button onClick={verifyObEmailCode} className="w-full mt-3 py-2.5 rounded-xl text-white font-semibold text-sm" style={{ background: "#4F46E5" }}>
+                <button onClick={verifyObEmailCode} className="w-full mt-3 py-2.5 rounded-xl text-white font-semibold text-sm" style={{ background: "linear-gradient(135deg, #2563eb, #4f46e5)" }}>
                   {t(lang, "verifyCodeBtn")}
                 </button>
               </div>
@@ -10446,14 +10528,14 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
             {error && <p className="text-xs mt-2" style={{ color: CLAY }}>{error}</p>}
             <div className="flex gap-3 mt-6">
               <button onClick={obBack} className="flex-1 py-3 rounded-xl font-semibold text-sm border" style={{ borderColor: AT.border, color: AT.text }}>{t(lang, "backBtn")}</button>
-              <button onClick={obNext} className="flex-1 py-3 rounded-xl text-white font-semibold text-sm" style={{ background: "#4F46E5" }}>{t(lang, "continueBtn")}</button>
+              <button onClick={obNext} className="flex-1 py-3 rounded-xl text-white font-semibold text-sm" style={{ background: "linear-gradient(135deg, #2563eb, #4f46e5)" }}>{t(lang, "continueBtn")}</button>
             </div>
           </div>
         )}
         {/* STEP 3 — Code PIN */}
         {obStep === 3 && (
           <div>
-            <h2 className="text-lg font-bold mb-4" style={{ fontFamily: "serif", color: AT.text }}>{t(lang, "setCodePin")}</h2>
+            <h2 className="text-xl font-extrabold mb-4" style={{ color: AT.text }}>{t(lang, "setCodePin")}</h2>
             <div className="mb-1 px-3 py-2.5 rounded-xl text-xs" style={{ background: "#FFF3ED", color: "#9A4A1F" }}>
               🔒 {t(lang, "lockPinExplainer")}
             </div>
@@ -10476,15 +10558,49 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
             {error && <p className="text-xs mt-2" style={{ color: CLAY }}>{error}</p>}
             <div className="flex gap-3 mt-5">
               <button onClick={obBack} className="flex-1 py-3 rounded-xl font-semibold text-sm border" style={{ borderColor: AT.border, color: AT.text }}>{t(lang, "backBtn")}</button>
-              <button onClick={obNext} className="flex-1 py-3 rounded-xl text-white font-semibold text-sm" style={{ background: "#4F46E5" }}>{t(lang, "continueBtn")}</button>
+              <button onClick={obNext} className="flex-1 py-3 rounded-xl text-white font-semibold text-sm" style={{ background: "linear-gradient(135deg, #2563eb, #4f46e5)" }}>{t(lang, "continueBtn")}</button>
             </div>
             <button type="button" onClick={() => { setObSkipPin(true); setObLockPin(""); setObConfirmLockPin(""); setObErrors({}); setObStep(4); }} className="w-full mt-3 py-2 text-xs font-semibold" style={{ color: AT.muted }}>{tx(lang, "installBannerLater")} — {tx(lang, "obPinLaterHint")}</button>
+          </div>
+        )}
+        {/* STEP 5 — Questions facultatives */}
+        {obStep === 5 && (
+          <div>
+            <h2 className="text-xl font-extrabold mb-1" style={{ color: AT.text }}>{tx(lang, "obSurveyTitle")}</h2>
+            <p className="text-xs mb-6" style={{ color: AT.muted }}>{tx(lang, "obSurveyDesc")}</p>
+            {[
+              ["source", "🔎", tx(lang, "obQSource"), [["facebook", "Facebook"], ["tiktok", "TikTok"], ["whatsapp", "WhatsApp"], ["instagram", "Instagram"], ["youtube", "YouTube"], ["friend", tx(lang, "obASrcFriend")], ["search", tx(lang, "obASrcSearch")], ["playstore", "Play Store"], ["other", tx(lang, "obAOther")]]],
+              ["team", "👥", tx(lang, "obQTeam"), [["1", tx(lang, "obATeamMe")], ["2-3", "2 – 3"], ["4-10", "4 – 10"], ["10+", tx(lang, "obATeamMore")]]],
+              ["method", "📒", tx(lang, "obQMethod"), [["notebook", tx(lang, "obAMethNotebook")], ["excel", "Excel"], ["app", tx(lang, "obAMethApp")], ["none", tx(lang, "obAMethNone")]]],
+              ["goal", "🎯", tx(lang, "obQGoal"), [["sales", tx(lang, "obAGoalSales")], ["stock", tx(lang, "obAGoalStock")], ["debts", tx(lang, "obAGoalDebts")], ["staff", tx(lang, "obAGoalStaff")]]],
+            ].map(([key, em, q, opts]) => (
+              <div key={key} className="mb-5">
+                <p className="text-sm font-bold mb-2.5 flex items-center gap-2" style={{ color: AT.text }}><span style={{ fontSize: 17 }}>{em}</span>{q}</p>
+                <div className="flex flex-wrap gap-2">
+                  {opts.map(([v, label]) => {
+                    const on = obSurvey[key] === v;
+                    return (
+                      <button key={v} type="button" aria-pressed={on} onClick={() => setObSurvey((p) => ({ ...p, [key]: on ? "" : v }))} className="px-3.5 py-2 rounded-full text-[13px] font-semibold transition-all" style={{ background: on ? "#2563eb" : AT.input, color: on ? "white" : AT.text, border: `1.5px solid ${on ? "#2563eb" : AT.border}`, boxShadow: on ? "0 6px 14px -6px rgba(37,99,235,0.6)" : "none" }}>
+                        {on && "✓ "}{label}
+                      </button>
+                    );
+                  })}
+                </div>
+              </div>
+            ))}
+            <div className="flex gap-3 mt-7">
+              <button onClick={obBack} className="flex-1 py-3 rounded-xl font-semibold text-sm border" style={{ borderColor: AT.border, color: AT.text }}>{t(lang, "backBtn")}</button>
+              <button onClick={obNext} className="flex-1 py-3 rounded-xl text-white font-semibold text-sm" style={{ background: "linear-gradient(135deg, #2563eb, #4f46e5)" }}>{t(lang, "continueBtn")}</button>
+            </div>
+            {!Object.values(obSurvey).some(Boolean) && (
+              <button type="button" onClick={() => setObStep(4)} className="w-full mt-3 py-2 text-xs font-semibold" style={{ color: AT.muted }}>{tx(lang, "obSurveySkip")} →</button>
+            )}
           </div>
         )}
         {/* STEP 4 — Récap */}
         {obStep === 4 && (
           <div>
-            <h2 className="text-lg font-bold mb-1" style={{ fontFamily: "serif", color: AT.text }}>{t(lang, "obStep3Title")}</h2>
+            <h2 className="text-xl font-extrabold mb-1" style={{ color: AT.text }}>{t(lang, "obStep3Title")}</h2>
             <p className="text-xs mb-5" style={{ color: AT.muted }}>{t(lang, "obStep3Desc")}</p>
             <div className="py-3" style={{ borderTop: `1px solid ${AT.border}` }}>
               <div className="flex justify-between items-center mb-2">
@@ -10548,10 +10664,11 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
             {error && <p className="text-xs mt-2" style={{ color: CLAY }}>{error}</p>}
             <div className="flex gap-3 mt-5">
               <button onClick={obBack} className="flex-1 py-3 rounded-xl font-semibold text-sm border" style={{ borderColor: AT.border, color: AT.text }}>{t(lang, "backBtn")}</button>
-              <button disabled={busy} onClick={obNext} className="flex-1 py-3 rounded-xl text-white font-semibold text-sm" style={{ background: "#4F46E5" }}>{busy ? t(lang, "wait") : t(lang, "createAccountBtn")}</button>
+              <button disabled={busy} onClick={obNext} className="flex-1 py-3 rounded-xl text-white font-semibold text-sm" style={{ background: "linear-gradient(135deg, #2563eb, #4f46e5)" }}>{busy ? t(lang, "wait") : t(lang, "createAccountBtn")}</button>
             </div>
           </div>
         )}
+        </div>
       </div>
     </div>
   );
