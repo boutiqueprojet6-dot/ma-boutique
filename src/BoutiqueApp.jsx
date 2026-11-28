@@ -9926,12 +9926,16 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
               <div aria-hidden="true" className="relative mt-7 mb-7" style={{ maxWidth: 440, paddingBottom: 26 }}>
                 <div style={{ width: "88%" }}>
                   <div style={{ background: "#0b0f1f", borderRadius: "12px 12px 0 0", padding: "8px 8px 10px", boxShadow: "0 20px 40px -14px rgba(0,0,0,0.6)" }}>
-                    <img src="/lp-ordinateur.webp" alt="" style={{ width: "100%", display: "block", borderRadius: 4, aspectRatio: "16 / 10", objectFit: "cover", objectPosition: "top" }} />
+                    <div style={{ borderRadius: 4, overflow: "hidden", aspectRatio: "16 / 10", background: "linear-gradient(90deg, #1B3A5C 0 17%, #eef2f7 17% 100%)" }}>
+                      <img src="/lp-ordinateur.webp" alt="" width="1280" height="800" fetchpriority="high" onError={(e) => { e.currentTarget.style.visibility = "hidden"; }} style={{ width: "100%", height: "100%", display: "block", objectFit: "cover", objectPosition: "top" }} />
+                    </div>
                   </div>
                   <div style={{ height: 11, margin: "0 -5%", background: "linear-gradient(180deg, #d5d8e3, #a9adbd)", borderRadius: "0 0 10px 10px" }} />
                 </div>
                 <div style={{ position: "absolute", bottom: 0, insetInlineEnd: 0, width: "30%", borderRadius: 20, background: "#0b0f1f", padding: 5, boxShadow: "0 20px 40px -10px rgba(0,0,0,0.6)" }}>
-                  <img src="/lp-accueil.webp" alt="" style={{ width: "100%", display: "block", borderRadius: 16 }} />
+                  <div style={{ borderRadius: 16, overflow: "hidden", aspectRatio: "1 / 2", background: "linear-gradient(180deg, #4f46e5 0 20%, #eef2f7 20% 100%)" }}>
+                    <img src="/lp-accueil.webp" alt="" width="540" height="1080" fetchpriority="high" onError={(e) => { e.currentTarget.style.visibility = "hidden"; }} style={{ width: "100%", height: "100%", display: "block" }} />
+                  </div>
                 </div>
               </div>
             )}
@@ -30521,10 +30525,10 @@ function LandingScreen() {
         .lp-devices { position: relative; padding-bottom: 40px; }
         .lp-laptop { width: 92%; }
         .lp-laptop-screen { background: #0b0f1f; border-radius: 14px 14px 0 0; padding: 10px 10px 12px; box-shadow: 0 24px 50px -14px rgba(22,26,43,0.45); }
-        .lp-laptop-screen img { width: 100%; display: block; border-radius: 4px; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
+        .lp-laptop-screen img { width: 100%; height: auto; display: block; border-radius: 4px; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; }
         .lp-laptop-base { height: 14px; margin: 0 -5%; background: linear-gradient(180deg, #d5d8e3, #a9adbd); border-radius: 0 0 12px 12px; }
         .lp-phone { position: absolute; bottom: 0; inset-inline-end: 0; width: 31%; border-radius: 24px; background: #0b0f1f; padding: 6px; box-shadow: 0 24px 50px -10px rgba(22,26,43,0.5); }
-        .lp-phone img { width: 100%; display: block; border-radius: 19px; }
+        .lp-phone img { width: 100%; height: auto; display: block; border-radius: 19px; background: linear-gradient(180deg, #4f46e5 0 20%, #eef2f7 20% 100%); }
         .lp-btn { display: inline-block; font-size: 16px; font-weight: 800; text-decoration: none; padding: 15px 26px; border-radius: 14px; }
         @media (max-width: 900px) {
           .lp-hero { grid-template-columns: 1fr; text-align: center; }
@@ -30566,10 +30570,10 @@ function LandingScreen() {
           </div>
           <div className="lp-devices" aria-hidden="true">
             <div className="lp-laptop">
-              <div className="lp-laptop-screen"><img src="/lp-ordinateur.webp" alt="" /></div>
+              <div className="lp-laptop-screen"><img src="/lp-ordinateur.webp" alt="" width="1280" height="800" /></div>
               <div className="lp-laptop-base" />
             </div>
-            <div className="lp-phone"><img src="/lp-accueil.webp" alt="" /></div>
+            <div className="lp-phone"><img src="/lp-accueil.webp" alt="" width="540" height="1080" /></div>
           </div>
         </div>
 
