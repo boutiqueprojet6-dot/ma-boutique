@@ -9,8 +9,31 @@
       "destination": "/api/r?c=:code"
     },
     {
-      "source": "/((?!api/|sitemap\\.xml|robots\\.txt|icon-192\\.png|icon-512\\.png|auth-callback\\.html|\\.well-known/).*)",
+      "source": "/admin",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/admin/:path((?!assets/).*)",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/((?!api/|admin/|sitemap\\.xml|robots\\.txt|icon-192\\.png|icon-512\\.png|auth-callback\\.html|\\.well-known/).*)",
       "destination": "/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/admin/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        }
+      ]
     }
   ]
 }
