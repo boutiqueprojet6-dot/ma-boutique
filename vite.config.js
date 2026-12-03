@@ -119,7 +119,7 @@ export default defineConfig({
         // lui-même en arrière-plan pour vérifier le App Link (sans ça, la
         // vérification échoue silencieusement et Android refuse d'ouvrir l'app
         // automatiquement).
-        navigateFallbackDenylist: [/^\/auth-callback\.html$/, /^\/\.well-known\//],
+        navigateFallbackDenylist: [/^\/auth-callback\.html$/, /^\/\.well-known\//, /^\/r\//, /^\/api\//],
         // Photos des produits (Supabase Storage) : gardées sur le téléphone après le premier
         // affichage, pour rester visibles hors ligne. Noms de fichiers uniques et jamais
         // modifiés : on peut les garder longtemps sans risque d'afficher une ancienne photo.

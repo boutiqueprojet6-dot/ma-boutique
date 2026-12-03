@@ -12464,7 +12464,21 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     if (error) throw error;
     const { data } = supabase.storage.from("receipts").getPublicUrl(path);
     if (!data || !data.publicUrl) throw new Error("no_url");
-    return data.publicUrl;
+    // Lien court et lisible : https://boutipro.com/r/<code>/Recu-<Commerce>.pdf (voir api/r.js).
+    // Si l'enregistrement du code échoue, on garde le long lien Supabase qui marche toujours.
+    try {
+      const abc = "ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz23456789";
+      const bytes = new Uint8Array(12);
+      crypto.getRandomValues(bytes);
+      const code = Array.from(bytes, (b) => abc[b % abc.length]).join("");
+      const { error: linkError } = await supabase.from("receipt_links").insert({ code, path, owner_id: ownerId });
+      if (linkError) throw linkError;
+      const slug = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Za-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 40);
+      const label = [slug(tx(lang, "receiptHeading")) || "Recu", slug(shopName)].filter(Boolean).join("-");
+      return `https://boutipro.com/r/${code}/${label}.pdf`;
+    } catch (e) {
+      return data.publicUrl;
+    }
   };
   const shareReceiptAsPdf = async (receipt) => {
     setPdfSharing(true);
