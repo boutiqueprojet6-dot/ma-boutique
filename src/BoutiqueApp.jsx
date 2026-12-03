@@ -187,6 +187,20 @@ function nativeBridgeReady() {
 // strictement réservé à l'app native (bouton retour, cycle de vie natif, etc.) —
 // nativeBridgeReady() ci-dessus reste correct pour le pont de stockage (Preferences
 // fonctionne aussi en web).
+// Empreinte / visage dans l'APK : l'affichage web d'Android (WebView) ne gère pas
+// WebAuthn, on passe donc par le module natif du téléphone. Rien ne quitte l'appareil.
+async function nativeBiometricAvailable() {
+  if (!isNativePlatformNow()) return false;
+  try {
+    const { NativeBiometric } = await import("@capgo/capacitor-native-biometric");
+    const r = await NativeBiometric.isAvailable({ useFallback: true });
+    return !!(r && r.isAvailable);
+  } catch (e) { return false; }
+}
+async function nativeBiometricVerify(reason) {
+  const { NativeBiometric } = await import("@capgo/capacitor-native-biometric");
+  await NativeBiometric.verifyIdentity({ reason: reason || "Boutipro", title: "Boutipro", description: reason || "", useFallback: true, maxAttempts: 3 });
+}
 function isNativePlatformNow() {
   return (
     typeof window !== "undefined" &&
@@ -6814,6 +6828,10 @@ EXTRA_UI.homeUsualDay = { fr: "{pct} d'une journée habituelle", en: "{pct} of a
 EXTRA_UI.reorderListTitle = { fr: "Liste de commande", en: "Order list", am: "የትዕዛዝ ዝርዝር", ar: "قائمة الطلب", bm: "Komandi lisi", bn: "অর্ডারের তালিকা", de: "Bestellliste", es: "Lista de pedido", ha: "Jerin oda", hi: "ऑर्डर सूची", id: "Daftar pesanan", it: "Lista d'ordine", nl: "Bestellijst", ja: "発注リスト", ko: "주문 목록", pl: "Lista zamówienia", pt: "Lista de encomenda", ru: "Список заказа", sw: "Orodha ya oda", ta: "ஆர்டர் பட்டியல்", te: "ఆర్డర్ జాబితా", th: "รายการสั่งซื้อ", tl: "Listahan ng order", tr: "Sipariş listesi", ur: "آرڈر کی فہرست", vi: "Danh sách đặt hàng", wo: "Limu komand", yo: "Àtòjọ ìbéèrè ọjà", zh: "订货清单", zu: "Uhlu lwe-oda" };
 EXTRA_UI.reorderShareBtn = { fr: "Commander", en: "Order", am: "አዝዝ", ar: "اطلب", bm: "Komandi kɛ", bn: "অর্ডার করুন", de: "Bestellen", es: "Pedir", ha: "Yi oda", hi: "ऑर्डर करें", id: "Pesan", it: "Ordinare", nl: "Bestellen", ja: "発注する", ko: "주문하기", pl: "Zamów", pt: "Encomendar", ru: "Заказать", sw: "Agiza", ta: "ஆர்டர் செய்", te: "ఆర్డర్ చేయండి", th: "สั่งซื้อ", tl: "Umorder", tr: "Sipariş ver", ur: "آرڈر کریں", vi: "Đặt hàng", wo: "Komande", yo: "Béèrè ọjà", zh: "订货", zu: "Oda" };
 EXTRA_UI.debtsByCustomer = { fr: "Total par client", en: "Total per customer", am: "ጠቅላላ በደንበኛ", ar: "الإجمالي لكل زبون", bm: "Sannikɛla kelen-kelen bɛɛ ka juru", bn: "প্রতি গ্রাহকের মোট", de: "Summe pro Kunde", es: "Total por cliente", ha: "Jimilla ga kowane abokin ciniki", hi: "प्रति ग्राहक कुल", id: "Total per pelanggan", it: "Totale per cliente", nl: "Totaal per klant", ja: "お客様ごとの合計", ko: "고객별 합계", pl: "Suma na klienta", pt: "Total por cliente", ru: "Итого по клиентам", sw: "Jumla kwa kila mteja", ta: "வாடிக்கையாளர் வாரியாக மொத்தம்", te: "ఒక్కో కస్టమర్ మొత్తం", th: "ยอดรวมต่อลูกค้า", tl: "Kabuuan bawat customer", tr: "Müşteri başına toplam", ur: "ہر گاہک کا کل", vi: "Tổng theo khách hàng", wo: "Lépp ci kiliyaan bu nekk", yo: "Àpapọ̀ fún oníbàárà kọ̀ọ̀kan", zh: "每位顾客合计", zu: "Isamba ngekhasimende ngalinye" };
+EXTRA_UI.sensitiveConfirmTitle = { fr: "Confirmer les actions sensibles", en: "Confirm sensitive actions", es: "Confirmar las acciones sensibles", pt: "Confirmar as ações sensíveis", de: "Sensible Aktionen bestätigen", it: "Conferma le azioni sensibili", nl: "Gevoelige acties bevestigen", pl: "Potwierdzaj wrażliwe działania", ru: "Подтверждать важные действия", tr: "Hassas işlemleri onayla", ar: "تأكيد الإجراءات الحساسة", hi: "संवेदनशील कार्यों की पुष्टि करें", bn: "সংবেদনশীল কাজ নিশ্চিত করুন", ur: "حساس کاموں کی تصدیق کریں", ta: "முக்கியமான செயல்களை உறுதிப்படுத்தவும்", te: "సున్నితమైన చర్యలను నిర్ధారించండి", th: "ยืนยันการทำรายการสำคัญ", zh: "敏感操作需确认", ja: "重要な操作を確認する", ko: "민감한 작업 확인", id: "Konfirmasi tindakan penting", vi: "Xác nhận thao tác quan trọng", tl: "Kumpirmahin ang mga sensitibong aksyon", sw: "Thibitisha vitendo nyeti", ha: "Tabbatar da ayyuka masu muhimmanci", yo: "Ẹ jẹ́rìí sí àwọn ìgbésẹ̀ pàtàkì", zu: "Qinisekisa izenzo ezibucayi", am: "ስሱ ድርጊቶችን ያረጋግጡ", bm: "Kɛwale nafamaw sinsin", wo: "Dëggal jëf yu am solo" };
+EXTRA_UI.sensitiveConfirmDesc = { fr: "Annuler une vente, supprimer un produit ou une dépense, retirer un membre du personnel ou exporter vos données demandera votre code PIN ou votre empreinte.", en: "Cancelling a sale, deleting a product or an expense, removing a staff member or exporting your data will ask for your PIN or fingerprint.", es: "Anular una venta, eliminar un producto o un gasto, quitar a un miembro del personal o exportar sus datos pedirá su código PIN o su huella.", pt: "Anular uma venda, apagar um produto ou uma despesa, remover um membro do pessoal ou exportar os seus dados pedirá o seu código PIN ou impressão digital.", de: "Einen Verkauf stornieren, ein Produkt oder eine Ausgabe löschen, ein Personalmitglied entfernen oder Ihre Daten exportieren erfordert Ihren PIN oder Fingerabdruck.", it: "Annullare una vendita, eliminare un prodotto o una spesa, rimuovere un membro del personale o esportare i dati richiederà il codice PIN o l'impronta.", nl: "Een verkoop annuleren, een product of uitgave verwijderen, een personeelslid verwijderen of uw gegevens exporteren vraagt om uw pincode of vingerafdruk.", pl: "Anulowanie sprzedaży, usunięcie produktu lub wydatku, usunięcie członka personelu lub eksport danych będzie wymagać kodu PIN lub odcisku palca.", ru: "Отмена продажи, удаление товара или расхода, удаление сотрудника и экспорт данных потребуют PIN-код или отпечаток пальца.", tr: "Satış iptali, ürün veya gider silme, personel çıkarma ya da verilerinizi dışa aktarma PIN kodunuzu veya parmak izinizi isteyecek.", ar: "سيطلب إلغاء بيع أو حذف منتج أو مصروف أو إزالة أحد الموظفين أو تصدير بياناتكم رمز PIN أو البصمة.", hi: "बिक्री रद्द करना, उत्पाद या खर्च हटाना, स्टाफ़ सदस्य हटाना या डेटा निर्यात करना आपका पिन या फ़िंगरप्रिंट माँगेगा।", bn: "বিক্রি বাতিল, পণ্য বা খরচ মুছে ফেলা, কর্মী সরানো বা ডেটা রপ্তানি করতে আপনার পিন বা আঙুলের ছাপ লাগবে।", ur: "فروخت منسوخ کرنا، مال یا خرچ حذف کرنا، عملے کا رکن ہٹانا یا ڈیٹا برآمد کرنا آپ کا پن یا فنگر پرنٹ مانگے گا۔", ta: "விற்பனையை ரத்து செய்தல், பொருள் அல்லது செலவை நீக்குதல், ஊழியரை அகற்றுதல், தரவை ஏற்றுமதி செய்தல் ஆகியவற்றுக்கு உங்கள் பின் அல்லது கைரேகை கேட்கப்படும்.", te: "అమ్మకాన్ని రద్దు చేయడం, ఉత్పత్తి లేదా ఖర్చును తొలగించడం, సిబ్బందిని తీసివేయడం లేదా డేటాను ఎగుమతి చేయడానికి మీ పిన్ లేదా వేలిముద్ర అడుగుతుంది.", th: "การยกเลิกการขาย ลบสินค้าหรือค่าใช้จ่าย ลบพนักงาน หรือส่งออกข้อมูล จะต้องใช้รหัส PIN หรือลายนิ้วมือ", zh: "取消销售、删除商品或支出、移除员工或导出数据时，需要输入密码或验证指纹。", ja: "販売の取消、商品や経費の削除、スタッフの削除、データの書き出しにはPINまたは指紋が必要になります。", ko: "판매 취소, 상품·지출 삭제, 직원 삭제, 데이터 내보내기 시 PIN 또는 지문을 요구합니다.", id: "Membatalkan penjualan, menghapus produk atau pengeluaran, mengeluarkan anggota staf, atau mengekspor data akan meminta PIN atau sidik jari Anda.", vi: "Hủy giao dịch, xóa sản phẩm hoặc chi phí, xóa nhân viên hay xuất dữ liệu sẽ yêu cầu mã PIN hoặc vân tay.", tl: "Ang pagkansela ng benta, pagbura ng produkto o gastos, pagtanggal ng tauhan, o pag-export ng data ay hihingi ng inyong PIN o fingerprint.", sw: "Kughairi mauzo, kufuta bidhaa au gharama, kumwondoa mfanyakazi au kuhamisha data kutahitaji PIN au alama ya kidole.", ha: "Soke sayarwa, goge kaya ko kashe kuɗi, cire ma'aikaci ko fitar da bayanai zai buƙaci lambar PIN ko hoton yatsa.", yo: "Fífagilé títà, píparẹ́ ọjà tàbí ìnáwó, yíyọ òṣìṣẹ́ kúrò tàbí gbígbé dátà jáde yóò béèrè PIN tàbí ìka yín.", zu: "Ukukhansela ukuthengisa, ukususa umkhiqizo noma izindleko, ukususa isisebenzi noma ukukhipha idatha kuzocela i-PIN noma isigxivizo somunwe.", am: "ሽያጭ መሰረዝ፣ ምርት ወይም ወጪ መሰረዝ፣ ሠራተኛ ማስወገድ ወይም መረጃ ማውጣት ፒን ወይም የጣት አሻራ ይጠይቃል።", bm: "Feereli dɔ bɔli, minɛn walima musaka dɔ jɔsili, baarakɛla dɔ bɔli walima kunnafoniw bɔli bɛna aw ka PIN walima aw bolokɔni taamasiyɛn ɲini.", wo: "Neenal njaay, far ab marsandiis walla ab depaas, génne ab liggéeykat walla génne seeni données dina laaj seen PIN walla seen baaraam." };
+EXTRA_UI.sensitiveConfirmModalDesc = { fr: "Confirmez qu'il s'agit bien de vous pour continuer.", en: "Confirm it is really you to continue.", es: "Confirme que es usted para continuar.", pt: "Confirme que é mesmo você para continuar.", de: "Bestätigen Sie, dass Sie es sind, um fortzufahren.", it: "Confermate la vostra identità per continuare.", nl: "Bevestig dat u het bent om door te gaan.", pl: "Potwierdź, że to Ty, aby kontynuować.", ru: "Подтвердите, что это вы, чтобы продолжить.", tr: "Devam etmek için siz olduğunuzu onaylayın.", ar: "أكّدوا هويتكم للمتابعة.", hi: "जारी रखने के लिए पुष्टि करें कि यह आप ही हैं।", bn: "চালিয়ে যেতে নিশ্চিত করুন যে এটি আপনি।", ur: "جاری رکھنے کے لیے تصدیق کریں کہ یہ آپ ہی ہیں۔", ta: "தொடர இது நீங்கள்தான் என உறுதிப்படுத்துங்கள்.", te: "కొనసాగడానికి ఇది మీరేనని నిర్ధారించండి.", th: "ยืนยันตัวตนเพื่อดำเนินการต่อ", zh: "请确认是您本人后继续。", ja: "続けるにはご本人であることを確認してください。", ko: "계속하려면 본인임을 확인하세요.", id: "Konfirmasikan bahwa ini benar Anda untuk melanjutkan.", vi: "Xác nhận đúng là bạn để tiếp tục.", tl: "Kumpirmahin na kayo talaga ito para magpatuloy.", sw: "Thibitisheni kuwa ni ninyi ili kuendelea.", ha: "Tabbatar cewa ku ne don ci gaba.", yo: "Ẹ jẹ́rìí pé ẹ̀yin ni láti tẹ̀síwájú.", zu: "Qinisekisani ukuthi yini ukuze niqhubeke.", am: "ለመቀጠል እርስዎ መሆንዎን ያረጋግጡ።", bm: "Aw ka a sinsin ko aw yɛrɛ don walasa ka taa a fɛ.", wo: "Dëggal ne yeen la ngir wéy." };
+EXTRA_UI.securityNeedPin = { fr: "Choisissez d'abord un code PIN : le réglage s'activera dès qu'il sera enregistré.", en: "First choose a PIN: the setting will turn on as soon as it is saved.", es: "Primero elija un código PIN: el ajuste se activará en cuanto se guarde.", pt: "Escolha primeiro um código PIN: a definição será ativada assim que for guardado.", de: "Wählen Sie zuerst einen PIN: Die Einstellung wird aktiviert, sobald er gespeichert ist.", it: "Scegliete prima un codice PIN: l'impostazione si attiverà appena salvato.", nl: "Kies eerst een pincode: de instelling wordt actief zodra die is opgeslagen.", pl: "Najpierw ustaw kod PIN: opcja włączy się po jego zapisaniu.", ru: "Сначала задайте PIN-код: настройка включится сразу после его сохранения.", tr: "Önce bir PIN kodu seçin: kaydedilir kaydedilmez ayar etkinleşecek.", ar: "اختاروا أولًا رمز PIN: سيُفعَّل الإعداد فور حفظه.", hi: "पहले एक पिन चुनें: इसे सहेजते ही सेटिंग चालू हो जाएगी।", bn: "আগে একটি পিন বেছে নিন: সংরক্ষণ করলেই সেটিং চালু হবে।", ur: "پہلے ایک پن منتخب کریں: محفوظ ہوتے ہی ترتیب فعال ہو جائے گی۔", ta: "முதலில் ஒரு பின்னைத் தேர்ந்தெடுங்கள்: சேமித்தவுடன் அமைப்பு செயல்படும்.", te: "ముందుగా పిన్ ఎంచుకోండి: దాన్ని సేవ్ చేయగానే సెట్టింగ్ ఆన్ అవుతుంది.", th: "ตั้งรหัส PIN ก่อน การตั้งค่าจะเปิดใช้ทันทีที่บันทึก", zh: "请先设置密码：保存后此设置会自动开启。", ja: "先にPINを設定してください。保存すると設定がオンになります。", ko: "먼저 PIN을 정하세요. 저장하면 바로 설정이 켜집니다.", id: "Pilih PIN terlebih dahulu: pengaturan aktif begitu PIN disimpan.", vi: "Hãy đặt mã PIN trước: cài đặt sẽ bật ngay khi lưu.", tl: "Pumili muna ng PIN: mag-o-on ang setting pagka-save nito.", sw: "Chagueni PIN kwanza: mpangilio utawashwa mara itakapohifadhiwa.", ha: "Ku fara zaɓar lambar PIN: saitin zai kunna da zarar an adana ta.", yo: "Ẹ kọ́kọ́ yan PIN: ètò náà yóò ṣiṣẹ́ ní kété tí ẹ bá fi pamọ́.", zu: "Qala ukhethe i-PIN: isilungiselelo sizovuleka uma isigciniwe.", am: "መጀመሪያ ፒን ይምረጡ፤ እንደተቀመጠ ቅንብሩ ይበራል።", bm: "Aw ka PIN dɔ sugandi fɔlɔ: labɛnni bɛna daminɛ a marali bɛɛ kɔfɛ.", wo: "Tànnleen PIN bu jëkk: réglage bi dina dox bu ñu ko dencee." };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -13465,6 +13483,18 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const [appLockPinInput, setAppLockPinInput] = useState("");
   const [appLockError, setAppLockError] = useState("");
   const [appLockBiometricBusy, setAppLockBiometricBusy] = useState(false);
+  // ---- Confirmation des actions sensibles (réglage du propriétaire) ----
+  // Activé : annuler une vente, supprimer un produit ou une dépense, retirer un membre
+  // du personnel et exporter les données demandent d'abord le code PIN ou l'empreinte.
+  // Jamais demandé à un membre du personnel (il ne connaît pas le code du propriétaire ;
+  // ses droits sont déjà limités par ses permissions).
+  const [sensitiveConfirmEnabled, setSensitiveConfirmEnabled] = useState(false);
+  const guardSensitive = (action) => {
+    if (!sensitiveConfirmEnabled || activeEmployee || isDemo) { action(); return; }
+    setLockPinReason("sensitive");
+    setPendingLockAction(() => action);
+    setShowLockPinModal(true);
+  };
   useEffect(() => {
     if (isDemo) return;
     (async () => {
@@ -13473,6 +13503,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         const account = raw ? JSON.parse(raw.value) : null;
         const enabled = !!(account && account.appLockEnabled);
         setAppLockEnabled(enabled);
+        setSensitiveConfirmEnabled(!!(account && account.sensitiveConfirm && account.lockPin));
         // Verrouille dès l'ouverture si le réglage est activé et qu'un PIN existe.
         if (enabled && account.lockPin) setAppLockActive(true);
       } catch { /* pas de compte distant (ex: employé) : on laisse déverrouillé */ }
@@ -13533,16 +13564,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setAppLockBiometricBusy(true);
     setAppLockError("");
     try {
-      const credentialId = await getOrCreateLocalBiometricCredential();
-      const b64 = credentialId.replace(/-/g, "+").replace(/_/g, "/");
-      const pad = b64.length % 4 ? "=".repeat(4 - (b64.length % 4)) : "";
-      const raw = atob(b64 + pad);
-      const idBytes = new Uint8Array(raw.length);
-      for (let i = 0; i < raw.length; i++) idBytes[i] = raw.charCodeAt(i);
-      const randomChallenge = crypto.getRandomValues(new Uint8Array(32));
-      await navigator.credentials.get({
-        publicKey: { challenge: randomChallenge, allowCredentials: [{ id: idBytes, type: "public-key" }], userVerification: "required", timeout: 60000 },
-      });
+      await verifyLocalBiometric(t(lang, "appLockUnlockDesc"));
       setAppLockActive(false);
       setAppLockPinInput("");
     } catch {
@@ -13551,15 +13573,32 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       setAppLockBiometricBusy(false);
     }
   };
-  const toggleAppLock = async (next) => {
-    setAppLockEnabled(next);
+  // Un réglage de sécurité ne peut s'activer que si un code PIN existe : sinon on ouvre
+  // d'abord l'écran « Code PIN », et le réglage s'active tout seul une fois le code choisi.
+  const pendingSecurityToggleRef = useRef(null);
+  const saveSecurityFlag = async (key, next) => {
+    if (key === "appLockEnabled") setAppLockEnabled(next); else setSensitiveConfirmEnabled(next);
     if (isDemo) return;
     try {
-      const raw = await window.storage.get(`accounts:${username}`, true);
-      const account = raw ? JSON.parse(raw.value) : {};
-      await window.storage.set(`accounts:${username}`, JSON.stringify({ ...account, appLockEnabled: next }), true);
+      let account = {};
+      try { const raw = await window.storage.get(`accounts:${username}`, true); account = raw ? JSON.parse(raw.value) : {}; } catch (e) { account = {}; }
+      await window.storage.set(`accounts:${username}`, JSON.stringify({ ...account, [key]: next }), true);
     } catch { /* stockage indisponible : le réglage reste actif pour la session en cours seulement */ }
   };
+  const toggleSecurityFlag = async (key, next) => {
+    if (next && !isDemo && hasLockPin !== true) {
+      let hasPin = false;
+      try { const raw = await window.storage.get(`accounts:${username}`, true); const a = raw ? JSON.parse(raw.value) : null; hasPin = !!(a && a.lockPin); } catch (e) { hasPin = false; }
+      if (!hasPin) {
+        pendingSecurityToggleRef.current = key;
+        setLockPinMsg(tx(lang, "securityNeedPin"));
+        setSettingsField("lockpin");
+        return;
+      }
+    }
+    await saveSecurityFlag(key, next);
+  };
+  const toggleAppLock = (next) => toggleSecurityFlag("appLockEnabled", next);
   // ---- "Code PIN oublié ?" : réinitialisation par email (code à 6 chiffres) ----
   // Accessible depuis les deux écrans de verrouillage et depuis Paramètres. La session
   // Supabase reste active pendant que l'app est verrouillée (le verrouillage est une
@@ -13719,6 +13758,10 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const [biometricUnlockAvailable, setBiometricUnlockAvailable] = useState(false);
   const [biometricUnlockBusy, setBiometricUnlockBusy] = useState(false);
   useEffect(() => {
+    if (isNativePlatformNow()) {
+      nativeBiometricAvailable().then((ok) => { if (ok) setBiometricUnlockAvailable(true); });
+      return;
+    }
     if (window.PublicKeyCredential && navigator.credentials) {
       PublicKeyCredential.isUserVerifyingPlatformAuthenticatorAvailable?.().then((available) => {
         if (available) setBiometricUnlockAvailable(true);
@@ -13746,26 +13789,25 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     window.localStorage.setItem("mb_biometric_credential_id", credential.id);
     return credential.id;
   };
+  // Vérifie l'empreinte / le visage : module natif dans l'APK, WebAuthn local sur le web.
+  const verifyLocalBiometric = async (reason) => {
+    if (isNativePlatformNow()) { await nativeBiometricVerify(reason); return; }
+    const credentialId = await getOrCreateLocalBiometricCredential();
+    const b64 = credentialId.replace(/-/g, "+").replace(/_/g, "/");
+    const pad = b64.length % 4 ? "=".repeat(4 - (b64.length % 4)) : "";
+    const raw = atob(b64 + pad);
+    const idBytes = new Uint8Array(raw.length);
+    for (let i = 0; i < raw.length; i++) idBytes[i] = raw.charCodeAt(i);
+    const randomChallenge = crypto.getRandomValues(new Uint8Array(32));
+    await navigator.credentials.get({
+      publicKey: { challenge: randomChallenge, allowCredentials: [{ id: idBytes, type: "public-key" }], userVerification: "required", timeout: 60000 },
+    });
+  };
   const unlockWithBiometrics = async () => {
     setBiometricUnlockBusy(true);
     setLockPinError("");
     try {
-      const credentialId = await getOrCreateLocalBiometricCredential();
-      const b64 = credentialId.replace(/-/g, "+").replace(/_/g, "/");
-      const pad = b64.length % 4 ? "=".repeat(4 - (b64.length % 4)) : "";
-      const raw = atob(b64 + pad);
-      const idBytes = new Uint8Array(raw.length);
-      for (let i = 0; i < raw.length; i++) idBytes[i] = raw.charCodeAt(i);
-
-      const randomChallenge = crypto.getRandomValues(new Uint8Array(32));
-      await navigator.credentials.get({
-        publicKey: {
-          challenge: randomChallenge,
-          allowCredentials: [{ id: idBytes, type: "public-key" }],
-          userVerification: "required",
-          timeout: 60000,
-        },
-      });
+      await verifyLocalBiometric(t(lang, "othEntreTonCodePin"));
       // Le navigateur a confirmé l'empreinte/le visage : on déverrouille,
       // exactement comme un code PIN correct.
       setAmountsHidden(false);
@@ -15706,7 +15748,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setRevokedEmpId(id);
     setTimeout(() => setRevokedEmpId((cur) => (cur === id ? null : cur)), 2500);
   };
-  const removeEmployee = async (id) => {
+  const removeEmployee = (...a) => guardSensitive(() => removeEmployeeNow(...a));
+  const removeEmployeeNow = async (id) => {
     const { error } = await supabase.from("employees").delete().eq("id", id);
     if (error) return;
     setEmployees(employees.filter((e) => e.id !== id));
@@ -17221,7 +17264,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setShareDialogProduct(null);
     if (p) shareProduct(p, { includePhone: shareIncludePhone, includeQty: shareIncludeQty, styleId: shareCardAskEachTime ? shareDialogStyleId : undefined });
   };
-  const deleteProduct = (id) => {
+  const deleteProduct = (...a) => guardSensitive(() => deleteProductNow(...a));
+  const deleteProductNow = (id) => {
     const targetProduct = products.find((pr) => pr.id === id);
     saveAll({
       products: products.filter((p) => p.id !== id),
@@ -17249,7 +17293,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setELabel(""); setEAmount(""); setEKind("expense"); setEMethod("cash"); setShowAddExpense(false);
     setAmountsHidden(true); // la caisse se re-verrouille : la prochaine action sensible redemandera le code
   };
-  const deleteExpense = (id) => {
+  const deleteExpense = (...a) => guardSensitive(() => deleteExpenseNow(...a));
+  const deleteExpenseNow = (id) => {
     const targetExpense = expenses.find((ex) => ex.id === id);
     // La dépense disparaît de la caisse, mais reste dans l'historique : on y ajoute une ligne
     // "supprimée" (et, si la dépense date d'avant le journal, on la recopie d'abord).
@@ -17364,6 +17409,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       await window.storage.set(`accounts:${username}`, JSON.stringify(account), true);
       setHasLockPin(true);
       setLockPinMsg(tx(lang, "syncSaved") + " ✓");
+      if (pendingSecurityToggleRef.current) { const k = pendingSecurityToggleRef.current; pendingSecurityToggleRef.current = null; await saveSecurityFlag(k, true); }
       setOldLockPin(""); setNewLockPin(""); setConfirmNewLockPin("");
     } catch (e) { setLockPinMsg(t(lang, "genericError")); }
   };
@@ -18724,7 +18770,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setReturnTx(null);
     setTab("sale");
   };
-  const cancelSale = (txnId) => {
+  const cancelSale = (...a) => guardSensitive(() => cancelSaleNow(...a));
+  const cancelSaleNow = (txnId) => {
     const lines = sales.filter((x) => (x.transactionId || x.id) === txnId);
     if (lines.length === 0) { setCancelSaleConfirmId(null); return; }
     if (allSales.some((x) => x.returnOf === txnId && !x.cancelled) || draftCarts.some((c) => c.items.some((i) => i.returnOf === txnId))) {
@@ -20823,7 +20870,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   // date, type, description, montant, mode de paiement, employé — un format simple ouvrable
   // dans n'importe quel tableur, pensé pour la comptabilité plutôt que pour l'audit détaillé
   // (voir exportHistoryCsv ci-dessus) ou le PDF illustré (voir generateAccountingReport).
-  const exportAccountingCsv = () => {
+  const exportAccountingCsv = (...a) => guardSensitive(() => exportAccountingCsvNow(...a));
+  const exportAccountingCsvNow = () => {
     if (!acctCsvFrom || !acctCsvTo) return;
     const inRange = (dateStr) => { const d = dayKeyOf(dateStr || ""); return d >= acctCsvFrom && d <= acctCsvTo; };
     const paymentLabel = (pm) => (pm === "cash" ? t(lang, "cash") : pm === "mobile" ? t(lang, "mobilePayment") : pm === "card" ? t(lang, "card") : pm === "credit" ? t(lang, "credit") : (pm || ""));
@@ -20886,7 +20934,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     }
     return { full, shopName: row && row.shop_name };
   };
-  const exportShopDataJson = async () => {
+  const exportShopDataJson = (...a) => guardSensitive(() => exportShopDataJsonNow(...a));
+  const exportShopDataJsonNow = async () => {
     if (isDemo) { setBackupActionMsg(tx(lang, "demoDisabledMsg")); return; }
     setBackupBusy("export");
     setBackupActionMsg("");
@@ -27180,7 +27229,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
           <div className="w-full max-w-xs rounded-2xl p-6 text-center" style={{ background: T.card }}>
             <div style={{ fontSize: 36 }}>🔒</div>
             <p className="text-sm font-bold mt-2" style={{ color: T.text }}>{t(lang, "othEntreTonCodePin")}</p>
-            <p className="text-xs mt-1 mb-4" style={{ color: T.muted }}>{lockPinReason === "delete" ? t(lang, "resetConfirm") : t(lang, "othPourVoirLesMontantsPrives")}</p>
+            <p className="text-xs mt-1 mb-4" style={{ color: T.muted }}>{lockPinReason === "delete" ? t(lang, "resetConfirm") : lockPinReason === "sensitive" ? tx(lang, "sensitiveConfirmModalDesc") : t(lang, "othPourVoirLesMontantsPrives")}</p>
             <input autoComplete="off"
               value={lockPinInput}
               onChange={(e) => setLockPinInput(e.target.value.replace(/\D/g, "").slice(0, 4))}
@@ -27826,6 +27875,17 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <div style={{ color: T.muted, fontSize: 11.5, marginTop: 4, lineHeight: 1.5 }}>{t(lang, "appLockDesc")}</div>
                   </div>
                   <button onClick={() => toggleAppLock(!appLockEnabled)} style={{ width: 48, height: 28, borderRadius: 14, background: appLockEnabled ? "#22d3ee" : T.border, display: "flex", alignItems: "center", padding: "0 4px", justifyContent: appLockEnabled ? "flex-end" : "flex-start", flexShrink: 0, border: "none", cursor: "pointer" }}>
+                    <span style={{ width: 20, height: 20, borderRadius: "50%", background: "white", display: "block" }} />
+                  </button>
+                </div>
+              )}
+              {settingsView === "account" && !settingsField && !activeEmployee && (
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "14px 16px", borderRadius: 14, background: T.input, border: `1px solid ${T.border}`, marginTop: 8 }}>
+                  <div style={{ paddingRight: 12 }}>
+                    <div style={{ color: T.text, fontSize: 14, fontWeight: 600 }}>{tx(lang, "sensitiveConfirmTitle")}</div>
+                    <div style={{ color: T.muted, fontSize: 11.5, marginTop: 4, lineHeight: 1.5 }}>{tx(lang, "sensitiveConfirmDesc")}</div>
+                  </div>
+                  <button aria-pressed={sensitiveConfirmEnabled} onClick={() => toggleSecurityFlag("sensitiveConfirm", !sensitiveConfirmEnabled)} style={{ width: 48, height: 28, borderRadius: 14, background: sensitiveConfirmEnabled ? "#22d3ee" : T.border, display: "flex", alignItems: "center", padding: "0 4px", justifyContent: sensitiveConfirmEnabled ? "flex-end" : "flex-start", border: "none", cursor: "pointer", flexShrink: 0 }}>
                     <span style={{ width: 20, height: 20, borderRadius: "50%", background: "white", display: "block" }} />
                   </button>
                 </div>

@@ -192,7 +192,7 @@ jobs:
           if "<application" not in content:
               raise SystemExit("ERREUR : balise <application> introuvable dans le manifest, rien n'a été inséré.")
           lines = []
-          for perm in ["CAMERA", "POST_NOTIFICATIONS", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]:
+          for perm in ["CAMERA", "POST_NOTIFICATIONS", "ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION", "USE_BIOMETRIC"]:
               tag = "android.permission." + perm
               if tag not in content:
                   lines.append('<uses-permission android:name="' + tag + '" />')
@@ -734,7 +734,7 @@ jobs:
             echo "PROBLEME : google-services.json ABSENT !"
             exit 1
           fi
-          for PERM in CAMERA POST_NOTIFICATIONS ACCESS_FINE_LOCATION ACCESS_COARSE_LOCATION; do
+          for PERM in CAMERA POST_NOTIFICATIONS ACCESS_FINE_LOCATION ACCESS_COARSE_LOCATION USE_BIOMETRIC; do
             if grep -q "android.permission.$PERM" android/app/src/main/AndroidManifest.xml; then
               echo "OK : permission $PERM présente."
             else
