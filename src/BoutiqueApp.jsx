@@ -27906,7 +27906,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               </div>
             )}
           </div>
-          <div style={{ minHeight: "100%", background: T.bg, paddingBottom: 40, position: "relative", overflow: "hidden" }}>
+          <div style={{ minHeight: "100%", background: T.bg, paddingBottom: isDesktop ? 40 : "calc(110px + env(safe-area-inset-bottom, 0px))", position: "relative", overflow: "hidden" }}>
             {showBalls && !LOW_END_DEVICE && <FloatingBalls dark={darkMode} colorId={ballColor} />}
             <div style={{ position: "relative", zIndex: 1 }}>
             <div style={{ padding: "0 16px", display: "flex", flexDirection: "column", gap: 10 }}>
