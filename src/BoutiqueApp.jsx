@@ -6837,6 +6837,18 @@ EXTRA_UI.kbIntro = { fr: "Sur ordinateur, appuyez sur une touche quand vous n'é
 EXTRA_UI.kbNewProduct = { fr: "Ajouter un produit", en: "Add a product", es: "Añadir un producto", pt: "Adicionar um produto", de: "Produkt hinzufügen", it: "Aggiungere un prodotto", nl: "Product toevoegen", pl: "Dodaj produkt", ru: "Добавить товар", tr: "Ürün ekle", ar: "إضافة منتج", hi: "उत्पाद जोड़ें", bn: "পণ্য যোগ করুন", ur: "پروڈکٹ شامل کریں", ta: "பொருளைச் சேர்க்கவும்", te: "ఉత్పత్తిని జోడించండి", th: "เพิ่มสินค้า", zh: "添加商品", ja: "商品を追加", ko: "상품 추가", id: "Tambah produk", vi: "Thêm sản phẩm", tl: "Magdagdag ng produkto", sw: "Ongeza bidhaa", ha: "Ƙara kaya", yo: "Ṣàfikún ọjà", zu: "Engeza umkhiqizo", am: "ምርት ያክሉ", bm: "Fɛn kura fara a kan", wo: "Yokk ab njëgg" };
 EXTRA_UI.kbHelp = { fr: "Afficher ces raccourcis", en: "Show these shortcuts", es: "Mostrar estos atajos", pt: "Mostrar estes atalhos", de: "Diese Tastenkürzel anzeigen", it: "Mostrare queste scorciatoie", nl: "Deze sneltoetsen tonen", pl: "Pokaż te skróty", ru: "Показать эти сочетания", tr: "Bu kısayolları göster", ar: "عرض هذه الاختصارات", hi: "ये शॉर्टकट दिखाएँ", bn: "এই শর্টকাটগুলো দেখান", ur: "یہ شارٹ کٹس دکھائیں", ta: "இந்தக் குறுக்குவழிகளைக் காட்டு", te: "ఈ షార్ట్‌కట్‌లను చూపించు", th: "แสดงแป้นพิมพ์ลัดเหล่านี้", zh: "显示这些快捷键", ja: "このショートカットを表示", ko: "이 단축키 보기", id: "Tampilkan pintasan ini", vi: "Hiển thị các phím tắt này", tl: "Ipakita ang mga shortcut na ito", sw: "Onyesha njia hizi za mkato", ha: "Nuna waɗannan gajerun hanyoyi", yo: "Ṣàfihàn àwọn ọ̀nà àbùjá wọ̀nyí", zu: "Bonisa lezi zinqamuleli", am: "እነዚህን አቋራጮች አሳይ", bm: "Nin teliya sira jira", wo: "Wone yoonu gàtt yii" };
 EXTRA_UI.kbEscape = { fr: "Quitter le champ de saisie ou fermer la fenêtre ouverte", en: "Leave the input field or close the open window", es: "Salir del campo de texto o cerrar la ventana abierta", pt: "Sair do campo de texto ou fechar a janela aberta", de: "Eingabefeld verlassen oder das offene Fenster schließen", it: "Uscire dal campo di testo o chiudere la finestra aperta", nl: "Invoerveld verlaten of het open venster sluiten", pl: "Opuść pole tekstowe lub zamknij otwarte okno", ru: "Выйти из поля ввода или закрыть открытое окно", tr: "Giriş alanından çık veya açık pencereyi kapat", ar: "مغادرة خانة الكتابة أو إغلاق النافذة المفتوحة", hi: "इनपुट फ़ील्ड से बाहर निकलें या खुली विंडो बंद करें", bn: "লেখার ঘর থেকে বের হন বা খোলা উইন্ডো বন্ধ করুন", ur: "خانے سے باہر نکلیں یا کھلی ونڈو بند کریں", ta: "உள்ளீட்டுப் புலத்திலிருந்து வெளியேறவும் அல்லது திறந்த சாளரத்தை மூடவும்", te: "ఇన్‌పుట్ ఫీల్డ్ నుండి బయటకు రండి లేదా తెరిచిన విండోను మూసివేయండి", th: "ออกจากช่องพิมพ์ หรือปิดหน้าต่างที่เปิดอยู่", zh: "退出输入框或关闭已打开的窗口", ja: "入力欄から抜ける、または開いているウィンドウを閉じる", ko: "입력란에서 나가기 또는 열린 창 닫기", id: "Keluar dari kolom isian atau tutup jendela yang terbuka", vi: "Thoát ô nhập hoặc đóng cửa sổ đang mở", tl: "Lumabas sa field o isara ang nakabukas na window", sw: "Toka kwenye kisanduku cha kuandika au funga dirisha lililo wazi", ha: "Fita daga akwatin rubutu ko rufe tagar da ke buɗe", yo: "Kúrò nínú àpótí ìkọ̀wé tàbí pa fèrèsé tó ṣí sílẹ̀", zu: "Phuma enkundleni yokubhala noma uvale iwindi elivuliwe", am: "ከመጻፊያ መስኩ ይውጡ ወይም የተከፈተውን መስኮት ይዝጉ", bm: "Bɔ sɛbɛnni yɔrɔ la walima finɛtiri dayɛlɛlen datugu", wo: "Génn ci bérab bu ñuy bind walla tëj palanteer bi ubbiku" };
+EXTRA_UI.devTitle = { fr: "Appareils connectés", en: "Signed-in devices", es: "Dispositivos conectados", pt: "Dispositivos conectados", de: "Angemeldete Geräte", it: "Dispositivi connessi", nl: "Aangemelde apparaten", pl: "Zalogowane urządzenia", ru: "Устройства со входом в аккаунт", tr: "Oturum açık cihazlar", ar: "الأجهزة المتصلة", hi: "साइन-इन किए गए डिवाइस", bn: "সংযুক্ত ডিভাইস", ur: "منسلک آلات", ta: "உள்நுழைந்த சாதனங்கள்", te: "సైన్ ఇన్ అయిన పరికరాలు", th: "อุปกรณ์ที่เข้าสู่ระบบ", zh: "已登录的设备", ja: "ログイン中の端末", ko: "로그인된 기기", id: "Perangkat yang terhubung", vi: "Thiết bị đã đăng nhập", tl: "Mga naka-sign in na device", sw: "Vifaa vilivyoingia", ha: "Na'urorin da aka shiga", yo: "Àwọn ẹ̀rọ tí a ti wọlé sí", zu: "Amadivayisi angene", am: "የገቡ መሣሪያዎች", bm: "Minɛn minnu don jatebɔsɛbɛn kan", wo: "Masin yi ñu duggee" };
+EXTRA_UI.devDesc = { fr: "Les appareils où votre compte est ouvert. Si vous ne reconnaissez pas un appareil, déconnectez-le et changez votre mot de passe.", en: "The devices where your account is open. If you don't recognize a device, sign it out and change your password.", es: "Los dispositivos donde su cuenta está abierta. Si no reconoce un dispositivo, desconéctelo y cambie su contraseña.", pt: "Os dispositivos onde a sua conta está aberta. Se não reconhecer um dispositivo, desconecte-o e altere a sua palavra-passe.", de: "Die Geräte, auf denen Ihr Konto geöffnet ist. Wenn Sie ein Gerät nicht kennen, melden Sie es ab und ändern Sie Ihr Passwort.", it: "I dispositivi su cui il vostro account è aperto. Se non riconoscete un dispositivo, disconnettetelo e cambiate la password.", nl: "De apparaten waarop uw account open staat. Herkent u een apparaat niet, meld het dan af en wijzig uw wachtwoord.", pl: "Urządzenia, na których konto jest otwarte. Jeśli nie rozpoznajesz urządzenia, wyloguj je i zmień hasło.", ru: "Устройства, на которых открыт ваш аккаунт. Если вы не узнаёте устройство, отключите его и смените пароль.", tr: "Hesabınızın açık olduğu cihazlar. Tanımadığınız bir cihaz varsa oturumunu kapatın ve şifrenizi değiştirin.", ar: "الأجهزة التي حسابكم مفتوح عليها. إذا لم تتعرفوا على جهاز، افصلوه وغيّروا كلمة المرور.", hi: "वे डिवाइस जिन पर आपका खाता खुला है। अगर आप किसी डिवाइस को नहीं पहचानते, तो उसे साइन आउट करें और अपना पासवर्ड बदलें।", bn: "যেসব ডিভাইসে আপনার অ্যাকাউন্ট খোলা আছে। কোনো ডিভাইস চিনতে না পারলে সেটি সাইন আউট করুন এবং পাসওয়ার্ড বদলান।", ur: "وہ آلات جن پر آپ کا اکاؤنٹ کھلا ہے۔ اگر آپ کسی آلے کو نہیں پہچانتے تو اسے لاگ آؤٹ کریں اور اپنا پاس ورڈ بدلیں۔", ta: "உங்கள் கணக்கு திறந்திருக்கும் சாதனங்கள். ஒரு சாதனத்தை அடையாளம் காணவில்லை என்றால், அதை வெளியேற்றி கடவுச்சொல்லை மாற்றவும்.", te: "మీ ఖాతా తెరిచి ఉన్న పరికరాలు. ఏదైనా పరికరం మీకు తెలియకపోతే, దాన్ని సైన్ అవుట్ చేసి మీ పాస్‌వర్డ్ మార్చండి.", th: "อุปกรณ์ที่บัญชีของคุณเปิดอยู่ หากไม่รู้จักอุปกรณ์ใด ให้ออกจากระบบอุปกรณ์นั้นและเปลี่ยนรหัสผ่าน", zh: "您的账户已登录的设备。如果您不认识某台设备，请将其退出登录并更改密码。", ja: "アカウントが開かれている端末です。心当たりのない端末があれば、ログアウトさせてパスワードを変更してください。", ko: "계정이 열려 있는 기기입니다. 모르는 기기가 있으면 로그아웃시키고 비밀번호를 변경하세요.", id: "Perangkat tempat akun Anda terbuka. Jika Anda tidak mengenali sebuah perangkat, keluarkan dan ganti kata sandi Anda.", vi: "Các thiết bị đang mở tài khoản của quý vị. Nếu không nhận ra một thiết bị, hãy đăng xuất thiết bị đó và đổi mật khẩu.", tl: "Ang mga device kung saan bukas ang inyong account. Kung hindi ninyo kilala ang isang device, i-sign out ito at palitan ang password.", sw: "Vifaa ambavyo akaunti yenu imefunguliwa. Msipokitambua kifaa, kitoeni na badilisheni nenosiri.", ha: "Na'urorin da asusunku yake buɗe a kansu. Idan ba ku gane wata na'ura ba, ku fitar da ita kuma ku canza kalmar sirri.", yo: "Àwọn ẹ̀rọ tí àkáǹtì yín ti ṣí sílẹ̀. Bí ẹ kò bá dá ẹ̀rọ kan mọ̀, ẹ jáde kúrò lórí rẹ̀ kí ẹ sì yí ọ̀rọ̀ aṣínà yín padà.", zu: "Amadivayisi i-akhawunti yenu evulekile kuwo. Uma ningayazi idivayisi, yikhipheni bese nishintsha iphasiwedi.", am: "መለያዎ የተከፈተባቸው መሣሪያዎች። የማያውቁት መሣሪያ ካለ ያስወጡት እና የይለፍ ቃልዎን ይቀይሩ።", bm: "Minɛn minnu kan aw ka jatebɔsɛbɛn dayɛlɛlen don. Ni aw ma minɛn dɔ dɔn, aw k'a bɔ a la ani ka aw ka gundodaɲɛ yɛlɛma.", wo: "Masin yi sa kont ubbiku ci. Su ngeen xamul benn masin, génneleen ko te soppi sa baatu jàll." };
+EXTRA_UI.devApp = { fr: "Application Boutipro", en: "Boutipro app", es: "Aplicación Boutipro", pt: "Aplicação Boutipro", de: "Boutipro-App", it: "App Boutipro", nl: "Boutipro-app", pl: "Aplikacja Boutipro", ru: "Приложение Boutipro", tr: "Boutipro uygulaması", ar: "تطبيق Boutipro", hi: "Boutipro ऐप", bn: "Boutipro অ্যাপ", ur: "Boutipro ایپ", ta: "Boutipro செயலி", te: "Boutipro యాప్", th: "แอป Boutipro", zh: "Boutipro 应用", ja: "Boutipro アプリ", ko: "Boutipro 앱", id: "Aplikasi Boutipro", vi: "Ứng dụng Boutipro", tl: "Boutipro app", sw: "Programu ya Boutipro", ha: "Manhajar Boutipro", yo: "Ìṣàfilọ́lẹ̀ Boutipro", zu: "Uhlelo lokusebenza lwe-Boutipro", am: "የBoutipro መተግበሪያ", bm: "Boutipro porogaramu", wo: "Aplikasioŋ Boutipro" };
+EXTRA_UI.devUnknown = { fr: "Appareil inconnu", en: "Unknown device", es: "Dispositivo desconocido", pt: "Dispositivo desconhecido", de: "Unbekanntes Gerät", it: "Dispositivo sconosciuto", nl: "Onbekend apparaat", pl: "Nieznane urządzenie", ru: "Неизвестное устройство", tr: "Bilinmeyen cihaz", ar: "جهاز غير معروف", hi: "अज्ञात डिवाइस", bn: "অজানা ডিভাইস", ur: "نامعلوم آلہ", ta: "தெரியாத சாதனம்", te: "తెలియని పరికరం", th: "อุปกรณ์ที่ไม่รู้จัก", zh: "未知设备", ja: "不明な端末", ko: "알 수 없는 기기", id: "Perangkat tidak dikenal", vi: "Thiết bị không xác định", tl: "Hindi kilalang device", sw: "Kifaa kisichojulikana", ha: "Na'ura da ba a sani ba", yo: "Ẹ̀rọ àìmọ̀", zu: "Idivayisi engaziwa", am: "ያልታወቀ መሣሪያ", bm: "Minɛn min ma dɔn", wo: "Masin bu ñu xamul" };
+EXTRA_UI.devThis = { fr: "Cet appareil", en: "This device", es: "Este dispositivo", pt: "Este dispositivo", de: "Dieses Gerät", it: "Questo dispositivo", nl: "Dit apparaat", pl: "To urządzenie", ru: "Это устройство", tr: "Bu cihaz", ar: "هذا الجهاز", hi: "यह डिवाइस", bn: "এই ডিভাইস", ur: "یہ آلہ", ta: "இந்தச் சாதனம்", te: "ఈ పరికరం", th: "อุปกรณ์นี้", zh: "本设备", ja: "この端末", ko: "이 기기", id: "Perangkat ini", vi: "Thiết bị này", tl: "Ang device na ito", sw: "Kifaa hiki", ha: "Wannan na'urar", yo: "Ẹ̀rọ yìí", zu: "Le divayisi", am: "ይህ መሣሪያ", bm: "Nin minɛn", wo: "Masin bii" };
+EXTRA_UI.devLastActive = { fr: "Actif {t}", en: "Active {t}", es: "Activo {t}", pt: "Ativo {t}", de: "Aktiv {t}", it: "Attivo {t}", nl: "Actief {t}", pl: "Aktywne {t}", ru: "Активно {t}", tr: "Etkin: {t}", ar: "نشط {t}", hi: "सक्रिय: {t}", bn: "সক্রিয়: {t}", ur: "فعال: {t}", ta: "செயலில்: {t}", te: "సక్రియం: {t}", th: "ใช้งาน {t}", zh: "活跃于 {t}", ja: "最終利用：{t}", ko: "활동: {t}", id: "Aktif {t}", vi: "Hoạt động {t}", tl: "Aktibo {t}", sw: "Ilitumika {t}", ha: "An yi amfani {t}", yo: "Ó ṣiṣẹ́ {t}", zu: "Isebenze {t}", am: "ንቁ፦ {t}", bm: "A baara la {t}", wo: "Liggéey na {t}" };
+EXTRA_UI.devLogout = { fr: "Déconnecter", en: "Sign out", es: "Desconectar", pt: "Desconectar", de: "Abmelden", it: "Disconnetti", nl: "Afmelden", pl: "Wyloguj", ru: "Отключить", tr: "Oturumu kapat", ar: "قطع الاتصال", hi: "साइन आउट करें", bn: "সাইন আউট", ur: "لاگ آؤٹ کریں", ta: "வெளியேற்று", te: "సైన్ అవుట్", th: "ออกจากระบบ", zh: "退出登录", ja: "ログアウト", ko: "로그아웃", id: "Keluarkan", vi: "Đăng xuất", tl: "I-sign out", sw: "Toa", ha: "Fitar", yo: "Jáde", zu: "Phuma", am: "አስወጣ", bm: "A bɔ", wo: "Génne ko" };
+EXTRA_UI.devLogoutOthers = { fr: "Déconnecter tous les autres appareils", en: "Sign out all other devices", es: "Desconectar todos los demás dispositivos", pt: "Desconectar todos os outros dispositivos", de: "Alle anderen Geräte abmelden", it: "Disconnetti tutti gli altri dispositivi", nl: "Alle andere apparaten afmelden", pl: "Wyloguj wszystkie inne urządzenia", ru: "Отключить все остальные устройства", tr: "Diğer tüm cihazlarda oturumu kapat", ar: "قطع الاتصال عن كل الأجهزة الأخرى", hi: "बाकी सभी डिवाइस साइन आउट करें", bn: "অন্য সব ডিভাইস সাইন আউট করুন", ur: "باقی تمام آلات لاگ آؤٹ کریں", ta: "மற்ற எல்லா சாதனங்களையும் வெளியேற்று", te: "ఇతర అన్ని పరికరాలను సైన్ అవుట్ చేయండి", th: "ออกจากระบบอุปกรณ์อื่นทั้งหมด", zh: "退出所有其他设备", ja: "他のすべての端末をログアウト", ko: "다른 모든 기기 로그아웃", id: "Keluarkan semua perangkat lain", vi: "Đăng xuất mọi thiết bị khác", tl: "I-sign out ang lahat ng ibang device", sw: "Toa vifaa vingine vyote", ha: "Fitar da duk sauran na'urori", yo: "Jáde lórí gbogbo ẹ̀rọ mìíràn", zu: "Khipha wonke amanye amadivayisi", am: "ሁሉንም ሌሎች መሣሪያዎች አስወጣ", bm: "Minɛn tɔw bɛɛ bɔ", wo: "Génne yeneen masin yépp" };
+EXTRA_UI.devNone = { fr: "Votre compte n'est ouvert sur aucun autre appareil.", en: "Your account isn't open on any other device.", es: "Su cuenta no está abierta en ningún otro dispositivo.", pt: "A sua conta não está aberta em nenhum outro dispositivo.", de: "Ihr Konto ist auf keinem anderen Gerät geöffnet.", it: "Il vostro account non è aperto su nessun altro dispositivo.", nl: "Uw account staat op geen enkel ander apparaat open.", pl: "Konto nie jest otwarte na żadnym innym urządzeniu.", ru: "Ваш аккаунт не открыт ни на одном другом устройстве.", tr: "Hesabınız başka hiçbir cihazda açık değil.", ar: "حسابكم غير مفتوح على أي جهاز آخر.", hi: "आपका खाता किसी अन्य डिवाइस पर खुला नहीं है।", bn: "আপনার অ্যাকাউন্ট অন্য কোনো ডিভাইসে খোলা নেই।", ur: "آپ کا اکاؤنٹ کسی اور آلے پر کھلا نہیں ہے۔", ta: "உங்கள் கணக்கு வேறு எந்தச் சாதனத்திலும் திறந்திருக்கவில்லை.", te: "మీ ఖాతా వేరే ఏ పరికరంలోనూ తెరిచి లేదు.", th: "บัญชีของคุณไม่ได้เปิดอยู่บนอุปกรณ์อื่น", zh: "您的账户未在其他任何设备上登录。", ja: "他の端末ではアカウントは開かれていません。", ko: "다른 기기에서 계정이 열려 있지 않습니다.", id: "Akun Anda tidak terbuka di perangkat lain mana pun.", vi: "Tài khoản của quý vị không mở trên thiết bị nào khác.", tl: "Hindi bukas ang inyong account sa ibang device.", sw: "Akaunti yenu haijafunguliwa kwenye kifaa kingine chochote.", ha: "Asusunku ba a buɗe yake a kan wata na'ura ba.", yo: "Àkáǹtì yín kò ṣí sílẹ̀ lórí ẹ̀rọ mìíràn.", zu: "I-akhawunti yenu ayivulekile kunoma iyiphi enye idivayisi.", am: "መለያዎ በሌላ መሣሪያ ላይ አልተከፈተም።", bm: "Aw ka jatebɔsɛbɛn ma dayɛlɛ minɛn wɛrɛ si kan.", wo: "Sa kont ubbikuwul ci beneen masin." };
+EXTRA_UI.devDone = { fr: "Appareil déconnecté. Il devra se reconnecter (au plus tard dans l'heure).", en: "Device signed out. It will have to sign in again (within the hour at most).", es: "Dispositivo desconectado. Deberá volver a iniciar sesión (en una hora como máximo).", pt: "Dispositivo desconectado. Terá de iniciar sessão novamente (no máximo dentro de uma hora).", de: "Gerät abgemeldet. Es muss sich erneut anmelden (spätestens innerhalb einer Stunde).", it: "Dispositivo disconnesso. Dovrà accedere di nuovo (al più tardi entro un'ora).", nl: "Apparaat afgemeld. Het moet opnieuw inloggen (uiterlijk binnen het uur).", pl: "Urządzenie wylogowane. Będzie musiało zalogować się ponownie (najpóźniej w ciągu godziny).", ru: "Устройство отключено. Ему придётся снова войти (не позже чем через час).", tr: "Cihazın oturumu kapatıldı. Yeniden giriş yapması gerekecek (en geç bir saat içinde).", ar: "تم فصل الجهاز. سيتعين عليه تسجيل الدخول من جديد (خلال ساعة على الأكثر).", hi: "डिवाइस साइन आउट हो गया। उसे फिर से साइन इन करना होगा (अधिकतम एक घंटे में)।", bn: "ডিভাইস সাইন আউট হয়েছে। সেটিকে আবার সাইন ইন করতে হবে (সর্বোচ্চ এক ঘণ্টার মধ্যে)।", ur: "آلہ لاگ آؤٹ ہو گیا۔ اسے دوبارہ لاگ ان کرنا ہوگا (زیادہ سے زیادہ ایک گھنٹے میں)۔", ta: "சாதனம் வெளியேற்றப்பட்டது. அது மீண்டும் உள்நுழைய வேண்டும் (அதிகபட்சம் ஒரு மணி நேரத்தில்).", te: "పరికరం సైన్ అవుట్ అయింది. అది మళ్లీ సైన్ ఇన్ చేయాలి (గరిష్టంగా ఒక గంటలో).", th: "ออกจากระบบอุปกรณ์แล้ว อุปกรณ์นั้นต้องเข้าสู่ระบบใหม่ (ภายในหนึ่งชั่วโมงเป็นอย่างช้า)", zh: "设备已退出登录，需要重新登录（最迟一小时内生效）。", ja: "端末をログアウトしました。再ログインが必要になります（遅くとも1時間以内）。", ko: "기기를 로그아웃했습니다. 다시 로그인해야 합니다(늦어도 1시간 이내).", id: "Perangkat dikeluarkan. Perangkat itu harus masuk lagi (paling lambat dalam satu jam).", vi: "Đã đăng xuất thiết bị. Thiết bị đó sẽ phải đăng nhập lại (chậm nhất trong vòng một giờ).", tl: "Na-sign out ang device. Kailangan itong mag-sign in muli (sa loob ng isang oras ang pinakamatagal).", sw: "Kifaa kimetolewa. Kitalazimika kuingia tena (ndani ya saa moja zaidi).", ha: "An fitar da na'urar. Za ta sake shiga (cikin awa ɗaya a ƙalla).", yo: "A ti jáde lórí ẹ̀rọ náà. Yóò ní láti wọlé padà (láàárín wákàtí kan ní pọ̀jù).", zu: "Idivayisi ikhishiwe. Kuzodingeka ingene futhi (kungakapheli ihora).", am: "መሣሪያው ወጥቷል። እንደገና መግባት ይኖርበታል (ቢበዛ በአንድ ሰዓት ውስጥ)።", bm: "Minɛn bɔra a la. A ka kan ka don a kɔnɔ kokura (lɛrɛ kelen kɔnɔ a laban).", wo: "Masin bi génn na. Dina war a dugg ci kanam (ci benn waxtu lu gën a yàgg)." };
+EXTRA_UI.devOthersDone = { fr: "Tous les autres appareils ont été déconnectés.", en: "All other devices have been signed out.", es: "Todos los demás dispositivos han sido desconectados.", pt: "Todos os outros dispositivos foram desconectados.", de: "Alle anderen Geräte wurden abgemeldet.", it: "Tutti gli altri dispositivi sono stati disconnessi.", nl: "Alle andere apparaten zijn afgemeld.", pl: "Wszystkie inne urządzenia zostały wylogowane.", ru: "Все остальные устройства отключены.", tr: "Diğer tüm cihazlarda oturum kapatıldı.", ar: "تم فصل كل الأجهزة الأخرى.", hi: "बाकी सभी डिवाइस साइन आउट कर दिए गए।", bn: "অন্য সব ডিভাইস সাইন আউট করা হয়েছে।", ur: "باقی تمام آلات لاگ آؤٹ کر دیے گئے۔", ta: "மற்ற எல்லா சாதனங்களும் வெளியேற்றப்பட்டன.", te: "ఇతర అన్ని పరికరాలు సైన్ అవుట్ చేయబడ్డాయి.", th: "ออกจากระบบอุปกรณ์อื่นทั้งหมดแล้ว", zh: "所有其他设备均已退出登录。", ja: "他のすべての端末をログアウトしました。", ko: "다른 모든 기기를 로그아웃했습니다.", id: "Semua perangkat lain telah dikeluarkan.", vi: "Đã đăng xuất mọi thiết bị khác.", tl: "Na-sign out na ang lahat ng ibang device.", sw: "Vifaa vingine vyote vimetolewa.", ha: "An fitar da duk sauran na'urori.", yo: "A ti jáde lórí gbogbo ẹ̀rọ mìíràn.", zu: "Wonke amanye amadivayisi akhishiwe.", am: "ሁሉም ሌሎች መሣሪያዎች ወጥተዋል።", bm: "Minɛn tɔw bɛɛ bɔra.", wo: "Yeneen masin yépp génn nañu." };
+EXTRA_UI.devError = { fr: "Impossible pour le moment. Vérifiez votre connexion internet.", en: "Not possible right now. Check your internet connection.", es: "No es posible por el momento. Compruebe su conexión a internet.", pt: "Não é possível de momento. Verifique a sua ligação à internet.", de: "Im Moment nicht möglich. Prüfen Sie Ihre Internetverbindung.", it: "Al momento non è possibile. Controllate la connessione internet.", nl: "Op dit moment niet mogelijk. Controleer uw internetverbinding.", pl: "W tej chwili niemożliwe. Sprawdź połączenie z internetem.", ru: "Сейчас невозможно. Проверьте подключение к интернету.", tr: "Şu anda mümkün değil. İnternet bağlantınızı kontrol edin.", ar: "غير ممكن حاليًا. تحققوا من اتصالكم بالإنترنت.", hi: "अभी संभव नहीं है। अपना इंटरनेट कनेक्शन जाँचें।", bn: "এখন সম্ভব নয়। আপনার ইন্টারনেট সংযোগ দেখুন।", ur: "ابھی ممکن نہیں۔ اپنا انٹرنیٹ کنکشن چیک کریں۔", ta: "இப்போது இயலவில்லை. இணைய இணைப்பைச் சரிபார்க்கவும்.", te: "ప్రస్తుతం సాధ్యం కాదు. మీ ఇంటర్నెట్ కనెక్షన్‌ను తనిఖీ చేయండి.", th: "ทำไม่ได้ในขณะนี้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ต", zh: "暂时无法完成，请检查网络连接。", ja: "現在は実行できません。インターネット接続を確認してください。", ko: "지금은 할 수 없습니다. 인터넷 연결을 확인하세요.", id: "Belum bisa saat ini. Periksa koneksi internet Anda.", vi: "Hiện chưa thể thực hiện. Hãy kiểm tra kết nối internet.", tl: "Hindi posible ngayon. Tingnan ang inyong koneksyon sa internet.", sw: "Haiwezekani kwa sasa. Angalieni muunganisho wa intaneti.", ha: "Ba zai yiwu ba a yanzu. Ku duba haɗin intanet ɗinku.", yo: "Kò ṣeé ṣe báyìí. Ẹ ṣàyẹ̀wò ìsopọ̀ íntánẹ́ẹ̀tì yín.", zu: "Akwenzeki okwamanje. Hlolani uxhumano lwe-inthanethi.", am: "አሁን አይቻልም። የኢንተርኔት ግንኙነትዎን ያረጋግጡ።", bm: "A tɛ se ka kɛ sisan. Aw ka ɛntɛrinɛti sirili lajɛ.", wo: "Mënul nii-nii. Seetleen sa ɛntɛrnet." };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -11659,6 +11671,113 @@ function SaleSuccessOverlay({ amount, formatAmount, label, darkMode }) {
           100% { transform: scale(1); }
         }
       `}</style>
+    </div>
+  );
+}
+
+// ---- Appareils connectés (Paramètres → Gérer le compte) ---------------------
+// Liste les sessions du compte (fonction my_sessions côté base : seulement les
+// siennes) et permet d'en déconnecter une, ou toutes sauf celle-ci.
+function describeDevice(ua, lang) {
+  const s = String(ua || "");
+  const app = /; wv\)/.test(s) || /Boutipro/i.test(s);
+  const model = (s.match(/Android [\d.]+; ([^;)]+?)(?: Build\/|\))/) || [])[1];
+  const os = /iPhone/.test(s) ? "iPhone" : /iPad/.test(s) ? "iPad" : /Android/.test(s) ? "Android" : /Windows/.test(s) ? "Windows" : /Mac OS X|Macintosh/.test(s) ? "Mac" : /CrOS/.test(s) ? "Chromebook" : /Linux/.test(s) ? "Linux" : "";
+  const br = /Edg\//.test(s) ? "Edge" : /OPR\/|Opera/.test(s) ? "Opera" : /SamsungBrowser/.test(s) ? "Samsung Internet" : /Firefox\/|FxiOS/.test(s) ? "Firefox" : /CriOS|Chrome\//.test(s) ? "Chrome" : /Safari\//.test(s) ? "Safari" : "";
+  const mobile = /iPhone|iPad|Android|Mobile/.test(s);
+  const name = app ? `${tx(lang, "devApp")} · ${os || "Android"}` : [br, os].filter(Boolean).join(" · ") || tx(lang, "devUnknown");
+  const extra = model && model !== "K" ? model : "";
+  return { icon: mobile ? "📱" : "💻", name, extra };
+}
+function relTimeLocalized(iso, lang) {
+  const diff = (new Date(iso).getTime() - Date.now()) / 1000;
+  const abs = Math.abs(diff);
+  let rtf; try { rtf = new Intl.RelativeTimeFormat(lang === "bm" || lang === "wo" ? "fr" : lang, { numeric: "auto" }); } catch (e) { rtf = new Intl.RelativeTimeFormat("fr", { numeric: "auto" }); }
+  if (abs < 60) return rtf.format(0, "second");
+  if (abs < 3600) return rtf.format(Math.round(diff / 60), "minute");
+  if (abs < 86400) return rtf.format(Math.round(diff / 3600), "hour");
+  if (abs < 86400 * 30) return rtf.format(Math.round(diff / 86400), "day");
+  return rtf.format(Math.round(diff / (86400 * 30)), "month");
+}
+function ConnectedDevicesCard({ lang, T, darkMode, isDemo }) {
+  const [list, setList] = useState(null);
+  const [err, setErr] = useState(false);
+  const [busy, setBusy] = useState(null);
+  const [confirmId, setConfirmId] = useState(null);
+  const [msg, setMsg] = useState("");
+  const load = async () => {
+    if (isDemo) {
+      setList([
+        { id: "d1", user_agent: navigator.userAgent, last_active: new Date().toISOString(), created_at: new Date(Date.now() - 86400000 * 3).toISOString(), is_current: true },
+        { id: "d2", user_agent: "Mozilla/5.0 (Linux; Android 14; SM-A155F Build/UP1A; wv) AppleWebKit/537.36 Chrome/158.0 Mobile Safari/537.36", last_active: new Date(Date.now() - 7200000).toISOString(), created_at: new Date(Date.now() - 86400000 * 12).toISOString(), is_current: false },
+      ]);
+      return;
+    }
+    setErr(false);
+    const { data, error } = await supabase.rpc("my_sessions");
+    if (error) { setErr(true); return; }
+    setList(data || []);
+  };
+  useEffect(() => { load(); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, []);
+  const revoke = async (id) => {
+    setBusy(id); setMsg("");
+    if (!isDemo) {
+      const { error } = await supabase.rpc("revoke_my_session", { p_id: id });
+      if (error) { setBusy(null); setMsg(tx(lang, "devError")); return; }
+    }
+    setList((l) => (l || []).filter((d) => d.id !== id));
+    setBusy(null); setConfirmId(null); setMsg(tx(lang, "devDone"));
+  };
+  const revokeOthers = async () => {
+    setBusy("others"); setMsg("");
+    if (!isDemo) {
+      const { error } = await supabase.auth.signOut({ scope: "others" });
+      if (error) { setBusy(null); setMsg(tx(lang, "devError")); return; }
+    }
+    setList((l) => (l || []).filter((d) => d.is_current));
+    setBusy(null); setMsg(tx(lang, "devOthersDone"));
+  };
+  const others = (list || []).filter((d) => !d.is_current);
+  const sorted = [...(list || [])].sort((a, b) => (b.is_current ? 1 : 0) - (a.is_current ? 1 : 0));
+  return (
+    <div style={{ padding: "14px 16px", borderRadius: 14, background: T.input, border: `1px solid ${T.border}`, marginTop: 10 }}>
+      <div style={{ color: T.text, fontSize: 14, fontWeight: 600 }}>📲 {tx(lang, "devTitle")}</div>
+      <div style={{ color: T.muted, fontSize: 11.5, marginTop: 4, lineHeight: 1.5 }}>{tx(lang, "devDesc")}</div>
+      {err && <div style={{ color: "#dc2626", fontSize: 12, marginTop: 10 }}>{tx(lang, "devError")} <button onClick={load} style={{ textDecoration: "underline", background: "none", border: "none", color: "inherit", cursor: "pointer" }}>↻</button></div>}
+      {!list && !err && <div style={{ color: T.muted, fontSize: 12, marginTop: 10 }}>…</div>}
+      <div style={{ display: "flex", flexDirection: "column", gap: 8, marginTop: 10 }}>
+        {sorted.map((d) => {
+          const info = describeDevice(d.user_agent, lang);
+          return (
+            <div key={d.id} style={{ display: "flex", alignItems: "center", gap: 10, padding: "10px 12px", borderRadius: 12, background: darkMode ? "rgba(255,255,255,0.04)" : "white", border: `1px solid ${d.is_current ? "#22d3ee" : T.border}` }}>
+              <span style={{ fontSize: 22 }}>{info.icon}</span>
+              <div style={{ flex: 1, minWidth: 0 }}>
+                <div style={{ color: T.text, fontSize: 13, fontWeight: 600, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}>
+                  {info.name}{info.extra ? <span style={{ color: T.muted, fontWeight: 400 }}> · {info.extra}</span> : null}
+                </div>
+                <div style={{ color: d.is_current ? "#0891b2" : T.muted, fontSize: 11.5, marginTop: 2 }}>
+                  {d.is_current ? `✓ ${tx(lang, "devThis")}` : tx(lang, "devLastActive").replace("{t}", relTimeLocalized(d.last_active, lang))}
+                </div>
+              </div>
+              {!d.is_current && (confirmId === d.id ? (
+                <div style={{ display: "flex", gap: 6 }}>
+                  <button disabled={busy === d.id} onClick={() => revoke(d.id)} style={{ background: "#dc2626", color: "white", border: "none", borderRadius: 8, padding: "6px 10px", fontSize: 12, fontWeight: 700, cursor: "pointer" }}>{busy === d.id ? "…" : tx(lang, "devLogout")}</button>
+                  <button onClick={() => setConfirmId(null)} style={{ background: "transparent", color: T.muted, border: `1px solid ${T.border}`, borderRadius: 8, padding: "6px 8px", fontSize: 12, cursor: "pointer" }}>✕</button>
+                </div>
+              ) : (
+                <button onClick={() => setConfirmId(d.id)} style={{ background: "transparent", color: "#dc2626", border: "1px solid rgba(220,38,38,0.4)", borderRadius: 8, padding: "6px 10px", fontSize: 12, fontWeight: 600, cursor: "pointer", flexShrink: 0 }}>{tx(lang, "devLogout")}</button>
+              ))}
+            </div>
+          );
+        })}
+      </div>
+      {list && others.length === 0 && <div style={{ color: T.muted, fontSize: 12, marginTop: 8 }}>{tx(lang, "devNone")}</div>}
+      {others.length > 1 && (
+        <button disabled={busy === "others"} onClick={revokeOthers} style={{ width: "100%", marginTop: 10, background: "transparent", color: "#dc2626", border: "1px solid rgba(220,38,38,0.4)", borderRadius: 10, padding: "10px", fontSize: 13, fontWeight: 700, cursor: "pointer" }}>
+          {busy === "others" ? "…" : tx(lang, "devLogoutOthers")}
+        </button>
+      )}
+      {msg && <div style={{ color: T.muted, fontSize: 12, marginTop: 8 }}>{msg}</div>}
     </div>
   );
 }
@@ -28008,6 +28127,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <span style={{ width: 20, height: 20, borderRadius: "50%", background: "white", display: "block" }} />
                   </button>
                 </div>
+              )}
+              {settingsView === "account" && !settingsField && !activeEmployee && (
+                <ConnectedDevicesCard lang={lang} T={T} darkMode={darkMode} isDemo={isDemo} />
               )}
               {settingsView === "appearance" && !settingsField && [
                 { id: "darkmode", label: t(lang, "darkMode"), right: themeMode === "system" ? t(lang, "themeSystem") : themeMode === "dark" ? t(lang, "themeDark") : t(lang, "themeLight") },
