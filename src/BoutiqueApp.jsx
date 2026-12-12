@@ -13425,6 +13425,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     return () => clearInterval(id);
   }, [qrInvite]);
   const [showKbHelp, setShowKbHelp] = useState(false);
+  const sidebarNavScrollTab = useRef(null);
   const kbActionRef = useRef(null);
   useEffect(() => {
     // Une douchette (lecteur de code-barres) tape plusieurs caractères en quelques
@@ -20220,6 +20221,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     }
     if (sc.tab && swipeTabOrder.includes(sc.tab)) { closeOverlays(); setTab(sc.tab); }
   };
+  // Menu de gauche (ordinateur) : quand l'onglet change (raccourci clavier, bouton…),
+  // la liste défile pour que l'onglet sélectionné soit visible.
+  useEffect(() => {
+    if (showSettings || sidebarNavScrollTab.current === tab) return;
+    sidebarNavScrollTab.current = tab;
+    const el = document.querySelector(`[data-nav-id="${tab}"]`);
+    if (el && el.scrollIntoView) { try { el.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) { el.scrollIntoView(false); } }
+  }, [tab, showSettings]);
   useEffect(() => {
     if (!isNativePlatformNow()) return;
     let handle = null;
@@ -21991,10 +22000,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               { id: "cashreport", label: t(lang, "cashReportTabLabel"), icon: Wallet, grad: ["#fbbf24", "#d97706"], hidden: !!activeEmployee, locked: !hasFeatureAccess("perEmployeeCashReport") },
             ].filter((item) => !item.hidden).map((item) => {
               const Icon = item.icon;
-              const active = tab === item.id;
+              // Paramètres ouverts : seul « Paramètres » est mis en avant, pas l'onglet d'en dessous.
+              const active = tab === item.id && !showSettings;
               return (
                 <button
                   key={item.id}
+                  data-nav-id={item.id}
                   onClick={() => { if (item.locked) { setShowSettings(true); setSettingsView("subscription"); return; } setTab(item.id); setShowAddProduct(false); setShowSettings(false); }}
                   title={item.locked ? tx(lang, "lockedNavHint") : (sidebarCollapsed ? item.label : "") + (KB_KEY_BY_TAB[item.id] ? `${sidebarCollapsed ? " · " : ""}${tx(lang, "kbTitle")} : ${KB_KEY_BY_TAB[item.id]}` : "")}
                   className={"relative flex items-center gap-3 rounded-xl font-bold transition-all shrink-0" + (sbTight ? " py-1" : " py-1.5") + (sidebarCollapsed ? " justify-center px-0" : " px-3")}
