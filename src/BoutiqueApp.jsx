@@ -6832,6 +6832,11 @@ EXTRA_UI.sensitiveConfirmTitle = { fr: "Confirmer les actions sensibles", en: "C
 EXTRA_UI.sensitiveConfirmDesc = { fr: "Annuler une vente, supprimer un produit ou une dépense, retirer un membre du personnel ou exporter vos données demandera votre code PIN ou votre empreinte.", en: "Cancelling a sale, deleting a product or an expense, removing a staff member or exporting your data will ask for your PIN or fingerprint.", es: "Anular una venta, eliminar un producto o un gasto, quitar a un miembro del personal o exportar sus datos pedirá su código PIN o su huella.", pt: "Anular uma venda, apagar um produto ou uma despesa, remover um membro do pessoal ou exportar os seus dados pedirá o seu código PIN ou impressão digital.", de: "Einen Verkauf stornieren, ein Produkt oder eine Ausgabe löschen, ein Personalmitglied entfernen oder Ihre Daten exportieren erfordert Ihren PIN oder Fingerabdruck.", it: "Annullare una vendita, eliminare un prodotto o una spesa, rimuovere un membro del personale o esportare i dati richiederà il codice PIN o l'impronta.", nl: "Een verkoop annuleren, een product of uitgave verwijderen, een personeelslid verwijderen of uw gegevens exporteren vraagt om uw pincode of vingerafdruk.", pl: "Anulowanie sprzedaży, usunięcie produktu lub wydatku, usunięcie członka personelu lub eksport danych będzie wymagać kodu PIN lub odcisku palca.", ru: "Отмена продажи, удаление товара или расхода, удаление сотрудника и экспорт данных потребуют PIN-код или отпечаток пальца.", tr: "Satış iptali, ürün veya gider silme, personel çıkarma ya da verilerinizi dışa aktarma PIN kodunuzu veya parmak izinizi isteyecek.", ar: "سيطلب إلغاء بيع أو حذف منتج أو مصروف أو إزالة أحد الموظفين أو تصدير بياناتكم رمز PIN أو البصمة.", hi: "बिक्री रद्द करना, उत्पाद या खर्च हटाना, स्टाफ़ सदस्य हटाना या डेटा निर्यात करना आपका पिन या फ़िंगरप्रिंट माँगेगा।", bn: "বিক্রি বাতিল, পণ্য বা খরচ মুছে ফেলা, কর্মী সরানো বা ডেটা রপ্তানি করতে আপনার পিন বা আঙুলের ছাপ লাগবে।", ur: "فروخت منسوخ کرنا، مال یا خرچ حذف کرنا، عملے کا رکن ہٹانا یا ڈیٹا برآمد کرنا آپ کا پن یا فنگر پرنٹ مانگے گا۔", ta: "விற்பனையை ரத்து செய்தல், பொருள் அல்லது செலவை நீக்குதல், ஊழியரை அகற்றுதல், தரவை ஏற்றுமதி செய்தல் ஆகியவற்றுக்கு உங்கள் பின் அல்லது கைரேகை கேட்கப்படும்.", te: "అమ్మకాన్ని రద్దు చేయడం, ఉత్పత్తి లేదా ఖర్చును తొలగించడం, సిబ్బందిని తీసివేయడం లేదా డేటాను ఎగుమతి చేయడానికి మీ పిన్ లేదా వేలిముద్ర అడుగుతుంది.", th: "การยกเลิกการขาย ลบสินค้าหรือค่าใช้จ่าย ลบพนักงาน หรือส่งออกข้อมูล จะต้องใช้รหัส PIN หรือลายนิ้วมือ", zh: "取消销售、删除商品或支出、移除员工或导出数据时，需要输入密码或验证指纹。", ja: "販売の取消、商品や経費の削除、スタッフの削除、データの書き出しにはPINまたは指紋が必要になります。", ko: "판매 취소, 상품·지출 삭제, 직원 삭제, 데이터 내보내기 시 PIN 또는 지문을 요구합니다.", id: "Membatalkan penjualan, menghapus produk atau pengeluaran, mengeluarkan anggota staf, atau mengekspor data akan meminta PIN atau sidik jari Anda.", vi: "Hủy giao dịch, xóa sản phẩm hoặc chi phí, xóa nhân viên hay xuất dữ liệu sẽ yêu cầu mã PIN hoặc vân tay.", tl: "Ang pagkansela ng benta, pagbura ng produkto o gastos, pagtanggal ng tauhan, o pag-export ng data ay hihingi ng inyong PIN o fingerprint.", sw: "Kughairi mauzo, kufuta bidhaa au gharama, kumwondoa mfanyakazi au kuhamisha data kutahitaji PIN au alama ya kidole.", ha: "Soke sayarwa, goge kaya ko kashe kuɗi, cire ma'aikaci ko fitar da bayanai zai buƙaci lambar PIN ko hoton yatsa.", yo: "Fífagilé títà, píparẹ́ ọjà tàbí ìnáwó, yíyọ òṣìṣẹ́ kúrò tàbí gbígbé dátà jáde yóò béèrè PIN tàbí ìka yín.", zu: "Ukukhansela ukuthengisa, ukususa umkhiqizo noma izindleko, ukususa isisebenzi noma ukukhipha idatha kuzocela i-PIN noma isigxivizo somunwe.", am: "ሽያጭ መሰረዝ፣ ምርት ወይም ወጪ መሰረዝ፣ ሠራተኛ ማስወገድ ወይም መረጃ ማውጣት ፒን ወይም የጣት አሻራ ይጠይቃል።", bm: "Feereli dɔ bɔli, minɛn walima musaka dɔ jɔsili, baarakɛla dɔ bɔli walima kunnafoniw bɔli bɛna aw ka PIN walima aw bolokɔni taamasiyɛn ɲini.", wo: "Neenal njaay, far ab marsandiis walla ab depaas, génne ab liggéeykat walla génne seeni données dina laaj seen PIN walla seen baaraam." };
 EXTRA_UI.sensitiveConfirmModalDesc = { fr: "Confirmez qu'il s'agit bien de vous pour continuer.", en: "Confirm it is really you to continue.", es: "Confirme que es usted para continuar.", pt: "Confirme que é mesmo você para continuar.", de: "Bestätigen Sie, dass Sie es sind, um fortzufahren.", it: "Confermate la vostra identità per continuare.", nl: "Bevestig dat u het bent om door te gaan.", pl: "Potwierdź, że to Ty, aby kontynuować.", ru: "Подтвердите, что это вы, чтобы продолжить.", tr: "Devam etmek için siz olduğunuzu onaylayın.", ar: "أكّدوا هويتكم للمتابعة.", hi: "जारी रखने के लिए पुष्टि करें कि यह आप ही हैं।", bn: "চালিয়ে যেতে নিশ্চিত করুন যে এটি আপনি।", ur: "جاری رکھنے کے لیے تصدیق کریں کہ یہ آپ ہی ہیں۔", ta: "தொடர இது நீங்கள்தான் என உறுதிப்படுத்துங்கள்.", te: "కొనసాగడానికి ఇది మీరేనని నిర్ధారించండి.", th: "ยืนยันตัวตนเพื่อดำเนินการต่อ", zh: "请确认是您本人后继续。", ja: "続けるにはご本人であることを確認してください。", ko: "계속하려면 본인임을 확인하세요.", id: "Konfirmasikan bahwa ini benar Anda untuk melanjutkan.", vi: "Xác nhận đúng là bạn để tiếp tục.", tl: "Kumpirmahin na kayo talaga ito para magpatuloy.", sw: "Thibitisheni kuwa ni ninyi ili kuendelea.", ha: "Tabbatar cewa ku ne don ci gaba.", yo: "Ẹ jẹ́rìí pé ẹ̀yin ni láti tẹ̀síwájú.", zu: "Qinisekisani ukuthi yini ukuze niqhubeke.", am: "ለመቀጠል እርስዎ መሆንዎን ያረጋግጡ።", bm: "Aw ka a sinsin ko aw yɛrɛ don walasa ka taa a fɛ.", wo: "Dëggal ne yeen la ngir wéy." };
 EXTRA_UI.securityNeedPin = { fr: "Choisissez d'abord un code PIN : le réglage s'activera dès qu'il sera enregistré.", en: "First choose a PIN: the setting will turn on as soon as it is saved.", es: "Primero elija un código PIN: el ajuste se activará en cuanto se guarde.", pt: "Escolha primeiro um código PIN: a definição será ativada assim que for guardado.", de: "Wählen Sie zuerst einen PIN: Die Einstellung wird aktiviert, sobald er gespeichert ist.", it: "Scegliete prima un codice PIN: l'impostazione si attiverà appena salvato.", nl: "Kies eerst een pincode: de instelling wordt actief zodra die is opgeslagen.", pl: "Najpierw ustaw kod PIN: opcja włączy się po jego zapisaniu.", ru: "Сначала задайте PIN-код: настройка включится сразу после его сохранения.", tr: "Önce bir PIN kodu seçin: kaydedilir kaydedilmez ayar etkinleşecek.", ar: "اختاروا أولًا رمز PIN: سيُفعَّل الإعداد فور حفظه.", hi: "पहले एक पिन चुनें: इसे सहेजते ही सेटिंग चालू हो जाएगी।", bn: "আগে একটি পিন বেছে নিন: সংরক্ষণ করলেই সেটিং চালু হবে।", ur: "پہلے ایک پن منتخب کریں: محفوظ ہوتے ہی ترتیب فعال ہو جائے گی۔", ta: "முதலில் ஒரு பின்னைத் தேர்ந்தெடுங்கள்: சேமித்தவுடன் அமைப்பு செயல்படும்.", te: "ముందుగా పిన్ ఎంచుకోండి: దాన్ని సేవ్ చేయగానే సెట్టింగ్ ఆన్ అవుతుంది.", th: "ตั้งรหัส PIN ก่อน การตั้งค่าจะเปิดใช้ทันทีที่บันทึก", zh: "请先设置密码：保存后此设置会自动开启。", ja: "先にPINを設定してください。保存すると設定がオンになります。", ko: "먼저 PIN을 정하세요. 저장하면 바로 설정이 켜집니다.", id: "Pilih PIN terlebih dahulu: pengaturan aktif begitu PIN disimpan.", vi: "Hãy đặt mã PIN trước: cài đặt sẽ bật ngay khi lưu.", tl: "Pumili muna ng PIN: mag-o-on ang setting pagka-save nito.", sw: "Chagueni PIN kwanza: mpangilio utawashwa mara itakapohifadhiwa.", ha: "Ku fara zaɓar lambar PIN: saitin zai kunna da zarar an adana ta.", yo: "Ẹ kọ́kọ́ yan PIN: ètò náà yóò ṣiṣẹ́ ní kété tí ẹ bá fi pamọ́.", zu: "Qala ukhethe i-PIN: isilungiselelo sizovuleka uma isigciniwe.", am: "መጀመሪያ ፒን ይምረጡ፤ እንደተቀመጠ ቅንብሩ ይበራል።", bm: "Aw ka PIN dɔ sugandi fɔlɔ: labɛnni bɛna daminɛ a marali bɛɛ kɔfɛ.", wo: "Tànnleen PIN bu jëkk: réglage bi dina dox bu ñu ko dencee." };
+EXTRA_UI.kbTitle = { fr: "Raccourcis clavier", en: "Keyboard shortcuts", es: "Atajos de teclado", pt: "Atalhos de teclado", de: "Tastenkürzel", it: "Scorciatoie da tastiera", nl: "Sneltoetsen", pl: "Skróty klawiszowe", ru: "Сочетания клавиш", tr: "Klavye kısayolları", ar: "اختصارات لوحة المفاتيح", hi: "कीबोर्ड शॉर्टकट", bn: "কীবোর্ড শর্টকাট", ur: "کی بورڈ شارٹ کٹس", ta: "விசைப்பலகை குறுக்குவழிகள்", te: "కీబోర్డ్ షార్ట్‌కట్‌లు", th: "แป้นพิมพ์ลัด", zh: "键盘快捷键", ja: "キーボードショートカット", ko: "키보드 단축키", id: "Pintasan keyboard", vi: "Phím tắt", tl: "Mga keyboard shortcut", sw: "Njia za mkato za kibodi", ha: "Gajerun hanyoyin madannai", yo: "Àwọn ọ̀nà àbùjá kọ́bọ́ọ̀dù", zu: "Izinqamuleli zekhibhodi", am: "የቁልፍ ሰሌዳ አቋራጮች", bm: "Klawiye sira teliya", wo: "Yoonu gàtt yu klawiye" };
+EXTRA_UI.kbIntro = { fr: "Sur ordinateur, appuyez sur une touche quand vous n'écrivez pas dans un champ :", en: "On a computer, press a key when you are not typing in a field:", es: "En el ordenador, pulse una tecla cuando no esté escribiendo en un campo:", pt: "No computador, pressione uma tecla quando não estiver escrevendo num campo:", de: "Drücken Sie am Computer eine Taste, wenn Sie nicht in ein Feld schreiben:", it: "Sul computer, premete un tasto quando non state scrivendo in un campo:", nl: "Druk op de computer op een toets wanneer u niet in een veld typt:", pl: "Na komputerze naciśnij klawisz, gdy nie piszesz w polu:", ru: "На компьютере нажмите клавишу, когда вы не вводите текст в поле:", tr: "Bilgisayarda, bir alana yazmıyorken bir tuşa basın:", ar: "على الحاسوب، اضغطوا على مفتاح عندما لا تكتبون في خانة:", hi: "कंप्यूटर पर, जब आप किसी फ़ील्ड में टाइप नहीं कर रहे हों, तब कोई कुंजी दबाएँ:", bn: "কম্পিউটারে, কোনো ঘরে লিখছেন না এমন সময় একটি কী চাপুন:", ur: "کمپیوٹر پر، جب آپ کسی خانے میں نہ لکھ رہے ہوں تو کوئی کلید دبائیں:", ta: "கணினியில், ஒரு புலத்தில் தட்டச்சு செய்யாதபோது ஒரு விசையை அழுத்தவும்:", te: "కంప్యూటర్‌లో, మీరు ఏ ఫీల్డ్‌లోనూ టైప్ చేయనప్పుడు ఒక కీని నొక్కండి:", th: "บนคอมพิวเตอร์ ให้กดแป้นเมื่อคุณไม่ได้พิมพ์ในช่องใดๆ:", zh: "在电脑上，未在输入框中输入时按下一个键：", ja: "パソコンでは、入力欄に入力していないときにキーを押してください：", ko: "컴퓨터에서 입력란에 입력하지 않을 때 키를 누르세요:", id: "Di komputer, tekan tombol saat Anda tidak sedang mengetik di kolom:", vi: "Trên máy tính, nhấn một phím khi quý vị không gõ vào ô nhập:", tl: "Sa computer, pindutin ang isang key kapag hindi kayo nagta-type sa isang field:", sw: "Kwenye kompyuta, bonyezeni kitufe wakati hamwandiki kwenye kisanduku:", ha: "A kwamfuta, ku danna maɓalli lokacin da ba ku rubutu a cikin akwati:", yo: "Lórí kọ̀ǹpútà, ẹ tẹ bọ́tìnnì kan nígbà tí ẹ kò bá ń kọ̀wé sínú àpótí:", zu: "Kukhompyutha, cindezelani ukhiye uma ningabhali enkundleni:", am: "በኮምፒውተር ላይ፣ በመስክ ውስጥ ሳይጽፉ አንድ ቁልፍ ይጫኑ፦", bm: "Ordinatɛri kan, aw ye butɔni dɔ digi ni aw tɛ ka sɛbɛnni kɛ yɔrɔ dɔ la:", wo: "Ci ordinatëer bi, bësleen ab butoŋ bu ngeen nekkul di bind ci benn bérab:" };
+EXTRA_UI.kbNewProduct = { fr: "Ajouter un produit", en: "Add a product", es: "Añadir un producto", pt: "Adicionar um produto", de: "Produkt hinzufügen", it: "Aggiungere un prodotto", nl: "Product toevoegen", pl: "Dodaj produkt", ru: "Добавить товар", tr: "Ürün ekle", ar: "إضافة منتج", hi: "उत्पाद जोड़ें", bn: "পণ্য যোগ করুন", ur: "پروڈکٹ شامل کریں", ta: "பொருளைச் சேர்க்கவும்", te: "ఉత్పత్తిని జోడించండి", th: "เพิ่มสินค้า", zh: "添加商品", ja: "商品を追加", ko: "상품 추가", id: "Tambah produk", vi: "Thêm sản phẩm", tl: "Magdagdag ng produkto", sw: "Ongeza bidhaa", ha: "Ƙara kaya", yo: "Ṣàfikún ọjà", zu: "Engeza umkhiqizo", am: "ምርት ያክሉ", bm: "Fɛn kura fara a kan", wo: "Yokk ab njëgg" };
+EXTRA_UI.kbHelp = { fr: "Afficher ces raccourcis", en: "Show these shortcuts", es: "Mostrar estos atajos", pt: "Mostrar estes atalhos", de: "Diese Tastenkürzel anzeigen", it: "Mostrare queste scorciatoie", nl: "Deze sneltoetsen tonen", pl: "Pokaż te skróty", ru: "Показать эти сочетания", tr: "Bu kısayolları göster", ar: "عرض هذه الاختصارات", hi: "ये शॉर्टकट दिखाएँ", bn: "এই শর্টকাটগুলো দেখান", ur: "یہ شارٹ کٹس دکھائیں", ta: "இந்தக் குறுக்குவழிகளைக் காட்டு", te: "ఈ షార్ట్‌కట్‌లను చూపించు", th: "แสดงแป้นพิมพ์ลัดเหล่านี้", zh: "显示这些快捷键", ja: "このショートカットを表示", ko: "이 단축키 보기", id: "Tampilkan pintasan ini", vi: "Hiển thị các phím tắt này", tl: "Ipakita ang mga shortcut na ito", sw: "Onyesha njia hizi za mkato", ha: "Nuna waɗannan gajerun hanyoyi", yo: "Ṣàfihàn àwọn ọ̀nà àbùjá wọ̀nyí", zu: "Bonisa lezi zinqamuleli", am: "እነዚህን አቋራጮች አሳይ", bm: "Nin teliya sira jira", wo: "Wone yoonu gàtt yii" };
+EXTRA_UI.kbEscape = { fr: "Quitter le champ de saisie ou fermer la fenêtre ouverte", en: "Leave the input field or close the open window", es: "Salir del campo de texto o cerrar la ventana abierta", pt: "Sair do campo de texto ou fechar a janela aberta", de: "Eingabefeld verlassen oder das offene Fenster schließen", it: "Uscire dal campo di testo o chiudere la finestra aperta", nl: "Invoerveld verlaten of het open venster sluiten", pl: "Opuść pole tekstowe lub zamknij otwarte okno", ru: "Выйти из поля ввода или закрыть открытое окно", tr: "Giriş alanından çık veya açık pencereyi kapat", ar: "مغادرة خانة الكتابة أو إغلاق النافذة المفتوحة", hi: "इनपुट फ़ील्ड से बाहर निकलें या खुली विंडो बंद करें", bn: "লেখার ঘর থেকে বের হন বা খোলা উইন্ডো বন্ধ করুন", ur: "خانے سے باہر نکلیں یا کھلی ونڈو بند کریں", ta: "உள்ளீட்டுப் புலத்திலிருந்து வெளியேறவும் அல்லது திறந்த சாளரத்தை மூடவும்", te: "ఇన్‌పుట్ ఫీల్డ్ నుండి బయటకు రండి లేదా తెరిచిన విండోను మూసివేయండి", th: "ออกจากช่องพิมพ์ หรือปิดหน้าต่างที่เปิดอยู่", zh: "退出输入框或关闭已打开的窗口", ja: "入力欄から抜ける、または開いているウィンドウを閉じる", ko: "입력란에서 나가기 또는 열린 창 닫기", id: "Keluar dari kolom isian atau tutup jendela yang terbuka", vi: "Thoát ô nhập hoặc đóng cửa sổ đang mở", tl: "Lumabas sa field o isara ang nakabukas na window", sw: "Toka kwenye kisanduku cha kuandika au funga dirisha lililo wazi", ha: "Fita daga akwatin rubutu ko rufe tagar da ke buɗe", yo: "Kúrò nínú àpótí ìkọ̀wé tàbí pa fèrèsé tó ṣí sílẹ̀", zu: "Phuma enkundleni yokubhala noma uvale iwindi elivuliwe", am: "ከመጻፊያ መስኩ ይውጡ ወይም የተከፈተውን መስኮት ይዝጉ", bm: "Bɔ sɛbɛnni yɔrɔ la walima finɛtiri dayɛlɛlen datugu", wo: "Génn ci bérab bu ñuy bind walla tëj palanteer bi ubbiku" };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -7944,6 +7949,25 @@ const OFFLINE_QUEUE_KEY = "offline-sync-queue";
 const DEV_TEST_MODE_ENABLED = true;
 const LAST_TAB_KEY = "mb_last_tab";
 const VALID_TABS = ["dashboard", "sale", "stock", "debts", "cash", "history", "stats", "ai", "employees", "shopcompare", "cashreport", "calculator"];
+// Raccourcis clavier (ordinateur) : une touche seule, hors d'un champ de saisie.
+// Lettres choisies d'après les noms français (A = Accueil, V = Vente…), affichées
+// dans le menu de gauche et dans l'aide (touche ?) dans la langue de l'utilisateur.
+const KB_SHORTCUTS = [
+  { key: "a", tab: "dashboard", label: ["t", "navDashboard"] },
+  { key: "v", tab: "sale", label: ["t", "navSale"] },
+  { key: "s", tab: "stock", label: ["t", "navStock"] },
+  { key: "n", action: "newProduct", label: ["tx", "kbNewProduct"] },
+  { key: "d", tab: "debts", label: ["t", "navDebts"] },
+  { key: "c", tab: "cash", label: ["t", "setCaisse"] },
+  { key: "h", tab: "history", label: ["t", "navHistory"] },
+  { key: "t", tab: "stats", label: ["t", "navStats"] },
+  { key: "i", tab: "ai", label: ["t", "navAI"] },
+  { key: "k", tab: "calculator", label: ["t", "calcTabLabel"] },
+  { key: "e", tab: "employees", label: ["t", "empTabLabel"] },
+  { key: "p", action: "settings", label: ["t", "settingsTitle"] },
+  { key: "?", action: "help", label: ["tx", "kbHelp"] },
+];
+const KB_KEY_BY_TAB = Object.fromEntries(KB_SHORTCUTS.filter((s) => s.tab).map((s) => [s.tab, s.key.toUpperCase()]));
 // Filet de secours dédié au stock : à chaque changement de la liste des produits,
 // on en garde une copie brute séparée (locale + miroir natif), écrite en tout
 // premier, avant même le pipeline de fusion/Supabase/window.storage ci-dessous.
@@ -13400,6 +13424,31 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     const id = setInterval(() => setQrNow(Date.now()), 1000);
     return () => clearInterval(id);
   }, [qrInvite]);
+  const [showKbHelp, setShowKbHelp] = useState(false);
+  const kbActionRef = useRef(null);
+  useEffect(() => {
+    // Une douchette (lecteur de code-barres) tape plusieurs caractères en quelques
+    // millisecondes : on attend 70 ms et on annule si une autre touche arrive entre-temps.
+    let pending = null, last = 0;
+    const onKey = (e) => {
+      const now = Date.now(); const burst = now - last < 60; last = now;
+      if (pending) { clearTimeout(pending); pending = null; if (burst) return; }
+      if (e.ctrlKey || e.metaKey || e.altKey || e.repeat) return;
+      const el = document.activeElement;
+      const typing = el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.tagName === "SELECT" || el.isContentEditable);
+      if (e.key === "Escape") {
+        if (typing && el.blur) el.blur();
+        else if (kbActionRef.current) kbActionRef.current("escape");
+        return;
+      }
+      if (typing) return;
+      const k = e.key === "?" ? "?" : String(e.key || "").toLowerCase();
+      if (!KB_SHORTCUTS.some((x) => x.key === k)) return;
+      pending = setTimeout(() => { pending = null; if (kbActionRef.current) kbActionRef.current(k); }, 70);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => { window.removeEventListener("keydown", onKey); if (pending) clearTimeout(pending); };
+  }, []);
   const [tab, setTab] = useState(() => {
     try {
       const saved = window.localStorage.getItem(LAST_TAB_KEY);
@@ -20144,6 +20193,33 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     if (tab !== "dashboard") { setTab("dashboard"); return true; }
     return false;
   };
+  // ---- Raccourcis clavier (voir KB_SHORTCUTS) ----
+  // Ne fait rien si une fenêtre (paiement, ajout de produit, confirmation…) est ouverte ;
+  // depuis les Paramètres, la touche ferme les Paramètres et ouvre l'onglet demandé.
+  kbActionRef.current = (k) => {
+    if (loading || appLockActive) return;
+    if (showKbHelp) { setShowKbHelp(false); if (k === "?" || k === "escape") return; }
+    const blocked = !!(showTabHelp || confirmModal || confirmReset || confirmDeleteProduct || confirmDeleteExpense || confirmDeleteCart || showLockPinModal || showForgotPin || partialPayDebt || showAddDebtModal || shareDialogProduct || cropModalFile || showProductPhotoPreview || showCameraCheckout || showCheckoutModal || showAccountingExport || showShopSwitcher || qrEmployee || qrInvite || showAddEmployee || showAiHistory || showAddExpense || showEditFund || showAddProduct);
+    // Échap : ferme la fenêtre ouverte (comme le bouton retour du téléphone), sans changer d'onglet.
+    if (k === "escape") { if ((blocked || showSettings || showMoreMenu || showSortMenu) && backHandlerRef.current) backHandlerRef.current(); return; }
+    if (blocked) return;
+    const sc = KB_SHORTCUTS.find((x) => x.key === k);
+    if (!sc) return;
+    const closeOverlays = () => {
+      setShowMoreMenu(false); setShowSortMenu(false);
+      if (showSettings) { setShowSettings(false); setSettingsView("menu"); setSettingsField(null); setSettingsSearchQuery(""); }
+    };
+    if (sc.action === "help") { setShowKbHelp(true); return; }
+    if (sc.action === "settings") { if (showSettings) closeOverlays(); else { setShowMoreMenu(false); setShowSettings(true); } return; }
+    if (sc.action === "newProduct") {
+      if (!swipeTabOrder.includes("stock") || shopReadOnly || !hasPermission("editStock")) return;
+      closeOverlays(); setTab("stock"); setEditingProductId(null); setShowAddProduct(true);
+      // Curseur directement dans « Nom du produit » pour taper tout de suite.
+      setTimeout(() => { const el = document.querySelector('[data-kb-focus="productName"]'); if (el) el.focus(); }, 250);
+      return;
+    }
+    if (sc.tab && swipeTabOrder.includes(sc.tab)) { closeOverlays(); setTab(sc.tab); }
+  };
   useEffect(() => {
     if (!isNativePlatformNow()) return;
     let handle = null;
@@ -21920,7 +21996,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <button
                   key={item.id}
                   onClick={() => { if (item.locked) { setShowSettings(true); setSettingsView("subscription"); return; } setTab(item.id); setShowAddProduct(false); setShowSettings(false); }}
-                  title={sidebarCollapsed ? item.label : item.locked ? tx(lang, "lockedNavHint") : ""}
+                  title={item.locked ? tx(lang, "lockedNavHint") : (sidebarCollapsed ? item.label : "") + (KB_KEY_BY_TAB[item.id] ? `${sidebarCollapsed ? " · " : ""}${tx(lang, "kbTitle")} : ${KB_KEY_BY_TAB[item.id]}` : "")}
                   className={"relative flex items-center gap-3 rounded-xl font-bold transition-all shrink-0" + (sbTight ? " py-1" : " py-1.5") + (sidebarCollapsed ? " justify-center px-0" : " px-3")}
                   style={{
                     background: active ? "rgba(255,255,255,0.12)" : "transparent",
@@ -21944,7 +22020,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <Icon size={19} color="white" strokeWidth={2.25} />
                     )}
                   </div>
-                  {!sidebarCollapsed && <span className="truncate" style={{ opacity: item.locked ? 0.6 : 1, minWidth: 0, textAlign: "start" }}>{item.label}</span>}
+                  {!sidebarCollapsed && <span className="truncate" style={{ opacity: item.locked ? 0.6 : 1, minWidth: 0, textAlign: "start", flex: 1 }}>{item.label}</span>}
+                  {!sidebarCollapsed && !item.locked && KB_KEY_BY_TAB[item.id] && (
+                    <span aria-hidden="true" style={{ fontSize: 10, fontWeight: 800, minWidth: 18, height: 18, lineHeight: "16px", textAlign: "center", borderRadius: 5, border: "1px solid rgba(255,255,255,0.22)", color: "rgba(255,255,255,0.55)", flexShrink: 0 }}>{KB_KEY_BY_TAB[item.id]}</span>
+                  )}
 
                 </button>
               );
@@ -21954,7 +22033,13 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             <div style={{ height: 1, background: "rgba(255,255,255,0.1)", margin: sidebarCollapsed ? "4px 2px 10px" : "4px 10px 10px" }} />
             <button onClick={() => setShowSettings(true)} title={sidebarCollapsed ? t(lang, "settingsTitle") : ""} className={"flex items-center gap-3 rounded-xl text-sm font-semibold w-full" + (sbTight ? " py-1.5" : " py-2.5") + " transition-all" + (sidebarCollapsed ? " justify-center px-0" : " px-3")} style={{ background: showSettings ? "rgba(255,255,255,0.15)" : "transparent", color: showSettings ? "white" : "rgba(255,255,255,0.65)" }}>
               <Settings size={17} strokeWidth={2.25} />
-              {!sidebarCollapsed && t(lang, "settingsTitle")}
+              {!sidebarCollapsed && <span style={{ flex: 1, textAlign: "start" }}>{t(lang, "settingsTitle")}</span>}
+              {!sidebarCollapsed && <span aria-hidden="true" style={{ fontSize: 10, fontWeight: 800, minWidth: 18, height: 18, lineHeight: "16px", textAlign: "center", borderRadius: 5, border: "1px solid rgba(255,255,255,0.22)", color: "rgba(255,255,255,0.5)" }}>P</span>}
+            </button>
+            <button onClick={() => setShowKbHelp(true)} title={sidebarCollapsed ? tx(lang, "kbTitle") : ""} className={"flex items-center gap-3 rounded-xl text-sm font-semibold w-full" + (sbTight ? " py-1.5" : " py-2.5") + " transition-all" + (sidebarCollapsed ? " justify-center px-0" : " px-3")} style={{ color: "rgba(255,255,255,0.65)" }}>
+              <span style={{ fontSize: 16, width: 17, textAlign: "center" }}>⌨️</span>
+              {!sidebarCollapsed && <span style={{ flex: 1, textAlign: "start" }}>{tx(lang, "kbTitle")}</span>}
+              {!sidebarCollapsed && <span aria-hidden="true" style={{ fontSize: 10, fontWeight: 800, minWidth: 18, height: 18, lineHeight: "16px", textAlign: "center", borderRadius: 5, border: "1px solid rgba(255,255,255,0.22)", color: "rgba(255,255,255,0.5)" }}>?</span>}
             </button>
             <button onClick={() => { if (window.confirm(t(lang, "logoutConfirm"))) handleLogoutClean(); }} title={sidebarCollapsed ? t(lang, "othDeconnexion") : ""} className={"flex items-center gap-3 rounded-xl text-sm font-semibold w-full" + (sbTight ? " py-1.5" : " py-2.5") + "" + (sidebarCollapsed ? " justify-center px-0" : " px-3")} style={{ color: "rgba(255,255,255,0.5)" }}>
               <LogOut size={17} strokeWidth={2.25} />
@@ -23464,7 +23549,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <h3 className="font-bold text-base" style={{ color: T.text }}>{editingProductId ? (tx(lang, "editProductTitle")) : t(lang, "newProduct")}</h3>
               <button onClick={() => { if (isPhotoReturnGuardActive()) return; if (editingProductId) resetProductForm(); setShowAddProduct(false); setEditingProductId(null); }} className="w-8 h-8 rounded-full flex items-center justify-center" style={{ background: T.input, color: T.text }}><X size={18} /></button>
             </div>
-            <textarea autoComplete="off" rows={1} placeholder={t(lang, "productName")} value={pName} onChange={(e) => setPName(e.target.value.replace(/\n/g, ""))} onKeyDown={(e) => { if (e.key === "Enter") e.preventDefault(); }} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border, resize: "none", overflow: "hidden" }} />
+            <textarea data-kb-focus="productName" autoComplete="off" rows={1} placeholder={t(lang, "productName")} value={pName} onChange={(e) => setPName(e.target.value.replace(/\n/g, ""))} onKeyDown={(e) => { if (e.key === "Enter") e.preventDefault(); }} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border, resize: "none", overflow: "hidden" }} />
             {editingVariant && (
               <input autoComplete="off" placeholder={tx(lang, "variantLabelField")} value={pVariantLabel} onChange={(e) => setPVariantLabel(e.target.value.slice(0, 40))} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
             )}
@@ -27703,6 +27788,29 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
       )}
       {showTabHelp && TAB_HELP_CONTENT[tab] && (
         <TabHelpModal lang={lang} tabId={tab} darkMode={darkMode} onClose={() => setShowTabHelp(false)} />
+      )}
+      {showKbHelp && (
+        <div role="dialog" aria-label={tx(lang, "kbTitle")} onClick={() => setShowKbHelp(false)} className="absolute inset-0 z-50 flex items-center justify-center p-4" style={{ background: "rgba(2,6,23,0.55)", backdropFilter: "blur(3px)" }}>
+          <div onClick={(e) => e.stopPropagation()} className="w-full rounded-3xl p-5" style={{ maxWidth: 440, maxHeight: "90%", overflowY: "auto", background: T.card, color: T.text, boxShadow: "0 24px 60px rgba(0,0,0,0.35)" }}>
+            <div className="flex items-center justify-between mb-1">
+              <p className="text-lg font-extrabold">⌨️ {tx(lang, "kbTitle")}</p>
+              <button onClick={() => setShowKbHelp(false)} aria-label="×" className="w-8 h-8 rounded-full flex items-center justify-center" style={{ background: darkMode ? "rgba(255,255,255,0.08)" : "#f1f5f9" }}><X size={16} /></button>
+            </div>
+            <p className="text-xs mb-4" style={{ color: T.muted }}>{tx(lang, "kbIntro")}</p>
+            <div className="flex flex-col gap-1.5">
+              {KB_SHORTCUTS.filter((sc) => !sc.tab || swipeTabOrder.includes(sc.tab)).filter((sc) => sc.action !== "newProduct" || (swipeTabOrder.includes("stock") && !shopReadOnly && hasPermission("editStock"))).map((sc) => (
+                <button key={sc.key} onClick={() => { setShowKbHelp(false); setTimeout(() => kbActionRef.current && kbActionRef.current(sc.key), 0); }} className="flex items-center gap-3 rounded-xl px-3 py-2 text-left" style={{ background: darkMode ? "rgba(255,255,255,0.04)" : "#f8fafc" }}>
+                  <span style={{ minWidth: 30, height: 30, borderRadius: 8, display: "inline-flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 14, background: darkMode ? "rgba(255,255,255,0.1)" : "white", border: `1px solid ${darkMode ? "rgba(255,255,255,0.15)" : "#cbd5e1"}`, boxShadow: `0 2px 0 ${darkMode ? "rgba(255,255,255,0.12)" : "#cbd5e1"}` }}>{sc.key.toUpperCase()}</span>
+                  <span className="text-sm font-semibold">{sc.label[0] === "t" ? t(lang, sc.label[1]) : tx(lang, sc.label[1])}</span>
+                </button>
+              ))}
+              <div className="flex items-center gap-3 rounded-xl px-3 py-2" style={{ background: darkMode ? "rgba(255,255,255,0.04)" : "#f8fafc" }}>
+                <span style={{ minWidth: 30, height: 30, padding: "0 6px", borderRadius: 8, display: "inline-flex", alignItems: "center", justifyContent: "center", fontWeight: 800, fontSize: 11, background: darkMode ? "rgba(255,255,255,0.1)" : "white", border: `1px solid ${darkMode ? "rgba(255,255,255,0.15)" : "#cbd5e1"}` }}>Esc</span>
+                <span className="text-sm font-semibold">{tx(lang, "kbEscape")}</span>
+              </div>
+            </div>
+          </div>
+        </div>
       )}
       {showSettings && (
         <div data-kbscroll="true" className="absolute inset-0 z-40" ref={settingsScrollRef} style={{ background: darkMode ? "rgba(4,7,12,0.85)" : "rgba(15,23,42,0.25)", backdropFilter: "blur(4px)", overflowY: "auto", overscrollBehavior: "contain", WebkitOverflowScrolling: "touch" }}>
