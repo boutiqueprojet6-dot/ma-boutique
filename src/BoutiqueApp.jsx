@@ -6879,6 +6879,37 @@ EXTRA_UI.delBtn = { fr: "Supprimer définitivement", en: "Delete permanently", e
 EXTRA_UI.delCancel = { fr: "Annuler", en: "Cancel", es: "Cancelar", pt: "Cancelar", de: "Abbrechen", it: "Annulla", nl: "Annuleren", pl: "Anuluj", ru: "Отмена", tr: "İptal", ar: "إلغاء", hi: "रद्द करें", bn: "বাতিল", ur: "منسوخ", ta: "ரத்து", te: "రద్దు", th: "ยกเลิก", zh: "取消", ja: "キャンセル", ko: "취소", id: "Batal", vi: "Hủy", tl: "Kanselahin", sw: "Ghairi", ha: "Soke", yo: "Fagilé", zu: "Khansela", am: "ሰርዝ", bm: "A dabila", wo: "Neenal" };
 EXTRA_UI.delMismatch = { fr: "Le texte tapé ne correspond pas.", en: "The text you typed does not match.", es: "El texto escrito no coincide.", pt: "O texto escrito não corresponde.", de: "Der eingegebene Text stimmt nicht überein.", it: "Il testo digitato non corrisponde.", nl: "De getypte tekst komt niet overeen.", pl: "Wpisany tekst się nie zgadza.", ru: "Введённый текст не совпадает.", tr: "Yazdığınız metin eşleşmiyor.", ar: "النص المكتوب غير مطابق.", hi: "लिखा गया पाठ मेल नहीं खाता।", bn: "লেখা টেক্সট মিলছে না।", ur: "لکھا گیا متن میل نہیں کھاتا۔", ta: "தட்டச்சு செய்த உரை பொருந்தவில்லை.", te: "టైప్ చేసిన వచనం సరిపోలడం లేదు.", th: "ข้อความที่พิมพ์ไม่ตรงกัน", zh: "输入的内容不匹配。", ja: "入力内容が一致しません。", ko: "입력한 내용이 일치하지 않습니다.", id: "Teks yang diketik tidak cocok.", vi: "Nội dung nhập không khớp.", tl: "Hindi tugma ang tinype ninyo.", sw: "Maandishi uliyoandika hayalingani.", ha: "Rubutun da kuka shigar bai dace ba.", yo: "Ọ̀rọ̀ tí ẹ tẹ kò bá a mu.", zu: "Umbhalo owuthayiphile awufani.", am: "የጻፉት ጽሑፍ አይመሳሰልም።", bm: "Aw ye min sɛbɛn, o tɛ bɛn.", wo: "Li ngeen bind dëppoowul." };
 EXTRA_UI.delError = { fr: "La suppression n'a pas pu se faire. Vérifiez votre connexion et réessayez.", en: "Deletion failed. Check your connection and try again.", es: "No se pudo eliminar. Compruebe su conexión e inténtelo de nuevo.", pt: "Não foi possível eliminar. Verifique a ligação e tente novamente.", de: "Löschen fehlgeschlagen. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.", it: "Eliminazione non riuscita. Controllate la connessione e riprovate.", nl: "Verwijderen mislukt. Controleer uw verbinding en probeer opnieuw.", pl: "Nie udało się usunąć. Proszę sprawdzić połączenie i spróbować ponownie.", ru: "Не удалось удалить. Проверьте подключение и повторите.", tr: "Silme başarısız. Bağlantınızı kontrol edip tekrar deneyin.", ar: "تعذّر الحذف. تحقّقوا من الاتصال وأعيدوا المحاولة.", hi: "हटाना नहीं हो सका। कनेक्शन जाँचें और फिर कोशिश करें।", bn: "মুছে ফেলা যায়নি। সংযোগ দেখে আবার চেষ্টা করুন।", ur: "حذف نہیں ہو سکا۔ کنکشن چیک کر کے دوبارہ کوشش کریں۔", ta: "நீக்க முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.", te: "తొలగించడం కుదరలేదు. కనెక్షన్ చూసి మళ్లీ ప్రయత్నించండి.", th: "ลบไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง", zh: "删除失败。请检查网络后重试。", ja: "削除できませんでした。接続を確認して再試行してください。", ko: "삭제하지 못했습니다. 연결을 확인하고 다시 시도하세요.", id: "Gagal menghapus. Periksa koneksi dan coba lagi.", vi: "Không xóa được. Hãy kiểm tra kết nối và thử lại.", tl: "Hindi nabura. Suriin ang koneksyon at subukang muli.", sw: "Imeshindwa kufuta. Angalia muunganisho kisha ujaribu tena.", ha: "Gogewar ta kasa. Duba haɗin ku kuma sake gwadawa.", yo: "Píparẹ́ kò ṣeé ṣe. Ẹ ṣàyẹ̀wò ìsopọ̀ kí ẹ sì tún gbìyànjú.", zu: "Ukususa kuhlulekile. Hlola uxhumano bese uzama futhi.", am: "መሰረዝ አልተቻለም። ግንኙነትዎን ፈትሸው እንደገና ይሞክሩ።", bm: "A ma se ka jɔsi. Aw ka aw ka jɛɲɔgɔnya lajɛ ka segin a kan.", wo: "Farub gi antuwul. Seetal seen connexion te jéemaat." };
+EXTRA_UI.sector_services = { fr: "Salon, atelier & services", en: "Salon, workshop & services", es: "Salón, taller y servicios", pt: "Salão, oficina e serviços", de: "Salon, Werkstatt & Dienstleistungen", it: "Salone, laboratorio e servizi", nl: "Salon, werkplaats & diensten", pl: "Salon, warsztat i usługi", ru: "Салон, мастерская и услуги", tr: "Salon, atölye ve hizmetler", ar: "صالون، ورشة وخدمات", hi: "सैलून, वर्कशॉप और सेवाएँ", bn: "সেলুন, কারখানা ও সেবা", ur: "سیلون، ورکشاپ اور خدمات", ta: "சலூன், பணிமனை & சேவைகள்", te: "సెలూన్, వర్క్‌షాప్ & సేవలు", th: "ร้านเสริมสวย ช่าง และบริการ", zh: "美发、作坊与服务", ja: "サロン・工房・サービス", ko: "미용실·공방·서비스", id: "Salon, bengkel & jasa", vi: "Tiệm, xưởng & dịch vụ", tl: "Salon, talyer at serbisyo", sw: "Saluni, karakana na huduma", ha: "Shagon gyara gashi, bita da ayyuka", yo: "Ilé ìrun, ibi iṣẹ́ ọwọ́ àti iṣẹ́ ìsìn", zu: "Isaluni, ishabhu nezinsizakalo", am: "ሳሎን፣ ወርክሾፕ እና አገልግሎቶች", bm: "Kunsigiyɔrɔ, baarakɛyɔrɔ ani baaraw", wo: "Saloŋ, atelier ak liggéey" };
+EXTRA_UI.nsQuestion = { fr: "Comment se vend ce produit ?", en: "How is this product sold?", es: "¿Cómo se vende este producto?", pt: "Como se vende este produto?", de: "Wie wird dieses Produkt verkauft?", it: "Come si vende questo prodotto?", nl: "Hoe wordt dit product verkocht?", pl: "Jak sprzedaje się ten produkt?", ru: "Как продаётся этот товар?", tr: "Bu ürün nasıl satılıyor?", ar: "كيف يُباع هذا المنتج؟", hi: "यह उत्पाद कैसे बिकता है?", bn: "এই পণ্য কীভাবে বিক্রি হয়?", ur: "یہ چیز کیسے بکتی ہے؟", ta: "இந்தப் பொருள் எப்படி விற்கப்படுகிறது?", te: "ఈ ఉత్పత్తి ఎలా అమ్ముడవుతుంది?", th: "สินค้านี้ขายอย่างไร?", zh: "这个商品怎么卖？", ja: "この商品の売り方は？", ko: "이 상품은 어떻게 판매되나요?", id: "Bagaimana produk ini dijual?", vi: "Sản phẩm này bán thế nào?", tl: "Paano ibinebenta ang produktong ito?", sw: "Bidhaa hii inauzwa vipi?", ha: "Yaya ake sayar da wannan kaya?", yo: "Báwo ni a ṣe ń ta ọjà yìí?", zu: "Lo mkhiqizo uthengiswa kanjani?", am: "ይህ ምርት እንዴት ይሸጣል?", bm: "Nin feerelifɛn bɛ feere cogo di?", wo: "Naka lañuy jaaye produit bii?" };
+EXTRA_UI.nsPrepared = { fr: "☕ Préparé / au menu", en: "☕ Prepared / on the menu", es: "☕ Preparado / en la carta", pt: "☕ Preparado / no menu", de: "☕ Zubereitet / auf der Karte", it: "☕ Preparato / nel menù", nl: "☕ Bereid / op de kaart", pl: "☕ Przygotowywane / w menu", ru: "☕ Готовится / в меню", tr: "☕ Hazırlanan / menüde", ar: "☕ مُحضَّر / في القائمة", hi: "☕ तैयार किया / मेन्यू में", bn: "☕ তৈরি / মেনুতে", ur: "☕ تیار / مینو میں", ta: "☕ தயாரிப்பு / மெனுவில்", te: "☕ తయారు / మెనూలో", th: "☕ ทำสด / ในเมนู", zh: "☕ 现做 / 菜单", ja: "☕ 調理品 / メニュー", ko: "☕ 조리 / 메뉴", id: "☕ Dibuat / di menu", vi: "☕ Pha chế / trong thực đơn", tl: "☕ Inihahanda / nasa menu", sw: "☕ Kinachoandaliwa / kwenye menyu", ha: "☕ Ana shiryawa / a menu", yo: "☕ A ń sè é / nínú àtòjọ oúnjẹ", zu: "☕ Kuyalungiswa / kumenyu", am: "☕ የሚዘጋጅ / በምናሌ", bm: "☕ A bɛ dilan / menu kɔnɔ", wo: "☕ Ñuy togg / ci menu bi" };
+EXTRA_UI.nsPreparedHint = { fr: "Sans stock : vendu autant que vous voulez (thé, plat, sandwich).", en: "No stock: sell as many as you want (tea, dish, sandwich).", es: "Sin stock: venda cuantos quiera (té, plato, bocadillo).", pt: "Sem stock: venda quantos quiser (chá, prato, sanduíche).", de: "Ohne Bestand: beliebig oft verkaufen (Tee, Gericht, Sandwich).", it: "Senza scorte: vendete quanti volete (tè, piatto, panino).", nl: "Zonder voorraad: verkoop zoveel u wilt (thee, gerecht, broodje).", pl: "Bez stanu: sprzedawaj ile chcesz (herbata, danie, kanapka).", ru: "Без учёта: продавайте сколько угодно (чай, блюдо, сэндвич).", tr: "Stoksuz: istediğiniz kadar satın (çay, yemek, sandviç).", ar: "بلا مخزون: بِيعوا ما تشاؤون (شاي، طبق، شطيرة).", hi: "स्टॉक नहीं: जितना चाहें बेचें (चाय, खाना, सैंडविच)।", bn: "স্টক ছাড়া: যত খুশি বিক্রি করুন (চা, খাবার, স্যান্ডউইচ)।", ur: "اسٹاک کے بغیر: جتنا چاہیں بیچیں (چائے، کھانا، سینڈوچ)۔", ta: "இருப்பு இல்லை: எவ்வளவு வேண்டுமானாலும் விற்கலாம் (டீ, உணவு, சாண்ட்விச்).", te: "స్టాక్ లేదు: ఎంతైనా అమ్మండి (టీ, భోజనం, శాండ్‌విచ్).", th: "ไม่นับสต็อก: ขายได้ไม่จำกัด (ชา อาหาร แซนด์วิช)", zh: "不计库存：想卖多少卖多少（茶、菜、三明治）。", ja: "在庫なし：いくつでも販売（お茶・料理・サンドイッチ）。", ko: "재고 없음: 원하는 만큼 판매 (차, 요리, 샌드위치).", id: "Tanpa stok: jual sebanyak apa pun (teh, makanan, roti isi).", vi: "Không tính kho: bán bao nhiêu cũng được (trà, món ăn, bánh mì).", tl: "Walang stock: magbenta hangga't gusto (tsaa, ulam, sandwich).", sw: "Bila stoo: uza kadiri upendavyo (chai, chakula, sandwichi).", ha: "Babu kaya a ajiye: sayar da yawan da kuke so (shayi, abinci, sanwici).", yo: "Kò sí ọjà ìpamọ́: ẹ ta iye tí ẹ bá fẹ́ (tíì, oúnjẹ, sanwichi).", zu: "Akukho sitoko: thengisa ngendlela ofuna ngayo (itiye, ukudla, isemishi).", am: "ክምችት የለም፦ የፈለጉትን ያህል ይሽጡ (ሻይ፣ ምግብ፣ ሳንድዊች)።", bm: "Minɛn tɛ jate: aw bɛ se ka feere ka a hakɛ bɔ aw sago ma (te, dumuni, sandwich).", wo: "Amul stock: jaayal li ngeen bëgg (ataaya, añ, sandwich)." };
+EXTRA_UI.nsService = { fr: "✂️ Service / prestation", en: "✂️ Service", es: "✂️ Servicio", pt: "✂️ Serviço", de: "✂️ Dienstleistung", it: "✂️ Servizio", nl: "✂️ Dienst", pl: "✂️ Usługa", ru: "✂️ Услуга", tr: "✂️ Hizmet", ar: "✂️ خدمة", hi: "✂️ सेवा", bn: "✂️ সেবা", ur: "✂️ سروس", ta: "✂️ சேவை", te: "✂️ సేవ", th: "✂️ บริการ", zh: "✂️ 服务", ja: "✂️ サービス", ko: "✂️ 서비스", id: "✂️ Jasa", vi: "✂️ Dịch vụ", tl: "✂️ Serbisyo", sw: "✂️ Huduma", ha: "✂️ Aiki / sabis", yo: "✂️ Iṣẹ́ ìsìn", zu: "✂️ Insizakalo", am: "✂️ አገልግሎት", bm: "✂️ Baara", wo: "✂️ Liggéey" };
+EXTRA_UI.nsServiceHint = { fr: "Sans stock : coupe, couture, réparation, photocopie…", en: "No stock: haircut, sewing, repair, photocopy…", es: "Sin stock: corte, costura, reparación, fotocopia…", pt: "Sem stock: corte, costura, reparação, fotocópia…", de: "Ohne Bestand: Haarschnitt, Nähen, Reparatur, Kopie…", it: "Senza scorte: taglio, sartoria, riparazione, fotocopia…", nl: "Zonder voorraad: knippen, naaien, reparatie, kopie…", pl: "Bez stanu: strzyżenie, szycie, naprawa, ksero…", ru: "Без учёта: стрижка, пошив, ремонт, ксерокопия…", tr: "Stoksuz: saç kesimi, dikiş, tamir, fotokopi…", ar: "بلا مخزون: حلاقة، خياطة، إصلاح، نسخ…", hi: "स्टॉक नहीं: कटिंग, सिलाई, मरम्मत, फ़ोटोकॉपी…", bn: "স্টক ছাড়া: চুল কাটা, সেলাই, মেরামত, ফটোকপি…", ur: "اسٹاک کے بغیر: کٹنگ، سلائی، مرمت، فوٹو کاپی…", ta: "இருப்பு இல்லை: முடி வெட்டு, தையல், பழுது, நகல்…", te: "స్టాక్ లేదు: కటింగ్, కుట్టు, రిపేర్, ఫోటోకాపీ…", th: "ไม่นับสต็อก: ตัดผม ตัดเย็บ ซ่อม ถ่ายเอกสาร…", zh: "不计库存：理发、裁缝、维修、复印…", ja: "在庫なし：カット・仕立て・修理・コピー…", ko: "재고 없음: 커트, 수선, 수리, 복사…", id: "Tanpa stok: potong rambut, jahit, servis, fotokopi…", vi: "Không tính kho: cắt tóc, may, sửa chữa, photo…", tl: "Walang stock: gupit, pananahi, pag-aayos, photocopy…", sw: "Bila stoo: kunyoa, kushona, kutengeneza, kunakili…", ha: "Babu kaya: aski, dinki, gyara, kwafi…", yo: "Kò sí ọjà: gígé irun, rírán aṣọ, àtúnṣe, ẹ̀dà…", zu: "Akukho sitoko: ukugunda, ukuthunga, ukulungisa, ikhophi…", am: "ክምችት የለም፦ ፀጉር ቆረጣ፣ ስፌት፣ ጥገና፣ ፎቶ ኮፒ…", bm: "Minɛn tɛ jate: kunsigi tigɛ, karali, labɛnni, fotokopi…", wo: "Amul stock: watu, ñaw, defar, photocopie…" };
+EXTRA_UI.nsGeneric = { fr: "♾️ Sans suivi de stock", en: "♾️ No stock tracking", es: "♾️ Sin control de stock", pt: "♾️ Sem controlo de stock", de: "♾️ Ohne Bestandsführung", it: "♾️ Senza gestione scorte", nl: "♾️ Zonder voorraadbeheer", pl: "♾️ Bez śledzenia stanu", ru: "♾️ Без учёта остатков", tr: "♾️ Stok takibi yok", ar: "♾️ بدون تتبع المخزون", hi: "♾️ स्टॉक ट्रैकिंग नहीं", bn: "♾️ স্টক হিসাব ছাড়া", ur: "♾️ اسٹاک کا حساب نہیں", ta: "♾️ இருப்பு கண்காணிப்பு இல்லை", te: "♾️ స్టాక్ లెక్క లేదు", th: "♾️ ไม่ติดตามสต็อก", zh: "♾️ 不计库存", ja: "♾️ 在庫管理なし", ko: "♾️ 재고 관리 안 함", id: "♾️ Tanpa lacak stok", vi: "♾️ Không theo dõi tồn kho", tl: "♾️ Walang pagsubaybay ng stock", sw: "♾️ Bila kufuatilia stoo", ha: "♾️ Ba a bin diddigin kaya", yo: "♾️ Kò sí àtẹ̀lé ọjà", zu: "♾️ Akulandelwa sitoko", am: "♾️ ክምችት አይከታተልም", bm: "♾️ Minɛn tɛ jate", wo: "♾️ Amul topp stock" };
+EXTRA_UI.nsGenericHint = { fr: "Service, plat ou boisson préparée : rien n'est compté.", en: "Service, dish or prepared drink: nothing is counted.", es: "Servicio, plato o bebida preparada: no se cuenta nada.", pt: "Serviço, prato ou bebida preparada: nada é contado.", de: "Dienstleistung, Gericht oder Getränk: nichts wird gezählt.", it: "Servizio, piatto o bevanda preparata: nulla viene contato.", nl: "Dienst, gerecht of bereide drank: niets wordt geteld.", pl: "Usługa, danie lub napój: nic nie jest liczone.", ru: "Услуга, блюдо или напиток: ничего не считается.", tr: "Hizmet, yemek veya hazırlanan içecek: hiçbir şey sayılmaz.", ar: "خدمة أو طبق أو مشروب مُحضَّر: لا يُحسب شيء.", hi: "सेवा, खाना या तैयार पेय: कुछ गिना नहीं जाता।", bn: "সেবা, খাবার বা তৈরি পানীয়: কিছু গোনা হয় না।", ur: "سروس، کھانا یا تیار مشروب: کچھ گنا نہیں جاتا۔", ta: "சேவை, உணவு அல்லது பானம்: எதுவும் எண்ணப்படாது.", te: "సేవ, భోజనం లేదా పానీయం: ఏదీ లెక్కించబడదు.", th: "บริการ อาหาร หรือเครื่องดื่ม: ไม่นับจำนวน", zh: "服务、菜品或现做饮品：不计数。", ja: "サービス・料理・ドリンク：数えません。", ko: "서비스, 요리 또는 음료: 수량을 세지 않습니다.", id: "Jasa, makanan, atau minuman: tidak dihitung.", vi: "Dịch vụ, món ăn hay đồ uống pha: không đếm.", tl: "Serbisyo, ulam o inumin: walang binibilang.", sw: "Huduma, chakula au kinywaji: hakuna kinachohesabiwa.", ha: "Aiki, abinci ko abin sha: ba a ƙirga komai.", yo: "Iṣẹ́, oúnjẹ tàbí ohun mímu: a kò ka nǹkankan.", zu: "Insizakalo, ukudla noma isiphuzo: akukho okubalwayo.", am: "አገልግሎት፣ ምግብ ወይም መጠጥ፦ ምንም አይቆጠርም።", bm: "Baara, dumuni walima minfɛn: foyi tɛ jate.", wo: "Liggéey, añ walla naan: dara ñu koy waññi." };
+EXTRA_UI.nsStocked = { fr: "📦 En stock", en: "📦 In stock", es: "📦 Con stock", pt: "📦 Em stock", de: "📦 Mit Bestand", it: "📦 A magazzino", nl: "📦 Op voorraad", pl: "📦 Na stanie", ru: "📦 На складе", tr: "📦 Stokta", ar: "📦 في المخزون", hi: "📦 स्टॉक में", bn: "📦 স্টকে", ur: "📦 اسٹاک میں", ta: "📦 இருப்பில்", te: "📦 స్టాక్‌లో", th: "📦 มีสต็อก", zh: "📦 有库存", ja: "📦 在庫あり", ko: "📦 재고 관리", id: "📦 Ada stok", vi: "📦 Có tồn kho", tl: "📦 May stock", sw: "📦 Kwenye stoo", ha: "📦 Akwai a ajiye", yo: "📦 Ní ìpamọ́", zu: "📦 Esitokweni", am: "📦 በክምችት", bm: "📦 Maralen", wo: "📦 Ci stock" };
+EXTRA_UI.nsStockedHint = { fr: "Compté à chaque vente (bouteille, ingrédient, article).", en: "Counted at each sale (bottle, ingredient, item).", es: "Se descuenta en cada venta (botella, ingrediente, artículo).", pt: "Contado a cada venda (garrafa, ingrediente, artigo).", de: "Wird bei jedem Verkauf gezählt (Flasche, Zutat, Artikel).", it: "Contato a ogni vendita (bottiglia, ingrediente, articolo).", nl: "Geteld bij elke verkoop (fles, ingrediënt, artikel).", pl: "Liczone przy każdej sprzedaży (butelka, składnik, artykuł).", ru: "Списывается при каждой продаже (бутылка, ингредиент, товар).", tr: "Her satışta sayılır (şişe, malzeme, ürün).", ar: "يُحسب عند كل بيع (زجاجة، مكوّن، سلعة).", hi: "हर बिक्री पर गिना जाता है (बोतल, सामग्री, सामान)।", bn: "প্রতি বিক্রিতে গোনা হয় (বোতল, উপকরণ, পণ্য)।", ur: "ہر فروخت پر گنا جاتا ہے (بوتل، اجزاء، سامان)۔", ta: "ஒவ்வொரு விற்பனையிலும் எண்ணப்படும் (பாட்டில், பொருள்).", te: "ప్రతి అమ్మకంలో లెక్కిస్తారు (సీసా, పదార్థం, వస్తువు).", th: "นับทุกครั้งที่ขาย (ขวด วัตถุดิบ สินค้า)", zh: "每次销售都会扣减（瓶装、原料、商品）。", ja: "販売ごとに数えます（瓶・材料・商品）。", ko: "판매할 때마다 차감 (병, 재료, 상품).", id: "Dihitung setiap penjualan (botol, bahan, barang).", vi: "Trừ kho mỗi lần bán (chai, nguyên liệu, hàng).", tl: "Binibilang sa bawat benta (bote, sangkap, item).", sw: "Huhesabiwa kila mauzo (chupa, kiungo, bidhaa).", ha: "Ana ƙirgawa a kowace siyarwa (kwalba, kayan haɗi, kaya).", yo: "A ń kà á ní gbogbo títà (ìgò, èròjà, ọjà).", zu: "Kubalwa kukho konke ukuthengisa (ibhodlela, isithako, into).", am: "በእያንዳንዱ ሽያጭ ይቆጠራል (ጠርሙስ፣ ግብዓት፣ ዕቃ)።", bm: "A bɛ jate feereli kelen kelen bɛɛ la (butɛli, fɛn, minɛn).", wo: "Ñuy waññi bu ñu jaayee (butéel, ndefar, marsandiis)." };
+EXTRA_UI.nsBadgeMenu = { fr: "Au menu", en: "On the menu", es: "En la carta", pt: "No menu", de: "Auf der Karte", it: "Nel menù", nl: "Op de kaart", pl: "W menu", ru: "В меню", tr: "Menüde", ar: "في القائمة", hi: "मेन्यू में", bn: "মেনুতে", ur: "مینو میں", ta: "மெனுவில்", te: "మెనూలో", th: "ในเมนู", zh: "菜单", ja: "メニュー", ko: "메뉴", id: "Di menu", vi: "Thực đơn", tl: "Nasa menu", sw: "Kwenye menyu", ha: "A menu", yo: "Nínú àtòjọ", zu: "Kumenyu", am: "በምናሌ", bm: "Menu kɔnɔ", wo: "Ci menu" };
+EXTRA_UI.nsBadgeService = { fr: "Service", en: "Service", es: "Servicio", pt: "Serviço", de: "Dienstleistung", it: "Servizio", nl: "Dienst", pl: "Usługa", ru: "Услуга", tr: "Hizmet", ar: "خدمة", hi: "सेवा", bn: "সেবা", ur: "سروس", ta: "சேவை", te: "సేవ", th: "บริการ", zh: "服务", ja: "サービス", ko: "서비스", id: "Jasa", vi: "Dịch vụ", tl: "Serbisyo", sw: "Huduma", ha: "Aiki", yo: "Iṣẹ́", zu: "Insizakalo", am: "አገልግሎት", bm: "Baara", wo: "Liggéey" };
+EXTRA_UI.nsBadge = { fr: "Sans stock", en: "No stock", es: "Sin stock", pt: "Sem stock", de: "Ohne Bestand", it: "Senza scorte", nl: "Zonder voorraad", pl: "Bez stanu", ru: "Без учёта", tr: "Stoksuz", ar: "بلا مخزون", hi: "स्टॉक नहीं", bn: "স্টক ছাড়া", ur: "بغیر اسٹاک", ta: "இருப்பு இல்லை", te: "స్టాక్ లేదు", th: "ไม่นับสต็อก", zh: "不计库存", ja: "在庫なし", ko: "재고 없음", id: "Tanpa stok", vi: "Không tính kho", tl: "Walang stock", sw: "Bila stoo", ha: "Babu kaya", yo: "Kò sí ọjà", zu: "Akukho sitoko", am: "ክምችት የለም", bm: "Minɛn tɛ jate", wo: "Amul stock" };
+EXTRA_UI.costEstimated = { fr: "Coût estimé par unité (facultatif)", en: "Estimated cost per unit (optional)", es: "Costo estimado por unidad (opcional)", pt: "Custo estimado por unidade (opcional)", de: "Geschätzte Kosten pro Einheit (optional)", it: "Costo stimato per unità (facoltativo)", nl: "Geschatte kosten per stuk (optioneel)", pl: "Szacowany koszt za sztukę (opcjonalnie)", ru: "Примерная себестоимость (необязательно)", tr: "Birim başına tahmini maliyet (isteğe bağlı)", ar: "التكلفة التقديرية للوحدة (اختياري)", hi: "प्रति इकाई अनुमानित लागत (वैकल्पिक)", bn: "প্রতি এককে আনুমানিক খরচ (ঐচ্ছিক)", ur: "فی یونٹ اندازاً لاگت (اختیاری)", ta: "ஒரு அலகுக்கு மதிப்பீட்டு செலவு (விருப்பம்)", te: "యూనిట్‌కు అంచనా ఖర్చు (ఐచ్ఛికం)", th: "ต้นทุนประมาณต่อหน่วย (ไม่บังคับ)", zh: "每份估计成本（选填）", ja: "1つあたりの推定原価（任意）", ko: "단위당 예상 원가 (선택)", id: "Perkiraan biaya per unit (opsional)", vi: "Chi phí ước tính mỗi phần (tùy chọn)", tl: "Tantiyang gastos bawat isa (opsyonal)", sw: "Gharama inayokadiriwa kwa kimoja (hiari)", ha: "Kimanin kuɗin kowane ɗaya (na zaɓi)", yo: "Iye owó tí a fojú bù fún ọ̀kan (àṣàyàn)", zu: "Izindleko ezilinganiselwe ngento ngayinye (ozikhethela)", am: "የአንዱ ግምታዊ ወጪ (አማራጭ)", bm: "Kelen sɔngɔ jateminɛ (a man wajibi)", wo: "Njëg gu ñu xalaat ci benn (bu la neexee)" };
+EXTRA_UI.costEstimatedHint = { fr: "Exemple : un café vous coûte environ 60 F. Si vous notez déjà vos courses du jour dans Dépenses, laissez vide pour ne pas compter deux fois.", en: "Example: a coffee costs you about 60. If you already record your daily shopping in Expenses, leave empty so it is not counted twice.", es: "Ejemplo: un café le cuesta unos 60. Si ya anota sus compras del día en Gastos, déjelo vacío para no contar dos veces.", pt: "Exemplo: um café custa-lhe cerca de 60. Se já regista as compras do dia em Despesas, deixe vazio para não contar duas vezes.", de: "Beispiel: Ein Kaffee kostet Sie etwa 60. Wenn Sie Ihre Tageseinkäufe schon unter Ausgaben erfassen, leer lassen, damit nichts doppelt zählt.", it: "Esempio: un caffè vi costa circa 60. Se registrate già la spesa del giorno in Spese, lasciate vuoto per non contare due volte.", nl: "Voorbeeld: een koffie kost u ongeveer 60. Noteert u uw dagelijkse inkopen al bij Uitgaven, laat dit leeg om niet dubbel te tellen.", pl: "Przykład: kawa kosztuje ok. 60. Jeśli zapisują Państwo zakupy dnia w Wydatkach, proszę zostawić puste, aby nie liczyć podwójnie.", ru: "Пример: кофе обходится вам примерно в 60. Если вы уже вносите закупки дня в Расходы, оставьте пустым, чтобы не считать дважды.", tr: "Örnek: bir kahve size yaklaşık 60'a mal olur. Günlük alışverişi zaten Giderler'e yazıyorsanız, iki kez sayılmaması için boş bırakın.", ar: "مثال: يكلّفكم الفنجان نحو 60. إن كنتم تسجّلون مشتريات اليوم في المصاريف، اتركوه فارغاً كي لا يُحسب مرتين.", hi: "उदाहरण: एक कॉफ़ी लगभग 60 की पड़ती है। अगर आप रोज़ की ख़रीद ख़र्च में लिखते हैं, तो दोबारा गिनती से बचने के लिए ख़ाली छोड़ें।", bn: "উদাহরণ: এক কাপ কফিতে প্রায় 60 খরচ। দিনের কেনাকাটা খরচে লিখলে, দুবার গোনা এড়াতে খালি রাখুন।", ur: "مثال: ایک کافی تقریباً 60 کی پڑتی ہے۔ اگر آپ دن کی خریداری اخراجات میں لکھتے ہیں تو دوہری گنتی سے بچنے کے لیے خالی چھوڑیں۔", ta: "உதாரணம்: ஒரு காபிக்கு சுமார் 60 செலவு. தினசரி வாங்குதலை செலவுகளில் பதிவு செய்தால், இருமுறை எண்ணாமல் இருக்க காலியாக விடவும்.", te: "ఉదాహరణ: ఒక కాఫీకి సుమారు 60 ఖర్చు. రోజువారీ కొనుగోళ్లను ఖర్చుల్లో రాస్తుంటే, రెండుసార్లు లెక్కించకుండా ఖాళీగా ఉంచండి.", th: "ตัวอย่าง: กาแฟหนึ่งแก้วต้นทุนราว 60 หากบันทึกของที่ซื้อแต่ละวันในรายจ่ายแล้ว ให้เว้นว่างเพื่อไม่นับซ้ำ", zh: "例：一杯咖啡成本约 60。如果每天的采购已记入支出，请留空，以免重复计算。", ja: "例：コーヒー1杯の原価は約60。毎日の仕入れを経費に記録しているなら、二重計上を避けるため空欄に。", ko: "예: 커피 한 잔 원가 약 60. 매일 장보기를 지출에 이미 기록한다면 중복 계산되지 않도록 비워 두세요.", id: "Contoh: satu kopi biayanya sekitar 60. Jika belanja harian sudah dicatat di Pengeluaran, kosongkan agar tidak dihitung dua kali.", vi: "Ví dụ: một ly cà phê tốn khoảng 60. Nếu đã ghi tiền chợ mỗi ngày vào Chi phí, hãy để trống để không tính hai lần.", tl: "Halimbawa: ang isang kape ay nagkakahalaga ng mga 60. Kung itinatala na ang pamimili araw-araw sa Gastos, iwanang blangko para hindi madoble.", sw: "Mfano: kahawa moja inakugharimu karibu 60. Ukiandika manunuzi ya kila siku kwenye Matumizi, acha wazi ili isihesabiwe mara mbili.", ha: "Misali: kofi ɗaya yana kashe muku kusan 60. Idan kuna rubuta sayayyar yau a Kashe-kashe, ku bar shi babu komai don kada a ƙirga sau biyu.", yo: "Àpẹẹrẹ: kọfí kan ń ná yín tó 60. Tí ẹ bá ti ń kọ ọjà ojoojúmọ́ sí Ìnáwó, ẹ fi sílẹ̀ ní òfo kí a má baà kà á lẹ́ẹ̀mejì.", zu: "Isibonelo: ikhofi elilodwa likubiza cishe ama-60. Uma usubhala ukuthenga kwansuku zonke kuzindleko, shiya kungenalutho ukuze kungabalwa kabili.", am: "ምሳሌ፦ አንድ ቡና 60 ገደማ ያስወጣዎታል። የዕለት ግዢዎን በወጪዎች ውስጥ የሚመዘግቡ ከሆነ፣ ሁለት ጊዜ እንዳይቆጠር ባዶ ይተዉት።", bm: "Misali: kafe kelen bɛ 60 ɲɔgɔn musaka aw ma. Ni aw bɛ don o don sanni sɛbɛn musakaw la, a to lankolon walasa a kana jate siɲɛ fila.", wo: "Misaal: benn café dafa la jar lu tollu ci 60. Su ngeen di bind seeni njënd bu bés bu nekk ci Depense yi, bàyyileen ko ngir bañ a waññi ñaari yoon." };
+EXTRA_UI.dayRest = { fr: "Reste du jour", en: "Left for today", es: "Saldo del día", pt: "Saldo do dia", de: "Tagesrest", it: "Saldo del giorno", nl: "Saldo van vandaag", pl: "Saldo dnia", ru: "Остаток дня", tr: "Günün kalanı", ar: "صافي اليوم", hi: "आज का बचा", bn: "দিনের বাকি", ur: "آج کا باقی", ta: "இன்றைய மீதி", te: "నేటి మిగులు", th: "คงเหลือวันนี้", zh: "今日结余", ja: "本日の残り", ko: "오늘 남은 금액", id: "Sisa hari ini", vi: "Còn lại hôm nay", tl: "Natira ngayong araw", sw: "Salio la leo", ha: "Ragowar yau", yo: "Ìyókù òní", zu: "Okusele namuhla", am: "የዛሬ ቀሪ", bm: "Bi tolen", wo: "Li des tey" };
+EXTRA_UI.dayRestHint = { fr: "Encaissé − dépenses du jour. Toujours juste, même sans prix d'achat.", en: "Takings − today's expenses. Always right, even without cost prices.", es: "Cobrado − gastos del día. Siempre correcto, incluso sin precios de compra.", pt: "Recebido − despesas do dia. Sempre certo, mesmo sem preços de compra.", de: "Einnahmen − heutige Ausgaben. Stimmt immer, auch ohne Einkaufspreise.", it: "Incassato − spese del giorno. Sempre giusto, anche senza prezzi d'acquisto.", nl: "Ontvangen − uitgaven van vandaag. Altijd juist, ook zonder inkoopprijzen.", pl: "Utarg − wydatki dnia. Zawsze poprawne, nawet bez cen zakupu.", ru: "Выручка − расходы дня. Всегда верно, даже без закупочных цен.", tr: "Tahsilat − günün giderleri. Alış fiyatı olmasa da her zaman doğru.", ar: "المقبوض − مصاريف اليوم. صحيح دائماً حتى بدون أسعار شراء.", hi: "कुल आमदनी − आज के ख़र्च। ख़रीद मूल्य के बिना भी सही।", bn: "আয় − আজকের খরচ। ক্রয়মূল্য ছাড়াও সবসময় ঠিক।", ur: "وصولی − آج کے اخراجات۔ خرید قیمت کے بغیر بھی درست۔", ta: "வசூல் − இன்றைய செலவு. வாங்கும் விலை இல்லாவிட்டாலும் சரியானது.", te: "వసూలు − నేటి ఖర్చులు. కొనుగోలు ధర లేకున్నా సరిగ్గా ఉంటుంది.", th: "รับเงิน − รายจ่ายวันนี้ ถูกต้องเสมอแม้ไม่มีราคาทุน", zh: "收入 − 今日支出。即使没有进价也始终准确。", ja: "売上 − 本日の経費。原価がなくても常に正確。", ko: "수입 − 오늘 지출. 원가가 없어도 항상 정확합니다.", id: "Pemasukan − pengeluaran hari ini. Selalu tepat, meski tanpa harga beli.", vi: "Thu − chi hôm nay. Luôn đúng, kể cả khi không có giá vốn.", tl: "Kinita − gastos ngayong araw. Laging tama, kahit walang presyo ng bili.", sw: "Mapato − matumizi ya leo. Daima sahihi, hata bila bei za kununua.", ha: "Abin da aka karɓa − kashe-kashen yau. Daidai ne koyaushe, ko babu farashin saye.", yo: "Owó tí a gbà − ìnáwó òní. Ó máa ń tọ̀nà, kódà láìsí iye owó ríra.", zu: "Okungenile − izindleko zanamuhla. Kuhlala kulungile, ngisho ngaphandle kwamanani okuthenga.", am: "የተሰበሰበ − የዛሬ ወጪ። የግዢ ዋጋ ባይኖርም ትክክል ነው።", bm: "Wari donnen − bi musakaw. A bɛ tilen tuma bɛɛ, hali sanni sɔngɔ tɛ yen.", wo: "Li dugg − depense yu tey. Dëgg la saa su nekk, doonte amul njëgu njënd." };
+EXTRA_UI.tableN = { fr: "Table {n}", en: "Table {n}", es: "Mesa {n}", pt: "Mesa {n}", de: "Tisch {n}", it: "Tavolo {n}", nl: "Tafel {n}", pl: "Stolik {n}", ru: "Стол {n}", tr: "Masa {n}", ar: "طاولة {n}", hi: "टेबल {n}", bn: "টেবিল {n}", ur: "میز {n}", ta: "மேசை {n}", te: "టేబుల్ {n}", th: "โต๊ะ {n}", zh: "{n}号桌", ja: "{n}番テーブル", ko: "{n}번 테이블", id: "Meja {n}", vi: "Bàn {n}", tl: "Mesa {n}", sw: "Meza {n}", ha: "Tebur {n}", yo: "Tábìlì {n}", zu: "Itafula {n}", am: "ጠረጴዛ {n}", bm: "Tabali {n}", wo: "Taabal {n}" };
+EXTRA_UI.tableCounter = { fr: "Comptoir", en: "Counter", es: "Barra", pt: "Balcão", de: "Theke", it: "Bancone", nl: "Toonbank", pl: "Lada", ru: "Стойка", tr: "Tezgâh", ar: "الكونتوار", hi: "काउंटर", bn: "কাউন্টার", ur: "کاؤنٹر", ta: "கவுண்டர்", te: "కౌంటర్", th: "เคาน์เตอร์", zh: "吧台", ja: "カウンター", ko: "카운터", id: "Konter", vi: "Quầy", tl: "Counter", sw: "Kaunta", ha: "Kanta", yo: "Káńtà", zu: "Ikhawunta", am: "ቆጣሪ", bm: "Kontɛri", wo: "Kontuwaar" };
+EXTRA_UI.tableTerrace = { fr: "Terrasse", en: "Terrace", es: "Terraza", pt: "Esplanada", de: "Terrasse", it: "Terrazza", nl: "Terras", pl: "Taras", ru: "Терраса", tr: "Teras", ar: "التراس", hi: "छत/बाहर", bn: "বারান্দা", ur: "ٹیرس", ta: "வெளிப்புறம்", te: "బయట", th: "ระเบียง", zh: "露台", ja: "テラス", ko: "테라스", id: "Teras", vi: "Ngoài hiên", tl: "Terasa", sw: "Nje", ha: "Waje", yo: "Ìta", zu: "Ithala", am: "በረንዳ", bm: "Kɛnɛma", wo: "Biti" };
+EXTRA_UI.tableTakeaway = { fr: "À emporter", en: "Takeaway", es: "Para llevar", pt: "Para levar", de: "Zum Mitnehmen", it: "Da asporto", nl: "Afhalen", pl: "Na wynos", ru: "С собой", tr: "Paket", ar: "سفري", hi: "पार्सल", bn: "পার্সেল", ur: "پارسل", ta: "பார்சல்", te: "పార్సెల్", th: "กลับบ้าน", zh: "外带", ja: "持ち帰り", ko: "포장", id: "Bungkus", vi: "Mang đi", tl: "Take out", sw: "Kubeba", ha: "Na tafiya da shi", yo: "Mú lọ", zu: "Ukuthatha", am: "ለመውሰድ", bm: "Ka ta", wo: "Yóbbu" };
+EXTRA_UI.autoCloseTitle = { fr: "Clôture automatique", en: "Automatic closing", es: "Cierre automático", pt: "Fecho automático", de: "Automatischer Tagesabschluss", it: "Chiusura automatica", nl: "Automatische afsluiting", pl: "Automatyczne zamknięcie", ru: "Автоматическое закрытие", tr: "Otomatik kapanış", ar: "الإقفال التلقائي", hi: "स्वचालित दिन बंद", bn: "স্বয়ংক্রিয় দিন বন্ধ", ur: "خودکار دن بندی", ta: "தானியங்கி நாள் முடிவு", te: "ఆటోమేటిక్ రోజు ముగింపు", th: "ปิดยอดอัตโนมัติ", zh: "自动日结", ja: "自動締め", ko: "자동 마감", id: "Tutup buku otomatis", vi: "Chốt ca tự động", tl: "Awtomatikong pagsasara", sw: "Kufunga kiotomatiki", ha: "Rufewa ta atomatik", yo: "Pípa ọjọ́ láìfọwọ́yí", zu: "Ukuvala okuzenzakalelayo", am: "ራስ-ሰር መዝጊያ", bm: "Don datugu yɛrɛma", wo: "Tëj bés bi ci boppam" };
+EXTRA_UI.autoCloseAt = { fr: "Tous les jours à {t}", en: "Every day at {t}", es: "Todos los días a las {t}", pt: "Todos os dias às {t}", de: "Täglich um {t}", it: "Ogni giorno alle {t}", nl: "Elke dag om {t}", pl: "Codziennie o {t}", ru: "Каждый день в {t}", tr: "Her gün {t}", ar: "كل يوم على {t}", hi: "रोज़ {t} बजे", bn: "প্রতিদিন {t}-এ", ur: "روزانہ {t} بجے", ta: "தினமும் {t}", te: "ప్రతిరోజు {t}కి", th: "ทุกวันเวลา {t}", zh: "每天 {t}", ja: "毎日 {t}", ko: "매일 {t}", id: "Setiap hari pukul {t}", vi: "Mỗi ngày lúc {t}", tl: "Araw-araw nang {t}", sw: "Kila siku saa {t}", ha: "Kowace rana da {t}", yo: "Ojoojúmọ́ ní {t}", zu: "Nsuku zonke ngo-{t}", am: "በየቀኑ {t}", bm: "Don o don {t}", wo: "Bés bu nekk ci {t}" };
+EXTRA_UI.autoCloseDesc = { fr: "À l'heure choisie, la journée est clôturée toute seule (rapport Z), même si personne n'y pense.", en: "At the chosen time, the day is closed on its own (Z report), even if nobody remembers.", es: "A la hora elegida, el día se cierra solo (informe Z), aunque nadie se acuerde.", pt: "À hora escolhida, o dia é fechado sozinho (relatório Z), mesmo que ninguém se lembre.", de: "Zur gewählten Uhrzeit wird der Tag von selbst abgeschlossen (Z-Bericht), auch wenn niemand daran denkt.", it: "All'ora scelta la giornata si chiude da sola (rapporto Z), anche se nessuno ci pensa.", nl: "Op het gekozen tijdstip wordt de dag vanzelf afgesloten (Z-rapport), ook als niemand eraan denkt.", pl: "O wybranej godzinie dzień zamyka się sam (raport Z), nawet jeśli nikt o tym nie pamięta.", ru: "В выбранное время день закрывается сам (Z-отчёт), даже если никто не вспомнит.", tr: "Seçilen saatte gün kendiliğinden kapanır (Z raporu), kimse hatırlamasa bile.", ar: "في الساعة المختارة يُقفَل اليوم تلقائياً (تقرير Z) حتى لو نسي الجميع.", hi: "चुने गए समय पर दिन अपने-आप बंद हो जाता है (Z रिपोर्ट), भले ही कोई भूल जाए।", bn: "বেছে নেওয়া সময়ে দিন নিজে থেকেই বন্ধ হয় (Z রিপোর্ট), কেউ মনে না রাখলেও।", ur: "منتخب وقت پر دن خود بخود بند ہو جاتا ہے (Z رپورٹ)، چاہے کوئی یاد نہ رکھے۔", ta: "தேர்ந்த நேரத்தில் நாள் தானாக முடிக்கப்படும் (Z அறிக்கை), யாரும் நினைவில் வைக்காவிட்டாலும்.", te: "ఎంచుకున్న సమయానికి రోజు దానంతటదే ముగుస్తుంది (Z నివేదిక), ఎవరూ గుర్తుంచుకోకపోయినా.", th: "ถึงเวลาที่เลือก ระบบปิดยอดวันให้เอง (รายงาน Z) แม้ไม่มีใครจำ", zh: "到选定时间，系统自动日结（Z 报表），即使没人记得。", ja: "設定時刻になると自動で締めます（Zレポート）。誰も覚えていなくても大丈夫です。", ko: "정한 시간에 하루가 자동으로 마감됩니다 (Z 보고서). 아무도 기억하지 못해도요.", id: "Pada jam yang dipilih, hari ditutup otomatis (laporan Z), meski tak ada yang ingat.", vi: "Đến giờ đã chọn, ngày tự được chốt (báo cáo Z), kể cả khi không ai nhớ.", tl: "Sa napiling oras, kusang isinasara ang araw (Z report), kahit walang nakaalala.", sw: "Saa uliyochagua, siku hufungwa yenyewe (ripoti Z), hata kama hakuna anayekumbuka.", ha: "A lokacin da aka zaɓa, ranar tana rufewa da kanta (rahoton Z), ko babu wanda ya tuna.", yo: "Ní àkókò tí a yàn, ọjọ́ á pa ara rẹ̀ (ìjábọ̀ Z), kódà tí kò sí ẹni tó rántí.", zu: "Ngesikhathi esikhethiwe, usuku luvalwa ngokwalo (umbiko Z), noma kungekho okhumbulayo.", am: "በተመረጠው ሰዓት ቀኑ ራሱ ይዘጋል (የZ ሪፖርት)፣ ማንም ባያስታውስም።", bm: "Waati sugandilen na, don bɛ datugu a yɛrɛ ma (Z rapɔri), hali ni mɔgɔ si ma a hakili to.", wo: "Ci waxtu wi ngeen tànn, bés bi dina tëju ci boppam (rapport Z), doonte kenn fàttalikuwul." };
+EXTRA_UI.autoCloseHourLabel = { fr: "Heure de clôture", en: "Closing time", es: "Hora de cierre", pt: "Hora de fecho", de: "Abschlusszeit", it: "Ora di chiusura", nl: "Sluitingstijd", pl: "Godzina zamknięcia", ru: "Время закрытия", tr: "Kapanış saati", ar: "ساعة الإقفال", hi: "बंद करने का समय", bn: "বন্ধের সময়", ur: "بندش کا وقت", ta: "முடிக்கும் நேரம்", te: "ముగింపు సమయం", th: "เวลาปิดยอด", zh: "日结时间", ja: "締め時刻", ko: "마감 시간", id: "Jam tutup", vi: "Giờ chốt", tl: "Oras ng pagsasara", sw: "Saa ya kufunga", ha: "Lokacin rufewa", yo: "Àkókò pípa", zu: "Isikhathi sokuvala", am: "የመዝጊያ ሰዓት", bm: "Datugu waati", wo: "Waxtu tëj" };
+EXTRA_UI.autoCloseNote = { fr: "La caisse n'est pas comptée : la clôture prend le montant attendu et est marquée « automatique ». Si aucun appareil n'est ouvert à cette heure-là, elle se fait à la prochaine ouverture. Rien n'est clôturé les jours sans activité.", en: "Cash is not counted: the closing uses the expected amount and is marked “automatic”. If no device is open at that time, it happens at the next opening. Days without activity are not closed.", es: "La caja no se cuenta: el cierre usa el importe esperado y queda marcado «automático». Si ningún aparato está abierto a esa hora, se hace en la siguiente apertura. Los días sin actividad no se cierran.", pt: "A caixa não é contada: o fecho usa o valor esperado e fica marcado «automático». Se nenhum aparelho estiver aberto a essa hora, faz-se na abertura seguinte. Dias sem atividade não são fechados.", de: "Die Kasse wird nicht gezählt: Der Abschluss nimmt den erwarteten Betrag und wird als „automatisch“ markiert. Ist zu der Zeit kein Gerät offen, erfolgt er beim nächsten Öffnen. Tage ohne Aktivität werden nicht abgeschlossen.", it: "La cassa non viene contata: la chiusura usa l'importo atteso ed è segnata «automatica». Se nessun dispositivo è aperto a quell'ora, avviene alla prossima apertura. I giorni senza attività non vengono chiusi.", nl: "De kas wordt niet geteld: de afsluiting neemt het verwachte bedrag en wordt gemarkeerd als „automatisch”. Is er op dat moment geen toestel open, dan gebeurt het bij de volgende opening. Dagen zonder activiteit worden niet afgesloten.", pl: "Kasa nie jest liczona: zamknięcie przyjmuje oczekiwaną kwotę i jest oznaczone jako „automatyczne”. Jeśli o tej porze żadne urządzenie nie jest otwarte, nastąpi przy następnym otwarciu. Dni bez ruchu nie są zamykane.", ru: "Касса не пересчитывается: закрытие берёт ожидаемую сумму и помечается «автоматическое». Если ни одно устройство не открыто в это время, оно произойдёт при следующем открытии. Дни без операций не закрываются.", tr: "Kasa sayılmaz: kapanış beklenen tutarı alır ve “otomatik” olarak işaretlenir. O saatte açık cihaz yoksa bir sonraki açılışta yapılır. Hareketsiz günler kapatılmaz.", ar: "لا يُعَدّ الصندوق: يأخذ الإقفال المبلغ المتوقع ويُوسَم «تلقائي». إن لم يكن أي جهاز مفتوحاً في تلك الساعة، يتم عند الفتح التالي. لا تُقفَل الأيام بلا نشاط.", hi: "कैश गिना नहीं जाता: बंदी अनुमानित रकम लेती है और «स्वचालित» लिखी जाती है। अगर उस समय कोई डिवाइस खुला न हो, तो अगली बार खोलने पर होती है। बिना गतिविधि वाले दिन बंद नहीं होते।", bn: "ক্যাশ গোনা হয় না: বন্ধে প্রত্যাশিত টাকা ধরা হয় এবং «স্বয়ংক্রিয়» চিহ্ন থাকে। তখন কোনো ডিভাইস খোলা না থাকলে পরের বার খোলার সময় হয়। কাজহীন দিন বন্ধ হয় না।", ur: "کیش گنا نہیں جاتا: بندش متوقع رقم لیتی ہے اور «خودکار» لکھی جاتی ہے۔ اگر اس وقت کوئی آلہ کھلا نہ ہو تو اگلی بار کھلنے پر ہوتی ہے۔ بغیر سرگرمی والے دن بند نہیں ہوتے۔", ta: "பணம் எண்ணப்படாது: எதிர்பார்க்கப்பட்ட தொகை எடுக்கப்பட்டு «தானியங்கி» எனக் குறிக்கப்படும். அந்நேரம் எந்தச் சாதனமும் திறந்திருக்காவிட்டால், அடுத்த முறை திறக்கும்போது நடக்கும். செயல்பாடு இல்லாத நாட்கள் முடிக்கப்படாது.", te: "నగదు లెక్కించబడదు: ముగింపు అంచనా మొత్తాన్ని తీసుకుని «ఆటోమేటిక్» అని గుర్తిస్తుంది. ఆ సమయంలో ఏ పరికరం తెరిచి లేకపోతే, తర్వాత తెరిచినప్పుడు జరుగుతుంది. కార్యకలాపం లేని రోజులు ముగించబడవు.", th: "ไม่ได้นับเงินในลิ้นชัก: ระบบใช้ยอดที่ควรมีและทำเครื่องหมาย «อัตโนมัติ» หากไม่มีเครื่องเปิดอยู่ในเวลานั้น จะปิดยอดเมื่อเปิดครั้งถัดไป วันที่ไม่มีรายการจะไม่ถูกปิด", zh: "现金不清点：日结采用应有金额，并标为“自动”。若该时间没有设备打开，则在下次打开时执行。无业务的日子不日结。", ja: "現金は数えません：見込み額で締め、「自動」と表示します。その時刻に開いている端末がなければ、次回起動時に行います。取引のない日は締めません。", ko: "현금은 세지 않습니다: 예상 금액으로 마감하고 «자동»으로 표시합니다. 그 시간에 열린 기기가 없으면 다음에 열 때 마감합니다. 거래가 없는 날은 마감하지 않습니다.", id: "Kas tidak dihitung: tutup buku memakai jumlah yang seharusnya dan diberi tanda «otomatis». Jika tak ada perangkat terbuka saat itu, dilakukan saat dibuka berikutnya. Hari tanpa transaksi tidak ditutup.", vi: "Không đếm tiền két: lần chốt dùng số tiền dự kiến và được đánh dấu «tự động». Nếu lúc đó không có thiết bị nào mở, sẽ chốt khi mở lần sau. Ngày không có giao dịch thì không chốt.", tl: "Hindi binibilang ang kaha: ginagamit ang inaasahang halaga at minamarkahang «awtomatiko». Kung walang bukas na device sa oras na iyon, gagawin ito sa susunod na pagbukas. Hindi isinasara ang mga araw na walang galaw.", sw: "Fedha hazihesabiwi: kufunga hutumia kiasi kinachotarajiwa na huwekwa alama «kiotomatiki». Kama hakuna kifaa kilichofunguliwa saa hiyo, hufanyika kitakapofunguliwa tena. Siku zisizo na shughuli hazifungwi.", ha: "Ba a ƙirga kuɗin akwati ba: rufewar tana amfani da adadin da ake tsammani kuma ana mata alamar «atomatik». Idan babu na'urar da ke buɗe a lokacin, za a yi a buɗewa ta gaba. Ba a rufe ranakun da babu aiki.", yo: "A kò ka owó inú àpótí: pípa máa lo iye tí a retí, a sì máa sàmì sí i «láìfọwọ́yí». Tí kò bá sí ẹ̀rọ tó ṣí ní àkókò náà, á ṣẹlẹ̀ nígbà tí a bá tún ṣí i. A kò pa àwọn ọjọ́ tí kò sí ìṣòwò.", zu: "Imali ayibalwa: ukuvala kusebenzisa inani elilindelekile futhi kumakwe «okuzenzakalelayo». Uma kungekho divayisi evuliwe ngaleso sikhathi, kwenzeka uma kuvulwa okulandelayo. Izinsuku ezingenamsebenzi azivalwa.", am: "ገንዘቡ አይቆጠርም፦ መዝጊያው የሚጠበቀውን መጠን ይወስዳል፣ «ራስ-ሰር» ተብሎም ይመዘገባል። በዚያ ሰዓት ምንም መሣሪያ ክፍት ካልሆነ፣ በሚቀጥለው ሲከፈት ይከናወናል። እንቅስቃሴ የሌለባቸው ቀናት አይዘጉም።", bm: "Kɛsu wari tɛ jate: datugu bɛ wari makɔnɔnen ta, ka « yɛrɛma » sɛbɛn a kan. Ni minɛn si ma da yɛlɛ o waati la, a bɛ kɛ a dayɛlɛ nata la. Don minnu na baara si ma kɛ, olu tɛ datugu.", wo: "Duñu waññi xaalisu kees bi: tëj bi dina jël xaalis bi ñu xaar te dañu koy bind «ci boppam». Su benn masin ubbeewul ci waxtu woowu, dina am bu ñu ubbeeti. Bés yu amul dara duñu leen tëj." };
+EXTRA_UI.autoCloseLog = { fr: "clôture automatique (caisse non comptée)", en: "automatic closing (cash not counted)", es: "cierre automático (caja no contada)", pt: "fecho automático (caixa não contada)", de: "automatischer Abschluss (Kasse nicht gezählt)", it: "chiusura automatica (cassa non contata)", nl: "automatische afsluiting (kas niet geteld)", pl: "automatyczne zamknięcie (kasa nieliczona)", ru: "автоматическое закрытие (касса не пересчитана)", tr: "otomatik kapanış (kasa sayılmadı)", ar: "إقفال تلقائي (الصندوق غير معدود)", hi: "स्वचालित बंदी (कैश नहीं गिना)", bn: "স্বয়ংক্রিয় বন্ধ (ক্যাশ গোনা হয়নি)", ur: "خودکار بندش (کیش نہیں گنا)", ta: "தானியங்கி முடிவு (பணம் எண்ணப்படவில்லை)", te: "ఆటోమేటిక్ ముగింపు (నగదు లెక్కించలేదు)", th: "ปิดยอดอัตโนมัติ (ไม่ได้นับเงิน)", zh: "自动日结（现金未清点）", ja: "自動締め（現金未計数）", ko: "자동 마감 (현금 미확인)", id: "tutup buku otomatis (kas tidak dihitung)", vi: "chốt tự động (chưa đếm két)", tl: "awtomatikong pagsasara (hindi binilang ang kaha)", sw: "kufunga kiotomatiki (fedha hazikuhesabiwa)", ha: "rufewa ta atomatik (ba a ƙirga kuɗi ba)", yo: "pípa láìfọwọ́yí (a kò ka owó)", zu: "ukuvala okuzenzakalelayo (imali ayibalwanga)", am: "ራስ-ሰር መዝጊያ (ገንዘብ አልተቆጠረም)", bm: "datugu yɛrɛma (wari ma jate)", wo: "tëj ci boppam (xaalis bi waññiwuñu ko)" };
+EXTRA_UI.autoCloseShort = { fr: "Auto", en: "Auto", es: "Auto", pt: "Auto", de: "Auto", it: "Auto", nl: "Auto", pl: "Auto", ru: "Авто", tr: "Otomatik", ar: "تلقائي", hi: "स्वचालित", bn: "স্বয়ংক্রিয়", ur: "خودکار", ta: "தானியங்கி", te: "ఆటో", th: "อัตโนมัติ", zh: "自动", ja: "自動", ko: "자동", id: "Otomatis", vi: "Tự động", tl: "Awto", sw: "Kiotomatiki", ha: "Atomatik", yo: "Láìfọwọ́yí", zu: "Okuzenzakalelayo", am: "ራስ-ሰር", bm: "Yɛrɛma", wo: "Ci boppam" };
+EXTRA_UI.offShiftBlocked = { fr: "Hors de vos horaires : vous pouvez consulter, mais plus rien modifier. Demandez à votre responsable si besoin.", en: "Outside your hours: you can look, but no longer change anything. Ask your manager if needed.", es: "Fuera de su horario: puede consultar, pero ya no modificar nada. Pregunte a su responsable si hace falta.", pt: "Fora do seu horário: pode consultar, mas já não pode alterar nada. Peça ao seu responsável se precisar.", de: "Außerhalb Ihrer Arbeitszeit: Sie können ansehen, aber nichts mehr ändern. Fragen Sie bei Bedarf Ihre Leitung.", it: "Fuori dal vostro orario: potete consultare ma non modificare nulla. Chiedete al responsabile se serve.", nl: "Buiten uw werktijden: u kunt kijken, maar niets meer wijzigen. Vraag het zo nodig aan uw verantwoordelijke.", pl: "Poza godzinami pracy: można przeglądać, ale niczego zmieniać. W razie potrzeby proszę zapytać przełożonego.", ru: "Вне вашего графика: можно смотреть, но ничего менять. При необходимости обратитесь к руководителю.", tr: "Çalışma saatleriniz dışında: bakabilirsiniz ama hiçbir şey değiştiremezsiniz. Gerekirse sorumlunuza sorun.", ar: "خارج أوقات عملكم: يمكنكم الاطلاع دون تعديل أي شيء. اسألوا مسؤولكم عند الحاجة.", hi: "आपके समय के बाहर: आप देख सकते हैं, पर कुछ बदल नहीं सकते। ज़रूरत हो तो अपने ज़िम्मेदार से पूछें।", bn: "আপনার সময়ের বাইরে: দেখতে পারবেন, কিন্তু কিছু বদলাতে পারবেন না। দরকারে আপনার দায়িত্বপ্রাপ্তকে জিজ্ঞেস করুন।", ur: "آپ کے اوقات سے باہر: آپ دیکھ سکتے ہیں، کچھ بدل نہیں سکتے۔ ضرورت ہو تو اپنے ذمہ دار سے پوچھیں۔", ta: "உங்கள் நேரத்திற்கு வெளியே: பார்க்கலாம், மாற்ற முடியாது. தேவைப்பட்டால் பொறுப்பாளரிடம் கேளுங்கள்.", te: "మీ సమయం బయట: చూడవచ్చు, కానీ ఏదీ మార్చలేరు. అవసరమైతే మీ బాధ్యుడిని అడగండి.", th: "นอกเวลางานของคุณ: ดูได้ แต่แก้ไขอะไรไม่ได้ ถามหัวหน้าหากจำเป็น", zh: "不在您的工作时间内：只能查看，不能修改。如有需要请询问负责人。", ja: "勤務時間外です：閲覧はできますが、変更はできません。必要なら責任者に相談してください。", ko: "근무 시간 외입니다: 볼 수는 있지만 변경할 수 없습니다. 필요하면 책임자에게 문의하세요.", id: "Di luar jam kerja Anda: bisa melihat, tapi tidak bisa mengubah apa pun. Tanyakan atasan jika perlu.", vi: "Ngoài giờ làm của bạn: chỉ xem được, không sửa được gì. Hãy hỏi người phụ trách nếu cần.", tl: "Labas sa oras ninyo: makakatingin, pero hindi na makakapagbago. Magtanong sa namamahala kung kailangan.", sw: "Nje ya saa zako: unaweza kuangalia, lakini huwezi kubadilisha chochote. Muulize msimamizi wako ikihitajika.", ha: "Ba lokacin aikinku ba: kuna iya dubawa, amma ba za ku canza komai ba. Ku tambayi shugabanku idan akwai bukata.", yo: "Ní òde àkókò iṣẹ́ yín: ẹ lè wò ó, ṣùgbọ́n ẹ kò lè yí nǹkan padà. Ẹ béèrè lọ́wọ́ ọ̀gá yín tó bá yẹ.", zu: "Ngaphandle kwamahora akho: ungabuka, kodwa awukwazi ukushintsha lutho. Buza umphathi wakho uma kudingeka.", am: "ከሥራ ሰዓትዎ ውጪ፦ ማየት ይችላሉ፣ ግን ምንም መቀየር አይችሉም። ካስፈለገ ኃላፊዎን ይጠይቁ።", bm: "Aw ka baara waati kɔfɛ: aw bɛ se ka lajɛ, nka aw tɛ se ka foyi yɛlɛma. Ni a ka kan, aw ka ɲininkali kɛ aw kuntigi fɛ.", wo: "Ci biti seeni waxtu liggéey: mën ngeen xool, waaye duñu mëna soppi dara. Laajleen seen njiit su soxlaa." };
+EXTRA_UI.offShiftTag = { fr: "hors horaire", en: "outside hours", es: "fuera de horario", pt: "fora de horário", de: "außerhalb der Zeit", it: "fuori orario", nl: "buiten werktijd", pl: "poza godzinami", ru: "вне графика", tr: "mesai dışı", ar: "خارج الدوام", hi: "समय के बाहर", bn: "সময়ের বাইরে", ur: "اوقات سے باہر", ta: "நேரத்திற்கு வெளியே", te: "సమయం బయట", th: "นอกเวลา", zh: "非工作时间", ja: "時間外", ko: "근무 외", id: "di luar jam", vi: "ngoài giờ", tl: "labas sa oras", sw: "nje ya saa", ha: "ba lokacin aiki ba", yo: "òde àkókò", zu: "ngaphandle kwamahora", am: "ከሰዓት ውጪ", bm: "waati kɔfɛ", wo: "biti waxtu" };
+EXTRA_UI.shareAutoHint = { fr: "Style Auto (cercle multicolore) : le fond prend la couleur de la photo du produit.", en: "Auto style (multicolor circle): the background takes the colour of the product photo.", es: "Estilo Auto (círculo multicolor): el fondo toma el color de la foto del producto.", pt: "Estilo Auto (círculo multicolor): o fundo assume a cor da foto do produto.", de: "Stil Auto (bunter Kreis): Der Hintergrund übernimmt die Farbe des Produktfotos.", it: "Stile Auto (cerchio multicolore): lo sfondo prende il colore della foto del prodotto.", nl: "Stijl Auto (veelkleurige cirkel): de achtergrond neemt de kleur van de productfoto over.", pl: "Styl Auto (kolorowe koło): tło przyjmuje kolor zdjęcia produktu.", ru: "Стиль «Авто» (разноцветный круг): фон берёт цвет фото товара.", tr: "Otomatik stil (renkli daire): arka plan ürün fotoğrafının rengini alır.", ar: "النمط التلقائي (الدائرة الملوّنة): تأخذ الخلفية لون صورة المنتج.", hi: "ऑटो स्टाइल (रंगीन गोला): बैकग्राउंड उत्पाद की फ़ोटो का रंग ले लेता है।", bn: "অটো স্টাইল (রঙিন বৃত্ত): পটভূমি পণ্যের ছবির রং নেয়।", ur: "آٹو اسٹائل (رنگین دائرہ): پس منظر چیز کی تصویر کا رنگ لے لیتا ہے۔", ta: "தானியங்கி பாணி (பல வண்ண வட்டம்): பின்னணி பொருளின் புகைப்பட நிறத்தை எடுக்கும்.", te: "ఆటో శైలి (రంగుల వృత్తం): నేపథ్యం ఉత్పత్తి ఫోటో రంగును తీసుకుంటుంది.", th: "สไตล์อัตโนมัติ (วงกลมหลายสี): พื้นหลังจะใช้สีจากรูปสินค้า", zh: "自动样式（彩色圆圈）：背景采用商品照片的颜色。", ja: "自動スタイル（カラフルな丸）：背景が商品写真の色になります。", ko: "자동 스타일 (무지개 원): 배경이 상품 사진의 색을 따릅니다.", id: "Gaya Otomatis (lingkaran warna-warni): latar mengikuti warna foto produk.", vi: "Kiểu Tự động (vòng tròn nhiều màu): nền lấy màu từ ảnh sản phẩm.", tl: "Auto style (makulay na bilog): kukunin ng background ang kulay ng litrato ng produkto.", sw: "Mtindo Otomatiki (duara la rangi): mandharinyuma huchukua rangi ya picha ya bidhaa.", ha: "Salon atomatik (da'ira mai launuka): bango zai ɗauki launin hoton kaya.", yo: "Ara Aládàáṣe (òbìrìkìtì aláwọ̀ púpọ̀): ẹ̀yìn á mú àwọ̀ fọ́tò ọjà.", zu: "Isitayela esizenzakalelayo (indilinga enemibala): ingemuva lithatha umbala wesithombe somkhiqizo.", am: "ራስ-ሰር ዘይቤ (ባለብዙ ቀለም ክብ)፦ ዳራው የምርቱን ፎቶ ቀለም ይይዛል።", bm: "Cogoya yɛrɛma (kuru jɛgɛnnen): kɔfɛla bɛ feerelifɛn ja ɲɛ ta.", wo: "Melo bu ci boppam (wërngal bu am ay melo): ginnaaw gi dina jël meloy nataalu produit bi." };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -6923,6 +6954,8 @@ function TabHelpModal({ lang, tabId, onClose, darkMode }) {
 // Palette de fonds proposés pour l'image de partage produit. "glossy" ajoute
 // un reflet diagonal pour un effet plus "3D" / brillant.
 const SHARE_CARD_STYLES = [
+  // Auto : le fond prend la couleur dominante de la photo du produit (voir photoAccentColors).
+  { id: "auto", label: "Auto (couleur de la photo)", colors: ["#6366f1", "#1e1b4b"], auto: true },
   { id: "midnight", label: "Minuit", colors: ["#1e2a5e", "#0f1530"] },
   { id: "emerald", label: "Émeraude", colors: ["#0f5132", "#022c22"] },
   { id: "sunset", label: "Coucher de soleil", colors: ["#f97316", "#831843"] },
@@ -6954,7 +6987,34 @@ const SHARE_CARD_STYLES = [
   { id: "tropicalwave", label: "Vague tropicale", colors: ["#10b981", "#0c4a6e"], decor: "wave" },
   { id: "festiveconfetti", label: "Fête", colors: ["#f43f5e", "#f59e0b"], decor: "confetti" },
 ];
-const shareCardStyleById = (id) => SHARE_CARD_STYLES.find((s) => s.id === id) || SHARE_CARD_STYLES[0];
+const shareCardStyleById = (id) => SHARE_CARD_STYLES.find((s) => s.id === id) || SHARE_CARD_STYLES[1];
+const AUTO_STYLE_SWATCH = "conic-gradient(#ef4444, #f59e0b, #22c55e, #06b6d4, #6366f1, #ec4899, #ef4444)";
+// Couleur dominante d'une photo (pixels assez colorés en priorité) → deux teintes de fond
+// assorties : une moyenne en haut, une très sombre en bas, pour que le texte blanc reste lisible.
+function photoAccentColors(img) {
+  try {
+    const c = document.createElement("canvas"); c.width = 48; c.height = 48;
+    const x = c.getContext("2d"); x.drawImage(img, 0, 0, 48, 48);
+    const d = x.getImageData(0, 0, 48, 48).data;
+    const buckets = {};
+    for (let i = 0; i < d.length; i += 4) {
+      if (d[i + 3] < 128) continue;
+      const r = d[i] / 255, g = d[i + 1] / 255, b = d[i + 2] / 255;
+      const max = Math.max(r, g, b), min = Math.min(r, g, b), l = (max + min) / 2, ch = max - min;
+      if (ch < 0.12 || l < 0.08 || l > 0.94) continue; // gris, noir, blanc : ignorés
+      let h = max === r ? ((g - b) / ch) % 6 : max === g ? (b - r) / ch + 2 : (r - g) / ch + 4;
+      h = (h * 60 + 360) % 360;
+      const k = Math.floor(h / 15);
+      const sat = ch / (1 - Math.abs(2 * l - 1));
+      const bk = buckets[k] || (buckets[k] = { n: 0, h: 0, s: 0 });
+      bk.n += 1 + sat; bk.h += h * (1 + sat); bk.s += sat * (1 + sat);
+    }
+    const best = Object.values(buckets).sort((a, b) => b.n - a.n)[0];
+    if (!best || best.n < 20) return null;
+    const hue = Math.round(best.h / best.n), sat = Math.round(Math.min(80, Math.max(40, (best.s / best.n) * 100)));
+    return [`hsl(${hue}, ${sat}%, 40%)`, `hsl(${hue}, ${Math.min(sat, 60)}%, 11%)`];
+  } catch (e) { return null; }
+}
 // Dessine de petits éléments décoratifs semi-transparents par-dessus le
 // dégradé de fond d'une fiche de partage produit (voir shareProduct plus
 // bas). Appelé AVANT la carte photo et le texte, donc ce qu'il dessine au
@@ -7041,10 +7101,11 @@ const SECTORS = [
   { id: "butcher", fr: "Boucherie & poissonnerie", en: "Butcher & fishmonger", ar: "ملحمة ومسمكة", vi: "Hàng thịt & hải sản", bn: "মাংস ও মাছের দোকান", ha: "Mahauta da kifi", bm: "Sogo ni jɛgɛ feereyɔrɔ", ur: "قصاب اور مچھلی کی دکان" },
   { id: "wholesale", fr: "Grossiste & dépôt", en: "Wholesale & depot" },
   { id: "autoparts", fr: "Pièces détachées moto & auto", en: "Motorbike & car parts" },
+  { id: "services", fr: "Salon, atelier & services", en: "Salon, workshop & services" },
   { id: "other", fr: "Autre", en: "Other", ar: "أخرى", vi: "Khác", bn: "অন্যান্য", ha: "Wani", bm: "Wɛrɛ", ur: "دیگر" },
 ];
 // Icône de chaque secteur (tuiles de l'inscription et des Réglages).
-const SECTOR_ICON = { food: "🛒", clothing: "👗", electronics: "📱", cosmetics: "💄", pharmacy: "💊", hardware: "🔧", school: "✏️", bakery: "🥖", restaurant: "🍽️", butcher: "🥩", wholesale: "📦", autoparts: "🏍️", other: "🏪" };
+const SECTOR_ICON = { food: "🛒", clothing: "👗", electronics: "📱", cosmetics: "💄", pharmacy: "💊", hardware: "🔧", school: "✏️", bakery: "🥖", restaurant: "🍽️", services: "✂️", butcher: "🥩", wholesale: "📦", autoparts: "🏍️", other: "🏪" };
 // Options de la fiche produit mises en avant selon le secteur. Les autres restent
 // disponibles derrière « Plus d'options ». Secteur inconnu ou « Autre » : tout est affiché.
 // unit = vente au détail (paquet → pièces), measure = vente au poids / à la mesure,
@@ -7070,6 +7131,9 @@ const SECTOR_MODES = {
   wholesale: ["tiers", "unit", "measure", "expiry"],
   // Pièces détachées moto / auto : références emballées, vendues à la pièce.
   autoparts: ["barcode", "unit", "tiers"],
+  // Coiffure, couture, réparation, photocopie, pressing : surtout des services (sans stock),
+  // plus quelques produits vendus à côté (crèmes, mèches, pièces).
+  services: ["unit", "barcode"],
 };
 // Unité proposée quand on active la vente au poids / à la mesure, selon le secteur.
 const SECTOR_MEASURE_UNIT = { food: "kg", butcher: "kg", wholesale: "kg", bakery: "kg", restaurant: "kg", hardware: "m" };
@@ -8504,7 +8568,7 @@ function stripShopLevelKeys(blob) {
   });
   return out;
 }
-const SETTINGS_KEYS = ["cashFund", "lowStockThreshold", "expiryAlertDays", "dailySummaryHour", "dailySummaryUtcOffsetMinutes", "dailySummaryEnabled", "weeklySummaryEnabled", "weeklySummaryDay", "whatsappSummaryEnabled", "darkMode", "themeMode", "showBalls", "ballColor", "currency", "benchmarkOptIn", "arabicDigits", "shareCardStyleId", "shareCardAskEachTime", "phone", "soundsEnabled", "hapticsEnabled", "soundChoice", "categories", "loyaltyRewardEnabled", "loyaltyRewardThreshold", "loyaltyRewardMode", "debtReminderAutoMode", "defaultPaymentMethod", "aiDisabled"];
+const SETTINGS_KEYS = ["cashFund", "lowStockThreshold", "expiryAlertDays", "dailySummaryHour", "dailySummaryUtcOffsetMinutes", "dailySummaryEnabled", "weeklySummaryEnabled", "weeklySummaryDay", "whatsappSummaryEnabled", "darkMode", "themeMode", "showBalls", "ballColor", "currency", "benchmarkOptIn", "arabicDigits", "shareCardStyleId", "shareCardAskEachTime", "phone", "soundsEnabled", "hapticsEnabled", "soundChoice", "categories", "loyaltyRewardEnabled", "loyaltyRewardThreshold", "loyaltyRewardMode", "debtReminderAutoMode", "defaultPaymentMethod", "aiDisabled", "autoCloseTime"];
 // ---- Thème (clair/sombre) en dehors d'un compte connecté (écran de connexion, onboarding) ----
 // On se souvient du dernier choix fait à l'intérieur d'un compte (localStorage "app-theme-mode" :
 // "light" / "dark" / "system"), pour que l'écran de connexion garde la même ambiance. Pour un
@@ -8615,7 +8679,31 @@ function warrantyEndDate(iso, months) {
 // (liste scolaire, plat du restaurant). Il n'a pas de stock propre : on peut en vendre
 // autant que ses composants le permettent. Recette de production (pain…) : les
 // ingrédients sortent quand on produit, le produit fini a son propre stock.
+// Créneaux horaires d'un membre du personnel : { mon: [{from,to}], ... }. Pas de créneau ce
+// jour-là, ou pas d'horaire du tout = pas de restriction.
+function isWithinShiftAt(schedule, when) {
+  if (!schedule) return true;
+  const dayKeys = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
+  const d = when instanceof Date ? when : new Date(when);
+  if (isNaN(d.getTime())) return true;
+  const slots = schedule[dayKeys[d.getDay()]];
+  if (!slots || slots.length === 0) return true;
+  const mins = d.getHours() * 60 + d.getMinutes();
+  return slots.some((slot) => {
+    const [fh, fm] = String(slot.from || "00:00").split(":").map(Number);
+    const [th, tm] = String(slot.to || "23:59").split(":").map(Number);
+    return mins >= fh * 60 + fm && mins <= th * 60 + tm;
+  });
+}
 function isKitProduct(p) { return !!(p && Array.isArray(p.components) && p.components.length && p.compMode !== "production"); }
+// Produit « sans suivi de stock » (plat préparé, boisson faite à la demande, service) :
+// jamais en rupture, rien n'est compté. Un kit l'emporte (ses composants sont comptés).
+function isNoStock(p) { return !!(p && p.noStock && !isKitProduct(p)); }
+// Pas de stock propre à compter (kit ou sans stock).
+function hasNoOwnStock(p) { return isKitProduct(p) || isNoStock(p); }
+// Secteurs où le choix « sans stock / en stock » est mis en avant dans la fiche produit.
+const NOSTOCK_SECTORS = ["restaurant", "services"];
+const OFFSHIFT_BLOCKED_PERMS = ["sell", "editStock", "editCash", "editDebts", "editPrice"];
 function isRecipeProduct(p) { return !!(p && Array.isArray(p.components) && p.components.length && p.compMode === "production"); }
 // Tarif retenu par client (« revendeur » = demi-gros ou gros) : { nomNormalisé: { t, at } }.
 // Fusion clé par clé, la décision la plus récente gagne (t vide = tarif retiré).
@@ -9050,6 +9138,7 @@ function mergeSettings(baseShop, localShop, remoteShop) {
     currency: winner.currency || "XOF",
     benchmarkOptIn: !!winner.benchmarkOptIn,
     aiDisabled: !!winner.aiDisabled,
+    autoCloseTime: /^\d{2}:\d{2}$/.test(winner.autoCloseTime || "") ? winner.autoCloseTime : "",
     arabicDigits: !!winner.arabicDigits,
     phone: winner.phone || "",
     settingsUpdatedAt: Math.max(localTs, remoteTs),
@@ -11996,6 +12085,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const [loading, setLoading] = useState(true);
   // Assistant IA désactivé pour tout le commerce (réglage du propriétaire, synchronisé).
   const [aiDisabled, setAiDisabled] = useState(false);
+  // Clôture de journée automatique à heure fixe (« HH:MM », vide = désactivée).
+  const [autoCloseTime, setAutoCloseTime] = useState("");
+  const [minuteTick, setMinuteTick] = useState(0);
   const [products, setProducts] = useState([]);
   // Ventes : on garde TOUTES les ventes, y compris annulées (marquées `cancelled`), pour que
   // l'annulation se propage bien à la fusion multi-appareils. `sales` ne contient que les
@@ -13015,6 +13107,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   }, [saleSuccessOverlay]);
   const [expiresAt, setExpiresAt] = useState(null);
   const [employees, setEmployees] = useState([]);
+  const employeesRef = useRef([]);
+  employeesRef.current = employees;
   const [actionLog, setActionLog] = useState([]);
   // Onglet Personnel (restylage demandé) : recherche/tri de la liste, et repli du journal
   // d'actions (plus affiché en entier par défaut) avec un filtre par personne. États
@@ -13036,20 +13130,14 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // Vérifie si l'heure actuelle tombe dans un des créneaux autorisés pour aujourd'hui.
   // schedule = { mon: [{from,to}], tue: [...], ... }. Absence de créneaux pour le jour
   // en cours, ou schedule null/vide = pas de restriction (toujours autorisé).
-  const isWithinShift = (schedule) => {
-    if (!schedule) return true;
-    const dayKeys = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
-    const now = new Date();
-    const todaySlots = schedule[dayKeys[now.getDay()]];
-    if (!todaySlots || todaySlots.length === 0) return true;
-    const nowMinutes = now.getHours() * 60 + now.getMinutes();
-    return todaySlots.some((slot) => {
-      const [fromH, fromM] = slot.from.split(":").map(Number);
-      const [toH, toM] = slot.to.split(":").map(Number);
-      const fromMinutes = fromH * 60 + fromM;
-      const toMinutes = toH * 60 + toM;
-      return nowMinutes >= fromMinutes && nowMinutes <= toMinutes;
-    });
+  const isWithinShift = (schedule) => isWithinShiftAt(schedule, new Date());
+  // Action faite par un membre du personnel en dehors de ses horaires (par exemple une vente
+  // hors ligne envoyée plus tard, ou faite avant un changement d'horaire) : signalée au
+  // propriétaire dans l'historique, jamais annulée automatiquement.
+  const offShiftAt = (actorId, iso) => {
+    if (!actorId || !iso || !hasFeatureAccess("shiftPermissions")) return false;
+    const e = (employeesRef.current || []).find((x) => x.id === actorId);
+    return !!(e && e.shiftSchedule && !isWithinShiftAt(e.shiftSchedule, iso));
   };
   // hasBasePermission : la permission a été accordée à l'employé, indépendamment de l'heure
   // actuelle. Utile pour distinguer "n'a jamais ce droit" (onglet masqué) de "hors horaires
@@ -13063,7 +13151,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     if (!hasBasePermission(permId)) return false;
     // Les plages horaires (Business 1) ne restreignent que la permission "sell" — le reste
     // (consulter le stock, voir les dettes, etc.) reste accessible en dehors des heures.
-    if (permId === "sell" && hasFeatureAccess("shiftPermissions") && activeEmployee.shiftSchedule) {
+    // Hors de ses horaires, le membre du personnel peut consulter mais plus rien modifier
+    // (vendre, stock, caisse, dettes, prix). Il n'est pas déconnecté.
+    if (OFFSHIFT_BLOCKED_PERMS.indexOf(permId) !== -1 && hasFeatureAccess("shiftPermissions") && activeEmployee.shiftSchedule) {
       return isWithinShift(activeEmployee.shiftSchedule);
     }
     return true;
@@ -14581,6 +14671,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // non choisi ou « Autre » : toutes les options sont affichées, comme avant.
   const productSectorId = sectorIdOf(shopSector);
   const productSectorModes = productSectorId && SECTOR_MODES[productSectorId] ? SECTOR_MODES[productSectorId] : null;
+  const noStockBadge = tx(lang, productSectorId === "restaurant" ? "nsBadgeMenu" : productSectorId === "services" ? "nsBadgeService" : "nsBadge");
   const productModeOrder = productSectorModes ? [...productSectorModes, ...PRODUCT_MODES.filter((m) => productSectorModes.indexOf(m) === -1)] : PRODUCT_MODES;
   const productModeActive = (m) => (m === "barcode" ? !!(pBarcode && String(pBarcode).trim()) : m === "expiry" ? !!pExpiry : m === "unit" ? !!pSellByUnit : m === "measure" ? !!pSellByMeasure : m === "serial" ? (!!pTrackSerial || (pCondition && pCondition !== "new") || parseInt(pWarrantyMonths, 10) > 0) : m === "variants" ? (!!pVariantsOn || !!editingVariant) : m === "tiers" ? (Number(pSemiPrice) > 0 || Number(pBulkPrice) > 0) : m === "recipe" ? pComponents.length > 0 : !!pDailyMode);
   const modeShown = (m) => !productSectorModes || productSectorModes.indexOf(m) !== -1 || productModeActive(m) || showMoreProductOptions;
@@ -14627,6 +14718,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // de vente : ce qu'il reste est journalisé comme invendu puis remis à 0. Rien
   // d'automatique (pas d'heure fixe) : voir startNewDay.
   const [pDailyMode, setPDailyMode] = useState(false);
+  // Sans suivi de stock (voir isNoStock).
+  const [pNoStock, setPNoStock] = useState(false);
+  useEffect(() => { if (!showAddProduct) setPNoStock(NOSTOCK_SECTORS.includes(productSectorId)); }, [productSectorId]);
   const [pUnitsPerPack, setPUnitsPerPack] = useState("");
   const [pUnitPrice, setPUnitPrice] = useState("");
   // Code-barres (EAN, optionnel) — permet de scanner le produit directement à la
@@ -15156,6 +15250,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setHistoryLog(shop.historyLog || []);
     setBenchmarkOptIn(!!shop.benchmarkOptIn);
     setAiDisabled(!!shop.aiDisabled);
+    setAutoCloseTime(shop.autoCloseTime || "");
     setArabicDigits(!!shop.arabicDigits);
     {
       // Paniers : toujours ceux de CET appareil. Première fois avec cette version : on
@@ -15781,6 +15876,13 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const saveAll = (overrides) => {
     // Boutique en consultation seule : tout changement non autorisé est refusé AVANT de
     // toucher à l'état, pour que l'écran reste fidèle à ce qui est réellement enregistré.
+    // Membre du personnel hors de ses horaires : consultation seulement.
+    if (activeEmployee && hasFeatureAccess("shiftPermissions") && activeEmployee.shiftSchedule && !isWithinShift(activeEmployee.shiftSchedule)
+      && !Object.keys(overrides).every((k) => k === "draftCarts" || k === "activeCartId")) {
+      playSound("error"); triggerHaptic("error");
+      setError(tx(lang, "offShiftBlocked"));
+      return;
+    }
     if (shopReadOnly && !isReadOnlyAllowedChange(overrides)) {
       playSound("error"); triggerHaptic("error");
       setError(tx(lang, "shopReadOnlyBlocked"));
@@ -15863,6 +15965,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       historyLog: overrides.historyLog ?? historyLog,
       benchmarkOptIn: overrides.benchmarkOptIn ?? benchmarkOptIn,
       aiDisabled: overrides.aiDisabled ?? aiDisabled,
+      autoCloseTime: overrides.autoCloseTime ?? autoCloseTime,
       arabicDigits: overrides.arabicDigits ?? arabicDigits,
       shareCardStyleId: overrides.shareCardStyleId ?? shareCardStyleId,
       shareCardAskEachTime: overrides.shareCardAskEachTime ?? shareCardAskEachTime,
@@ -15916,6 +16019,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setHistoryLog(next.historyLog);
     setBenchmarkOptIn(next.benchmarkOptIn);
     setAiDisabled(!!next.aiDisabled);
+    setAutoCloseTime(next.autoCloseTime || "");
     setArabicDigits(next.arabicDigits);
     setShareCardStyleId(next.shareCardStyleId);
     setShareCardAskEachTime(next.shareCardAskEachTime);
@@ -16435,7 +16539,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // Après modification d'une variante : le nom du modèle suit sur toutes ses variantes, et
   // (case cochée) le prix, le prix d'achat, la catégorie, la photo et la description aussi.
   const resetProductForm = () => {
-    setPName(""); setPLocation(""); setPPartRef(""); setPQty(""); setPPrice(""); setPDescription(""); setPCostPrice(""); setPCategory(""); setPPhoto(null); setPSellByUnit(false); setPUnitsPerPack(""); setPUnitPrice(""); setPDailyMode(false); setPSellByMeasure(false); setPMeasureUnit(""); setPBarcode(""); setPExpiry(""); setPLotNo(""); setPTrackSerial(false); setPCondition("new"); setPWarrantyMonths(""); resetVariantForm();
+    setPName(""); setPLocation(""); setPPartRef(""); setPQty(""); setPPrice(""); setPDescription(""); setPCostPrice(""); setPCategory(""); setPPhoto(null); setPSellByUnit(false); setPUnitsPerPack(""); setPUnitPrice(""); setPDailyMode(false); setPNoStock(NOSTOCK_SECTORS.includes(productSectorId)); setPSellByMeasure(false); setPMeasureUnit(""); setPBarcode(""); setPExpiry(""); setPLotNo(""); setPTrackSerial(false); setPCondition("new"); setPWarrantyMonths(""); resetVariantForm();
   };
   const applyVariantGroupEdit = (list) => {
     if (!editingVariant) return list;
@@ -16482,7 +16586,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setAddVariantGid(null);
   };
   const addProduct = (qtyReason) => {
-    if (!pName.trim() || (!pQty && !creatingVariants && !kitFormActive) || !pPrice) return;
+    if (!pName.trim() || (!pQty && !creatingVariants && !kitFormActive && !pNoStock) || !pPrice) return;
     if (creatingVariants && variantCombos.length === 0) { setError(tx(lang, "variantNeedValues")); return; }
     if (kitFormActive && creatingVariants) { setError(tx(lang, "kitNoVariants")); return; }
     // Un produit qui sert déjà de composant ne peut pas devenir lui-même un kit (le kit parent
@@ -16498,7 +16602,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       const editedOld = products.find((x) => x.id === editingProductId);
       const editedNewQty = pSellByMeasure ? parseFloat(String(pQty).replace(",", ".")) : parseInt(pQty, 10);
       const editedOldQty = editedOld ? Number(editedOld.quantity) || 0 : 0;
-      if (editedOld && isFinite(editedNewQty) && editedNewQty !== editedOldQty && !qtyReason) {
+      if (editedOld && !pNoStock && isFinite(editedNewQty) && editedNewQty !== editedOldQty && !qtyReason) {
         setQtyChangeReason(editedNewQty > editedOldQty ? "restock" : "adjust");
         setQtyChangePrompt({ from: editedOldQty, to: editedNewQty });
         return;
@@ -16555,6 +16659,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
             }
             return kept;
           })(),
+          ...(pNoStock && !kitFormActive ? { noStock: true, quantity: 0, looseUnits: 0, sellByUnit: false, unitsPerPack: null, unitPrice: null, dailyMode: false, lotTracked: false, batches: [] } : { noStock: false }),
           updatedAt: Date.now(),
         } : p)),
       });
@@ -16565,7 +16670,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       }
       setQtyChangePrompt(null);
       setEditingProductId(null);
-      setPName(""); setPLocation(""); setPPartRef(""); setPQty(""); setPPrice(""); setPDescription(""); setPCostPrice(""); setPCategory(""); setPPhoto(null); setPSellByUnit(false); setPUnitsPerPack(""); setPUnitPrice(""); setPDailyMode(false); setPSellByMeasure(false); setPMeasureUnit(""); setPBarcode(""); setPExpiry(""); setPLotNo(""); setPTrackSerial(false); setPCondition("new"); setPWarrantyMonths(""); resetVariantForm(); setShowAddProduct(false);
+      setPName(""); setPLocation(""); setPPartRef(""); setPQty(""); setPPrice(""); setPDescription(""); setPCostPrice(""); setPCategory(""); setPPhoto(null); setPSellByUnit(false); setPUnitsPerPack(""); setPUnitPrice(""); setPDailyMode(false); setPNoStock(NOSTOCK_SECTORS.includes(productSectorId)); setPSellByMeasure(false); setPMeasureUnit(""); setPBarcode(""); setPExpiry(""); setPLotNo(""); setPTrackSerial(false); setPCondition("new"); setPWarrantyMonths(""); resetVariantForm(); setShowAddProduct(false);
       return;
     }
     // Plus de limite sur le nombre de produits, à aucun palier.
@@ -16602,6 +16707,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       looseUnits: 0,
       lotTracked: !!pExpiry && !kitFormActive,
       batches: pExpiry && !kitFormActive ? [{ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), date: pExpiry, ...(pLotNo.trim() ? { lotNo: pLotNo.trim() } : {}), qty: pSellByMeasure ? parseFloat(String(pQty).replace(",", ".")) : parseInt(pQty, 10) }] : [],
+      ...(pNoStock && !kitFormActive ? { noStock: true, quantity: 0, looseUnits: 0, sellByUnit: false, unitsPerPack: null, unitPrice: null, dailyMode: false, lotTracked: false, batches: [] } : { noStock: false }),
       updatedAt: Date.now(),
     };
     if (creatingVariants) {
@@ -16629,7 +16735,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       saveAll({ products: [...products, newProduct] });
       logAction(`${t(lang, "logProductAdded")} : ${newProduct.name} (qté ${newProduct.quantity})`);
     }
-    setPName(""); setPLocation(""); setPPartRef(""); setPQty(""); setPPrice(""); setPDescription(""); setPCostPrice(""); setPCategory(""); setPPhoto(null); setPSellByUnit(false); setPUnitsPerPack(""); setPUnitPrice(""); setPDailyMode(false); setPSellByMeasure(false); setPMeasureUnit(""); setPBarcode(""); setPExpiry(""); setPLotNo(""); setPTrackSerial(false); setPCondition("new"); setPWarrantyMonths(""); resetVariantForm(); setShowAddProduct(false);
+    setPName(""); setPLocation(""); setPPartRef(""); setPQty(""); setPPrice(""); setPDescription(""); setPCostPrice(""); setPCategory(""); setPPhoto(null); setPSellByUnit(false); setPUnitsPerPack(""); setPUnitPrice(""); setPDailyMode(false); setPNoStock(NOSTOCK_SECTORS.includes(productSectorId)); setPSellByMeasure(false); setPMeasureUnit(""); setPBarcode(""); setPExpiry(""); setPLotNo(""); setPTrackSerial(false); setPCondition("new"); setPWarrantyMonths(""); resetVariantForm(); setShowAddProduct(false);
   };
   // Jette les lots périmés d'un produit : stock diminué, perte enregistrée dans unsoldLog
   // (déjà affiché dans Statistiques > Invendus), action notée dans l'historique.
@@ -16686,6 +16792,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setPUnitsPerPack(p.unitsPerPack != null ? String(p.unitsPerPack) : "");
     setPUnitPrice(p.unitPrice != null ? String(p.unitPrice) : "");
     setPDailyMode(!!p.dailyMode);
+    setPNoStock(!!p.noStock);
     setPSellByMeasure(!!p.sellByMeasure);
     setPMeasureUnit(p.measureUnit || "");
     setPBarcode(p.barcode || "");
@@ -16815,14 +16922,14 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const ARW = lang === "ar" || lang === "ur" ? "←" : "→";
   // Aperçu lisible d'une date saisie (le champ date du téléphone suit parfois le format américain).
   const datePreview = (v) => (v ? <p className="text-[11px] font-semibold -mt-1 mb-2" style={{ color: T.muted }}>📅 {fullDateLong(v + "T12:00:00")}</p> : null);
-  const expiredQtyOf = (p) => { if (isKitProduct(p)) return 0; const f = fefoInfo(p, localDayKey(new Date())); return f ? f.expiredQty : 0; };
+  const expiredQtyOf = (p) => { if (hasNoOwnStock(p)) return 0; const f = fefoInfo(p, localDayKey(new Date())); return f ? f.expiredQty : 0; };
   const invUnitQty = (p) => (p.sellByUnit ? (Number(p.quantity) || 0) * (p.unitsPerPack || 1) + (Number(p.looseUnits) || 0) : Number(p.quantity) || 0);
   const invUnitCost = (p) => { const c = p.costPrice != null && p.costPrice !== "" ? Number(p.costPrice) || 0 : Number(p.price) || 0; return p.sellByUnit ? c / (p.unitsPerPack || 1) : c; };
   const invUnitLabel = (p) => (p.sellByUnit ? t(lang, "sellUnit") : p.sellByMeasure ? p.measureUnit || "" : "");
   const invOpen = stockCount && !stockCount.closedAt ? stockCount : null;
   const invCountIn = (sc, p) => { const c = sc && sc.counts ? sc.counts[p.id] : null; return c && c.q != null ? c : null; };
   const invCountOf = (p) => invCountIn(invOpen, p);
-  const invCountable = () => products.filter((p) => !isKitProduct(p));
+  const invCountable = () => products.filter((p) => !hasNoOwnStock(p));
   const invDiffLines = (sc) => invCountable().map((p) => {
     const c = invCountIn(sc, p);
     if (!c) return null;
@@ -17045,7 +17152,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const ST_HEADLINES = [["new", "🆕"], ["promo", "🔥"], ["today", "✅"], ["arrival", "📦"]];
   const openStatusMaker = () => {
     const pre = products
-      .filter((p) => (isKitProduct(p) ? kitAvailable(p) > 0 : (Number(p.quantity) || 0) > 0) && p.photo)
+      .filter((p) => (isNoStock(p) || (isKitProduct(p) ? kitAvailable(p) > 0 : (Number(p.quantity) || 0) > 0)) && p.photo)
       .sort((a, b) => (Number(b.updatedAt) || 0) - (Number(a.updatedAt) || 0))
       .slice(0, ST_MAX)
       .map((p) => p.id);
@@ -17073,7 +17180,15 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     if (!items.length) return;
     setStBusy(true);
     try {
-      const style = shareCardStyleById(shareCardStyleId);
+      let style = shareCardStyleById(shareCardStyleId);
+      const firstPhoto = (items.find((x) => x.photo) || {}).photo;
+      if (style.auto && firstPhoto) {
+        try {
+          const ph = await new Promise((resolve, reject) => { const im = new Image(); if (/^https?:/.test(firstPhoto)) im.crossOrigin = "anonymous"; im.onload = () => resolve(im); im.onerror = reject; im.src = firstPhoto; });
+          const cols = photoAccentColors(ph);
+          if (cols) style = { ...style, colors: cols, glossy: true };
+        } catch (e) { /* couleurs par défaut */ }
+      }
       const W = 1080, H = 1920;
       const canvas = document.createElement("canvas");
       canvas.width = W; canvas.height = H;
@@ -17325,7 +17440,14 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const APP_SHARE_URL = "https://ma-boutique-tawny.vercel.app";
   const shareProduct = async (p, options) => {
     const { includePhone = false, includeQty = false, styleId } = options || {};
-    const cardStyle = shareCardStyleById(styleId || shareCardStyleId);
+    let cardStyle = shareCardStyleById(styleId || shareCardStyleId);
+    if (cardStyle.auto && p && p.photo) {
+      try {
+        const ph = await new Promise((resolve, reject) => { const im = new Image(); if (/^https?:/.test(p.photo)) im.crossOrigin = "anonymous"; im.onload = () => resolve(im); im.onerror = reject; im.src = p.photo; });
+        const cols = photoAccentColors(ph);
+        if (cols) cardStyle = { ...cardStyle, colors: cols, glossy: true };
+      } catch (e) { /* photo illisible : couleurs par défaut */ }
+    }
     try {
       const loadImage = (src) => new Promise((resolve, reject) => {
         const img = new Image();
@@ -18530,7 +18652,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       setError(t(lang, "productFrozenMsg"));
       return;
     }
-    if (delta > 0 && isKitProduct(product)) {
+    if (delta > 0 && isNoStock(product)) {
+      // Sans stock : aucune limite.
+    } else if (delta > 0 && isKitProduct(product)) {
       if (kitAvailable(product) < delta) { setError(tx(lang, "kitNotEnough").replace("{name}", product.name)); return; }
     } else if (delta > 0) {
       if (mode === "unit") {
@@ -18574,7 +18698,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     const qty = Math.max(0, parseFloat(String(rawQty).replace(",", ".")) || 0);
     if (qty > 0 && isProductFrozen(product.id)) { setError(t(lang, "productFrozenMsg")); return; }
     const others = draftCarts.reduce((sum, c) => sum + (c.id === cartId ? 0 : c.items.filter((i) => i.productId === product.id && (i.mode || "pack") === "pack").reduce((x, i) => x + i.qty, 0)), 0);
-    if (others + qty > (product.quantity || 0)) {
+    if (!isNoStock(product) && others + qty > (product.quantity || 0)) {
       setError(tx(lang, "measureNotEnough").replace("{n}", `${localizedQty(Math.max(0, (product.quantity || 0) - others))} ${product.measureUnit || ""}`.trim()));
       return;
     }
@@ -18792,7 +18916,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     const lotUsed = {};
     cart.items.forEach((it, idx) => {
       const p0 = it.productId != null ? products.find((p) => p.id === it.productId) : null;
-      if (!p0 || isKitProduct(p0)) return;
+      if (!p0 || hasNoOwnStock(p0)) return;
       const cur = lotRun[p0.id] || p0;
       const n = Math.abs(Number(it.qty) || 0);
       let res = null;
@@ -18868,6 +18992,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       };
     });
     let nextProducts = products.map((p) => {
+      if (isNoStock(p)) return p;
       const packItem = cart.items.find((i) => i.productId === p.id && (i.mode || "pack") === "pack");
       const unitItem = cart.items.find((i) => i.productId === p.id && i.mode === "unit");
       if (!packItem && !unitItem) return p;
@@ -18882,7 +19007,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       return updated;
     }).map((p) => {
       // Articles rendus par le client : de retour en stock (sauf abîmés).
-      const back = cart.items.filter((i) => i.productId === p.id && i.mode === "return" && !i.noRestock && !i.kit && !isKitProduct(p));
+      const back = cart.items.filter((i) => i.productId === p.id && i.mode === "return" && !i.noRestock && !i.kit && !hasNoOwnStock(p));
       if (!back.length) return p;
       const updated = { ...p };
       back.forEach((i) => {
@@ -19134,6 +19259,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     // Remise en stock : colis rendus tels quels ; unités détail rendues aux unités détachées,
     // puis regroupées en colis complets (opération inverse de deductUnitStock).
     const nextProducts = products.map((p) => {
+      if (isNoStock(p)) return p;
       const mine = lines.filter((x) => x.productId === p.id && !x.kit);
       if (mine.length === 0) return p;
       let packsBack = 0;
@@ -19385,7 +19511,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
           const mode = it.mode === "unit" && product.sellByUnit ? "unit" : "pack";
           const unitPrice = mode === "unit" ? (product.unitPrice || 0) : product.price;
           const available = mode === "unit" ? ((product.quantity || 0) * (product.unitsPerPack || 1) + (product.looseUnits || 0)) : (product.quantity || 0);
-          if (it.qty > available) return { ok: false, error: tx(lang, "aiActionErrorStock") };
+          if (!isNoStock(product) && it.qty > available) return { ok: false, error: tx(lang, "aiActionErrorStock") };
           resolved.push({ product, qty: it.qty, mode, unitPrice });
         }
         if (resolved.length === 0) return { ok: false, error: tx(lang, "aiActionErrorNotFound") };
@@ -19422,6 +19548,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
           actorName: activeEmployee ? activeEmployee.name : null,
         }));
         const nextProducts = products.map((p) => {
+          if (isNoStock(p)) return p;
           const packMatch = resolved.find((r) => r.product.id === p.id && r.mode === "pack");
           const unitMatch = resolved.find((r) => r.product.id === p.id && r.mode === "unit");
           if (!packMatch && !unitMatch) return p;
@@ -19622,7 +19749,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     // 2. Quel produit est presque épuisé
     if (matches("othQuelProduitEstPresqueEpuise", [/(produit|article|stock).*(epuise|fini|bas|faible|manque|rupture)/, /(low|out of) stock/, /(what|which).*(running low)/])) {
       if (!can("viewStock")) return null;
-      const low = products.filter((p) => p.quantity <= lowStockThreshold && !isKitProduct(p)).sort((a, b) => a.quantity - b.quantity);
+      const low = products.filter((p) => p.quantity <= lowStockThreshold && !hasNoOwnStock(p)).sort((a, b) => a.quantity - b.quantity);
       if (low.length === 0) return tx(lang, "aiLocalNoLowStock");
       const shown = low.slice(0, 15);
       return `${t(lang, "lowStock")} (${localizedNumber(low.length)})\n\n`
@@ -19803,15 +19930,15 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     const soldQty = {};
     sales.forEach((s) => { if (s.productId) soldQty[s.productId] = (soldQty[s.productId] || 0) + (s.qty || 0); });
     const productsForAi = [...products].sort((a, b) => {
-      const aLow = a.quantity <= lowStockThreshold && !isKitProduct(a) ? 0 : 1;
-      const bLow = b.quantity <= lowStockThreshold && !isKitProduct(b) ? 0 : 1;
+      const aLow = a.quantity <= lowStockThreshold && !hasNoOwnStock(a) ? 0 : 1;
+      const bLow = b.quantity <= lowStockThreshold && !hasNoOwnStock(b) ? 0 : 1;
       if (aLow !== bLow) return aLow - bLow;
       return (soldQty[b.id] || 0) - (soldQty[a.id] || 0);
     });
     const stockShown = productsForAi.slice(0, AI_MAX_PRODUCTS);
-    const stockSummary = stockShown.map((p) => `${p.name} (id: ${p.id}): ${p.quantity} en stock (seuil alerte: ${lowStockThreshold}), prix ${p.price} ${CURRENT_CURRENCY.symbol}`).join("\n")
+    const stockSummary = stockShown.map((p) => isNoStock(p) ? `${p.name} (id: ${p.id}): sans suivi de stock (plat, boisson préparée ou service, jamais en rupture), prix ${p.price} ${CURRENT_CURRENCY.symbol}` : `${p.name} (id: ${p.id}): ${p.quantity} en stock (seuil alerte: ${lowStockThreshold}), prix ${p.price} ${CURRENT_CURRENCY.symbol}`).join("\n")
       + (products.length > stockShown.length ? `\n(+ ${products.length - stockShown.length} autres produits non listés ici — la boutique en compte ${products.length} au total. Si la question porte sur un produit absent de cette liste, demande au boutiquier de préciser son nom plutôt que de conclure qu'il n'existe pas.)` : "");
-    const lowStockList = products.filter((p) => p.quantity <= lowStockThreshold && !isKitProduct(p)).map((p) => p.name).join(", ") || "Aucun";
+    const lowStockList = products.filter((p) => p.quantity <= lowStockThreshold && !hasNoOwnStock(p)).map((p) => p.name).join(", ") || "Aucun";
     const unpaidDebts = debts.filter((d) => !d.paid);
     const debtsShown = [...unpaidDebts].sort((a, b) => remainingDebt(b) - remainingDebt(a)).slice(0, AI_MAX_DEBTS);
     const debtsHiddenTotal = unpaidDebts.slice(AI_MAX_DEBTS).reduce((sum, d) => sum + remainingDebt(d), 0);
@@ -20244,6 +20371,17 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   useEffect(() => { historySearchRef.current = historySearch; }, [historySearch]);
   useEffect(() => { productSortModeRef.current = productSortMode; }, [productSortMode]);
   useEffect(() => { saleViewModeRef.current = saleViewMode; }, [saleViewMode]);
+  // Restaurant / café : la vue en grandes tuiles est plus rapide au comptoir. Choisie une
+  // seule fois par commerce ; ensuite le choix du commerçant est respecté.
+  useEffect(() => {
+    if (productSectorId !== "restaurant") return;
+    try {
+      const k = "boutipro_grid_default:" + shopKey;
+      if (window.localStorage.getItem(k)) return;
+      window.localStorage.setItem(k, "1");
+      setSaleViewMode("grid");
+    } catch (e) {}
+  }, [productSectorId, shopKey]);
   useEffect(() => { showAllLowStockRef.current = showAllLowStock; }, [showAllLowStock]);
   useEffect(() => { showAllTopProductsRef.current = showAllTopProducts; }, [showAllTopProducts]);
   useEffect(() => { langRef.current = lang; }, [lang]);
@@ -20632,7 +20770,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     const usualAvg = usualKeys.length >= 2 ? usualSum / usualKeys.length : 0;
     const seeStats = hasPermission("viewStats");
     const money = (v) => (appLockEnabled ? "•••••" : fcfa(v));
-    const lowCount = hasPermission("viewStock") ? products.filter((p) => p.quantity <= lowStockThreshold && !isKitProduct(p)).length : -1;
+    const lowCount = hasPermission("viewStock") ? products.filter((p) => p.quantity <= lowStockThreshold && !hasNoOwnStock(p)).length : -1;
     const owed = hasPermission("viewDebts") ? debts.filter((d) => !d.paid).reduce((sum, d) => sum + (d.amount || 0) - (d.paidAmount || 0), 0) : -1;
     const payload = {
       day: today,
@@ -20723,6 +20861,33 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     derivedCacheRef.current[name] = { deps, value };
     return value;
   };
+  const autoCloseDataRef = useRef(null);
+  // ---- Clôture automatique ----
+  // À l'heure choisie par le propriétaire, la journée est clôturée toute seule (rapport Z),
+  // sur l'appareil ouvert à ce moment, ou à la prochaine ouverture si aucun ne l'était.
+  // La caisse n'a pas été comptée : on prend le montant attendu et la clôture est marquée
+  // « automatique ». Identifiant fixe par jour : deux appareils ne créent qu'une clôture.
+  useEffect(() => {
+    const iv = setInterval(() => setMinuteTick((n) => n + 1), 60000);
+    return () => clearInterval(iv);
+  }, []);
+  useEffect(() => {
+    if (loading || isDemo || !/^\d{2}:\d{2}$/.test(autoCloseTime || "")) return;
+    const [hh, mm] = autoCloseTime.split(":").map(Number);
+    const now = new Date();
+    const sched = new Date(now); sched.setHours(hh, mm, 0, 0);
+    if (now < sched) sched.setDate(sched.getDate() - 1);
+    const { sessionSummary: ss, lastClosure: lc } = autoCloseDataRef.current || {};
+    if (!ss) return;
+    if (lc && new Date(lc.date) >= sched) return;
+    const active = ss.salesCount > 0 || ss.debtCollected > 0 || ss.expenses > 0 || ss.withdrawals > 0 || ss.suppliers > 0;
+    if (!active) return;
+    const id = "z-auto-" + localDayKey(sched);
+    if (cashClosures.some((c) => c.id === id)) return;
+    const entry = { id, number: cashClosures.length + 1, date: now.toISOString(), ...ss, counted: ss.expected, gap: 0, carried: ss.expected, deposited: 0, auto: true, actorId: null, actorName: null };
+    saveAll({ cashClosures: [...cashClosures, entry] });
+    logAction(`${tx(lang, "zCloseBtn")} ${tx(lang, "zNumber")}${entry.number} — ${tx(lang, "autoCloseLog")}`);
+  }, [minuteTick, autoCloseTime, loading, cashClosures.length]);
   if (loading) {
     return (
       <div style={{ minHeight: "100vh", background: "linear-gradient(160deg, #1e2a5e 0%, #16204a 50%, #101638 100%)", display: "flex", alignItems: "center", justifyContent: "center" }}>
@@ -20795,8 +20960,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   })();
   const byMethod = getPaymentMethods(lang).map((m) => ({ ...m, total: todaySales.reduce((sum, s) => sum + payPart(s, m.id), 0) }));
   const lowStock = productSortMode === "default"
-    ? products.filter((p) => p.quantity <= lowStockThreshold && !isKitProduct(p)).sort((a, b) => a.quantity - b.quantity)
-    : sortProductList(products.filter((p) => p.quantity <= lowStockThreshold && !isKitProduct(p)));
+    ? products.filter((p) => p.quantity <= lowStockThreshold && !hasNoOwnStock(p)).sort((a, b) => a.quantity - b.quantity)
+    : sortProductList(products.filter((p) => p.quantity <= lowStockThreshold && !hasNoOwnStock(p)));
   const lowStockDisplayed = showAllLowStock ? lowStock : lowStock.slice(0, 5);
   // Prévision de rupture : rythme de vente des 14 derniers jours → jours de stock restants.
   // Calculée pour tous les produits (accueil : les 5 plus urgents ; onglet Stock : une
@@ -20845,7 +21010,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     });
     const map = {};
     products.forEach((p) => {
-      if (p.dailyMode || isKitProduct(p)) return; // production du jour (repart de zéro) ; kit (pas de stock propre)
+      if (p.dailyMode || hasNoOwnStock(p)) return; // production du jour (repart de zéro) ; kit (pas de stock propre)
       const a = soldById[p.id], b = soldByName[p.name];
       if (!a && !b) return;
       const perDay = new Array(14).fill(0).map((_, d) => (a ? a[d] : 0) + (b ? b[d] : 0));
@@ -20954,8 +21119,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     let margin = 0, costed = 0, rev = 0, revCosted = 0;
     todaySales.forEach((s) => { rev += s.total || 0; if (s.costPrice != null) { margin += s.total - s.costPrice * s.qty; costed++; revCosted += s.total || 0; } });
     const exp = todayExpenses.filter(isChargeExpense).reduce((sum, e) => sum + e.amount, 0);
-    return { margin, costed, exp, net: margin - exp, coverage: coveragePct(revCosted, rev) };
+    return { margin, costed, exp, rev, rest: rev - exp, net: margin - exp, coverage: coveragePct(revCosted, rev) };
   })();
+  autoCloseDataRef.current = { sessionSummary, lastClosure };
   // Onglet Caisse : tout est calculé uniquement quand l'onglet est ouvert.
   const cashView = tab === "cash" ? (() => {
     const start = cashPeriod === "today" ? todayKey()
@@ -21470,7 +21636,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
       // ---- Synthèse ----
       const totalRevenue = sales.reduce((sum, s) => sum + s.total, 0);
       const ticketCount = new Set(sales.map((s) => s.transactionId || s.id)).size;
-      const stockValue = products.reduce((sum, p) => sum + (p.quantity || 0) * (Number(p.price) || 0), 0);
+      const stockValue = products.filter((p) => !hasNoOwnStock(p)).reduce((sum, p) => sum + (p.quantity || 0) * (Number(p.price) || 0), 0);
       const owed = debts.filter((d) => !d.paid).reduce((sum, d) => sum + (d.amount || 0) - (d.paidAmount || 0), 0);
       doc.setFont("helvetica", "bold"); doc.setFontSize(13);
       doc.text(t(lang, "accountingSummaryTitle"), M, y);
@@ -22089,7 +22255,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       title={s.label}
                       className="w-9 h-9 rounded-full"
                       style={{
-                        backgroundImage: s.glossy
+                        backgroundImage: s.auto ? AUTO_STYLE_SWATCH : s.glossy
                           ? `radial-gradient(circle at 32% 28%, rgba(255,255,255,0.75), transparent 45%), linear-gradient(135deg, ${s.colors[0]}, ${s.colors[1]})`
                           : `linear-gradient(135deg, ${s.colors[0]}, ${s.colors[1]})`,
                         border: shareDialogStyleId === s.id ? "3px solid #ffffff" : "2px solid rgba(0,0,0,0.15)",
@@ -22716,6 +22882,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 ) : (
                   <p className="text-[11px] mt-1.5" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "cashProfitNoCost")}</p>
                 )}
+                {(todayProfit.rev > 0 || todayProfit.exp > 0) && (todayProfit.coverage < 100 || todayProfit.costed === 0) && (
+                  <div className="mt-2 pt-2" style={{ borderTop: `1px solid ${T.border}` }}>
+                    <p className="text-[11px] font-bold" style={{ color: T.text }}>{tx(lang, "dayRest")} : <span style={{ color: amountsHidden ? T.muted : (todayProfit.rest < 0 ? CLAY : (darkMode ? "#8fd6a3" : "#16a34a")) }}>{maskAmount(fcfa(todayProfit.rest))}</span></p>
+                    <p className="text-[10px] mt-0.5" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "dayRestHint")}</p>
+                  </div>
+                )}
               </div>
             )}
             <div className="rounded-2xl p-3.5" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" }}>
@@ -23256,7 +23428,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <button onClick={() => setCartDetailsId(null)}><X size={18} /></button>
               </div>
               <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "cartNameLabel")}</label>
-              <input autoComplete="off" value={cdLabel} onChange={(e) => setCdLabel(e.target.value.slice(0, 40))} placeholder={tx(lang, "cartNamePlaceholder")} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
+              <input autoComplete="off" value={cdLabel} onChange={(e) => setCdLabel(e.target.value.slice(0, 40))} placeholder={tx(lang, "cartNamePlaceholder")} className={"w-full border rounded-lg px-3 py-2 text-sm " + (productSectorId === "restaurant" ? "mb-2" : "mb-3")} style={{ background: T.input, color: T.text, borderColor: T.border }} />
+              {productSectorId === "restaurant" && (
+                <div className="flex flex-wrap gap-1.5 mb-3">
+                  {[tx(lang, "tableN").replace("{n}", "1"), tx(lang, "tableN").replace("{n}", "2"), tx(lang, "tableN").replace("{n}", "3"), tx(lang, "tableN").replace("{n}", "4"), tx(lang, "tableCounter"), tx(lang, "tableTerrace"), tx(lang, "tableTakeaway")].map((lbl) => (
+                    <button key={lbl} type="button" onClick={() => setCdLabel(lbl)} className="px-2.5 py-1 rounded-full text-[11px] font-semibold" style={{ background: cdLabel === lbl ? INDIGO : T.input, color: cdLabel === lbl ? "white" : T.text, border: `1px solid ${T.border}` }}>{lbl}</button>
+                  ))}
+                </div>
+              )}
               <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "cartDueLabel")}</label>
               <input type="datetime-local" value={cdDue} onChange={(e) => setCdDue(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
               <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "cartNoteLabel")}</label>
@@ -23395,7 +23574,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
         })()}
         {showShopList && (() => {
           const rows = products
-            .filter((p) => !p.dailyMode && !isKitProduct(p) && !isProductFrozen(p.id) && ((Number(p.quantity) || 0) <= lowStockThreshold || (forecastById[p.id] && forecastById[p.id].daysLeft <= 7)))
+            .filter((p) => !p.dailyMode && !hasNoOwnStock(p) && !isProductFrozen(p.id) && ((Number(p.quantity) || 0) <= lowStockThreshold || (forecastById[p.id] && forecastById[p.id].daysLeft <= 7)))
             .map((p) => {
               const fc = forecastById[p.id];
               const rawNeed = fc ? fc.dailyRate * 14 - (Number(p.quantity) || 0) : lowStockThreshold * 2 - Math.max(0, Number(p.quantity) || 0);
@@ -23839,7 +24018,20 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             {editingVariant && (
               <input autoComplete="off" placeholder={tx(lang, "variantLabelField")} value={pVariantLabel} onChange={(e) => setPVariantLabel(e.target.value.slice(0, 40))} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
             )}
-            {!creatingVariants && !kitFormActive && <input autoComplete="off" placeholder={t(lang, "quantity")} type="number" value={pQty} onChange={(e) => setPQty(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />}
+            {!creatingVariants && !kitFormActive && (NOSTOCK_SECTORS.includes(productSectorId) || !productSectorModes || showMoreProductOptions || pNoStock) && (
+              <div className="mb-3">
+                <p className="text-[11px] font-semibold mb-1.5" style={{ color: T.muted }}>{tx(lang, "nsQuestion")}</p>
+                <div className="grid grid-cols-2 gap-2">
+                  {[[true, productSectorId === "restaurant" ? "nsPrepared" : productSectorId === "services" ? "nsService" : "nsGeneric", productSectorId === "restaurant" ? "nsPreparedHint" : productSectorId === "services" ? "nsServiceHint" : "nsGenericHint"], [false, "nsStocked", "nsStockedHint"]].map(([v, lbl, hint]) => (
+                    <button key={String(v)} type="button" aria-pressed={pNoStock === v} onClick={() => setPNoStock(v)} className="rounded-xl px-3 py-2.5 text-left" style={{ background: pNoStock === v ? (darkMode ? "rgba(99,102,241,0.25)" : "#eef2ff") : T.input, border: `2px solid ${pNoStock === v ? INDIGO : T.border}`, color: T.text }}>
+                      <span className="block text-[13px] font-bold">{tx(lang, lbl)}</span>
+                      <span className="block text-[10.5px] mt-0.5 leading-snug" style={{ color: T.muted }}>{tx(lang, hint)}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+            {!creatingVariants && !kitFormActive && !pNoStock && <input autoComplete="off" placeholder={t(lang, "quantity")} type="number" value={pQty} onChange={(e) => setPQty(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />}
             <input autoComplete="off" placeholder={t(lang, "unitPrice")} type="number" value={pPrice} onChange={(e) => setPPrice(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
             {(() => {
               const ep = editingProductId ? products.find((x) => x.id === editingProductId) : null;
@@ -23860,7 +24052,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               );
             })()}
             <textarea placeholder={t(lang, "productDescription")} value={pDescription} onChange={(e) => setPDescription(e.target.value)} rows={3} className="w-full border rounded-lg px-3 py-2 text-sm mb-3 resize-none" style={{ background: T.input, color: T.text, borderColor: T.border }} />
-            <input autoComplete="off" placeholder={t(lang, "productCostPrice")} type="number" value={pCostPrice} onChange={(e) => setPCostPrice(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
+            <input autoComplete="off" placeholder={pNoStock && !kitFormActive ? tx(lang, "costEstimated") : t(lang, "productCostPrice")} type="number" value={pCostPrice} onChange={(e) => setPCostPrice(e.target.value)} className={"w-full border rounded-lg px-3 py-2 text-sm " + (pNoStock && !kitFormActive ? "mb-1" : "mb-3")} style={{ background: T.input, color: T.text, borderColor: T.border }} />
+            {pNoStock && !kitFormActive && <p className="text-[10.5px] mb-3 leading-snug" style={{ color: T.muted }}>{tx(lang, "costEstimatedHint")}</p>}
             {/* Marge en direct : on voit ce que rapporte chaque vente avant d'enregistrer, et on
                 est prévenu tout de suite si le prix de vente est sous le prix d'achat. */}
             {(() => {
@@ -24066,7 +24259,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <input autoComplete="off" value={pCompSearch} onChange={(e) => setPCompSearch(e.target.value)} placeholder={`+ ${tx(lang, "recipeAddComponent")}`} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.card, color: T.text, borderColor: T.border }} />
               {pCompSearch.trim() && (
                 <div className="flex flex-wrap gap-1.5 mt-1.5">
-                  {products.filter((x) => x.id !== editingProductId && !isKitProduct(x) && !pComponents.some((c) => c.productId === x.id) && String(x.name || "").toLowerCase().includes(pCompSearch.trim().toLowerCase())).slice(0, 6).map((x) => (
+                  {products.filter((x) => x.id !== editingProductId && !hasNoOwnStock(x) && !pComponents.some((c) => c.productId === x.id) && String(x.name || "").toLowerCase().includes(pCompSearch.trim().toLowerCase())).slice(0, 6).map((x) => (
                     <button key={x.id} type="button" onClick={() => { setPComponents([...pComponents, { productId: x.id, qty: "1" }]); setPCompSearch(""); }} className="px-2.5 py-1.5 rounded-full text-[11px] font-semibold" style={{ background: darkMode ? "rgba(37,99,235,0.18)" : "#dbeafe", color: darkMode ? "#93c5fd" : "#1d4ed8" }}>+ {x.name}</button>
                   ))}
                 </div>
@@ -24247,9 +24440,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             </div>
             <button
               onClick={() => addProduct()}
-              disabled={!(pName.trim() && (pQty || creatingVariants || kitFormActive) && pPrice && (!creatingVariants || variantCombos.length) && (!editingVariant || pVariantLabel.trim()))}
+              disabled={!(pName.trim() && (pQty || creatingVariants || kitFormActive || pNoStock) && pPrice && (!creatingVariants || variantCombos.length) && (!editingVariant || pVariantLabel.trim()))}
               className="w-full py-3 rounded-lg text-white font-semibold text-sm mb-6"
-              style={{ background: INDIGO, opacity: (pName.trim() && (pQty || creatingVariants || kitFormActive) && pPrice && (!creatingVariants || variantCombos.length) && (!editingVariant || pVariantLabel.trim())) ? 1 : 0.4 }}
+              style={{ background: INDIGO, opacity: (pName.trim() && (pQty || creatingVariants || kitFormActive || pNoStock) && pPrice && (!creatingVariants || variantCombos.length) && (!editingVariant || pVariantLabel.trim())) ? 1 : 0.4 }}
             >{creatingVariants && variantCombos.length ? tx(lang, "variantCreateBtn").replace("{n}", localizedNumber(variantCombos.length)) : t(lang, "save")}</button>
             {/* « Supprimer » est rangé ici (et non plus sur la liste du Stock), loin du bouton
                 « Modifier » : un appui par erreur ne peut plus effacer un produit. */}
@@ -24443,7 +24636,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     </div>
                   </div>
                   <div className="flex-shrink-0 text-center">
-                    {isKitProduct(p) ? (
+                    {isNoStock(p) ? (
+                      <span className="text-[11px] font-bold px-2.5 py-1 rounded-full inline-block whitespace-nowrap" style={{ background: darkMode ? "rgba(34,211,238,0.15)" : "#e0f2fe", color: darkMode ? "#67e8f9" : "#0369a1" }}>♾️ {noStockBadge}</span>
+                    ) : isKitProduct(p) ? (
                       <div>
                         <span className="text-sm font-extrabold block" style={{ color: kitAvailable(p) <= 0 ? (darkMode ? CLAY : "#e11d48") : T.text }}>{localizedNumber(kitAvailable(p))}</span>
                         <p className="text-[9px] leading-tight text-center mx-auto" style={{ color: T.muted, maxWidth: 72 }}>{tx(lang, "kitPossible")}</p>
@@ -24920,7 +25115,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {saleRows.map((row) => row.group ? renderVariantGroupSale(row, false) : ((p) => {
                     const inCartPack = activeCart.items.find((i) => i.productId === p.id && (i.mode || "pack") === "pack");
                     const inCartUnit = activeCart.items.find((i) => i.productId === p.id && i.mode === "unit");
-                    const dispo = isKitProduct(p) ? kitAvailable(p) : packDispoOf(p);
+                    const dispo = isNoStock(p) ? Infinity : isKitProduct(p) ? kitAvailable(p) : packDispoOf(p);
                     const totalUnits = (p.quantity || 0) * (p.unitsPerPack || 1) + (p.looseUnits || 0);
                     const dispoUnits = unitDispoOf(p);
                     const pressed = pressedProductId === p.id;
@@ -24966,7 +25161,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                             <div>
                               <p className="text-base font-bold">{p.name}</p>
                               {productTagLine(p) && <p className="text-[11px] font-semibold" style={{ color: darkMode ? "#a5b4fc" : "#4338ca" }}>{productTagLine(p)}</p>}
-                              <p className="text-xs" style={{ color: T.muted }}>{fcfa(p.price)}{p.sellByMeasure ? ` / ${p.measureUnit || ""}` : ""} {p.sellByUnit ? `(${t(lang, "sellPack")})` : ""} · {tx(lang, "measureAvailable")} {localizedQty(Math.max(0, r3q(dispo - expiredQtyOf(p))))} {p.sellByMeasure ? (p.measureUnit || "") : ""}</p>
+                              <p className="text-xs" style={{ color: T.muted }}>{fcfa(p.price)}{p.sellByMeasure ? ` / ${p.measureUnit || ""}` : ""} {p.sellByUnit ? `(${t(lang, "sellPack")})` : ""} · {isNoStock(p) ? noStockBadge : <>{tx(lang, "measureAvailable")} {localizedQty(Math.max(0, r3q(dispo - expiredQtyOf(p))))} {p.sellByMeasure ? (p.measureUnit || "") : ""}</>}</p>
                               {productPriceTiers(p).length > 0 && (
                                 <p className="text-[10px] font-semibold" style={{ color: darkMode ? "#4ade80" : "#15803d" }}>
                                   {productPriceTiers(p).map((x) => `${tx(lang, "tierName_" + x.kind)} ${fcfa(x.price)}${x.min > 0 ? " " + tx(lang, "tierFromN").replace("{n}", localizedQty(x.min)) : ""}`).join(" · ")}
@@ -25047,7 +25242,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {saleRows.map((row) => row.group ? renderVariantGroupSale(row, true) : ((p) => {
                     const inCartPack = activeCart.items.find((i) => i.productId === p.id && (i.mode || "pack") === "pack");
                     const inCartUnit = activeCart.items.find((i) => i.productId === p.id && i.mode === "unit");
-                    const dispo = isKitProduct(p) ? kitAvailable(p) : packDispoOf(p);
+                    const dispo = isNoStock(p) ? Infinity : isKitProduct(p) ? kitAvailable(p) : packDispoOf(p);
                     const totalUnits = (p.quantity || 0) * (p.unitsPerPack || 1) + (p.looseUnits || 0);
                     const dispoUnits = unitDispoOf(p);
                     const pressed = pressedProductId === p.id;
@@ -26649,7 +26844,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                           {tx(lang, "zNumber")}{z.number} · {new Date(z.date).toLocaleDateString(getAppLocale(), { day: "2-digit", month: "2-digit", year: "numeric" })}
                         </p>
                         <p className="text-[10px]" style={{ color: z.gap === 0 ? T.muted : CLAY }}>
-                          {tx(lang, "cashCountedLabel")} {maskAmount(fcfa(z.counted))}
+                          {z.auto ? `🤖 ${tx(lang, "autoCloseShort")} · ` : ""}{tx(lang, "cashCountedLabel")} {maskAmount(fcfa(z.counted))}
                           {z.gap !== 0 ? ` · ${tx(lang, "cashGapLabel")} ${z.gap > 0 ? "+" : "-"}${maskAmount(fcfa(Math.abs(z.gap)))}` : ""}
                           {z.actorName ? ` · ${z.actorName}` : ""}
                         </p>
@@ -27047,7 +27242,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {visible.slice(0, historyLimit).map((entry) => {
               const h = entry.data;
               const cardStyle = { background: T.card, color: T.text, border: darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" };
-              const actorLabel = h.actorName ? h.actorName : "";
+              const actorLabel = h.actorName ? h.actorName + (offShiftAt(h.actorId, h.date) ? ` · ⏰ ${tx(lang, "offShiftTag")}` : "") : "";
               if (entry.kind === "debt") {
                 const isPaid = h.type === "debtPaid";
                 const isPartial = h.type === "debtPartial";
@@ -28159,6 +28354,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {settingsField === "linkphone" && tx(lang, "authAddPhone")}
                   {settingsField === "defpayment" && (t(lang, "setPaiementParDefaut"))}
                   {settingsField === "debtdelay" && (t(lang, "setDettesClients"))}
+                  {settingsField === "autoclose" && tx(lang, "autoCloseTitle")}
                   {settingsField === "benchmark" && t(lang, "benchmarkTitle")}
                   {settingsField === "loyalty" && tx(lang, "loyaltyRewardSettingTitle")}
                   {settingsField === "export" && (t(lang, "setExporterLesDonnees"))}
@@ -28345,6 +28541,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               {settingsView === "finances" && !settingsField && [
                 { id: "defpayment", icon: CreditCard, label: t(lang, "setPaiementParDefaut"), desc: (getPaymentMethods(lang).find((m) => m.id === (defaultPaymentMethod || "cash")) || {}).label || "" },
                 { id: "debtdelay", icon: Clock, label: t(lang, "setDettesClients"), desc: debtReminderAutoMode ? tx(lang, "loyaltyModeAuto") : tx(lang, "loyaltyModeManual") },
+                ...(!activeEmployee ? [{ id: "autoclose", icon: Clock, label: tx(lang, "autoCloseTitle"), desc: autoCloseTime ? tx(lang, "autoCloseAt").replace("{t}", autoCloseTime) : t(lang, "setDesactive") }] : []),
                 { id: "benchmark", icon: BarChart3, label: t(lang, "benchmarkTitle"), desc: benchmarkOptIn ? (t(lang, "setActive")) : (t(lang, "setDesactive")) },
                 { id: "loyalty", icon: Gift, label: tx(lang, "loyaltyRewardSettingTitle"), desc: loyaltyRewardEnabled ? (t(lang, "setActive")) : (t(lang, "setDesactive")) },
               ].map((item) => { const Icon = item.icon; return (
@@ -28772,7 +28969,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               )}
               {settingsField === "sharecard" && (
                 <div>
-                  <p className="text-xs mb-3" style={{ color: T.muted }}>{tx(lang, "shareCardPreview")}</p>
+                  <p className="text-xs mb-1" style={{ color: T.muted }}>{tx(lang, "shareCardPreview")}</p>
+                  <p className="text-[11px] mb-3" style={{ color: T.muted }}>✨ {tx(lang, "shareAutoHint")}</p>
                   <div
                     className="rounded-2xl p-4 mb-5 relative overflow-hidden"
                     style={{ background: `linear-gradient(160deg, ${shareCardStyleById(shareCardStyleId).colors[0]}, ${shareCardStyleById(shareCardStyleId).colors[1]})` }}
@@ -28818,7 +29016,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         title={s.label}
                         className="w-10 h-10 rounded-full"
                         style={{
-                          backgroundImage: s.glossy
+                          backgroundImage: s.auto ? AUTO_STYLE_SWATCH : s.glossy
                             ? `radial-gradient(circle at 32% 28%, rgba(255,255,255,0.75), transparent 45%), linear-gradient(135deg, ${s.colors[0]}, ${s.colors[1]})`
                             : `linear-gradient(135deg, ${s.colors[0]}, ${s.colors[1]})`,
                           border: shareCardStyleId === s.id ? `3px solid ${T.text}` : "2px solid rgba(0,0,0,0.15)",
@@ -28890,6 +29088,26 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 </div>
               )}
               {/* Finances — Caisse */}
+              {settingsField === "autoclose" && (
+                <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                  <div style={{ padding: 16, borderRadius: 14, background: T.input, border: `1px solid ${T.border}`, display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+                    <div style={{ flex: 1, paddingRight: 12 }}>
+                      <div style={{ color: T.text, fontSize: 14, fontWeight: 600 }}>{tx(lang, "autoCloseTitle")}</div>
+                      <div style={{ color: T.muted, fontSize: 11.5, marginTop: 4, lineHeight: 1.5 }}>{tx(lang, "autoCloseDesc")}</div>
+                    </div>
+                    <button aria-pressed={!!autoCloseTime} onClick={() => saveAll({ autoCloseTime: autoCloseTime ? "" : "22:00" })} style={{ width: 48, height: 28, borderRadius: 14, background: autoCloseTime ? "#22d3ee" : T.border, display: "flex", alignItems: "center", padding: "0 4px", justifyContent: autoCloseTime ? "flex-end" : "flex-start", border: "none", cursor: "pointer", flexShrink: 0 }}>
+                      <span style={{ width: 20, height: 20, borderRadius: "50%", background: "white", display: "block" }} />
+                    </button>
+                  </div>
+                  {autoCloseTime && (
+                    <div style={{ padding: 16, borderRadius: 14, background: T.input, border: `1px solid ${T.border}` }}>
+                      <label style={{ color: T.text, fontSize: 13, fontWeight: 600, display: "block", marginBottom: 6 }}>{tx(lang, "autoCloseHourLabel")}</label>
+                      <input type="time" value={autoCloseTime} onChange={(e) => { if (/^\d{2}:\d{2}$/.test(e.target.value)) saveAll({ autoCloseTime: e.target.value }); }} style={{ padding: "10px 12px", borderRadius: 10, border: `1px solid ${T.border}`, background: T.card, color: T.text, fontSize: 16 }} />
+                      <div style={{ color: T.muted, fontSize: 11.5, marginTop: 8, lineHeight: 1.5 }}>{tx(lang, "autoCloseNote")}</div>
+                    </div>
+                  )}
+                </div>
+              )}
               {/* Finances — Benchmark communautaire */}
               {settingsField === "benchmark" && (
                 <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
