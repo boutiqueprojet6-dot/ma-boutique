@@ -6918,6 +6918,14 @@ EXTRA_UI.shareBadge_limited = { fr: "Stock limité", en: "Limited stock", es: "S
 EXTRA_UI.shareBadge_arrival = { fr: "Nouvel arrivage", en: "Just arrived", es: "Recién llegado", pt: "Acabou de chegar", de: "Neu eingetroffen", it: "Nuovo arrivo", nl: "Net binnen", pl: "Nowa dostawa", ru: "Новое поступление", tr: "Yeni geldi", ar: "وصل حديثاً", hi: "नया माल आया", bn: "নতুন এসেছে", ur: "نیا مال آیا", ta: "புதிய வரவு", te: "కొత్తగా వచ్చింది", th: "สินค้ามาใหม่", zh: "新到货", ja: "新入荷", ko: "신규 입고", id: "Baru datang", vi: "Hàng mới về", tl: "Bagong dating", sw: "Mzigo mpya", ha: "Sabon kaya ya iso", yo: "Ọjà tuntun dé", zu: "Kufike okusha", am: "አዲስ የገባ", bm: "Minɛn kura sera", wo: "Marsandiis yu bees agsi na" };
 EXTRA_UI.shareOldPrice = { fr: "Ancien prix (facultatif, il sera barré)", en: "Old price (optional, shown crossed out)", es: "Precio anterior (opcional, aparecerá tachado)", pt: "Preço antigo (opcional, aparece riscado)", de: "Alter Preis (optional, wird durchgestrichen)", it: "Prezzo precedente (facoltativo, verrà barrato)", nl: "Oude prijs (optioneel, wordt doorgestreept)", pl: "Stara cena (opcjonalnie, zostanie przekreślona)", ru: "Старая цена (необязательно, будет зачёркнута)", tr: "Eski fiyat (isteğe bağlı, üstü çizili gösterilir)", ar: "السعر القديم (اختياري، يظهر مشطوباً)", hi: "पुरानी क़ीमत (वैकल्पिक, कटी हुई दिखेगी)", bn: "আগের দাম (ঐচ্ছিক, কাটা দেখাবে)", ur: "پرانی قیمت (اختیاری، کٹی ہوئی دکھے گی)", ta: "பழைய விலை (விருப்பம், அடிக்கப்பட்டு காட்டப்படும்)", te: "పాత ధర (ఐచ్ఛికం, కొట్టివేసి చూపబడుతుంది)", th: "ราคาเดิม (ไม่บังคับ จะแสดงแบบขีดฆ่า)", zh: "原价（选填，将显示删除线）", ja: "元の価格（任意、取り消し線で表示）", ko: "원래 가격 (선택, 취소선으로 표시)", id: "Harga lama (opsional, akan dicoret)", vi: "Giá cũ (tùy chọn, sẽ bị gạch ngang)", tl: "Lumang presyo (opsyonal, may guhit)", sw: "Bei ya zamani (hiari, itakatwa mstari)", ha: "Tsohon farashi (na zaɓi, za a ja layi a kai)", yo: "Iye owó àtijọ́ (àṣàyàn, a ó fa ìlà kọjá rẹ̀)", zu: "Intengo endala (ozikhethela, izodwetshwa umugqa)", am: "የቀድሞ ዋጋ (አማራጭ፣ ተሰርዞ ይታያል)", bm: "Sɔngɔ kɔrɔ (a man wajibi, a bɛ jɔsi)", wo: "Njëg gu jëkk (bu la neexee, dañu koy far)" };
 EXTRA_UI.shareMadeWith = { fr: "Créé avec Boutipro", en: "Made with Boutipro", es: "Creado con Boutipro", pt: "Criado com Boutipro", de: "Erstellt mit Boutipro", it: "Creato con Boutipro", nl: "Gemaakt met Boutipro", pl: "Stworzono w Boutipro", ru: "Создано в Boutipro", tr: "Boutipro ile hazırlandı", ar: "صُنع بواسطة Boutipro", hi: "Boutipro से बनाया", bn: "Boutipro দিয়ে তৈরি", ur: "Boutipro سے بنایا گیا", ta: "Boutipro மூலம் உருவாக்கப்பட்டது", te: "Boutipro తో రూపొందించబడింది", th: "สร้างด้วย Boutipro", zh: "由 Boutipro 制作", ja: "Boutipro で作成", ko: "Boutipro로 제작", id: "Dibuat dengan Boutipro", vi: "Tạo bằng Boutipro", tl: "Ginawa gamit ang Boutipro", sw: "Imetengenezwa na Boutipro", ha: "An yi da Boutipro", yo: "A ṣe é pẹ̀lú Boutipro", zu: "Kwenziwe nge-Boutipro", am: "በBoutipro የተሰራ", bm: "A dilanna ni Boutipro ye", wo: "Defar nañ ko ak Boutipro" };
+EXTRA_UI.shareFmtStory = { fr: "Statut / Story", en: "Status / Story", es: "Estado / Historia", pt: "Status / Story", de: "Status / Story", it: "Stato / Storia", nl: "Status / Story", pl: "Status / Relacja", ru: "Статус / История", tr: "Durum / Hikâye", ar: "حالة / قصة", hi: "स्टेटस / स्टोरी", bn: "স্ট্যাটাস / স্টোরি", ur: "اسٹیٹس / اسٹوری", ta: "ஸ்டேட்டஸ் / ஸ்டோரி", te: "స్టేటస్ / స్టోరీ", th: "สถานะ / สตอรี่", zh: "状态 / 快拍", ja: "ステータス / ストーリー", ko: "상태 / 스토리", id: "Status / Story", vi: "Trạng thái / Tin", tl: "Status / Story", sw: "Hali / Hadithi", ha: "Matsayi / Labari", yo: "Ìpò / Ìtàn", zu: "Isimo / Indaba", am: "ሁኔታ / ታሪክ", bm: "Status / Story", wo: "Status / Story" };
+EXTRA_UI.shareFmtStoryHint = { fr: "Statut WhatsApp, Story, TikTok", en: "WhatsApp Status, Story, TikTok", es: "Estado de WhatsApp, Historia, TikTok", pt: "Status do WhatsApp, Story, TikTok", de: "WhatsApp-Status, Story, TikTok", it: "Stato WhatsApp, Storia, TikTok", nl: "WhatsApp-status, Story, TikTok", pl: "Status WhatsApp, relacja, TikTok", ru: "Статус WhatsApp, истории, TikTok", tr: "WhatsApp durumu, hikâye, TikTok", ar: "حالة واتساب، قصة، تيك توك", hi: "WhatsApp स्टेटस, स्टोरी, TikTok", bn: "WhatsApp স্ট্যাটাস, স্টোরি, TikTok", ur: "واٹس ایپ اسٹیٹس، اسٹوری، ٹک ٹاک", ta: "WhatsApp ஸ்டேட்டஸ், ஸ்டோரி, TikTok", te: "WhatsApp స్టేటస్, స్టోరీ, TikTok", th: "สถานะ WhatsApp, สตอรี่, TikTok", zh: "WhatsApp 状态、快拍、TikTok", ja: "WhatsAppステータス、ストーリー、TikTok", ko: "WhatsApp 상태, 스토리, TikTok", id: "Status WhatsApp, Story, TikTok", vi: "Trạng thái WhatsApp, Tin, TikTok", tl: "WhatsApp Status, Story, TikTok", sw: "Hali ya WhatsApp, Hadithi, TikTok", ha: "Matsayin WhatsApp, Labari, TikTok", yo: "Ìpò WhatsApp, Ìtàn, TikTok", zu: "Isimo se-WhatsApp, Indaba, TikTok", am: "የWhatsApp ሁኔታ፣ ታሪክ፣ TikTok", bm: "WhatsApp status, Story, TikTok", wo: "Status WhatsApp, Story, TikTok" };
+EXTRA_UI.shareFmtPost = { fr: "Publication", en: "Post", es: "Publicación", pt: "Publicação", de: "Beitrag", it: "Post", nl: "Bericht", pl: "Post", ru: "Публикация", tr: "Gönderi", ar: "منشور", hi: "पोस्ट", bn: "পোস্ট", ur: "پوسٹ", ta: "பதிவு", te: "పోస్ట్", th: "โพสต์", zh: "帖子", ja: "投稿", ko: "게시물", id: "Postingan", vi: "Bài đăng", tl: "Post", sw: "Chapisho", ha: "Wallafa", yo: "Àtẹ̀jáde", zu: "Okuthunyelwe", am: "ልጥፍ", bm: "Bilali", wo: "Post" };
+EXTRA_UI.shareFmtPostHint = { fr: "Facebook, Instagram, groupes", en: "Facebook, Instagram, groups", es: "Facebook, Instagram, grupos", pt: "Facebook, Instagram, grupos", de: "Facebook, Instagram, Gruppen", it: "Facebook, Instagram, gruppi", nl: "Facebook, Instagram, groepen", pl: "Facebook, Instagram, grupy", ru: "Facebook, Instagram, группы", tr: "Facebook, Instagram, gruplar", ar: "فيسبوك، إنستغرام، مجموعات", hi: "Facebook, Instagram, ग्रुप", bn: "Facebook, Instagram, গ্রুপ", ur: "فیس بک، انسٹاگرام، گروپس", ta: "Facebook, Instagram, குழுக்கள்", te: "Facebook, Instagram, గ్రూప్‌లు", th: "Facebook, Instagram, กลุ่ม", zh: "Facebook、Instagram、群组", ja: "Facebook、Instagram、グループ", ko: "Facebook, Instagram, 그룹", id: "Facebook, Instagram, grup", vi: "Facebook, Instagram, nhóm", tl: "Facebook, Instagram, grupo", sw: "Facebook, Instagram, vikundi", ha: "Facebook, Instagram, ƙungiyoyi", yo: "Facebook, Instagram, ẹgbẹ́", zu: "Facebook, Instagram, amaqembu", am: "Facebook፣ Instagram፣ ቡድኖች", bm: "Facebook, Instagram, jɛkuluw", wo: "Facebook, Instagram, mbooloo" };
+EXTRA_UI.shareQualNormal = { fr: "⚡ Normale", en: "⚡ Standard", es: "⚡ Normal", pt: "⚡ Normal", de: "⚡ Normal", it: "⚡ Normale", nl: "⚡ Normaal", pl: "⚡ Zwykła", ru: "⚡ Обычное", tr: "⚡ Normal", ar: "⚡ عادية", hi: "⚡ सामान्य", bn: "⚡ সাধারণ", ur: "⚡ عام", ta: "⚡ சாதாரண", te: "⚡ సాధారణ", th: "⚡ ปกติ", zh: "⚡ 标准", ja: "⚡ 標準", ko: "⚡ 일반", id: "⚡ Normal", vi: "⚡ Thường", tl: "⚡ Normal", sw: "⚡ Kawaida", ha: "⚡ Na yau da kullum", yo: "⚡ Déédéé", zu: "⚡ Okujwayelekile", am: "⚡ መደበኛ", bm: "⚡ Gansan", wo: "⚡ Normal" };
+EXTRA_UI.shareQualNormalHint = { fr: "Léger et rapide (≈ 150 Ko)", en: "Light and fast (≈ 150 KB)", es: "Ligera y rápida (≈ 150 KB)", pt: "Leve e rápida (≈ 150 KB)", de: "Leicht und schnell (≈ 150 KB)", it: "Leggera e veloce (≈ 150 KB)", nl: "Licht en snel (≈ 150 KB)", pl: "Lekka i szybka (≈ 150 KB)", ru: "Лёгкое и быстрое (≈ 150 КБ)", tr: "Hafif ve hızlı (≈ 150 KB)", ar: "خفيفة وسريعة (≈ 150 ك.ب)", hi: "हल्का और तेज़ (≈ 150 KB)", bn: "হালকা ও দ্রুত (≈ 150 KB)", ur: "ہلکی اور تیز (≈ 150 KB)", ta: "இலகு, வேகம் (≈ 150 KB)", te: "తేలిక, వేగం (≈ 150 KB)", th: "ไฟล์เล็ก เร็ว (≈ 150 KB)", zh: "轻巧快速（≈ 150 KB）", ja: "軽くて速い（約150 KB）", ko: "가볍고 빠름 (≈ 150 KB)", id: "Ringan dan cepat (≈ 150 KB)", vi: "Nhẹ và nhanh (≈ 150 KB)", tl: "Magaan at mabilis (≈ 150 KB)", sw: "Nyepesi na haraka (≈ 150 KB)", ha: "Mai sauƙi da sauri (≈ 150 KB)", yo: "Fúyẹ́, ó yára (≈ 150 KB)", zu: "Kulula futhi kuyashesha (≈ 150 KB)", am: "ቀላልና ፈጣን (≈ 150 KB)", bm: "A ka nɔgɔn, a ka teli (≈ 150 KB)", wo: "Woyof te gaaw (≈ 150 KB)" };
+EXTRA_UI.shareQualHd = { fr: "✨ Haute qualité", en: "✨ High quality", es: "✨ Alta calidad", pt: "✨ Alta qualidade", de: "✨ Hohe Qualität", it: "✨ Alta qualità", nl: "✨ Hoge kwaliteit", pl: "✨ Wysoka jakość", ru: "✨ Высокое качество", tr: "✨ Yüksek kalite", ar: "✨ جودة عالية", hi: "✨ उच्च गुणवत्ता", bn: "✨ উচ্চ মান", ur: "✨ اعلیٰ معیار", ta: "✨ உயர் தரம்", te: "✨ అధిక నాణ్యత", th: "✨ คุณภาพสูง", zh: "✨ 高清", ja: "✨ 高画質", ko: "✨ 고화질", id: "✨ Kualitas tinggi", vi: "✨ Chất lượng cao", tl: "✨ Mataas na kalidad", sw: "✨ Ubora wa juu", ha: "✨ Inganci mai kyau", yo: "✨ Dídára gíga", zu: "✨ Ikhwalithi ephezulu", am: "✨ ከፍተኛ ጥራት", bm: "✨ Ɲɛ ɲuman", wo: "✨ Baax lool" };
+EXTRA_UI.shareQualHdHint = { fr: "Très net, plus lourd (≈ 600 Ko). Sur WhatsApp, envoyez en « HD ».", en: "Very sharp, heavier (≈ 600 KB). On WhatsApp, send in “HD”.", es: "Muy nítida, más pesada (≈ 600 KB). En WhatsApp, envíe en «HD».", pt: "Muito nítida, mais pesada (≈ 600 KB). No WhatsApp, envie em «HD».", de: "Sehr scharf, größer (≈ 600 KB). In WhatsApp als „HD“ senden.", it: "Molto nitida, più pesante (≈ 600 KB). Su WhatsApp inviate in «HD».", nl: "Zeer scherp, zwaarder (≈ 600 KB). Op WhatsApp verzenden in „HD”.", pl: "Bardzo ostra, cięższa (≈ 600 KB). W WhatsApp wysyłaj w „HD”.", ru: "Очень чёткое, тяжелее (≈ 600 КБ). В WhatsApp отправляйте в «HD».", tr: "Çok net, daha büyük (≈ 600 KB). WhatsApp'ta “HD” olarak gönderin.", ar: "واضحة جداً وأثقل (≈ 600 ك.ب). في واتساب أرسلوا بخيار «HD».", hi: "बहुत साफ़, भारी (≈ 600 KB)। WhatsApp पर «HD» में भेजें।", bn: "খুব স্পষ্ট, ভারী (≈ 600 KB)। WhatsApp-এ «HD»-তে পাঠান।", ur: "بہت واضح، بھاری (≈ 600 KB)۔ واٹس ایپ پر «HD» میں بھیجیں۔", ta: "மிகத் தெளிவு, கனமானது (≈ 600 KB). WhatsApp-இல் «HD»-இல் அனுப்பவும்.", te: "చాలా స్పష్టం, బరువు (≈ 600 KB). WhatsApp‌లో «HD»లో పంపండి.", th: "คมชัดมาก ไฟล์ใหญ่ขึ้น (≈ 600 KB) ใน WhatsApp ให้ส่งแบบ «HD»", zh: "非常清晰，文件较大（≈ 600 KB）。在 WhatsApp 中请选择“HD”发送。", ja: "とても鮮明、やや重い（約600 KB）。WhatsAppでは「HD」で送信。", ko: "매우 선명, 용량 큼 (≈ 600 KB). WhatsApp에서는 «HD»로 보내세요.", id: "Sangat tajam, lebih besar (≈ 600 KB). Di WhatsApp, kirim dengan «HD».", vi: "Rất nét, nặng hơn (≈ 600 KB). Trên WhatsApp, hãy gửi ở chế độ «HD».", tl: "Napakalinaw, mas mabigat (≈ 600 KB). Sa WhatsApp, ipadala sa «HD».", sw: "Wazi sana, nzito zaidi (≈ 600 KB). Kwenye WhatsApp, tuma kwa «HD».", ha: "Mai haske sosai, ya fi nauyi (≈ 600 KB). A WhatsApp, ku tura da «HD».", yo: "Ó mọ́ kedere, ó wúwo jù (≈ 600 KB). Lórí WhatsApp, ẹ fi ránṣẹ́ ní «HD».", zu: "Kucacile kakhulu, kusinda (≈ 600 KB). Ku-WhatsApp, thumela ngo-«HD».", am: "በጣም ግልጽ፣ ከበድ ያለ (≈ 600 KB)። በWhatsApp «HD» መርጠው ይላኩ።", bm: "A jɛlen kosɛbɛ, a ka girin (≈ 600 KB). WhatsApp kan, a ci « HD » la.", wo: "Leer na lool, diis na (≈ 600 KB). Ci WhatsApp, yónneel ko ci «HD»." };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -17279,9 +17287,11 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         style = { ...style, blur: false, colors: cols || NEUTRAL_CARD_COLORS, glossy: true };
       }
       const W = 1080, H = 1920;
+      const S = shareHd ? 2 : 1;
       const canvas = document.createElement("canvas");
-      canvas.width = W; canvas.height = H;
+      canvas.width = W * S; canvas.height = H * S;
       const ctx = canvas.getContext("2d");
+      ctx.scale(S, S);
       const loadImage = (src) => new Promise((resolve, reject) => {
         const img = new Image();
         if (typeof src === "string" && /^https?:/.test(src)) img.crossOrigin = "anonymous";
@@ -17445,7 +17455,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         ctx.fillText(wm, 0, 0);
         ctx.restore();
       }
-      const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.92));
+      const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", shareHd ? 0.95 : 0.9));
       if (!blob) return;
       stBlobRef.current = blob;
       if (stPreview) { try { URL.revokeObjectURL(stPreview); } catch (e) {} }
@@ -17546,7 +17556,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const APP_SHARE_URL = "https://boutipro.com";
   const SHARE_BADGES = [["none", ""], ["promo", "🔥"], ["new", "🆕"], ["limited", "⏳"], ["arrival", "📦"]];
   const shareProduct = async (p, options) => {
-    const { includePhone = false, includeQty = false, styleId, badge = "none", oldPrice = null } = options || {};
+    const { includePhone = false, includeQty = false, styleId, badge = "none", oldPrice = null, format = "story", hd = false } = options || {};
     try {
       const loadImage = (src) => new Promise((resolve, reject) => {
         const img = new Image();
@@ -17564,10 +17574,19 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         const cols = photoImg ? photoAccentColors(photoImg) : null;
         cardStyle = { ...cardStyle, blur: false, colors: cols || NEUTRAL_CARD_COLORS, glossy: true };
       }
-      const W = 1080, H = 1920;
+      // Deux formats : « Statut / Story » (9:16, marges pour les barres de WhatsApp,
+      // Instagram, TikTok) et « Publication » (4:5, jamais coupé dans le fil Facebook /
+      // Instagram ni dans les groupes). Qualité HD : image deux fois plus grande.
+      const post = format === "post";
+      const W = 1080, H = post ? 1350 : 1920;
+      const L = post
+        ? { shopY: 78, phY: 130, ph: 640, nameGap: 66, bandMin: 1020, bandMax: 1350 - 210 }
+        : { shopY: 190, phY: 250, ph: 900, nameGap: 80, bandMin: 1440, bandMax: 1600 };
+      const S = hd ? 2 : 1;
       const canvas = document.createElement("canvas");
-      canvas.width = W; canvas.height = H;
+      canvas.width = W * S; canvas.height = H * S;
       const ctx = canvas.getContext("2d");
+      ctx.scale(S, S);
       const rtl = lang === "ar" || lang === "ur";
       ctx.direction = rtl ? "rtl" : "ltr";
       const FONT = "system-ui, -apple-system, sans-serif";
@@ -17622,10 +17641,10 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       // ---- Nom du commerce, en haut (sous la zone des barres WhatsApp) ----
       if (shopName) {
         ctx.fillStyle = ink.top;
-        ctx.fillText(fitFont(`🏪 ${shopName}`, "800", 60, W - 140, 34), W / 2, 190);
+        ctx.fillText(fitFont(`🏪 ${shopName}`, "800", post ? 52 : 60, W - 140, 30), W / 2, L.shopY);
       }
       // ---- Photo, dans un cadre carré propre ----
-      const ph = 900, phX = (W - ph) / 2, phY = 250;
+      const ph = L.ph, phX = (W - ph) / 2, phY = L.phY;
       ctx.save();
       ctx.shadowColor = "rgba(0,0,0,0.35)";
       ctx.shadowBlur = 36;
@@ -17666,7 +17685,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         ctx.fillText(label, bx + bw / 2, phY + 28 + 45);
       }
       // ---- Nom, ancien prix, prix ----
-      let y = phY + ph + 80;
+      let y = phY + ph + L.nameGap;
       ctx.fillStyle = ink.bottom;
       ctx.fillText(fitFont(p.name || "", "800", 62, W - 140, 36), W / 2, y);
       const unitSuffix = p.sellByMeasure ? ` / ${p.measureUnit || "kg"}` : "";
@@ -17680,7 +17699,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         ctx.strokeStyle = "#ef4444"; ctx.lineWidth = 5;
         ctx.beginPath(); ctx.moveTo(W / 2 - ow / 2 - 6, y + 2); ctx.lineTo(W / 2 + ow / 2 + 6, y + 2); ctx.stroke();
       }
-      y += 100;
+      y += 104;
       const pill = pricePillColors(cardStyle.blur ? "#1e293b" : cardStyle.colors[1]);
       const priceText = fitFont(fcfa(p.price) + unitSuffix, "900", 78, W - 260, 40);
       const pw = Math.min(W - 160, ctx.measureText(priceText).width + 110);
@@ -17692,14 +17711,14 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       ctx.restore();
       ctx.fillStyle = pill.text;
       ctx.fillText(priceText, W / 2, y + 3);
-      y += 100;
+      y += post ? 90 : 100;
       // ---- Description (1 ligne) et quantité (si choisie) ----
-      if (p.description && y < 1540) {
+      if (p.description && y < L.bandMax - 60) {
         ctx.fillStyle = ink.bottomSoft;
         ctx.fillText(fitFont(String(p.description).replace(/\s+/g, " ").trim(), "500", 36, W - 160, 28), W / 2, y);
         y += 62;
       }
-      if (includeQty && !isNoStock(p) && y < 1580) {
+      if (includeQty && !isNoStock(p) && y < L.bandMax - 20) {
         const avail = isKitProduct(p) ? kitAvailable(p) : (Number(p.quantity) || 0);
         ctx.fillStyle = ink.bottom;
         ctx.fillText(fitFont(`📦 ${tx(lang, "shareAvailQty").replace("{n}", localizedQty(avail) + (p.sellByMeasure ? " " + (p.measureUnit || "kg") : ""))}`, "700", 38, W - 160, 26), W / 2, y);
@@ -17708,7 +17727,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       const showPhone = includePhone && shopPhone;
       const bandH = showPhone ? 130 : 100;
       // Le bandeau suit le contenu (pas de grand vide), sans descendre sous 1600.
-      const bandY = Math.min(1600, Math.max(y + 40, 1440));
+      const bandY = Math.min(L.bandMax, Math.max(y + 40, L.bandMin));
       rr(80, bandY, W - 160, bandH, 36);
       ctx.fillStyle = ink.panel;
       ctx.fill();
@@ -17724,7 +17743,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       ctx.fillText(fitFont(`${tx(lang, "shareMadeWith")} · boutipro.com`, "500", 28, W - 200, 20), W / 2, bandY + bandH + 48);
       if (isDemo) {
         ctx.save();
-        ctx.translate(W / 2, 960);
+        ctx.translate(W / 2, H / 2);
         ctx.rotate(-Math.PI / 6);
         ctx.font = `900 190px ${FONT}`;
         ctx.fillStyle = "rgba(239,68,68,0.40)";
@@ -17735,7 +17754,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         ctx.fillText(wm, 0, 0);
         ctx.restore();
       }
-      const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.92));
+      const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", hd ? 0.95 : 0.9));
       if (!blob) return;
       const safeName = (p.name || "produit").replace(/[^a-z0-9]+/gi, "-").toLowerCase() || "produit";
       const fileName = `${safeName}.jpg`;
@@ -17773,11 +17792,16 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const [shareIncludeQty, setShareIncludeQty] = useState(false);
   const [shareBadge, setShareBadge] = useState("none");
   const [shareOldPrice, setShareOldPrice] = useState("");
+  // Format et qualité de l'image partagée : mémorisés sur cet appareil.
+  const [shareFormat, setShareFormatState] = useState(() => { try { return window.localStorage.getItem("boutipro_share_format") === "post" ? "post" : "story"; } catch (e) { return "story"; } });
+  const [shareHd, setShareHdState] = useState(() => { try { return window.localStorage.getItem("boutipro_share_hd") === "1"; } catch (e) { return false; } });
+  const setShareFormat = (v) => { setShareFormatState(v); try { window.localStorage.setItem("boutipro_share_format", v); } catch (e) {} };
+  const setShareHd = (v) => { setShareHdState(v); try { window.localStorage.setItem("boutipro_share_hd", v ? "1" : "0"); } catch (e) {} };
   const [shareDialogStyleId, setShareDialogStyleId] = useState("midnight");
   const confirmShareProduct = () => {
     const p = shareDialogProduct;
     setShareDialogProduct(null);
-    if (p) shareProduct(p, { includePhone: shareIncludePhone, includeQty: shareIncludeQty, styleId: shareCardAskEachTime ? shareDialogStyleId : undefined, badge: shareBadge, oldPrice: shareBadge === "promo" ? shareOldPrice : null });
+    if (p) shareProduct(p, { includePhone: shareIncludePhone, includeQty: shareIncludeQty, styleId: shareCardAskEachTime ? shareDialogStyleId : undefined, badge: shareBadge, oldPrice: shareBadge === "promo" ? shareOldPrice : null, format: shareFormat, hd: shareHd });
   };
   const deleteProduct = (...a) => guardSensitive(() => deleteProductNow(...a));
   const deleteProductNow = (id) => {
@@ -22304,6 +22328,22 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <input type="checkbox" checked={shareIncludeQty} onChange={(e) => setShareIncludeQty(e.target.checked)} className="w-4 h-4" />
               <span className="text-sm">📦 {tx(lang, "shareShowQty")} ({isNoStock(shareDialogProduct) ? "∞" : isKitProduct(shareDialogProduct) ? kitAvailable(shareDialogProduct) : (shareDialogProduct.quantity ?? 0)})</span>
             </label>
+            <div className="grid grid-cols-2 gap-2 mb-3">
+              {[["story", "📱", "shareFmtStory", "shareFmtStoryHint"], ["post", "🖼️", "shareFmtPost", "shareFmtPostHint"]].map(([id, emo, lbl, hint]) => (
+                <button key={id} type="button" onClick={() => setShareFormat(id)} className="rounded-xl px-3 py-2 text-left" style={{ background: shareFormat === id ? (darkMode ? "rgba(99,102,241,0.25)" : "#eef2ff") : T.input, border: `2px solid ${shareFormat === id ? INDIGO : T.border}`, color: T.text }}>
+                  <span className="block text-[13px] font-bold">{emo} {tx(lang, lbl)}</span>
+                  <span className="block text-[10.5px] mt-0.5 leading-snug" style={{ color: T.muted }}>{tx(lang, hint)}</span>
+                </button>
+              ))}
+            </div>
+            <div className="grid grid-cols-2 gap-2 mb-4">
+              {[[false, "shareQualNormal", "shareQualNormalHint"], [true, "shareQualHd", "shareQualHdHint"]].map(([v, lbl, hint]) => (
+                <button key={String(v)} type="button" onClick={() => setShareHd(v)} className="rounded-xl px-3 py-2 text-left" style={{ background: shareHd === v ? (darkMode ? "rgba(99,102,241,0.25)" : "#eef2ff") : T.input, border: `2px solid ${shareHd === v ? INDIGO : T.border}`, color: T.text }}>
+                  <span className="block text-[13px] font-bold">{tx(lang, lbl)}</span>
+                  <span className="block text-[10.5px] mt-0.5 leading-snug" style={{ color: T.muted }}>{tx(lang, hint)}</span>
+                </button>
+              ))}
+            </div>
             <div className="mb-5">
               <p className="text-xs font-semibold mb-2" style={{ color: darkMode ? "#c4c7da" : "#6B6D85" }}>{tx(lang, "shareBadgeLabel")}</p>
               <div className="flex flex-wrap gap-1.5">
@@ -23805,6 +23845,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <div className="flex flex-wrap gap-1.5 mb-3">
                       <button type="button" onClick={() => setStShowPrices(!stShowPrices)} className="text-xs font-bold px-3 py-1.5 rounded-full" style={chip(stShowPrices)}>{stShowPrices ? "✓ " : ""}{tx(lang, "stShowPrices")}</button>
                       {shopPhone && <button type="button" onClick={() => setStShowPhone(!stShowPhone)} className="text-xs font-bold px-3 py-1.5 rounded-full" style={chip(stShowPhone)}>{stShowPhone ? "✓ " : ""}{tx(lang, "stShowPhone")}</button>}
+                      <button type="button" onClick={() => setShareHd(!shareHd)} className="text-xs font-bold px-3 py-1.5 rounded-full" style={chip(shareHd)}>{shareHd ? "✓ " : ""}{tx(lang, "shareQualHd")}</button>
                     </div>
                     <p className="text-[11px] font-bold mb-1.5" style={{ color: T.muted }}>{tx(lang, "stPickProducts").replace("{n}", localizedNumber(stSel.length)).replace("{p}", localizedNumber(ST_MAX))}</p>
                     {selected.some((p) => !p.photo) && <p className="text-[11px] font-semibold mb-2 px-2.5 py-2 rounded-lg" style={{ background: darkMode ? "rgba(245,158,11,0.15)" : "#fef3c7", color: darkMode ? "#fbbf24" : "#92400e" }}>📸 {tx(lang, "stPhotoTip")}</p>}
