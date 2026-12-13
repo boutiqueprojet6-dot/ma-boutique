@@ -9,6 +9,8 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@capacitor/filesystem": "^6.0.4",
+    "@capacitor/share": "^6.0.4",
     "@capgo/capacitor-native-biometric": "^6.0.4",
     "@supabase/supabase-js": "^2.45.4",
     "@yudiel/react-qr-scanner": "^2.0.8",

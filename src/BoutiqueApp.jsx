@@ -8127,6 +8127,26 @@ function flushAllCacheToNativeStorage() {
 // commence par = + - @ (ex. un nom de client ou de produit saisi comme « =HYPERLINK(...) »)
 // est préfixé d'une apostrophe, sinon le tableur l'exécuterait comme une formule.
 // Les nombres (y compris négatifs) restent des nombres.
+// Dans l'application Android (Capacitor), le partage web (navigator.share) n'existe pas et
+// un téléchargement ne fait rien : on écrit le fichier dans le cache de l'app puis on ouvre
+// la feuille de partage d'Android (WhatsApp, Facebook, Instagram, Messenger, TikTok, e-mail…).
+// Renvoie true si le partage a été pris en charge (ou annulé par l'utilisateur).
+function isNativeApp() {
+  try { return !!(typeof window !== "undefined" && window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform()); } catch (e) { return false; }
+}
+async function shareFileNative(blob, filename, text, title) {
+  if (!isNativeApp() || !blob) return false;
+  try {
+    const [{ Filesystem, Directory }, { Share }] = await Promise.all([import("@capacitor/filesystem"), import("@capacitor/share")]);
+    const b64 = await new Promise((resolve, reject) => { const r = new FileReader(); r.onload = () => resolve(String(r.result).split(",")[1] || ""); r.onerror = reject; r.readAsDataURL(blob); });
+    const safe = String(filename || "fichier").replace(/[^a-zA-Z0-9._-]/g, "_").slice(-80);
+    const res = await Filesystem.writeFile({ path: safe, data: b64, directory: Directory.Cache });
+    await Share.share({ title: title || safe, text: text || undefined, files: [res.uri], dialogTitle: title || safe });
+    return true;
+  } catch (e) {
+    return /cancel/i.test(String((e && e.message) || e));
+  }
+}
 function toCsv(rows) {
   const cell = (v) => {
     if (v === null || v === undefined) return '""';
@@ -8139,6 +8159,7 @@ function toCsv(rows) {
 }
 async function saveTextFile(content, filename, mime = "text/csv") {
   const blob = new Blob(["\uFEFF" + content], { type: mime + ";charset=utf-8" });
+  if (await shareFileNative(blob, filename, null, filename)) return true;
   const isMobile = typeof navigator !== "undefined" && /Android|iPhone|iPad|iPod/i.test(navigator.userAgent || "");
   if (isMobile && typeof File !== "undefined" && navigator.canShare && navigator.share) {
     try {
@@ -17355,6 +17376,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const shareStatusImage = async (forceDownload) => {
     const blob = stBlobRef.current;
     if (!blob) return;
+    if (!forceDownload && await shareFileNative(blob, "statut-whatsapp.png", null, "Boutipro")) return;
     const file = new File([blob], "statut-whatsapp.png", { type: "image/png" });
     let canShareFile = false;
     try { canShareFile = !forceDownload && !!navigator.canShare && navigator.canShare({ files: [file] }); } catch (e) {}
@@ -17686,6 +17708,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         // La description (si renseignée) apparaît d'abord, et le lien de l'application
         // reste ensuite en dernier, comme c'était déjà le cas.
         const shareText = `${p.name} — ${fcfa(p.price)}${shopName ? ` ${tx(lang, "shareAtShop").replace("{name}", shopName)}` : ""}${p.description ? `\n${p.description}` : ""}\n📲 ${APP_SHARE_URL}`;
+        if (await shareFileNative(blob, `${safeName}.png`, shareText, p.name)) return;
         if (navigator.canShare && navigator.canShare({ files: [file] })) {
           try {
             // Le lien est déjà à la fin de shareText : on ne le remet pas dans "url",
