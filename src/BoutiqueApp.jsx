@@ -6910,6 +6910,14 @@ EXTRA_UI.autoCloseShort = { fr: "Auto", en: "Auto", es: "Auto", pt: "Auto", de: 
 EXTRA_UI.offShiftBlocked = { fr: "Hors de vos horaires : vous pouvez consulter, mais plus rien modifier. Demandez à votre responsable si besoin.", en: "Outside your hours: you can look, but no longer change anything. Ask your manager if needed.", es: "Fuera de su horario: puede consultar, pero ya no modificar nada. Pregunte a su responsable si hace falta.", pt: "Fora do seu horário: pode consultar, mas já não pode alterar nada. Peça ao seu responsável se precisar.", de: "Außerhalb Ihrer Arbeitszeit: Sie können ansehen, aber nichts mehr ändern. Fragen Sie bei Bedarf Ihre Leitung.", it: "Fuori dal vostro orario: potete consultare ma non modificare nulla. Chiedete al responsabile se serve.", nl: "Buiten uw werktijden: u kunt kijken, maar niets meer wijzigen. Vraag het zo nodig aan uw verantwoordelijke.", pl: "Poza godzinami pracy: można przeglądać, ale niczego zmieniać. W razie potrzeby proszę zapytać przełożonego.", ru: "Вне вашего графика: можно смотреть, но ничего менять. При необходимости обратитесь к руководителю.", tr: "Çalışma saatleriniz dışında: bakabilirsiniz ama hiçbir şey değiştiremezsiniz. Gerekirse sorumlunuza sorun.", ar: "خارج أوقات عملكم: يمكنكم الاطلاع دون تعديل أي شيء. اسألوا مسؤولكم عند الحاجة.", hi: "आपके समय के बाहर: आप देख सकते हैं, पर कुछ बदल नहीं सकते। ज़रूरत हो तो अपने ज़िम्मेदार से पूछें।", bn: "আপনার সময়ের বাইরে: দেখতে পারবেন, কিন্তু কিছু বদলাতে পারবেন না। দরকারে আপনার দায়িত্বপ্রাপ্তকে জিজ্ঞেস করুন।", ur: "آپ کے اوقات سے باہر: آپ دیکھ سکتے ہیں، کچھ بدل نہیں سکتے۔ ضرورت ہو تو اپنے ذمہ دار سے پوچھیں۔", ta: "உங்கள் நேரத்திற்கு வெளியே: பார்க்கலாம், மாற்ற முடியாது. தேவைப்பட்டால் பொறுப்பாளரிடம் கேளுங்கள்.", te: "మీ సమయం బయట: చూడవచ్చు, కానీ ఏదీ మార్చలేరు. అవసరమైతే మీ బాధ్యుడిని అడగండి.", th: "นอกเวลางานของคุณ: ดูได้ แต่แก้ไขอะไรไม่ได้ ถามหัวหน้าหากจำเป็น", zh: "不在您的工作时间内：只能查看，不能修改。如有需要请询问负责人。", ja: "勤務時間外です：閲覧はできますが、変更はできません。必要なら責任者に相談してください。", ko: "근무 시간 외입니다: 볼 수는 있지만 변경할 수 없습니다. 필요하면 책임자에게 문의하세요.", id: "Di luar jam kerja Anda: bisa melihat, tapi tidak bisa mengubah apa pun. Tanyakan atasan jika perlu.", vi: "Ngoài giờ làm của bạn: chỉ xem được, không sửa được gì. Hãy hỏi người phụ trách nếu cần.", tl: "Labas sa oras ninyo: makakatingin, pero hindi na makakapagbago. Magtanong sa namamahala kung kailangan.", sw: "Nje ya saa zako: unaweza kuangalia, lakini huwezi kubadilisha chochote. Muulize msimamizi wako ikihitajika.", ha: "Ba lokacin aikinku ba: kuna iya dubawa, amma ba za ku canza komai ba. Ku tambayi shugabanku idan akwai bukata.", yo: "Ní òde àkókò iṣẹ́ yín: ẹ lè wò ó, ṣùgbọ́n ẹ kò lè yí nǹkan padà. Ẹ béèrè lọ́wọ́ ọ̀gá yín tó bá yẹ.", zu: "Ngaphandle kwamahora akho: ungabuka, kodwa awukwazi ukushintsha lutho. Buza umphathi wakho uma kudingeka.", am: "ከሥራ ሰዓትዎ ውጪ፦ ማየት ይችላሉ፣ ግን ምንም መቀየር አይችሉም። ካስፈለገ ኃላፊዎን ይጠይቁ።", bm: "Aw ka baara waati kɔfɛ: aw bɛ se ka lajɛ, nka aw tɛ se ka foyi yɛlɛma. Ni a ka kan, aw ka ɲininkali kɛ aw kuntigi fɛ.", wo: "Ci biti seeni waxtu liggéey: mën ngeen xool, waaye duñu mëna soppi dara. Laajleen seen njiit su soxlaa." };
 EXTRA_UI.offShiftTag = { fr: "hors horaire", en: "outside hours", es: "fuera de horario", pt: "fora de horário", de: "außerhalb der Zeit", it: "fuori orario", nl: "buiten werktijd", pl: "poza godzinami", ru: "вне графика", tr: "mesai dışı", ar: "خارج الدوام", hi: "समय के बाहर", bn: "সময়ের বাইরে", ur: "اوقات سے باہر", ta: "நேரத்திற்கு வெளியே", te: "సమయం బయట", th: "นอกเวลา", zh: "非工作时间", ja: "時間外", ko: "근무 외", id: "di luar jam", vi: "ngoài giờ", tl: "labas sa oras", sw: "nje ya saa", ha: "ba lokacin aiki ba", yo: "òde àkókò", zu: "ngaphandle kwamahora", am: "ከሰዓት ውጪ", bm: "waati kɔfɛ", wo: "biti waxtu" };
 EXTRA_UI.shareAutoHint = { fr: "Style Auto (cercle multicolore) : le fond prend la couleur de la photo du produit.", en: "Auto style (multicolor circle): the background takes the colour of the product photo.", es: "Estilo Auto (círculo multicolor): el fondo toma el color de la foto del producto.", pt: "Estilo Auto (círculo multicolor): o fundo assume a cor da foto do produto.", de: "Stil Auto (bunter Kreis): Der Hintergrund übernimmt die Farbe des Produktfotos.", it: "Stile Auto (cerchio multicolore): lo sfondo prende il colore della foto del prodotto.", nl: "Stijl Auto (veelkleurige cirkel): de achtergrond neemt de kleur van de productfoto over.", pl: "Styl Auto (kolorowe koło): tło przyjmuje kolor zdjęcia produktu.", ru: "Стиль «Авто» (разноцветный круг): фон берёт цвет фото товара.", tr: "Otomatik stil (renkli daire): arka plan ürün fotoğrafının rengini alır.", ar: "النمط التلقائي (الدائرة الملوّنة): تأخذ الخلفية لون صورة المنتج.", hi: "ऑटो स्टाइल (रंगीन गोला): बैकग्राउंड उत्पाद की फ़ोटो का रंग ले लेता है।", bn: "অটো স্টাইল (রঙিন বৃত্ত): পটভূমি পণ্যের ছবির রং নেয়।", ur: "آٹو اسٹائل (رنگین دائرہ): پس منظر چیز کی تصویر کا رنگ لے لیتا ہے۔", ta: "தானியங்கி பாணி (பல வண்ண வட்டம்): பின்னணி பொருளின் புகைப்பட நிறத்தை எடுக்கும்.", te: "ఆటో శైలి (రంగుల వృత్తం): నేపథ్యం ఉత్పత్తి ఫోటో రంగును తీసుకుంటుంది.", th: "สไตล์อัตโนมัติ (วงกลมหลายสี): พื้นหลังจะใช้สีจากรูปสินค้า", zh: "自动样式（彩色圆圈）：背景采用商品照片的颜色。", ja: "自動スタイル（カラフルな丸）：背景が商品写真の色になります。", ko: "자동 스타일 (무지개 원): 배경이 상품 사진의 색을 따릅니다.", id: "Gaya Otomatis (lingkaran warna-warni): latar mengikuti warna foto produk.", vi: "Kiểu Tự động (vòng tròn nhiều màu): nền lấy màu từ ảnh sản phẩm.", tl: "Auto style (makulay na bilog): kukunin ng background ang kulay ng litrato ng produkto.", sw: "Mtindo Otomatiki (duara la rangi): mandharinyuma huchukua rangi ya picha ya bidhaa.", ha: "Salon atomatik (da'ira mai launuka): bango zai ɗauki launin hoton kaya.", yo: "Ara Aládàáṣe (òbìrìkìtì aláwọ̀ púpọ̀): ẹ̀yìn á mú àwọ̀ fọ́tò ọjà.", zu: "Isitayela esizenzakalelayo (indilinga enemibala): ingemuva lithatha umbala wesithombe somkhiqizo.", am: "ራስ-ሰር ዘይቤ (ባለብዙ ቀለም ክብ)፦ ዳራው የምርቱን ፎቶ ቀለም ይይዛል።", bm: "Cogoya yɛrɛma (kuru jɛgɛnnen): kɔfɛla bɛ feerelifɛn ja ɲɛ ta.", wo: "Melo bu ci boppam (wërngal bu am ay melo): ginnaaw gi dina jël meloy nataalu produit bi." };
+EXTRA_UI.shareBadgeLabel = { fr: "Accroche (facultatif)", en: "Badge (optional)", es: "Etiqueta (opcional)", pt: "Destaque (opcional)", de: "Hinweis (optional)", it: "Etichetta (facoltativa)", nl: "Label (optioneel)", pl: "Etykieta (opcjonalnie)", ru: "Метка (необязательно)", tr: "Etiket (isteğe bağlı)", ar: "شارة (اختياري)", hi: "बैज (वैकल्पिक)", bn: "ব্যাজ (ঐচ্ছিক)", ur: "بیج (اختیاری)", ta: "குறி (விருப்பம்)", te: "బ్యాడ్జ్ (ఐచ్ఛికం)", th: "ป้าย (ไม่บังคับ)", zh: "标签（选填）", ja: "バッジ（任意）", ko: "배지 (선택)", id: "Label (opsional)", vi: "Nhãn (tùy chọn)", tl: "Badge (opsyonal)", sw: "Alama (hiari)", ha: "Alama (na zaɓi)", yo: "Àmì (àṣàyàn)", zu: "Ibheji (ozikhethela)", am: "መለያ (አማራጭ)", bm: "Taamasiyɛn (a man wajibi)", wo: "Màndarga (bu la neexee)" };
+EXTRA_UI.shareBadge_none = { fr: "Aucune", en: "None", es: "Ninguna", pt: "Nenhum", de: "Keiner", it: "Nessuna", nl: "Geen", pl: "Brak", ru: "Нет", tr: "Yok", ar: "بدون", hi: "कोई नहीं", bn: "কোনোটি না", ur: "کوئی نہیں", ta: "இல்லை", te: "ఏదీ లేదు", th: "ไม่มี", zh: "无", ja: "なし", ko: "없음", id: "Tidak ada", vi: "Không", tl: "Wala", sw: "Hakuna", ha: "Babu", yo: "Kò sí", zu: "Akukho", am: "የለም", bm: "Foyi", wo: "Dara" };
+EXTRA_UI.shareBadge_promo = { fr: "Promo", en: "Sale", es: "Oferta", pt: "Promoção", de: "Angebot", it: "Offerta", nl: "Actie", pl: "Promocja", ru: "Акция", tr: "İndirim", ar: "تخفيض", hi: "ऑफ़र", bn: "অফার", ur: "آفر", ta: "சலுகை", te: "ఆఫర్", th: "ลดราคา", zh: "促销", ja: "セール", ko: "할인", id: "Promo", vi: "Khuyến mãi", tl: "Promo", sw: "Ofa", ha: "Rangwame", yo: "Ẹ̀dínwó", zu: "Isaphulelo", am: "ቅናሽ", bm: "Sɔngɔ dɔgɔyali", wo: "Wàññi" };
+EXTRA_UI.shareBadge_new = { fr: "Nouveau", en: "New", es: "Nuevo", pt: "Novo", de: "Neu", it: "Nuovo", nl: "Nieuw", pl: "Nowość", ru: "Новинка", tr: "Yeni", ar: "جديد", hi: "नया", bn: "নতুন", ur: "نیا", ta: "புதியது", te: "కొత్తది", th: "ใหม่", zh: "新品", ja: "新商品", ko: "신상품", id: "Baru", vi: "Mới", tl: "Bago", sw: "Mpya", ha: "Sabo", yo: "Tuntun", zu: "Okusha", am: "አዲስ", bm: "Kura", wo: "Bees" };
+EXTRA_UI.shareBadge_limited = { fr: "Stock limité", en: "Limited stock", es: "Stock limitado", pt: "Stock limitado", de: "Begrenzter Bestand", it: "Scorte limitate", nl: "Beperkte voorraad", pl: "Ograniczona ilość", ru: "Ограниченный запас", tr: "Sınırlı stok", ar: "كمية محدودة", hi: "सीमित स्टॉक", bn: "সীমিত স্টক", ur: "محدود اسٹاک", ta: "குறைந்த இருப்பு", te: "పరిమిత స్టాక్", th: "มีจำนวนจำกัด", zh: "库存有限", ja: "在庫わずか", ko: "한정 수량", id: "Stok terbatas", vi: "Số lượng có hạn", tl: "Limitadong stock", sw: "Idadi ndogo", ha: "Kaya kaɗan", yo: "Ọjà díẹ̀", zu: "Isitoko esilinganiselwe", am: "ውስን ክምችት", bm: "Minɛn man ca", wo: "Lu néew" };
+EXTRA_UI.shareBadge_arrival = { fr: "Nouvel arrivage", en: "Just arrived", es: "Recién llegado", pt: "Acabou de chegar", de: "Neu eingetroffen", it: "Nuovo arrivo", nl: "Net binnen", pl: "Nowa dostawa", ru: "Новое поступление", tr: "Yeni geldi", ar: "وصل حديثاً", hi: "नया माल आया", bn: "নতুন এসেছে", ur: "نیا مال آیا", ta: "புதிய வரவு", te: "కొత్తగా వచ్చింది", th: "สินค้ามาใหม่", zh: "新到货", ja: "新入荷", ko: "신규 입고", id: "Baru datang", vi: "Hàng mới về", tl: "Bagong dating", sw: "Mzigo mpya", ha: "Sabon kaya ya iso", yo: "Ọjà tuntun dé", zu: "Kufike okusha", am: "አዲስ የገባ", bm: "Minɛn kura sera", wo: "Marsandiis yu bees agsi na" };
+EXTRA_UI.shareOldPrice = { fr: "Ancien prix (facultatif, il sera barré)", en: "Old price (optional, shown crossed out)", es: "Precio anterior (opcional, aparecerá tachado)", pt: "Preço antigo (opcional, aparece riscado)", de: "Alter Preis (optional, wird durchgestrichen)", it: "Prezzo precedente (facoltativo, verrà barrato)", nl: "Oude prijs (optioneel, wordt doorgestreept)", pl: "Stara cena (opcjonalnie, zostanie przekreślona)", ru: "Старая цена (необязательно, будет зачёркнута)", tr: "Eski fiyat (isteğe bağlı, üstü çizili gösterilir)", ar: "السعر القديم (اختياري، يظهر مشطوباً)", hi: "पुरानी क़ीमत (वैकल्पिक, कटी हुई दिखेगी)", bn: "আগের দাম (ঐচ্ছিক, কাটা দেখাবে)", ur: "پرانی قیمت (اختیاری، کٹی ہوئی دکھے گی)", ta: "பழைய விலை (விருப்பம், அடிக்கப்பட்டு காட்டப்படும்)", te: "పాత ధర (ఐచ్ఛికం, కొట్టివేసి చూపబడుతుంది)", th: "ราคาเดิม (ไม่บังคับ จะแสดงแบบขีดฆ่า)", zh: "原价（选填，将显示删除线）", ja: "元の価格（任意、取り消し線で表示）", ko: "원래 가격 (선택, 취소선으로 표시)", id: "Harga lama (opsional, akan dicoret)", vi: "Giá cũ (tùy chọn, sẽ bị gạch ngang)", tl: "Lumang presyo (opsyonal, may guhit)", sw: "Bei ya zamani (hiari, itakatwa mstari)", ha: "Tsohon farashi (na zaɓi, za a ja layi a kai)", yo: "Iye owó àtijọ́ (àṣàyàn, a ó fa ìlà kọjá rẹ̀)", zu: "Intengo endala (ozikhethela, izodwetshwa umugqa)", am: "የቀድሞ ዋጋ (አማራጭ፣ ተሰርዞ ይታያል)", bm: "Sɔngɔ kɔrɔ (a man wajibi, a bɛ jɔsi)", wo: "Njëg gu jëkk (bu la neexee, dañu koy far)" };
+EXTRA_UI.shareMadeWith = { fr: "Créé avec Boutipro", en: "Made with Boutipro", es: "Creado con Boutipro", pt: "Criado com Boutipro", de: "Erstellt mit Boutipro", it: "Creato con Boutipro", nl: "Gemaakt met Boutipro", pl: "Stworzono w Boutipro", ru: "Создано в Boutipro", tr: "Boutipro ile hazırlandı", ar: "صُنع بواسطة Boutipro", hi: "Boutipro से बनाया", bn: "Boutipro দিয়ে তৈরি", ur: "Boutipro سے بنایا گیا", ta: "Boutipro மூலம் உருவாக்கப்பட்டது", te: "Boutipro తో రూపొందించబడింది", th: "สร้างด้วย Boutipro", zh: "由 Boutipro 制作", ja: "Boutipro で作成", ko: "Boutipro로 제작", id: "Dibuat dengan Boutipro", vi: "Tạo bằng Boutipro", tl: "Ginawa gamit ang Boutipro", sw: "Imetengenezwa na Boutipro", ha: "An yi da Boutipro", yo: "A ṣe é pẹ̀lú Boutipro", zu: "Kwenziwe nge-Boutipro", am: "በBoutipro የተሰራ", bm: "A dilanna ni Boutipro ye", wo: "Defar nañ ko ak Boutipro" };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -6955,48 +6963,94 @@ function TabHelpModal({ lang, tabId, onClose, darkMode }) {
 // un reflet diagonal pour un effet plus "3D" / brillant.
 const SHARE_CARD_STYLES = [
   // Auto : le fond prend la couleur dominante de la photo du produit (voir photoAccentColors).
-  { id: "auto", label: "Auto (couleur de la photo)", colors: ["#6366f1", "#1e1b4b"], auto: true },
+  { id: "auto", label: "Auto (couleur de la photo)", colors: ["#334155", "#0f172a"], auto: true, swatch: "conic-gradient(#ef4444, #f59e0b, #22c55e, #06b6d4, #6366f1, #ec4899, #ef4444)" },
+  // Photo floutée : la photo du produit, agrandie et floutée, sert de fond (rendu « e-commerce »).
+  { id: "blur", label: "Photo floutée", colors: ["#475569", "#0f172a"], blur: true, swatch: "radial-gradient(circle at 30% 30%, #fbbf24, transparent 55%), radial-gradient(circle at 70% 70%, #22c55e, transparent 55%), linear-gradient(135deg, #64748b, #1e293b)" },
+  // Clair / épuré : fond crème, textes sombres (mode, cosmétiques, pâtisserie, téléphones).
+  { id: "light", label: "Clair", colors: ["#faf8f5", "#ece9e2"] },
+  // Promo : rouge vif, pour les baisses de prix et liquidations.
+  { id: "promo", label: "Promo", colors: ["#ef4444", "#7f1d1d"], glossy: true },
   { id: "midnight", label: "Minuit", colors: ["#1e2a5e", "#0f1530"] },
-  { id: "emerald", label: "Émeraude", colors: ["#0f5132", "#022c22"] },
+  { id: "graphite", label: "Graphite", colors: ["#334155", "#0b0f19"], glossy: true },
   { id: "sunset", label: "Coucher de soleil", colors: ["#f97316", "#831843"] },
-  { id: "ocean", label: "Océan", colors: ["#0ea5e9", "#0c2d48"] },
-  { id: "royal", label: "Royal", colors: ["#8b5cf6", "#3b0764"] },
-  { id: "rosegold", label: "Or rose", colors: ["#f9a8d4", "#92400e"] },
-  { id: "ruby", label: "Rubis", colors: ["#e11d48", "#3f0d17"] },
-  { id: "forest", label: "Forêt", colors: ["#22c55e", "#052e16"] },
-  { id: "graphite", label: "Graphite", colors: ["#334155", "#0b0f19"] },
-  { id: "gold3d", label: "Or 3D", colors: ["#fde68a", "#78350f"], glossy: true },
-  { id: "chrome3d", label: "Chrome 3D", colors: ["#cbd5e1", "#0f172a"], glossy: true },
-  { id: "candy3d", label: "Candy 3D", colors: ["#f472b6", "#6366f1"], glossy: true },
-  { id: "sapphire3d", label: "Saphir 3D", colors: ["#38bdf8", "#0c1e3d"], glossy: true },
-  { id: "emerald3d", label: "Émeraude 3D", colors: ["#4ade80", "#052e16"], glossy: true },
-  { id: "amethyst3d", label: "Améthyste 3D", colors: ["#c084fc", "#3b0764"], glossy: true },
-  { id: "copper3d", label: "Cuivre 3D", colors: ["#fb923c", "#431407"], glossy: true },
-  { id: "obsidian3d", label: "Obsidienne 3D", colors: ["#64748b", "#020617"], glossy: true },
-  { id: "neon3d", label: "Néon 3D", colors: ["#22d3ee", "#701a75"], glossy: true },
-  { id: "ruby3d", label: "Rubis 3D", colors: ["#fb7185", "#4c0519"], glossy: true },
-  // Styles "décoratifs" : en plus du dégradé, de petits éléments (confettis,
-  // bulles, étincelles, vagues) sont dessinés en semi-transparence par
-  // drawCardDecor (voir plus bas) — rendu plus festif/attractif pour une
-  // image pensée pour être partagée comme publicité du produit. Restent
-  // visibles surtout dans les marges (au-dessus/en dessous de la photo), pour
-  // ne jamais gêner la lecture du nom ou du prix.
-  { id: "partyconfetti", label: "Confettis", colors: ["#ec4899", "#7c3aed"], decor: "confetti" },
-  { id: "goldsparkle", label: "Étincelles dorées", colors: ["#f59e0b", "#78350f"], decor: "sparkle", glossy: true },
-  { id: "bubblepop", label: "Bulles", colors: ["#06b6d4", "#1e3a8a"], decor: "bubbles" },
+  { id: "emerald3d", label: "Vert", colors: ["#16a34a", "#052e16"], glossy: true },
+  { id: "ocean", label: "Océan", colors: ["#0ea5e9", "#0c2d48"], glossy: true },
+  { id: "royal", label: "Royal", colors: ["#8b5cf6", "#3b0764"], glossy: true },
+  { id: "rosegold", label: "Rose", colors: ["#f472b6", "#831843"], glossy: true },
+  { id: "ruby3d", label: "Rubis", colors: ["#fb7185", "#4c0519"], glossy: true },
+  { id: "goldsparkle", label: "Étincelles dorées", colors: ["#d97706", "#451a03"], decor: "sparkle", glossy: true },
+  { id: "neon3d", label: "Néon", colors: ["#22d3ee", "#701a75"], glossy: true },
   { id: "tropicalwave", label: "Vague tropicale", colors: ["#10b981", "#0c4a6e"], decor: "wave" },
-  { id: "festiveconfetti", label: "Fête", colors: ["#f43f5e", "#f59e0b"], decor: "confetti" },
 ];
-const shareCardStyleById = (id) => SHARE_CARD_STYLES.find((s) => s.id === id) || SHARE_CARD_STYLES[1];
+// Anciens styles (retirés en déc. 2026 parce qu'ils se ressemblaient) : le choix déjà
+// enregistré d'un commerçant est remplacé par le style le plus proche.
+const SHARE_STYLE_ALIASES = { emerald: "emerald3d", forest: "emerald3d", ruby: "ruby3d", sapphire3d: "ocean", bubblepop: "ocean", amethyst3d: "royal", partyconfetti: "royal", gold3d: "goldsparkle", copper3d: "goldsparkle", candy3d: "rosegold", chrome3d: "graphite", obsidian3d: "graphite", festiveconfetti: "promo" };
+const shareCardStyleById = (id) => SHARE_CARD_STYLES.find((s) => s.id === (SHARE_STYLE_ALIASES[id] || id)) || SHARE_CARD_STYLES.find((s) => s.id === "midnight");
+const NEUTRAL_CARD_COLORS = ["#334155", "#0f172a"];
+// ---- Couleurs : lisibilité automatique des textes selon le fond (contraste WCAG) ----
+function parseCssColor(c) {
+  const s = String(c || "").trim();
+  let m = s.match(/^#([0-9a-f]{3}|[0-9a-f]{6})$/i);
+  if (m) { let h = m[1]; if (h.length === 3) h = h.split("").map((x) => x + x).join(""); return [parseInt(h.slice(0, 2), 16), parseInt(h.slice(2, 4), 16), parseInt(h.slice(4, 6), 16)]; }
+  m = s.match(/^hsl\(\s*([\d.]+)\s*,\s*([\d.]+)%\s*,\s*([\d.]+)%\s*\)$/i);
+  if (m) {
+    const h = Number(m[1]) / 360, sat = Number(m[2]) / 100, l = Number(m[3]) / 100;
+    const q = l < 0.5 ? l * (1 + sat) : l + sat - l * sat, p2 = 2 * l - q;
+    const f = (t) => { t = (t + 1) % 1; return t < 1 / 6 ? p2 + (q - p2) * 6 * t : t < 1 / 2 ? q : t < 2 / 3 ? p2 + (q - p2) * (2 / 3 - t) * 6 : p2; };
+    return [f(h + 1 / 3), f(h), f(h - 1 / 3)].map((v) => Math.round(v * 255));
+  }
+  return [30, 41, 59];
+}
+function relLuminance(c) {
+  const [r, g, b] = parseCssColor(c).map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); });
+  return 0.2126 * r + 0.7152 * g + 0.0722 * b;
+}
+function isGreenish(c) {
+  const [r, g, b] = parseCssColor(c);
+  return g > r * 1.15 && g > b * 1.05;
+}
+// Couleur du texte (et des petites pastilles) pour le haut et le bas d'une carte.
+function cardInk(colors) {
+  const topLight = relLuminance(colors[0]) > 0.42, botLight = relLuminance(colors[1]) > 0.42;
+  return {
+    top: topLight ? "#0f172a" : "#ffffff",
+    topSoft: topLight ? "rgba(15,23,42,0.65)" : "rgba(255,255,255,0.72)",
+    bottom: botLight ? "#0f172a" : "#ffffff",
+    bottomSoft: botLight ? "rgba(15,23,42,0.65)" : "rgba(255,255,255,0.75)",
+    panel: botLight ? "rgba(15,23,42,0.08)" : "rgba(255,255,255,0.14)",
+    frame: topLight ? "rgba(15,23,42,0.12)" : "rgba(255,255,255,0.35)",
+  };
+}
+// Pastille du prix : toujours l'élément le plus lisible, quel que soit le fond.
+function pricePillColors(bg) {
+  if (relLuminance(bg) > 0.42) return { fill: "#0f172a", text: "#ffffff" };
+  if (isGreenish(bg)) return { fill: "#facc15", text: "#0f172a" };
+  return { fill: "#16a34a", text: "#ffffff" };
+}
+// Fond « photo floutée » : la photo réduite à quelques pixels puis agrandie (flou fiable
+// même sur les vieux téléphones, sans ctx.filter), avec un voile sombre pour le texte.
+function drawBlurredPhoto(ctx, img, W, H) {
+  const t = document.createElement("canvas"); t.width = 24; t.height = Math.max(8, Math.round(24 * H / W));
+  const tc = t.getContext("2d");
+  const sc = Math.max(t.width / img.width, t.height / img.height);
+  const sw = t.width / sc, sh = t.height / sc;
+  tc.drawImage(img, (img.width - sw) / 2, (img.height - sh) / 2, sw, sh, 0, 0, t.width, t.height);
+  ctx.save(); ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(t, 0, 0, W, H);
+  ctx.fillStyle = "rgba(0,0,0,0.42)"; ctx.fillRect(0, 0, W, H);
+  ctx.restore();
+}
 const AUTO_STYLE_SWATCH = "conic-gradient(#ef4444, #f59e0b, #22c55e, #06b6d4, #6366f1, #ec4899, #ef4444)";
 // Couleur dominante d'une photo (pixels assez colorés en priorité) → deux teintes de fond
 // assorties : une moyenne en haut, une très sombre en bas, pour que le texte blanc reste lisible.
 function photoAccentColors(img) {
   try {
-    const c = document.createElement("canvas"); c.width = 48; c.height = 48;
-    const x = c.getContext("2d"); x.drawImage(img, 0, 0, 48, 48);
-    const d = x.getImageData(0, 0, 48, 48).data;
+    const N = 48;
+    const c = document.createElement("canvas"); c.width = N; c.height = N;
+    const x = c.getContext("2d"); x.drawImage(img, 0, 0, N, N);
+    const d = x.getImageData(0, 0, N, N).data;
     const buckets = {};
+    let colored = 0;
     for (let i = 0; i < d.length; i += 4) {
       if (d[i + 3] < 128) continue;
       const r = d[i] / 255, g = d[i + 1] / 255, b = d[i + 2] / 255;
@@ -7004,14 +7058,24 @@ function photoAccentColors(img) {
       if (ch < 0.12 || l < 0.08 || l > 0.94) continue; // gris, noir, blanc : ignorés
       let h = max === r ? ((g - b) / ch) % 6 : max === g ? (b - r) / ch + 2 : (r - g) / ch + 4;
       h = (h * 60 + 360) % 360;
-      const k = Math.floor(h / 15);
+      // Le produit est en général au centre : les bords (mur, comptoir) comptent moins.
+      const px = (i / 4) % N, py = Math.floor(i / 4 / N);
+      const central = px >= N * 0.2 && px < N * 0.8 && py >= N * 0.2 && py < N * 0.8;
       const sat = ch / (1 - Math.abs(2 * l - 1));
-      const bk = buckets[k] || (buckets[k] = { n: 0, h: 0, s: 0 });
-      bk.n += 1 + sat; bk.h += h * (1 + sat); bk.s += sat * (1 + sat);
+      const w = (central ? 2.5 : 0.5) * (1 + sat);
+      // Décalage de 7,5° : les rouges (autour de 0°/360°) ne sont plus coupés en deux.
+      const k = Math.floor(((h + 7.5) % 360) / 15);
+      const bk = buckets[k] || (buckets[k] = { n: 0, hx: 0, hy: 0, s: 0 });
+      bk.n += w; bk.hx += Math.cos(h * Math.PI / 180) * w; bk.hy += Math.sin(h * Math.PI / 180) * w; bk.s += sat * w;
+      colored += w;
     }
     const best = Object.values(buckets).sort((a, b) => b.n - a.n)[0];
-    if (!best || best.n < 20) return null;
-    const hue = Math.round(best.h / best.n), sat = Math.round(Math.min(80, Math.max(40, (best.s / best.n) * 100)));
+    if (!best || best.n < 20) return null; // photo grise / noire / blanche : le style retombe sur Graphite
+    const hue = Math.round((Math.atan2(best.hy, best.hx) * 180 / Math.PI + 360) % 360);
+    let sat = Math.round(Math.min(80, Math.max(40, (best.s / best.n) * 100)));
+    if (best.n / colored < 0.25) sat = Math.min(sat, 60); // photo très colorée : fond moins criard
+    // Jaunes : un jaune assombri devient kaki ; on part sur un doré chaud.
+    if (hue >= 42 && hue <= 68) return ["hsl(42, 78%, 44%)", "hsl(28, 65%, 12%)"];
     return [`hsl(${hue}, ${sat}%, 40%)`, `hsl(${hue}, ${Math.min(sat, 60)}%, 11%)`];
   } catch (e) { return null; }
 }
@@ -7021,18 +7085,21 @@ function photoAccentColors(img) {
 // centre est de toute façon recouvert — seules les marges (haut/bas/côtés)
 // restent visibles, ce qui est voulu : décoratif sans jamais gêner la lecture.
 const drawCardDecor = (ctx, decor, W, H) => {
+  // Générateur pseudo-aléatoire fixe : le décor est le même à chaque image (rendu stable).
+  let seed = 7;
+  const rand = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
   ctx.save();
   if (decor === "confetti") {
     const colors = ["#ffffff", "#fde68a", "#f472b6", "#38bdf8", "#4ade80"];
     for (let i = 0; i < 46; i++) {
-      const x = Math.random() * W;
-      const y = Math.random() * H;
-      const size = 6 + Math.random() * 14;
+      const x = rand() * W;
+      const y = rand() * H;
+      const size = 6 + rand() * 14;
       ctx.save();
       ctx.translate(x, y);
-      ctx.rotate(Math.random() * Math.PI * 2);
-      ctx.globalAlpha = 0.14 + Math.random() * 0.14;
-      ctx.fillStyle = colors[Math.floor(Math.random() * colors.length)];
+      ctx.rotate(rand() * Math.PI * 2);
+      ctx.globalAlpha = 0.14 + rand() * 0.14;
+      ctx.fillStyle = colors[Math.floor(rand() * colors.length)];
       if (i % 3 === 0) {
         ctx.beginPath();
         ctx.arc(0, 0, size / 2, 0, Math.PI * 2);
@@ -7044,9 +7111,9 @@ const drawCardDecor = (ctx, decor, W, H) => {
     }
   } else if (decor === "bubbles") {
     for (let i = 0; i < 22; i++) {
-      const x = Math.random() * W;
-      const y = Math.random() * H;
-      const r = 20 + Math.random() * 70;
+      const x = rand() * W;
+      const y = rand() * H;
+      const r = 20 + rand() * 70;
       const grad = ctx.createRadialGradient(x, y, 0, x, y, r);
       grad.addColorStop(0, "rgba(255,255,255,0.16)");
       grad.addColorStop(1, "rgba(255,255,255,0)");
@@ -7070,7 +7137,7 @@ const drawCardDecor = (ctx, decor, W, H) => {
       ctx.restore();
     };
     for (let i = 0; i < 26; i++) {
-      drawStar(Math.random() * W, Math.random() * H, 6 + Math.random() * 16, 0.12 + Math.random() * 0.18);
+      drawStar(rand() * W, rand() * H, 6 + rand() * 16, 0.12 + rand() * 0.18);
     }
   } else if (decor === "wave") {
     for (let b = 0; b < 3; b++) {
@@ -17203,12 +17270,13 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     try {
       let style = shareCardStyleById(shareCardStyleId);
       const firstPhoto = (items.find((x) => x.photo) || {}).photo;
-      if (style.auto && firstPhoto) {
-        try {
-          const ph = await new Promise((resolve, reject) => { const im = new Image(); if (/^https?:/.test(firstPhoto)) im.crossOrigin = "anonymous"; im.onload = () => resolve(im); im.onerror = reject; im.src = firstPhoto; });
-          const cols = photoAccentColors(ph);
-          if (cols) style = { ...style, colors: cols, glossy: true };
-        } catch (e) { /* couleurs par défaut */ }
+      let firstImg = null;
+      if ((style.auto || style.blur) && firstPhoto) {
+        try { firstImg = await new Promise((resolve, reject) => { const im = new Image(); if (/^https?:/.test(firstPhoto)) im.crossOrigin = "anonymous"; im.onload = () => resolve(im); im.onerror = reject; im.src = firstPhoto; }); } catch (e) { firstImg = null; }
+      }
+      if (style.auto || (style.blur && !firstImg)) {
+        const cols = firstImg ? photoAccentColors(firstImg) : null;
+        style = { ...style, blur: false, colors: cols || NEUTRAL_CARD_COLORS, glossy: true };
       }
       const W = 1080, H = 1920;
       const canvas = document.createElement("canvas");
@@ -17239,27 +17307,41 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         return t;
       };
       // Fond : mêmes styles que la fiche produit (Réglages > Image de partage).
-      const bg = ctx.createLinearGradient(0, 0, 0, H);
-      bg.addColorStop(0, style.colors[0]);
-      bg.addColorStop(1, style.colors[1]);
-      ctx.fillStyle = bg;
-      ctx.fillRect(0, 0, W, H);
-      if (style.decor) drawCardDecor(ctx, style.decor, W, H);
+      if (style.blur && firstImg) {
+        drawBlurredPhoto(ctx, firstImg, W, H);
+      } else {
+        const bg = ctx.createLinearGradient(0, 0, 0, H);
+        bg.addColorStop(0, style.colors[0]);
+        bg.addColorStop(1, style.colors[1]);
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+        if (style.glossy) {
+          ctx.save();
+          ctx.globalAlpha = 0.14;
+          ctx.translate(W * 0.15, 0);
+          ctx.transform(1, 0, -0.55, 1, 0, 0);
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, W * 0.35, H);
+          ctx.restore();
+        }
+        if (style.decor) drawCardDecor(ctx, style.decor, W, H);
+      }
+      const ink = style.blur ? cardInk(["#334155", "#0f172a"]) : cardInk(style.colors);
       ctx.direction = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
       ctx.textAlign = "center";
       ctx.textBaseline = "middle";
-      ctx.fillStyle = "#ffffff";
-      if (shopName) { const t = fitFont(shopName, "bold", 70, W - 120, 40); ctx.fillText(t, W / 2, 160); }
+      ctx.fillStyle = ink.top;
+      if (shopName) { const t = fitFont(shopName, "bold", 70, W - 120, 40); ctx.fillText(t, W / 2, 180); }
       // Titre dans une pastille.
       const hl = ST_HEADLINES.find((h) => h[0] === stHeadline) || ST_HEADLINES[0];
       const hlText = fitFont(`${hl[1]} ${tx(lang, "stH_" + hl[0])}`.toUpperCase(), "900", 76, W - 200, 40);
       const hlW = Math.min(W - 120, ctx.measureText(hlText).width + 90);
       ctx.save();
-      ctx.fillStyle = "rgba(255,255,255,0.18)";
+      ctx.fillStyle = ink.panel;
       rr((W - hlW) / 2, 240, hlW, 120, 60);
       ctx.fill();
       ctx.restore();
-      ctx.fillStyle = "#ffffff";
+      ctx.fillStyle = ink.top;
       ctx.fillText(hlText, W / 2, 302);
       // Grille de produits.
       const n = items.length;
@@ -17268,7 +17350,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       const textH = big ? (stShowPrices ? 200 : 130) : (stShowPrices ? 150 : 100);
       const ch = (cw - 32) + 32 + textH;
       const rows = n <= 2 ? 1 : 2;
-      const areaTop = 400, areaBottom = 1650;
+      const areaTop = 400, areaBottom = 1600;
       const gridH = rows * ch + (rows - 1) * 30;
       const top = areaTop + Math.max(0, (areaBottom - areaTop - gridH) / 2);
       const pos = [];
@@ -17334,19 +17416,20 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         }
       }
       // Bas : numéro de la boutique + appel à commander.
+      // Gardé au-dessus de la zone du champ « Répondre » de WhatsApp (~180 px du bas).
       ctx.textAlign = "center";
-      ctx.fillStyle = "#ffffff";
+      ctx.fillStyle = ink.bottom;
       if (stShowPhone && shopPhone) {
-        ctx.fillText(fitFont(`📞 ${shopPhone}`, "bold", 60, W - 120, 36), W / 2, 1735);
-        ctx.fillStyle = "rgba(255,255,255,0.85)";
-        ctx.fillText(fitFont(`💬 ${tx(lang, "stOrderCta")}`, "600", 42, W - 120, 28), W / 2, 1810);
+        ctx.fillText(fitFont(`📞 ${shopPhone}`, "bold", 60, W - 120, 36), W / 2, 1680);
+        ctx.fillStyle = ink.bottomSoft;
+        ctx.fillText(fitFont(`💬 ${tx(lang, "stOrderCta")}`, "600", 42, W - 120, 28), W / 2, 1745);
       } else {
-        ctx.fillStyle = "rgba(255,255,255,0.85)";
-        ctx.fillText(fitFont(`💬 ${tx(lang, "stOrderCta")}`, "600", 46, W - 120, 28), W / 2, 1770);
+        ctx.fillStyle = ink.bottomSoft;
+        ctx.fillText(fitFont(`💬 ${tx(lang, "stOrderCta")}`, "600", 46, W - 120, 28), W / 2, 1700);
       }
-      ctx.fillStyle = "rgba(255,255,255,0.5)";
+      ctx.fillStyle = ink.bottomSoft;
       ctx.font = "26px system-ui, -apple-system, sans-serif";
-      ctx.fillText("Boutipro", W / 2, 1880);
+      ctx.fillText(`${tx(lang, "shareMadeWith")} · boutipro.com`, W / 2, 1800);
       if (isDemo) {
         ctx.save();
         ctx.translate(W / 2, 960);
@@ -17362,7 +17445,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         ctx.fillText(wm, 0, 0);
         ctx.restore();
       }
-      const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/png"));
+      const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.92));
       if (!blob) return;
       stBlobRef.current = blob;
       if (stPreview) { try { URL.revokeObjectURL(stPreview); } catch (e) {} }
@@ -17376,8 +17459,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const shareStatusImage = async (forceDownload) => {
     const blob = stBlobRef.current;
     if (!blob) return;
-    if (!forceDownload && await shareFileNative(blob, "statut-whatsapp.png", null, "Boutipro")) return;
-    const file = new File([blob], "statut-whatsapp.png", { type: "image/png" });
+    if (!forceDownload && await shareFileNative(blob, "statut-whatsapp.jpg", null, "Boutipro")) return;
+    const file = new File([blob], "statut-whatsapp.jpg", { type: "image/jpeg" });
     let canShareFile = false;
     try { canShareFile = !forceDownload && !!navigator.canShare && navigator.canShare({ files: [file] }); } catch (e) {}
     if (canShareFile) {
@@ -17386,7 +17469,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "statut-whatsapp.png";
+    a.download = "statut-whatsapp.jpg";
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 2000);
   };
@@ -17453,23 +17536,17 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     }
     return { quantity: packs, looseUnits: loose };
   };
-  // ---- Partage d'un produit en image (pour WhatsApp, statuts, etc.) ----
-  // Génère une image "fiche produit" avec la photo, le nom, le prix, le nom de
-  // la boutique, et le logo + nom de l'app pour donner envie à d'autres de
-  // télécharger Boutipro. Le numéro et la quantité disponible sont facultatifs
-  // (choisis juste avant l'envoi). Utilise l'API de partage native si
-  // disponible, sinon télécharge l'image directement.
-  const APP_SHARE_URL = "https://ma-boutique-tawny.vercel.app";
+  // ---- Partage d'un produit en image (WhatsApp, Facebook, Instagram, statuts…) ----
+  // Affiche verticale 1080 × 1920 (format statut / story), pensée comme la publicité DU
+  // COMMERÇANT : nom du commerce en haut, photo, nom, prix dans une pastille toujours
+  // lisible, accroche facultative (Promo, Nouveau…), puis « Commandez sur WhatsApp » et
+  // son numéro. Boutipro n'apparaît qu'en petite signature. Les ~140 px du haut et du bas
+  // restent vides : WhatsApp y affiche ses barres et le champ « Répondre ».
+  // Image en JPEG (≈ 300 Ko) : rapide même sur un petit téléphone.
+  const APP_SHARE_URL = "https://boutipro.com";
+  const SHARE_BADGES = [["none", ""], ["promo", "🔥"], ["new", "🆕"], ["limited", "⏳"], ["arrival", "📦"]];
   const shareProduct = async (p, options) => {
-    const { includePhone = false, includeQty = false, styleId } = options || {};
-    let cardStyle = shareCardStyleById(styleId || shareCardStyleId);
-    if (cardStyle.auto && p && p.photo) {
-      try {
-        const ph = await new Promise((resolve, reject) => { const im = new Image(); if (/^https?:/.test(p.photo)) im.crossOrigin = "anonymous"; im.onload = () => resolve(im); im.onerror = reject; im.src = p.photo; });
-        const cols = photoAccentColors(ph);
-        if (cols) cardStyle = { ...cardStyle, colors: cols, glossy: true };
-      } catch (e) { /* photo illisible : couleurs par défaut */ }
-    }
+    const { includePhone = false, includeQty = false, styleId, badge = "none", oldPrice = null } = options || {};
     try {
       const loadImage = (src) => new Promise((resolve, reject) => {
         const img = new Image();
@@ -17479,76 +17556,33 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         img.onerror = reject;
         img.src = src;
       });
-      const loadImageCORS = (src) => new Promise((resolve, reject) => {
-        const img = new Image();
-        img.crossOrigin = "anonymous";
-        img.onload = () => resolve(img);
-        img.onerror = reject;
-        img.src = src;
-      });
-      // Rendu à double résolution (netteté "4K") : on garde toutes les
-      // coordonnées ci-dessous identiques, seul le canvas physique est 2x
-      // plus grand puis mis à l'échelle une fois pour toutes.
-      const RENDER_SCALE = 2;
-      const canvas = document.createElement("canvas");
-      const W = 1080, H = 1780;
-      canvas.width = W * RENDER_SCALE;
-      canvas.height = H * RENDER_SCALE;
-      const ctx = canvas.getContext("2d");
-      ctx.scale(RENDER_SCALE, RENDER_SCALE);
-      const bg = ctx.createLinearGradient(0, 0, 0, H);
-      bg.addColorStop(0, cardStyle.colors[0]);
-      bg.addColorStop(1, cardStyle.colors[1]);
-      ctx.fillStyle = bg;
-      ctx.fillRect(0, 0, W, H);
-      if (cardStyle.glossy) {
-        // Reflet diagonal, pour un rendu plus "3D" / brillant sur les styles qui le proposent.
-        ctx.save();
-        ctx.globalAlpha = 0.16;
-        ctx.translate(W * 0.15, 0);
-        ctx.transform(1, 0, -0.55, 1, 0, 0);
-        ctx.fillStyle = "#ffffff";
-        ctx.fillRect(0, 0, W * 0.35, H);
-        ctx.restore();
-        // Petit reflet spéculaire rond en haut à droite, comme une surface
-        // bombée qui accroche la lumière — renforce l'effet 3D/brillant.
-        const spec = ctx.createRadialGradient(W * 0.78, H * 0.1, 4, W * 0.78, H * 0.1, W * 0.22);
-        spec.addColorStop(0, "rgba(255,255,255,0.30)");
-        spec.addColorStop(1, "rgba(255,255,255,0)");
-        ctx.fillStyle = spec;
-        ctx.fillRect(0, 0, W, H * 0.35);
+      // La photo n'est chargée qu'une fois (couleur Auto, fond flouté et cadre).
+      let photoImg = null;
+      if (p.photo) { try { photoImg = await loadImage(p.photo); } catch (e) { photoImg = null; } }
+      let cardStyle = shareCardStyleById(styleId || shareCardStyleId);
+      if (cardStyle.auto || (cardStyle.blur && !photoImg)) {
+        const cols = photoImg ? photoAccentColors(photoImg) : null;
+        cardStyle = { ...cardStyle, blur: false, colors: cols || NEUTRAL_CARD_COLORS, glossy: true };
       }
-      if (cardStyle.decor) drawCardDecor(ctx, cardStyle.decor, W, H);
-      // Halo doux derrière le logo, pour un rendu plus premium.
-      const halo = ctx.createRadialGradient(70 + 38, 74 + 38, 4, 70 + 38, 74 + 38, 90);
-      halo.addColorStop(0, "rgba(139,133,242,0.35)");
-      halo.addColorStop(1, "rgba(139,133,242,0)");
-      ctx.fillStyle = halo;
-      ctx.fillRect(0, 0, 220, 220);
-      // Logo + nom de l'app en haut, pour que la fiche donne envie de
-      // télécharger Boutipro quand elle circule.
-      try {
-        const logoImg = await loadImage(`data:image/jpeg;base64,${APP_LOGO_B64}`);
-        const logoSize = 92;
-        ctx.save();
-        ctx.beginPath();
-        ctx.arc(70 + logoSize / 2, 74 + logoSize / 2, logoSize / 2, 0, Math.PI * 2);
-        ctx.closePath();
-        ctx.clip();
-        ctx.drawImage(logoImg, 70, 74, logoSize, logoSize);
-        ctx.restore();
-      } catch (e) {}
-      ctx.fillStyle = "#ffffff";
-      ctx.textBaseline = "middle";
-      ctx.font = "bold 46px system-ui, -apple-system, sans-serif";
-      ctx.textAlign = "left";
-      ctx.fillText("Boutipro", 70 + 92 + 24, 74 + 92 / 2);
-      // Carte photo produit : carrée (1:1), pour ne jamais déformer une photo
-      // d'origine carrée — seul un léger recadrage "cover" s'applique si la
-      // photo importée n'est pas déjà carrée, jamais d'étirement.
-      const cardX = 70, cardY = 210, cardW = W - 140, cardH = cardW;
-      const radius = 32;
-      const roundedRect = (x, y, w, h, r) => {
+      const W = 1080, H = 1920;
+      const canvas = document.createElement("canvas");
+      canvas.width = W; canvas.height = H;
+      const ctx = canvas.getContext("2d");
+      const rtl = lang === "ar" || lang === "ur";
+      ctx.direction = rtl ? "rtl" : "ltr";
+      const FONT = "system-ui, -apple-system, sans-serif";
+      const fitFont = (text, weight, size, maxW, min) => {
+        let s = size;
+        ctx.font = `${weight} ${s}px ${FONT}`;
+        while (ctx.measureText(text).width > maxW && s > min) { s -= 2; ctx.font = `${weight} ${s}px ${FONT}`; }
+        let t = String(text || "");
+        if (ctx.measureText(t).width > maxW) {
+          while (t.length > 1 && ctx.measureText(t + "…").width > maxW) t = t.slice(0, -1);
+          t += "…";
+        }
+        return t;
+      };
+      const rr = (x, y, w, h, r) => {
         ctx.beginPath();
         ctx.moveTo(x + r, y);
         ctx.arcTo(x + w, y, x + w, y + h, r);
@@ -17557,190 +17591,193 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         ctx.arcTo(x, y, x + w, y, r);
         ctx.closePath();
       };
-      // Halo/bordure dégradée derrière la carte, puis ombre portée : un rendu
-      // plus "premium" qu'un simple rectangle plat.
-      const borderGrad = ctx.createLinearGradient(cardX, cardY, cardX + cardW, cardY + cardH);
-      borderGrad.addColorStop(0, "#8B85F2");
-      borderGrad.addColorStop(1, "#4F46E5");
-      ctx.save();
-      ctx.shadowColor = "rgba(0,0,0,0.45)";
-      ctx.shadowBlur = 40;
-      ctx.shadowOffsetY = 18;
-      roundedRect(cardX - 4, cardY - 4, cardW + 8, cardH + 8, radius + 4);
-      ctx.fillStyle = borderGrad;
-      ctx.fill();
-      ctx.restore();
-      ctx.save();
-      roundedRect(cardX, cardY, cardW, cardH, radius);
-      ctx.clip();
-      ctx.fillStyle = "#1c2340";
-      ctx.fillRect(cardX, cardY, cardW, cardH);
-      if (p.photo) {
-        try {
-          const photoImg = await loadImage(p.photo);
-          const scale = Math.max(cardW / photoImg.width, cardH / photoImg.height);
-          const sw = cardW / scale, sh = cardH / scale;
-          const sx = (photoImg.width - sw) / 2, sy = (photoImg.height - sh) / 2;
-          ctx.drawImage(photoImg, sx, sy, sw, sh, cardX, cardY, cardW, cardH);
-        } catch (e) {}
+      // ---- Fond ----
+      if (cardStyle.blur && photoImg) {
+        drawBlurredPhoto(ctx, photoImg, W, H);
       } else {
-        ctx.fillStyle = "#8B85F2";
-        ctx.font = "160px system-ui, sans-serif";
-        ctx.textAlign = "center";
-        ctx.fillText("📦", cardX + cardW / 2, cardY + cardH / 2);
-        ctx.textAlign = "left";
+        const bg = ctx.createLinearGradient(0, 0, 0, H);
+        bg.addColorStop(0, cardStyle.colors[0]);
+        bg.addColorStop(1, cardStyle.colors[1]);
+        ctx.fillStyle = bg;
+        ctx.fillRect(0, 0, W, H);
+        if (cardStyle.glossy) {
+          ctx.save();
+          ctx.globalAlpha = 0.14;
+          ctx.translate(W * 0.15, 0);
+          ctx.transform(1, 0, -0.55, 1, 0, 0);
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, W * 0.35, H);
+          ctx.restore();
+          const spec = ctx.createRadialGradient(W * 0.78, H * 0.1, 4, W * 0.78, H * 0.1, W * 0.22);
+          spec.addColorStop(0, "rgba(255,255,255,0.28)");
+          spec.addColorStop(1, "rgba(255,255,255,0)");
+          ctx.fillStyle = spec;
+          ctx.fillRect(0, 0, W, H * 0.35);
+        }
+        if (cardStyle.decor) drawCardDecor(ctx, cardStyle.decor, W, H);
+      }
+      const ink = cardStyle.blur ? cardInk(["#334155", "#0f172a"]) : cardInk(cardStyle.colors);
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      // ---- Nom du commerce, en haut (sous la zone des barres WhatsApp) ----
+      if (shopName) {
+        ctx.fillStyle = ink.top;
+        ctx.fillText(fitFont(`🏪 ${shopName}`, "800", 60, W - 140, 34), W / 2, 190);
+      }
+      // ---- Photo, dans un cadre carré propre ----
+      const ph = 900, phX = (W - ph) / 2, phY = 250;
+      ctx.save();
+      ctx.shadowColor = "rgba(0,0,0,0.35)";
+      ctx.shadowBlur = 36;
+      ctx.shadowOffsetY = 14;
+      rr(phX - 5, phY - 5, ph + 10, ph + 10, 40);
+      ctx.fillStyle = ink.frame;
+      ctx.fill();
+      ctx.restore();
+      ctx.save();
+      rr(phX, phY, ph, ph, 36);
+      ctx.clip();
+      ctx.fillStyle = "#f1f5f9";
+      ctx.fillRect(phX, phY, ph, ph);
+      if (photoImg) {
+        const sc = Math.max(ph / photoImg.width, ph / photoImg.height);
+        const sw = ph / sc, sh = ph / sc;
+        ctx.drawImage(photoImg, (photoImg.width - sw) / 2, (photoImg.height - sh) / 2, sw, sh, phX, phY, ph, ph);
+      } else {
+        // Pas de photo, ou photo injoignable (hors ligne) : icône de colis.
+        ctx.font = `220px ${FONT}`;
+        ctx.fillStyle = "#94a3b8";
+        ctx.fillText("📦", W / 2, phY + ph / 2);
       }
       ctx.restore();
-      // Nom du produit (tronqué si trop long pour tenir sur la largeur)
-      ctx.textBaseline = "alphabetic";
-      ctx.fillStyle = "#ffffff";
-      ctx.font = "bold 58px system-ui, -apple-system, sans-serif";
-      let name = p.name || "";
-      while (ctx.measureText(name).width > cardW && name.length > 3) name = name.slice(0, -1);
-      if (name !== (p.name || "")) name += "…";
-      ctx.fillText(name, cardX, cardY + cardH + 90);
-      // Prix, bien mis en avant, avec un dégradé pour un rendu plus soigné
-      const priceGrad = ctx.createLinearGradient(cardX, 0, cardX + 400, 0);
-      priceGrad.addColorStop(0, "#34d399");
-      priceGrad.addColorStop(1, "#6ee7b7");
-      ctx.fillStyle = priceGrad;
-      ctx.font = "bold 74px system-ui, -apple-system, sans-serif";
-      ctx.fillText(fcfa(p.price), cardX, cardY + cardH + 185);
-      // Ligne complémentaire, sous le prix : le nom de la boutique.
-      let infoY = cardY + cardH + 250;
-      const drawInfoLine = (text, opts) => {
-        ctx.fillStyle = (opts && opts.color) || "rgba(255,255,255,0.72)";
-        ctx.font = `${(opts && opts.bold) ? "bold " : ""}36px system-ui, -apple-system, sans-serif`;
-        let line = text;
-        while (ctx.measureText(line).width > cardW && line.length > 3) line = line.slice(0, -1);
-        ctx.fillText(line, cardX, infoY);
-        infoY += 55;
-      };
-      if (shopName) drawInfoLine(tx(lang, "shareSoldBy").replace("{name}", shopName));
-      // Description du produit (optionnelle) : affichée juste après le nom de la
-      // boutique, et TOUJOURS au-dessus du bandeau du bas (liens de l'application),
-      // qui reste inchangé. On limite à 2 lignes avec retour à la ligne automatique
-      // pour ne jamais chevaucher ce bandeau, quelle que soit la longueur du texte.
-      if (p.description) {
-        ctx.font = "32px system-ui, -apple-system, sans-serif";
-        ctx.fillStyle = "rgba(255,255,255,0.82)";
-        const maxDescY = (H - 260) - 30;
-        const words = p.description.trim().split(/\s+/);
-        const descLines = [];
-        let line = "";
-        for (let i = 0; i < words.length; i++) {
-          const test = line ? `${line} ${words[i]}` : words[i];
-          if (ctx.measureText(test).width > cardW && line) {
-            descLines.push(line);
-            line = words[i];
-            if (descLines.length === 2) { line = ""; break; }
-          } else {
-            line = test;
-          }
-        }
-        if (line) descLines.push(line);
-        const truncated = descLines.length > 2 || (descLines.length === 2 && words.join(" ").length > descLines.join(" ").length);
-        descLines.slice(0, 2).forEach((l, idx) => {
-          if (infoY > maxDescY) return;
-          let text = l;
-          if (idx === 1 && truncated) {
-            while (ctx.measureText(text + "…").width > cardW && text.length > 3) text = text.slice(0, -1);
-            text += "…";
-          }
-          ctx.fillText(text, cardX, infoY);
-          infoY += 42;
-        });
+      // ---- Accroche facultative (Promo, Nouveau…) sur la photo ----
+      const bdg = SHARE_BADGES.find((b) => b[0] === badge);
+      if (bdg && bdg[0] !== "none") {
+        const label = fitFont(`${bdg[1]} ${tx(lang, "shareBadge_" + bdg[0])}`.toUpperCase(), "900", 46, 560, 28);
+        const bw = ctx.measureText(label).width + 64;
+        const bx = rtl ? phX + ph - 28 - bw : phX + 28;
+        ctx.save();
+        ctx.shadowColor = "rgba(0,0,0,0.3)"; ctx.shadowBlur = 16; ctx.shadowOffsetY = 6;
+        rr(bx, phY + 28, bw, 86, 43);
+        ctx.fillStyle = bdg[0] === "promo" ? "#dc2626" : bdg[0] === "new" ? "#2563eb" : bdg[0] === "limited" ? "#ea580c" : "#0f766e";
+        ctx.fill();
+        ctx.restore();
+        ctx.fillStyle = "#ffffff";
+        ctx.fillText(label, bx + bw / 2, phY + 28 + 45);
       }
-      // Bandeau bas : QR code vers l'app + accroche (structure inchangée),
-      // avec le numéro et/ou la quantité disponible ajoutés à droite du
-      // bandeau si choisis pour cet envoi.
-      const bandH = 260;
-      const bandY = H - bandH;
-      ctx.fillStyle = "rgba(255,255,255,0.08)";
-      ctx.fillRect(0, bandY, W, bandH);
-      const qrSize = 170;
-      const qrX = cardX, qrY = bandY + (bandH - qrSize) / 2;
-      // Fond blanc avec marge : un QR a besoin de contraste net pour bien scanner.
-      const qrPad = 14;
-      ctx.fillStyle = "#ffffff";
-      roundedRect(qrX - qrPad, qrY - qrPad, qrSize + qrPad * 2, qrSize + qrPad * 2, 16);
+      // ---- Nom, ancien prix, prix ----
+      let y = phY + ph + 80;
+      ctx.fillStyle = ink.bottom;
+      ctx.fillText(fitFont(p.name || "", "800", 62, W - 140, 36), W / 2, y);
+      const unitSuffix = p.sellByMeasure ? ` / ${p.measureUnit || "kg"}` : "";
+      const oldNum = Number(String(oldPrice || "").replace(",", "."));
+      if (badge === "promo" && oldNum > Number(p.price)) {
+        y += 70;
+        const ot = fitFont(fcfa(oldNum) + unitSuffix, "600", 44, W - 200, 26);
+        ctx.fillStyle = ink.bottomSoft;
+        ctx.fillText(ot, W / 2, y);
+        const ow = ctx.measureText(ot).width;
+        ctx.strokeStyle = "#ef4444"; ctx.lineWidth = 5;
+        ctx.beginPath(); ctx.moveTo(W / 2 - ow / 2 - 6, y + 2); ctx.lineTo(W / 2 + ow / 2 + 6, y + 2); ctx.stroke();
+      }
+      y += 100;
+      const pill = pricePillColors(cardStyle.blur ? "#1e293b" : cardStyle.colors[1]);
+      const priceText = fitFont(fcfa(p.price) + unitSuffix, "900", 78, W - 260, 40);
+      const pw = Math.min(W - 160, ctx.measureText(priceText).width + 110);
+      ctx.save();
+      ctx.shadowColor = "rgba(0,0,0,0.25)"; ctx.shadowBlur = 18; ctx.shadowOffsetY = 8;
+      rr((W - pw) / 2, y - 58, pw, 116, 58);
+      ctx.fillStyle = pill.fill;
       ctx.fill();
-      try {
-        const qrImg = await loadImageCORS(`https://api.qrserver.com/v1/create-qr-code/?size=300x300&margin=0&data=${encodeURIComponent(APP_SHARE_URL)}`);
-        ctx.drawImage(qrImg, qrX, qrY, qrSize, qrSize);
-      } catch (e) {
-        // Pas d'accès réseau au moment du partage : on garde juste le cadre
-        // blanc plutôt que de bloquer tout le partage pour ça.
+      ctx.restore();
+      ctx.fillStyle = pill.text;
+      ctx.fillText(priceText, W / 2, y + 3);
+      y += 100;
+      // ---- Description (1 ligne) et quantité (si choisie) ----
+      if (p.description && y < 1540) {
+        ctx.fillStyle = ink.bottomSoft;
+        ctx.fillText(fitFont(String(p.description).replace(/\s+/g, " ").trim(), "500", 36, W - 160, 28), W / 2, y);
+        y += 62;
       }
-      const textX = qrX + qrSize + qrPad * 2 + 30;
-      ctx.textAlign = "left";
-      ctx.fillStyle = "#ffffff";
-      ctx.font = "bold 38px system-ui, -apple-system, sans-serif";
-      ctx.fillText("📲 " + tx(lang, "shareGetApp"), textX, bandY + bandH / 2 - 30);
-      ctx.fillText("Boutipro", textX, bandY + bandH / 2 + 20);
-      ctx.fillStyle = "rgba(255,255,255,0.65)";
-      ctx.font = "28px system-ui, -apple-system, sans-serif";
-      ctx.fillText(tx(lang, "shareScanQr"), textX, bandY + bandH / 2 + 65);
-      if (includePhone || includeQty) {
-        // Numéro et/ou quantité, à droite du bandeau (à droite de l'image QR
-        // + accroche), alignés à droite du cadre.
-        ctx.textAlign = "right";
-        const rightX = W - 60;
-        const lines = [];
-        if (includeQty) lines.push({ text: `📦 ${tx(lang, "shareAvailQty").replace("{n}", localizedNumber(p.quantity ?? 0))}`, color: "#fbbf24" });
-        if (includePhone && shopPhone) lines.push({ text: `📞 ${shopPhone}`, color: "#ffffff" });
-        const lineH = 46;
-        let ry = bandY + bandH / 2 - ((lines.length - 1) * lineH) / 2;
-        lines.forEach((l) => {
-          ctx.fillStyle = l.color;
-          ctx.font = "bold 32px system-ui, -apple-system, sans-serif";
-          let line = l.text;
-          while (ctx.measureText(line).width > 320 && line.length > 3) line = line.slice(0, -1);
-          ctx.fillText(line, rightX, ry);
-          ry += lineH;
-        });
-        ctx.textAlign = "left";
+      if (includeQty && !isNoStock(p) && y < 1580) {
+        const avail = isKitProduct(p) ? kitAvailable(p) : (Number(p.quantity) || 0);
+        ctx.fillStyle = ink.bottom;
+        ctx.fillText(fitFont(`📦 ${tx(lang, "shareAvailQty").replace("{n}", localizedQty(avail) + (p.sellByMeasure ? " " + (p.measureUnit || "kg") : ""))}`, "700", 38, W - 160, 26), W / 2, y);
       }
-      canvas.toBlob(async (blob) => {
-        if (!blob) return;
-        const safeName = (p.name || "produit").replace(/[^a-z0-9]+/gi, "-").toLowerCase();
-        const file = new File([blob], `${safeName}.png`, { type: "image/png" });
-        // La description (si renseignée) apparaît d'abord, et le lien de l'application
-        // reste ensuite en dernier, comme c'était déjà le cas.
-        const shareText = `${p.name} — ${fcfa(p.price)}${shopName ? ` ${tx(lang, "shareAtShop").replace("{name}", shopName)}` : ""}${p.description ? `\n${p.description}` : ""}\n📲 ${APP_SHARE_URL}`;
-        if (await shareFileNative(blob, `${safeName}.png`, shareText, p.name)) return;
-        if (navigator.canShare && navigator.canShare({ files: [file] })) {
-          try {
-            // Le lien est déjà à la fin de shareText : on ne le remet pas dans "url",
-            // sinon WhatsApp l'affiche deux fois dans la légende.
-            await navigator.share({ files: [file], title: p.name, text: shareText });
-            return;
-          } catch (e) {
-            // Partage annulé ou indisponible : on retombe sur le téléchargement ci-dessous.
-          }
+      // ---- Bandeau « Commandez » + numéro, au-dessus du champ Réponse de WhatsApp ----
+      const showPhone = includePhone && shopPhone;
+      const bandH = showPhone ? 130 : 100;
+      // Le bandeau suit le contenu (pas de grand vide), sans descendre sous 1600.
+      const bandY = Math.min(1600, Math.max(y + 40, 1440));
+      rr(80, bandY, W - 160, bandH, 36);
+      ctx.fillStyle = ink.panel;
+      ctx.fill();
+      ctx.fillStyle = ink.bottom;
+      if (showPhone) {
+        ctx.fillText(fitFont(`💬 ${tx(lang, "stOrderCta")}`, "700", 40, W - 220, 26), W / 2, bandY + 42);
+        ctx.fillText(fitFont(`📞 ${shopPhone}`, "900", 50, W - 220, 30), W / 2, bandY + 95);
+      } else {
+        ctx.fillText(fitFont(`💬 ${tx(lang, "stOrderCta")}`, "700", 44, W - 220, 26), W / 2, bandY + bandH / 2);
+      }
+      // ---- Signature discrète ----
+      ctx.fillStyle = ink.bottomSoft;
+      ctx.fillText(fitFont(`${tx(lang, "shareMadeWith")} · boutipro.com`, "500", 28, W - 200, 20), W / 2, bandY + bandH + 48);
+      if (isDemo) {
+        ctx.save();
+        ctx.translate(W / 2, 960);
+        ctx.rotate(-Math.PI / 6);
+        ctx.font = `900 190px ${FONT}`;
+        ctx.fillStyle = "rgba(239,68,68,0.40)";
+        ctx.strokeStyle = "rgba(255,255,255,0.55)";
+        ctx.lineWidth = 4;
+        const wm = fitFont(tx(lang, "demoWatermark"), "900", 190, W * 1.05, 60);
+        ctx.strokeText(wm, 0, 0);
+        ctx.fillText(wm, 0, 0);
+        ctx.restore();
+      }
+      const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", 0.92));
+      if (!blob) return;
+      const safeName = (p.name || "produit").replace(/[^a-z0-9]+/gi, "-").toLowerCase() || "produit";
+      const fileName = `${safeName}.jpg`;
+      const file = new File([blob], fileName, { type: "image/jpeg" });
+      const shareText = `${p.name} — ${fcfa(p.price)}${unitSuffix}${shopName ? ` ${tx(lang, "shareAtShop").replace("{name}", shopName)}` : ""}${p.description ? `\n${p.description}` : ""}${showPhone ? `\n📞 ${shopPhone}` : ""}\n📲 ${APP_SHARE_URL}`;
+      if (await shareFileNative(blob, fileName, shareText, p.name)) return;
+      if (navigator.canShare && navigator.canShare({ files: [file] })) {
+        try {
+          // Le lien est déjà à la fin de shareText : on ne le remet pas dans "url",
+          // sinon WhatsApp l'affiche deux fois dans la légende.
+          await navigator.share({ files: [file], title: p.name, text: shareText });
+          return;
+        } catch (e) {
+          // Feuille de partage fermée par l'utilisateur : on ne télécharge rien.
+          if (e && e.name === "AbortError") return;
         }
-        const url = URL.createObjectURL(blob);
-        const a = document.createElement("a");
-        a.href = url;
-        a.download = `${safeName}.png`;
-        a.click();
-        URL.revokeObjectURL(url);
-      }, "image/png");
+      }
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = fileName;
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(() => { try { document.body.removeChild(a); URL.revokeObjectURL(url); } catch (e) {} }, 2000);
     } catch (e) {
       // Le partage n'est pas une action critique : en cas d'échec on n'affiche
       // pas d'erreur bloquante à l'utilisateur.
     }
   };
+
   // Options choisies juste avant l'envoi (numéro et quantité, facultatifs) :
   // p contient le produit en cours de partage, ou null si le petit dialogue est fermé.
   const [shareDialogProduct, setShareDialogProduct] = useState(null);
   const [shareIncludePhone, setShareIncludePhone] = useState(false);
   const [shareIncludeQty, setShareIncludeQty] = useState(false);
+  const [shareBadge, setShareBadge] = useState("none");
+  const [shareOldPrice, setShareOldPrice] = useState("");
   const [shareDialogStyleId, setShareDialogStyleId] = useState("midnight");
   const confirmShareProduct = () => {
     const p = shareDialogProduct;
     setShareDialogProduct(null);
-    if (p) shareProduct(p, { includePhone: shareIncludePhone, includeQty: shareIncludeQty, styleId: shareCardAskEachTime ? shareDialogStyleId : undefined });
+    if (p) shareProduct(p, { includePhone: shareIncludePhone, includeQty: shareIncludeQty, styleId: shareCardAskEachTime ? shareDialogStyleId : undefined, badge: shareBadge, oldPrice: shareBadge === "promo" ? shareOldPrice : null });
   };
   const deleteProduct = (...a) => guardSensitive(() => deleteProductNow(...a));
   const deleteProductNow = (id) => {
@@ -22265,8 +22302,19 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             </label>
             <label className="flex items-center gap-3 mb-5 cursor-pointer">
               <input type="checkbox" checked={shareIncludeQty} onChange={(e) => setShareIncludeQty(e.target.checked)} className="w-4 h-4" />
-              <span className="text-sm">📦 {tx(lang, "shareShowQty")} ({shareDialogProduct.quantity ?? 0})</span>
+              <span className="text-sm">📦 {tx(lang, "shareShowQty")} ({isNoStock(shareDialogProduct) ? "∞" : isKitProduct(shareDialogProduct) ? kitAvailable(shareDialogProduct) : (shareDialogProduct.quantity ?? 0)})</span>
             </label>
+            <div className="mb-5">
+              <p className="text-xs font-semibold mb-2" style={{ color: darkMode ? "#c4c7da" : "#6B6D85" }}>{tx(lang, "shareBadgeLabel")}</p>
+              <div className="flex flex-wrap gap-1.5">
+                {SHARE_BADGES.map(([id, emo]) => (
+                  <button key={id} type="button" onClick={() => setShareBadge(id)} className="px-3 py-1.5 rounded-full text-xs font-semibold" style={{ background: shareBadge === id ? INDIGO : T.input, color: shareBadge === id ? "white" : T.text, border: `1px solid ${T.border}` }}>{emo ? emo + " " : ""}{tx(lang, "shareBadge_" + id)}</button>
+                ))}
+              </div>
+              {shareBadge === "promo" && (
+                <input type="number" inputMode="decimal" value={shareOldPrice} onChange={(e) => setShareOldPrice(e.target.value)} placeholder={tx(lang, "shareOldPrice")} className="w-full border rounded-lg px-3 py-2 text-sm mt-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
+              )}
+            </div>
             {shareCardAskEachTime && (
               <div className="mb-5">
                 <p className="text-xs font-semibold mb-2" style={{ color: darkMode ? "#c4c7da" : "#6B6D85" }}>{tx(lang, "shareCardStyle")}</p>
@@ -22278,7 +22326,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       title={s.label}
                       className="w-9 h-9 rounded-full"
                       style={{
-                        backgroundImage: s.auto ? AUTO_STYLE_SWATCH : s.glossy
+                        backgroundImage: s.swatch ? s.swatch : s.glossy
                           ? `radial-gradient(circle at 32% 28%, rgba(255,255,255,0.75), transparent 45%), linear-gradient(135deg, ${s.colors[0]}, ${s.colors[1]})`
                           : `linear-gradient(135deg, ${s.colors[0]}, ${s.colors[1]})`,
                         border: shareDialogStyleId === s.id ? "3px solid #ffffff" : "2px solid rgba(0,0,0,0.15)",
@@ -24695,7 +24743,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {/* Actions avec leur texte (une icône seule, comme l'avion en papier, n'est pas
                       comprise par tout le monde). « Supprimer » est dans « Modifier ». */}
                   <button
-                    onClick={() => { setShareIncludePhone(false); setShareIncludeQty(false); setShareDialogStyleId(shareCardStyleId); setShareDialogProduct(p); }}
+                    onClick={() => { setShareIncludePhone(!!shopPhone); setShareBadge("none"); setShareOldPrice(""); setShareIncludeQty(false); setShareDialogStyleId(shareCardStyleId); setShareDialogProduct(p); }}
                     className="h-8 px-3 rounded-full flex items-center gap-1.5 text-[11px] font-bold"
                     style={{ background: darkMode ? "rgba(37,99,235,0.15)" : "#dbeafe", color: darkMode ? "#60a5fa" : "#2563eb" }}
                   >
@@ -29039,7 +29087,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         title={s.label}
                         className="w-10 h-10 rounded-full"
                         style={{
-                          backgroundImage: s.auto ? AUTO_STYLE_SWATCH : s.glossy
+                          backgroundImage: s.swatch ? s.swatch : s.glossy
                             ? `radial-gradient(circle at 32% 28%, rgba(255,255,255,0.75), transparent 45%), linear-gradient(135deg, ${s.colors[0]}, ${s.colors[1]})`
                             : `linear-gradient(135deg, ${s.colors[0]}, ${s.colors[1]})`,
                           border: shareCardStyleId === s.id ? `3px solid ${T.text}` : "2px solid rgba(0,0,0,0.15)",
