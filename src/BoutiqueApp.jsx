@@ -6866,8 +6866,19 @@ EXTRA_UI.data2 = { fr: "Nous ne vendons jamais vos données et ne faisons pas de
 EXTRA_UI.data3 = { fr: "L'équipe Boutipro ne consulte pas votre chiffre d'affaires ni le détail de vos ventes. Elle voit seulement votre compte, votre abonnement et un niveau d'activité (par exemple « 11 à 100 ventes ce mois-ci »).", en: "The Boutipro team does not look at your revenue or sales details. It only sees your account, your subscription and an activity level (for example \"11 to 100 sales this month\").", es: "El equipo de Boutipro no consulta su volumen de negocio ni el detalle de sus ventas. Solo ve su cuenta, su suscripción y un nivel de actividad (por ejemplo «11 a 100 ventas este mes»).", pt: "A equipa Boutipro não consulta o seu volume de negócios nem o detalhe das suas vendas. Vê apenas a sua conta, a sua subscrição e um nível de atividade (por exemplo «11 a 100 vendas este mês»).", de: "Das Boutipro-Team sieht sich weder Ihren Umsatz noch Ihre Verkaufsdetails an. Es sieht nur Ihr Konto, Ihr Abo und eine Aktivitätsstufe (z. B. „11 bis 100 Verkäufe diesen Monat“).", it: "Il team Boutipro non consulta il vostro fatturato né il dettaglio delle vendite. Vede solo il vostro account, l'abbonamento e un livello di attività (ad esempio «da 11 a 100 vendite questo mese»).", nl: "Het Boutipro-team bekijkt uw omzet en verkoopdetails niet. Het ziet alleen uw account, uw abonnement en een activiteitsniveau (bijvoorbeeld \"11 tot 100 verkopen deze maand\").", pl: "Zespół Boutipro nie przegląda Twojego obrotu ani szczegółów sprzedaży. Widzi tylko konto, subskrypcję i poziom aktywności (np. „11–100 sprzedaży w tym miesiącu”).", ru: "Команда Boutipro не смотрит вашу выручку и детали продаж. Она видит только ваш аккаунт, подписку и уровень активности (например, «11–100 продаж в этом месяце»).", tr: "Boutipro ekibi cironuza ve satış ayrıntılarınıza bakmaz. Yalnızca hesabınızı, aboneliğinizi ve bir etkinlik düzeyini görür (örneğin \"bu ay 11-100 satış\").", ar: "لا يطّلع فريق Boutipro على رقم أعمالكم ولا على تفاصيل مبيعاتكم. يرى فقط حسابكم واشتراككم ومستوى نشاط (مثلًا «من 11 إلى 100 بيع هذا الشهر»).", hi: "Boutipro टीम आपकी आय या बिक्री का विवरण नहीं देखती। वह केवल आपका खाता, सदस्यता और गतिविधि का स्तर देखती है (जैसे \"इस महीने 11 से 100 बिक्री\")।", bn: "Boutipro দল আপনার আয় বা বিক্রির বিস্তারিত দেখে না। শুধু আপনার অ্যাকাউন্ট, সাবস্ক্রিপশন ও কাজের মাত্রা দেখে (যেমন \"এ মাসে ১১–১০০ বিক্রি\")।", ur: "Boutipro ٹیم آپ کی آمدنی یا فروخت کی تفصیل نہیں دیکھتی۔ وہ صرف آپ کا اکاؤنٹ، سبسکرپشن اور سرگرمی کی سطح دیکھتی ہے (مثلاً \"اس مہینے 11 سے 100 فروخت\")۔", ta: "Boutipro குழு உங்கள் வருவாயையோ விற்பனை விவரங்களையோ பார்ப்பதில்லை. உங்கள் கணக்கு, சந்தா, செயல்பாட்டு அளவு (எ.கா. \"இந்த மாதம் 11–100 விற்பனை\") மட்டுமே பார்க்கும்.", te: "Boutipro బృందం మీ ఆదాయం లేదా అమ్మకాల వివరాలు చూడదు. మీ ఖాతా, సబ్‌స్క్రిప్షన్, కార్యకలాప స్థాయి (ఉదా. \"ఈ నెల 11–100 అమ్మకాలు\") మాత్రమే చూస్తుంది.", th: "ทีม Boutipro ไม่ดูรายได้หรือรายละเอียดการขายของคุณ เห็นเพียงบัญชี การสมัครสมาชิก และระดับกิจกรรม (เช่น \"11–100 รายการเดือนนี้\")", zh: "Boutipro 团队不会查看您的营业额或销售明细，只能看到您的账户、订阅和活跃程度（例如“本月 11–100 笔销售”）。", ja: "Boutipro チームは売上高や販売の詳細を見ません。見えるのはアカウント、プラン、活動レベル（例：「今月の販売 11〜100 件」）だけです。", ko: "Boutipro 팀은 매출이나 판매 세부 내용을 보지 않습니다. 계정, 구독, 활동 수준(예: \"이번 달 11~100건 판매\")만 봅니다.", id: "Tim Boutipro tidak melihat omzet atau detail penjualan Anda. Tim hanya melihat akun, langganan, dan tingkat aktivitas (misalnya \"11–100 penjualan bulan ini\").", vi: "Đội ngũ Boutipro không xem doanh thu hay chi tiết bán hàng của quý vị, chỉ thấy tài khoản, gói đăng ký và mức hoạt động (ví dụ \"11–100 giao dịch tháng này\").", tl: "Hindi tinitingnan ng Boutipro team ang inyong kita o detalye ng benta. Ang nakikita lang nito ay ang account, subscription at antas ng aktibidad (hal. \"11 hanggang 100 benta ngayong buwan\").", sw: "Timu ya Boutipro haiangalii mapato wala maelezo ya mauzo yenu. Inaona tu akaunti, usajili na kiwango cha shughuli (mfano \"mauzo 11 hadi 100 mwezi huu\").", ha: "Ƙungiyar Boutipro ba ta duba kuɗin shigarku ko cikakkun bayanan cinikinku. Tana ganin asusunku, biyan kuɗin shiga da matakin aiki kawai (misali \"ciniki 11 zuwa 100 a wannan wata\").", yo: "Ẹgbẹ́ Boutipro kì í wo owó tí ẹ ń wọlé tàbí kúlẹ̀kúlẹ̀ títà yín. Àkáǹtì yín, ìforúkọsílẹ̀ àti ìpele iṣẹ́ nìkan ni ó ń rí (fún àpẹẹrẹ \"títà 11 sí 100 ní oṣù yìí\").", zu: "Ithimba le-Boutipro alibuki imali engenayo noma imininingwane yokuthengisa. Libona i-akhawunti, okubhalisile nezinga lomsebenzi kuphela (isib. \"ukuthengisa oku-11 kuya ku-100 kule nyanga\").", am: "የBoutipro ቡድን ገቢዎንም የሽያጭ ዝርዝርዎንም አያይም። የሚያየው መለያዎን፣ ምዝገባዎንና የእንቅስቃሴ ደረጃን ብቻ ነው (ለምሳሌ «በዚህ ወር 11–100 ሽያጭ»)።", bm: "Boutipro jɛkulu tɛ aw ka sɔrɔ wala aw ka feereli kunnafoni kɔnɔnaw lajɛ. A bɛ aw ka jatebɔsɛbɛn, aw ka abonnement ani baara hakɛ dɔrɔn de ye (misali la « feereli 11 ka se 100 ma nin kalo in na »).", wo: "Ekib Boutipro seetul sa xaalis bu dugg walla sa jaay ci ni mu tollu. Dafay gis rekk sa kont, sa abonnement ak sa dayo liggéey (misaal « 11 ba 100 jaay weer wii »)." };
 EXTRA_UI.data4 = { fr: "Besoin d'aide ? C'est vous qui ouvrez l'accès au support, pour 24 h, et vous voyez chaque consultation.", en: "Need help? You open access for support, for 24 h, and you see every viewing.", es: "¿Necesita ayuda? Usted abre el acceso al soporte durante 24 h y ve cada consulta.", pt: "Precisa de ajuda? É você quem abre o acesso ao suporte, por 24 h, e vê cada consulta.", de: "Brauchen Sie Hilfe? Sie öffnen dem Support den Zugriff für 24 Std. und sehen jede Einsicht.", it: "Serve aiuto? Siete voi ad aprire l'accesso al supporto, per 24 h, e vedete ogni consultazione.", nl: "Hulp nodig? U geeft support zelf 24 uur toegang en ziet elke inzage.", pl: "Potrzebujesz pomocy? To Ty otwierasz dostęp wsparciu na 24 h i widzisz każde przeglądanie.", ru: "Нужна помощь? Вы сами открываете доступ поддержке на 24 ч и видите каждый просмотр.", tr: "Yardım mı lazım? Desteğe 24 saatlik erişimi siz açarsınız ve her görüntülemeyi görürsünüz.", ar: "تحتاجون مساعدة؟ أنتم من يفتح الوصول للدعم لمدة 24 ساعة، وترون كل اطّلاع.", hi: "मदद चाहिए? सहायता के लिए 24 घंटे की पहुँच आप ही खोलते हैं, और हर बार देखे जाने की जानकारी देखते हैं।", bn: "সাহায্য দরকার? আপনিই ২৪ ঘণ্টার জন্য সহায়তা দলকে অ্যাক্সেস দেন, এবং প্রতিবার দেখা আপনি দেখতে পান।", ur: "مدد چاہیے؟ سپورٹ کے لیے 24 گھنٹے کی رسائی آپ ہی کھولتے ہیں، اور ہر بار دیکھے جانے کو آپ دیکھتے ہیں۔", ta: "உதவி வேண்டுமா? 24 மணி நேர அணுகலை நீங்களே திறக்கிறீர்கள்; ஒவ்வொரு பார்வையும் உங்களுக்குத் தெரியும்.", te: "సహాయం కావాలా? 24 గంటల యాక్సెస్‌ను మీరే ఇస్తారు, ప్రతి వీక్షణ మీకు కనిపిస్తుంది.", th: "ต้องการความช่วยเหลือ? คุณเป็นผู้เปิดสิทธิ์ให้ฝ่ายช่วยเหลือ 24 ชม. และเห็นทุกครั้งที่มีการดู", zh: "需要帮助？由您为客服开放 24 小时访问权限，每次查看您都能看到。", ja: "サポートが必要なら、24時間のアクセスを許可するのはあなた自身で、閲覧はすべて記録として見られます。", ko: "도움이 필요하신가요? 지원팀 접근은 귀하가 24시간 동안 직접 허용하며, 모든 열람 기록을 볼 수 있습니다.", id: "Perlu bantuan? Anda sendiri yang membuka akses untuk dukungan selama 24 jam, dan setiap peninjauan terlihat oleh Anda.", vi: "Cần hỗ trợ? Chính quý vị mở quyền truy cập cho bộ phận hỗ trợ trong 24 giờ, và thấy từng lần xem.", tl: "Kailangan ng tulong? Kayo ang nagbubukas ng access para sa suporta nang 24 oras, at nakikita ninyo ang bawat pagtingin.", sw: "Mnahitaji msaada? Ni nyinyi mnaofungua ufikiaji kwa msaada kwa saa 24, na mnaona kila mara wanapoangalia.", ha: "Kuna buƙatar taimako? Ku ne kuke buɗe wa tallafi damar shiga na awa 24, kuma kuna ganin kowane lokacin da aka duba.", yo: "Ṣé ẹ nílò ìrànlọ́wọ́? Ẹ̀yin ni ẹ ń ṣí ìwọlé fún àwọn olùrànlọ́wọ́ fún wákàtí 24, ẹ sì ń rí gbogbo ìgbà tí wọ́n bá wò ó.", zu: "Nidinga usizo? Yinina enivulela usizo ukufinyelela amahora angu-24, futhi niyakubona konke ukubuka.", am: "እገዛ ይፈልጋሉ? ለድጋፍ የ24 ሰዓት መዳረሻ የሚከፍቱት እርስዎ ነዎት፤ እያንዳንዱን እይታ ያያሉ።", bm: "Aw mago bɛ dɛmɛ na wa? Aw yɛrɛ de bɛ donni dayɛlɛ dɛmɛbagaw ye lɛrɛ 24 kɔnɔ, aw bɛ lajɛli bɛɛ ye.", wo: "Soxla ngeen ndimbal? Yéen ñoo koy ubbil ndimbal diirub 24 waxtu, te dingeen gis bépp seet." };
 EXTRA_UI.data5 = { fr: "Vos données sont chiffrées pendant leur transfert et sauvegardées en ligne : si vous perdez votre téléphone, vous ne perdez rien.", en: "Your data is encrypted in transit and backed up online: if you lose your phone, you lose nothing.", es: "Sus datos se cifran durante la transferencia y se guardan en línea: si pierde su teléfono, no pierde nada.", pt: "Os seus dados são encriptados durante a transferência e guardados online: se perder o telemóvel, não perde nada.", de: "Ihre Daten werden bei der Übertragung verschlüsselt und online gesichert: Wenn Sie Ihr Telefon verlieren, verlieren Sie nichts.", it: "I vostri dati sono cifrati durante il trasferimento e salvati online: se perdete il telefono, non perdete nulla.", nl: "Uw gegevens worden versleuteld verzonden en online bewaard: verliest u uw telefoon, dan verliest u niets.", pl: "Twoje dane są szyfrowane podczas przesyłania i zapisywane online: zgubisz telefon — nic nie tracisz.", ru: "Ваши данные шифруются при передаче и хранятся онлайн: потеряете телефон — ничего не потеряете.", tr: "Verileriniz aktarım sırasında şifrelenir ve çevrimiçi yedeklenir: telefonunuzu kaybetseniz de hiçbir şey kaybetmezsiniz.", ar: "بياناتكم مشفّرة أثناء نقلها ومحفوظة على الإنترنت: إذا ضاع هاتفكم لا تضيع بياناتكم.", hi: "आपका डेटा भेजते समय एन्क्रिप्ट होता है और ऑनलाइन सुरक्षित रहता है: फ़ोन खो जाए तो भी कुछ नहीं खोता।", bn: "আপনার তথ্য পাঠানোর সময় এনক্রিপ্ট হয় এবং অনলাইনে সংরক্ষিত থাকে: ফোন হারালেও কিছু হারাবেন না।", ur: "آپ کا ڈیٹا بھیجتے وقت خفیہ کیا جاتا ہے اور آن لائن محفوظ رہتا ہے: فون گم ہو جائے تو بھی کچھ ضائع نہیں ہوتا۔", ta: "உங்கள் தரவு அனுப்பும்போது குறியாக்கம் செய்யப்பட்டு இணையத்தில் சேமிக்கப்படுகிறது: தொலைபேசி தொலைந்தாலும் எதுவும் இழக்க மாட்டீர்கள்.", te: "మీ డేటా పంపేటప్పుడు ఎన్‌క్రిప్ట్ అవుతుంది, ఆన్‌లైన్‌లో భద్రంగా ఉంటుంది: ఫోన్ పోయినా ఏమీ పోదు.", th: "ข้อมูลของคุณถูกเข้ารหัสระหว่างส่งและสำรองไว้ออนไลน์ หากโทรศัพท์หายก็ไม่สูญเสียอะไร", zh: "您的数据在传输时加密并在线备份：手机丢了，数据也不会丢。", ja: "データは送信時に暗号化され、オンラインに保存されます。スマホをなくしても何も失いません。", ko: "데이터는 전송 중 암호화되고 온라인에 백업됩니다. 휴대폰을 잃어버려도 잃는 것은 없습니다.", id: "Data Anda dienkripsi saat dikirim dan dicadangkan secara online: jika ponsel hilang, data tidak ikut hilang.", vi: "Dữ liệu được mã hóa khi truyền và sao lưu trực tuyến: mất điện thoại cũng không mất gì.", tl: "Naka-encrypt ang inyong data habang ipinapadala at naka-back up online: mawala man ang telepono, walang mawawala.", sw: "Data zenu husimbwa wakati wa kutumwa na huhifadhiwa mtandaoni: mkipoteza simu, hampotezi chochote.", ha: "Ana ɓoye bayananku yayin tura su kuma ana adana su a intanet: idan wayarku ta ɓace, ba abin da zai ɓace.", yo: "A ń pa dátà yín mọ́ nígbà tí a bá ń fi ránṣẹ́, a sì ń tọ́jú rẹ̀ lórí íntánẹ́ẹ̀tì: bí fóònù yín bá sọnù, ẹ kò ní pàdánù nǹkan kan.", zu: "Idatha yenu ifihlwa lapho ithunyelwa futhi igcinwa ku-inthanethi: uma ulahlekelwa yifoni, awulahlekelwa lutho.", am: "መረጃዎ ሲላክ ይመሰጠራል በመስመር ላይም ይቀመጣል፦ ስልክዎ ቢጠፋም ምንም አያጡም።", bm: "Aw ka kunnafoniw bɛ dogo u cili waati la ani u bɛ mara ɛntɛrinɛti kan: ni aw ka telefɔni tununa, foyi tɛ tunun.", wo: "Sa xibaar dañuy nëbbu bu ñuy yónni te dañu ko denc ci ɛntɛrnet: bu sa telefon réeree, dara du réer." };
-EXTRA_UI.data6 = { fr: "Vous pouvez demander à tout moment la suppression de votre compte et de toutes vos données.", en: "You can ask at any time for your account and all your data to be deleted.", es: "Puede pedir en cualquier momento que se eliminen su cuenta y todos sus datos.", pt: "Pode pedir a qualquer momento a eliminação da sua conta e de todos os seus dados.", de: "Sie können jederzeit die Löschung Ihres Kontos und aller Ihrer Daten verlangen.", it: "Potete chiedere in qualsiasi momento la cancellazione del vostro account e di tutti i vostri dati.", nl: "U kunt op elk moment vragen om uw account en al uw gegevens te verwijderen.", pl: "W każdej chwili możesz poprosić o usunięcie konta i wszystkich danych.", ru: "Вы можете в любой момент запросить удаление аккаунта и всех данных.", tr: "Hesabınızın ve tüm verilerinizin silinmesini istediğiniz zaman talep edebilirsiniz.", ar: "يمكنكم في أي وقت طلب حذف حسابكم وكل بياناتكم.", hi: "आप कभी भी अपना खाता और पूरा डेटा मिटाने का अनुरोध कर सकते हैं।", bn: "আপনি যেকোনো সময় অ্যাকাউন্ট ও সব তথ্য মুছে ফেলার অনুরোধ করতে পারেন।", ur: "آپ کسی بھی وقت اپنا اکاؤنٹ اور تمام ڈیٹا حذف کرنے کی درخواست کر سکتے ہیں۔", ta: "எப்போது வேண்டுமானாலும் உங்கள் கணக்கையும் எல்லாத் தரவையும் நீக்கக் கோரலாம்.", te: "ఎప్పుడైనా మీ ఖాతా, మొత్తం డేటాను తొలగించమని అడగవచ్చు.", th: "คุณขอให้ลบบัญชีและข้อมูลทั้งหมดได้ทุกเมื่อ", zh: "您可随时要求删除您的账户及全部数据。", ja: "アカウントとすべてのデータの削除をいつでも依頼できます。", ko: "언제든지 계정과 모든 데이터 삭제를 요청할 수 있습니다.", id: "Anda dapat meminta penghapusan akun dan seluruh data kapan saja.", vi: "Quý vị có thể yêu cầu xóa tài khoản và toàn bộ dữ liệu bất cứ lúc nào.", tl: "Maaari ninyong hilingin anumang oras na burahin ang inyong account at lahat ng data.", sw: "Mnaweza kuomba wakati wowote akaunti yenu na data zote zifutwe.", ha: "Kuna iya neman a goge asusunku da duk bayananku a kowane lokaci.", yo: "Ẹ lè béèrè nígbàkúgbà pé kí a pa àkáǹtì yín àti gbogbo dátà yín rẹ́.", zu: "Ningacela noma nini ukuthi i-akhawunti yenu nayo yonke idatha isuswe.", am: "መለያዎና ሁሉም መረጃዎ እንዲሰረዝ በማንኛውም ጊዜ መጠየቅ ይችላሉ።", bm: "Aw bɛ se ka a ɲini waati o waati ko aw ka jatebɔsɛbɛn ni aw ka kunnafoniw bɛɛ ka jɔsi.", wo: "Mën ngeen laaj saa yu ngeen bëggee ñu far sa kont ak sa xibaar yépp." };
+EXTRA_UI.data6 = { fr: "Vous pouvez supprimer votre compte et toutes vos données à tout moment, dans Paramètres › Gérer le compte.", en: "You can delete your account and all your data at any time, in Settings › Manage account.", es: "Puede eliminar su cuenta y todos sus datos en cualquier momento, en Ajustes › Gestionar la cuenta.", pt: "Pode eliminar a sua conta e todos os seus dados a qualquer momento, em Definições › Gerir a conta.", de: "Sie können Ihr Konto und alle Ihre Daten jederzeit löschen, unter Einstellungen › Konto verwalten.", it: "Potete eliminare il vostro account e tutti i dati in qualsiasi momento, in Impostazioni › Gestisci account.", nl: "U kunt uw account en al uw gegevens altijd verwijderen, via Instellingen › Account beheren.", pl: "W każdej chwili można usunąć konto i wszystkie dane w Ustawienia › Zarządzaj kontem.", ru: "Вы можете в любой момент удалить аккаунт и все данные в Настройки › Управление аккаунтом.", tr: "Hesabınızı ve tüm verilerinizi istediğiniz zaman Ayarlar › Hesabı yönet bölümünden silebilirsiniz.", ar: "يمكنكم حذف حسابكم وجميع بياناتكم في أي وقت من الإعدادات › إدارة الحساب.", hi: "आप कभी भी सेटिंग्स › खाता प्रबंधन में अपना खाता और सारा डेटा हटा सकते हैं।", bn: "আপনি যেকোনো সময় সেটিংস › অ্যাকাউন্ট পরিচালনা থেকে অ্যাকাউন্ট ও সব ডেটা মুছতে পারেন।", ur: "آپ کسی بھی وقت ترتیبات › اکاؤنٹ کا انتظام میں اپنا اکاؤنٹ اور تمام ڈیٹا حذف کر سکتے ہیں۔", ta: "அமைப்புகள் › கணக்கை நிர்வகி பகுதியில் எப்போது வேண்டுமானாலும் கணக்கையும் எல்லா தரவையும் நீக்கலாம்.", te: "సెట్టింగ్‌లు › ఖాతా నిర్వహణలో ఎప్పుడైనా మీ ఖాతాను, మొత్తం డేటాను తొలగించవచ్చు.", th: "คุณลบบัญชีและข้อมูลทั้งหมดได้ทุกเมื่อ ที่ การตั้งค่า › จัดการบัญชี", zh: "您可以随时在 设置 › 管理账户 中删除账户及全部数据。", ja: "設定 › アカウント管理 から、いつでもアカウントと全データを削除できます。", ko: "설정 › 계정 관리에서 언제든지 계정과 모든 데이터를 삭제할 수 있습니다.", id: "Anda dapat menghapus akun dan semua data kapan saja di Pengaturan › Kelola akun.", vi: "Bạn có thể xóa tài khoản và mọi dữ liệu bất cứ lúc nào trong Cài đặt › Quản lý tài khoản.", tl: "Maaari ninyong burahin ang account at lahat ng data anumang oras sa Settings › Pamahalaan ang account.", sw: "Unaweza kufuta akaunti yako na data yote wakati wowote, kwenye Mipangilio › Simamia akaunti.", ha: "Kuna iya goge asusunku da duk bayananku a kowane lokaci, a Saituna › Sarrafa asusu.", yo: "Ẹ lè pa àkọọ́lẹ̀ yín àti gbogbo dátà yín rẹ́ nígbàkigbà, ní Ètò › Ṣàkóso àkọọ́lẹ̀.", zu: "Ungasusa i-akhawunti yakho nayo yonke idatha noma nini, ku-Izilungiselelo › Phatha i-akhawunti.", am: "በማንኛውም ጊዜ በቅንብሮች › መለያ አስተዳድር ውስጥ መለያዎንና ሁሉንም መረጃ መሰረዝ ይችላሉ።", bm: "Aw bɛ se ka aw ka jatebɔsɛbɛn ni aw ka kunnafoniw bɛɛ jɔsi waati o waati, Labɛnw › Jatebɔsɛbɛn ɲɛnabɔ kɔnɔ.", wo: "Mën ngeen far seen compte ak seeni xibaar yépp saa su nekk, ci Paramètres › Saytu compte bi." };
 EXTRA_UI.dataReadPolicy = { fr: "Lire la politique de confidentialité", en: "Read the privacy policy", es: "Leer la política de privacidad", pt: "Ler a política de privacidade", de: "Datenschutzerklärung lesen", it: "Leggi l'informativa sulla privacy", nl: "Privacybeleid lezen", pl: "Przeczytaj politykę prywatności", ru: "Прочитать политику конфиденциальности", tr: "Gizlilik politikasını oku", ar: "قراءة سياسة الخصوصية", hi: "गोपनीयता नीति पढ़ें", bn: "গোপনীয়তা নীতি পড়ুন", ur: "رازداری کی پالیسی پڑھیں", ta: "தனியுரிமைக் கொள்கையைப் படிக்கவும்", te: "గోప్యతా విధానం చదవండి", th: "อ่านนโยบายความเป็นส่วนตัว", zh: "阅读隐私政策", ja: "プライバシーポリシーを読む", ko: "개인정보 처리방침 읽기", id: "Baca kebijakan privasi", vi: "Đọc chính sách quyền riêng tư", tl: "Basahin ang patakaran sa privacy", sw: "Soma sera ya faragha", ha: "Karanta manufar sirri", yo: "Ka ìlànà àṣírí", zu: "Funda inqubomgomo yobumfihlo", am: "የግላዊነት ፖሊሲውን ያንብቡ", bm: "Gundo marali sariya kalan", wo: "Jàng politig sutura bi" };
+EXTRA_UI.aiToggleTitle = { fr: "Assistant IA", en: "AI assistant", es: "Asistente IA", pt: "Assistente IA", de: "KI-Assistent", it: "Assistente IA", nl: "AI-assistent", pl: "Asystent AI", ru: "ИИ-помощник", tr: "Yapay zekâ asistanı", ar: "المساعد الذكي", hi: "AI सहायक", bn: "AI সহকারী", ur: "AI معاون", ta: "AI உதவியாளர்", te: "AI సహాయకుడు", th: "ผู้ช่วย AI", zh: "AI 助手", ja: "AIアシスタント", ko: "AI 도우미", id: "Asisten AI", vi: "Trợ lý AI", tl: "AI assistant", sw: "Msaidizi wa AI", ha: "Mataimakin AI", yo: "Olùrànlọ́wọ́ AI", zu: "Umsizi we-AI", am: "የAI ረዳት", bm: "AI dɛmɛbaga", wo: "Ndimbalu AI" };
+EXTRA_UI.aiToggleDesc = { fr: "Activé : quand vous posez une question, elle est envoyée avec les informations utiles de votre commerce à un service d'IA (Google Gemini, ou en secours Groq ou Cohere). Désactivé : l'assistant disparaît de l'application, pour vous et votre personnel.", en: "On: when you ask a question, it is sent with the useful information about your business to an AI service (Google Gemini, or Groq or Cohere as backup). Off: the assistant disappears from the app, for you and your staff.", es: "Activado: cuando hace una pregunta, se envía con la información útil de su comercio a un servicio de IA (Google Gemini, o Groq o Cohere como respaldo). Desactivado: el asistente desaparece de la aplicación, para usted y su personal.", pt: "Ativado: quando faz uma pergunta, ela é enviada com as informações úteis do seu comércio a um serviço de IA (Google Gemini, ou Groq ou Cohere como reserva). Desativado: o assistente desaparece da aplicação, para si e para o seu pessoal.", de: "An: Wenn Sie eine Frage stellen, wird sie mit den nötigen Angaben zu Ihrem Geschäft an einen KI-Dienst gesendet (Google Gemini, ersatzweise Groq oder Cohere). Aus: Der Assistent verschwindet aus der App, für Sie und Ihr Personal.", it: "Attivo: quando fate una domanda, viene inviata con le informazioni utili della vostra attività a un servizio di IA (Google Gemini, o Groq o Cohere come riserva). Disattivo: l'assistente scompare dall'app, per voi e per il personale.", nl: "Aan: als u een vraag stelt, wordt die met de nodige gegevens van uw zaak naar een AI-dienst gestuurd (Google Gemini, of als reserve Groq of Cohere). Uit: de assistent verdwijnt uit de app, voor u en uw personeel.", pl: "Włączony: pytanie jest wysyłane wraz z potrzebnymi informacjami o firmie do usługi AI (Google Gemini, awaryjnie Groq lub Cohere). Wyłączony: asystent znika z aplikacji, dla Państwa i personelu.", ru: "Включено: ваш вопрос отправляется вместе с нужными данными о вашем бизнесе в ИИ-сервис (Google Gemini, в резерве Groq или Cohere). Выключено: помощник исчезает из приложения для вас и вашего персонала.", tr: "Açık: bir soru sorduğunuzda, işletmenizle ilgili gerekli bilgilerle birlikte bir yapay zekâ hizmetine (Google Gemini, yedek olarak Groq veya Cohere) gönderilir. Kapalı: asistan sizin ve personelinizin uygulamasından kaybolur.", ar: "مفعّل: عند طرح سؤال، يُرسَل مع المعلومات اللازمة عن تجارتكم إلى خدمة ذكاء اصطناعي (Google Gemini، أو Groq أو Cohere كاحتياط). معطّل: يختفي المساعد من التطبيق لكم ولموظفيكم.", hi: "चालू: जब आप सवाल पूछते हैं, तो वह आपके व्यापार की ज़रूरी जानकारी के साथ एक AI सेवा (Google Gemini, या बैकअप में Groq या Cohere) को भेजा जाता है। बंद: सहायक आपके और आपके कर्मचारियों के लिए ऐप से हट जाता है।", bn: "চালু: আপনি প্রশ্ন করলে তা আপনার ব্যবসার প্রয়োজনীয় তথ্যসহ একটি AI সেবায় (Google Gemini, বা বিকল্প হিসেবে Groq বা Cohere) পাঠানো হয়। বন্ধ: আপনার ও কর্মীদের অ্যাপ থেকে সহকারী সরে যায়।", ur: "آن: جب آپ سوال پوچھتے ہیں تو وہ آپ کے کاروبار کی ضروری معلومات کے ساتھ ایک AI سروس (Google Gemini، یا متبادل کے طور پر Groq یا Cohere) کو بھیجا جاتا ہے۔ آف: معاون آپ اور آپ کے عملے کی ایپ سے ہٹ جاتا ہے۔", ta: "இயக்கத்தில்: நீங்கள் கேள்வி கேட்டால், உங்கள் வணிகத்தின் தேவையான தகவலுடன் AI சேவைக்கு (Google Gemini, மாற்றாக Groq அல்லது Cohere) அனுப்பப்படும். அணைத்தால்: உங்களுக்கும் பணியாளர்களுக்கும் உதவியாளர் மறைந்துவிடும்.", te: "ఆన్: మీరు ప్రశ్న అడిగితే, మీ వ్యాపారానికి అవసరమైన సమాచారంతో AI సేవకు (Google Gemini, ప్రత్యామ్నాయంగా Groq లేదా Cohere) పంపబడుతుంది. ఆఫ్: మీకు మరియు మీ సిబ్బందికి సహాయకుడు యాప్ నుండి తొలగిపోతుంది.", th: "เปิด: เมื่อคุณถามคำถาม คำถามจะถูกส่งพร้อมข้อมูลที่จำเป็นของร้านไปยังบริการ AI (Google Gemini หรือสำรองเป็น Groq หรือ Cohere) ปิด: ผู้ช่วยจะหายไปจากแอปสำหรับคุณและพนักงาน", zh: "开启：您提问时，问题会连同您店铺的必要信息发送给 AI 服务（Google Gemini，备用 Groq 或 Cohere）。关闭：您和员工的应用中将不再显示助手。", ja: "オン：質問すると、お店の必要な情報とともにAIサービス（Google Gemini、予備としてGroqまたはCohere）に送信されます。オフ：あなたとスタッフのアプリからアシスタントが消えます。", ko: "켜짐: 질문하면 매장에 필요한 정보와 함께 AI 서비스(Google Gemini, 예비로 Groq 또는 Cohere)로 전송됩니다. 꺼짐: 본인과 직원의 앱에서 도우미가 사라집니다.", id: "Aktif: saat Anda bertanya, pertanyaan dikirim bersama informasi usaha yang diperlukan ke layanan AI (Google Gemini, atau cadangan Groq atau Cohere). Nonaktif: asisten hilang dari aplikasi untuk Anda dan staf.", vi: "Bật: khi bạn đặt câu hỏi, câu hỏi được gửi kèm thông tin cần thiết về cửa hàng đến dịch vụ AI (Google Gemini, dự phòng Groq hoặc Cohere). Tắt: trợ lý biến mất khỏi ứng dụng của bạn và nhân viên.", tl: "Naka-on: kapag nagtanong kayo, ipinapadala ito kasama ang kailangang impormasyon ng negosyo sa isang AI service (Google Gemini, o Groq o Cohere bilang reserba). Naka-off: mawawala ang assistant sa app para sa inyo at sa staff.", sw: "Imewashwa: ukiuliza swali, hutumwa pamoja na taarifa muhimu za biashara yako kwa huduma ya AI (Google Gemini, au Groq au Cohere kama akiba). Imezimwa: msaidizi hutoweka kwenye programu kwako na wafanyakazi wako.", ha: "A kunne: idan kun yi tambaya, ana aika ta tare da bayanan kasuwancinku da ake bukata zuwa sabis na AI (Google Gemini, ko Groq ko Cohere a matsayin madadin). A kashe: mataimakin zai bace daga manhajar ku da ta ma'aikatanku.", yo: "Ó wà ní títàn: tí ẹ bá béèrè ìbéèrè, a máa fi ránṣẹ́ pẹ̀lú ìsọfúnni tó yẹ nípa ilé-iṣẹ́ yín sí iṣẹ́ AI (Google Gemini, tàbí Groq tàbí Cohere gẹ́gẹ́ bí àfidípò). Ó wà ní pípa: olùrànlọ́wọ́ yóò pòórá nínú áàpù fún yín àti òṣìṣẹ́ yín.", zu: "Kuvuliwe: uma ubuza umbuzo, uthunyelwa kanye nolwazi oludingekayo lwebhizinisi lakho kusevisi ye-AI (Google Gemini, noma i-Groq noma i-Cohere njengesipele). Kuvaliwe: umsizi uyanyamalala kuhlelo lwakho nolwabasebenzi bakho.", am: "በርቷል፦ ጥያቄ ሲጠይቁ ከንግድዎ አስፈላጊ መረጃ ጋር ወደ AI አገልግሎት (Google Gemini ወይም በተጠባባቂ Groq ወይም Cohere) ይላካል። ጠፍቷል፦ ረዳቱ ለእርስዎና ለሠራተኞችዎ ከመተግበሪያው ይጠፋል።", bm: "A bɛ yeelen: ni aw ye ɲininkali kɛ, a bɛ ci ni aw ka jago kunnafoni wajibiyalenw ye ka taa AI baara dɔ ma (Google Gemini, walima Groq wala Cohere ni fɔlɔ ma se). A bɛ faga: dɛmɛbaga bɛ bɔ application kɔnɔ aw ni aw ka baarakɛlaw bolo.", wo: "Dafa taal: bu ngeen laajee, dañu koy yónnee ak xibaar yi soxla ci seen njaay ci benn liggéeyu AI (Google Gemini, walla Groq walla Cohere su soxlaa). Dafa fey: ndimbal bi dina far ci app bi ngir yéen ak seeni liggéeykat." };
+EXTRA_UI.delTitle = { fr: "Supprimer mon compte", en: "Delete my account", es: "Eliminar mi cuenta", pt: "Eliminar a minha conta", de: "Mein Konto löschen", it: "Elimina il mio account", nl: "Mijn account verwijderen", pl: "Usuń moje konto", ru: "Удалить мой аккаунт", tr: "Hesabımı sil", ar: "حذف حسابي", hi: "मेरा खाता हटाएँ", bn: "আমার অ্যাকাউন্ট মুছুন", ur: "میرا اکاؤنٹ حذف کریں", ta: "என் கணக்கை நீக்கு", te: "నా ఖాతాను తొలగించు", th: "ลบบัญชีของฉัน", zh: "删除我的账户", ja: "アカウントを削除", ko: "내 계정 삭제", id: "Hapus akun saya", vi: "Xóa tài khoản của tôi", tl: "Burahin ang aking account", sw: "Futa akaunti yangu", ha: "Goge asusuna", yo: "Pa àkọọ́lẹ̀ mi rẹ́", zu: "Susa i-akhawunti yami", am: "መለያዬን ሰርዝ", bm: "N ka jatebɔsɛbɛn jɔsi", wo: "Far sama compte" };
+EXTRA_UI.delDesc = { fr: "Supprime définitivement votre compte, tous vos commerces, ventes, stock, dettes, caisse, personnel, sauvegardes et photos. Cette action est impossible à annuler.", en: "Permanently deletes your account and all your businesses, sales, stock, debts, cash, staff, backups and photos. This cannot be undone.", es: "Elimina definitivamente su cuenta y todos sus comercios, ventas, stock, deudas, caja, personal, copias de seguridad y fotos. No se puede deshacer.", pt: "Elimina definitivamente a sua conta e todos os seus comércios, vendas, stock, dívidas, caixa, pessoal, cópias de segurança e fotos. Não pode ser anulado.", de: "Löscht Ihr Konto und alle Geschäfte, Verkäufe, Bestände, Schulden, Kasse, Personal, Sicherungen und Fotos endgültig. Dies kann nicht rückgängig gemacht werden.", it: "Elimina definitivamente il vostro account e tutte le attività, vendite, scorte, debiti, cassa, personale, backup e foto. Non si può annullare.", nl: "Verwijdert uw account en al uw zaken, verkopen, voorraad, schulden, kas, personeel, back-ups en foto's definitief. Dit kan niet ongedaan worden gemaakt.", pl: "Trwale usuwa konto oraz wszystkie firmy, sprzedaż, zapasy, długi, kasę, personel, kopie zapasowe i zdjęcia. Tego nie można cofnąć.", ru: "Безвозвратно удаляет ваш аккаунт и все магазины, продажи, склад, долги, кассу, персонал, резервные копии и фото. Отменить нельзя.", tr: "Hesabınızı ve tüm işletmelerinizi, satışlarınızı, stoğunuzu, borçlarınızı, kasanızı, personelinizi, yedeklerinizi ve fotoğraflarınızı kalıcı olarak siler. Geri alınamaz.", ar: "يحذف نهائياً حسابكم وكل متاجركم ومبيعاتكم ومخزونكم وديونكم وصندوقكم وموظفيكم ونسخكم الاحتياطية وصوركم. لا يمكن التراجع.", hi: "आपका खाता और आपके सभी व्यापार, बिक्री, स्टॉक, उधार, कैश, कर्मचारी, बैकअप और फ़ोटो हमेशा के लिए हटा देता है। इसे वापस नहीं किया जा सकता।", bn: "আপনার অ্যাকাউন্ট এবং সব ব্যবসা, বিক্রি, স্টক, বাকি, ক্যাশ, কর্মী, ব্যাকআপ ও ছবি স্থায়ীভাবে মুছে দেয়। এটি ফেরানো যাবে না।", ur: "آپ کا اکاؤنٹ اور تمام کاروبار، فروخت، اسٹاک، ادھار، کیش، عملہ، بیک اپ اور تصاویر مستقل طور پر حذف کر دیتا ہے۔ اسے واپس نہیں کیا جا سکتا۔", ta: "உங்கள் கணக்கு மற்றும் அனைத்து வணிகங்கள், விற்பனை, இருப்பு, கடன்கள், பணம், பணியாளர்கள், காப்புப்பிரதிகள், புகைப்படங்களை நிரந்தரமாக நீக்கும். திரும்பப் பெற முடியாது.", te: "మీ ఖాతాను మరియు అన్ని వ్యాపారాలు, అమ్మకాలు, స్టాక్, బాకీలు, నగదు, సిబ్బంది, బ్యాకప్‌లు, ఫోటోలను శాశ్వతంగా తొలగిస్తుంది. రద్దు చేయలేరు.", th: "ลบบัญชีและร้านค้า ยอดขาย สต็อก หนี้ เงินสด พนักงาน ข้อมูลสำรอง และรูปภาพทั้งหมดอย่างถาวร ไม่สามารถย้อนกลับได้", zh: "永久删除您的账户以及所有店铺、销售、库存、欠款、现金、员工、备份和照片。此操作无法撤销。", ja: "アカウントと、すべての店舗・売上・在庫・掛け・レジ・スタッフ・バックアップ・写真を完全に削除します。元に戻せません。", ko: "계정과 모든 매장, 판매, 재고, 외상, 현금, 직원, 백업, 사진을 영구 삭제합니다. 되돌릴 수 없습니다.", id: "Menghapus permanen akun dan semua usaha, penjualan, stok, utang, kas, staf, cadangan, dan foto Anda. Tidak bisa dibatalkan.", vi: "Xóa vĩnh viễn tài khoản và mọi cửa hàng, bán hàng, kho, công nợ, quỹ, nhân viên, bản sao lưu và ảnh. Không thể hoàn tác.", tl: "Permanenteng binubura ang inyong account at lahat ng negosyo, benta, stock, utang, kaha, staff, backup at larawan. Hindi na maibabalik.", sw: "Inafuta kabisa akaunti yako na biashara zote, mauzo, stoo, madeni, fedha, wafanyakazi, nakala rudufu na picha. Haiwezi kutenduliwa.", ha: "Yana goge asusunku da duk kasuwancinku, tallace-tallace, kaya, basussuka, kuɗi, ma'aikata, ajiyar bayanai da hotuna har abada. Ba za a iya maido ba.", yo: "Ó máa pa àkọọ́lẹ̀ yín àti gbogbo ilé-iṣẹ́, títà, ọjà, gbèsè, owó, òṣìṣẹ́, ẹ̀dà ìpamọ́ àti fọ́tò rẹ́ pátápátá. A kò lè dá a padà.", zu: "Isusa unomphela i-akhawunti yakho nawo wonke amabhizinisi, ukuthengisa, isitoko, izikweletu, imali, abasebenzi, izipele nezithombe. Ayikwazi ukuhlehliswa.", am: "መለያዎን እና ሁሉንም ንግዶች፣ ሽያጮች፣ ክምችት፣ ዕዳዎች፣ ገንዘብ፣ ሠራተኞች፣ ምትኬዎችና ፎቶዎች ለዘለቄታው ይሰርዛል። መመለስ አይቻልም።", bm: "A bɛ aw ka jatebɔsɛbɛn ni aw ka jago bɛɛ, feereliw, minɛnw, juruw, wari, baarakɛlaw, maralenw ani jaw jɔsi pewu. A tɛ se ka segin.", wo: "Dina far ba fàww seen compte ak seeni njaay yépp, jaay yi, marsandiis yi, bor yi, xaalis bi, liggéeykat yi, sauvegarde yi ak nataal yi. Duñu ko mëna delloo." };
+EXTRA_UI.delBackupHint = { fr: "Conseil : téléchargez d'abord une sauvegarde complète de vos données.", en: "Tip: download a complete backup of your data first.", es: "Consejo: descargue primero una copia de seguridad completa de sus datos.", pt: "Conselho: descarregue primeiro uma cópia de segurança completa dos seus dados.", de: "Tipp: Laden Sie zuerst eine vollständige Sicherung Ihrer Daten herunter.", it: "Consiglio: scaricate prima un backup completo dei vostri dati.", nl: "Tip: download eerst een volledige back-up van uw gegevens.", pl: "Wskazówka: najpierw proszę pobrać pełną kopię zapasową danych.", ru: "Совет: сначала скачайте полную резервную копию данных.", tr: "İpucu: önce verilerinizin tam yedeğini indirin.", ar: "نصيحة: نزّلوا أولاً نسخة احتياطية كاملة من بياناتكم.", hi: "सुझाव: पहले अपने डेटा का पूरा बैकअप डाउनलोड करें।", bn: "পরামর্শ: আগে আপনার ডেটার পূর্ণ ব্যাকআপ ডাউনলোড করুন।", ur: "مشورہ: پہلے اپنے ڈیٹا کا مکمل بیک اپ ڈاؤن لوڈ کریں۔", ta: "குறிப்பு: முதலில் உங்கள் தரவின் முழு காப்புப்பிரதியைப் பதிவிறக்கவும்.", te: "సూచన: ముందుగా మీ డేటా పూర్తి బ్యాకప్ డౌన్‌లోడ్ చేయండి.", th: "คำแนะนำ: ดาวน์โหลดข้อมูลสำรองฉบับเต็มก่อน", zh: "建议：请先下载完整的数据备份。", ja: "ヒント：先にデータの完全バックアップをダウンロードしてください。", ko: "팁: 먼저 데이터 전체 백업을 다운로드하세요.", id: "Saran: unduh dulu cadangan lengkap data Anda.", vi: "Mẹo: hãy tải bản sao lưu đầy đủ dữ liệu trước.", tl: "Payo: i-download muna ang kumpletong backup ng inyong data.", sw: "Ushauri: pakua kwanza nakala rudufu kamili ya data yako.", ha: "Shawara: ku sauke cikakken ajiyar bayananku tukuna.", yo: "Ìmọ̀ràn: ẹ kọ́kọ́ gba ẹ̀dà ìpamọ́ kíkún ti dátà yín sílẹ̀.", zu: "Iseluleko: qala ulande isipele esiphelele sedatha yakho.", am: "ምክር፦ መጀመሪያ የመረጃዎን ሙሉ ምትኬ ያውርዱ።", bm: "Laadilikan: aw ka aw ka kunnafoniw bɛɛ maralen jigin fɔlɔ.", wo: "Digal: yebbil ci kanam sauvegarde bu mat bu seeni xibaar." };
+EXTRA_UI.delTypeEmail = { fr: "Pour confirmer, tapez l'adresse e-mail de votre compte :", en: "To confirm, type your account's email address:", es: "Para confirmar, escriba el correo electrónico de su cuenta:", pt: "Para confirmar, escreva o e-mail da sua conta:", de: "Zur Bestätigung geben Sie die E-Mail-Adresse Ihres Kontos ein:", it: "Per confermare, digitate l'indirizzo e-mail del vostro account:", nl: "Typ ter bevestiging het e-mailadres van uw account:", pl: "Aby potwierdzić, proszę wpisać adres e-mail konta:", ru: "Для подтверждения введите e-mail вашего аккаунта:", tr: "Onaylamak için hesabınızın e-posta adresini yazın:", ar: "للتأكيد، اكتبوا البريد الإلكتروني لحسابكم:", hi: "पुष्टि के लिए अपने खाते का ईमेल पता लिखें:", bn: "নিশ্চিত করতে আপনার অ্যাকাউন্টের ইমেইল লিখুন:", ur: "تصدیق کے لیے اپنے اکاؤنٹ کا ای میل لکھیں:", ta: "உறுதிப்படுத்த, உங்கள் கணக்கின் மின்னஞ்சலைத் தட்டச்சு செய்யவும்:", te: "నిర్ధారించడానికి, మీ ఖాతా ఇమెయిల్‌ను టైప్ చేయండి:", th: "เพื่อยืนยัน พิมพ์อีเมลของบัญชีคุณ:", zh: "请输入您账户的电子邮箱以确认：", ja: "確認のため、アカウントのメールアドレスを入力してください：", ko: "확인을 위해 계정 이메일 주소를 입력하세요:", id: "Untuk konfirmasi, ketik alamat email akun Anda:", vi: "Để xác nhận, hãy nhập email tài khoản của bạn:", tl: "Para kumpirmahin, i-type ang email ng inyong account:", sw: "Kuthibitisha, andika barua pepe ya akaunti yako:", ha: "Don tabbatarwa, rubuta adireshin imel na asusunku:", yo: "Láti jẹ́rìí, ẹ tẹ àdírẹ́sì ímeèlì àkọọ́lẹ̀ yín:", zu: "Ukuze uqinisekise, thayipha i-imeyili ye-akhawunti yakho:", am: "ለማረጋገጥ የመለያዎን ኢሜይል ይጻፉ፦", bm: "Ka a sinsin, aw ka jatebɔsɛbɛn imɛli sɛbɛn:", wo: "Ngir dëggal, bindal email bu seen compte:" };
+EXTRA_UI.delTypeWord = { fr: "Pour confirmer, tapez SUPPRIMER :", en: "To confirm, type SUPPRIMER:", es: "Para confirmar, escriba SUPPRIMER:", pt: "Para confirmar, escreva SUPPRIMER:", de: "Zur Bestätigung geben Sie SUPPRIMER ein:", it: "Per confermare, digitate SUPPRIMER:", nl: "Typ ter bevestiging SUPPRIMER:", pl: "Aby potwierdzić, proszę wpisać SUPPRIMER:", ru: "Для подтверждения введите SUPPRIMER:", tr: "Onaylamak için SUPPRIMER yazın:", ar: "للتأكيد، اكتبوا SUPPRIMER:", hi: "पुष्टि के लिए SUPPRIMER लिखें:", bn: "নিশ্চিত করতে SUPPRIMER লিখুন:", ur: "تصدیق کے لیے SUPPRIMER لکھیں:", ta: "உறுதிப்படுத்த SUPPRIMER என தட்டச்சு செய்யவும்:", te: "నిర్ధారించడానికి SUPPRIMER అని టైప్ చేయండి:", th: "เพื่อยืนยัน พิมพ์ SUPPRIMER:", zh: "请输入 SUPPRIMER 以确认：", ja: "確認のため SUPPRIMER と入力してください：", ko: "확인을 위해 SUPPRIMER를 입력하세요:", id: "Untuk konfirmasi, ketik SUPPRIMER:", vi: "Để xác nhận, hãy nhập SUPPRIMER:", tl: "Para kumpirmahin, i-type ang SUPPRIMER:", sw: "Kuthibitisha, andika SUPPRIMER:", ha: "Don tabbatarwa, rubuta SUPPRIMER:", yo: "Láti jẹ́rìí, ẹ tẹ SUPPRIMER:", zu: "Ukuze uqinisekise, thayipha u-SUPPRIMER:", am: "ለማረጋገጥ SUPPRIMER ይጻፉ፦", bm: "Ka a sinsin, aw ka SUPPRIMER sɛbɛn:", wo: "Ngir dëggal, bindal SUPPRIMER:" };
+EXTRA_UI.delBtn = { fr: "Supprimer définitivement", en: "Delete permanently", es: "Eliminar definitivamente", pt: "Eliminar definitivamente", de: "Endgültig löschen", it: "Elimina definitivamente", nl: "Definitief verwijderen", pl: "Usuń na zawsze", ru: "Удалить навсегда", tr: "Kalıcı olarak sil", ar: "حذف نهائي", hi: "हमेशा के लिए हटाएँ", bn: "স্থায়ীভাবে মুছুন", ur: "مستقل طور پر حذف کریں", ta: "நிரந்தரமாக நீக்கு", te: "శాశ్వతంగా తొలగించు", th: "ลบถาวร", zh: "永久删除", ja: "完全に削除", ko: "영구 삭제", id: "Hapus permanen", vi: "Xóa vĩnh viễn", tl: "Burahin nang permanente", sw: "Futa kabisa", ha: "Goge har abada", yo: "Pa á rẹ́ pátápátá", zu: "Susa unomphela", am: "ለዘለቄታው ሰርዝ", bm: "A jɔsi pewu", wo: "Far ko ba fàww" };
+EXTRA_UI.delCancel = { fr: "Annuler", en: "Cancel", es: "Cancelar", pt: "Cancelar", de: "Abbrechen", it: "Annulla", nl: "Annuleren", pl: "Anuluj", ru: "Отмена", tr: "İptal", ar: "إلغاء", hi: "रद्द करें", bn: "বাতিল", ur: "منسوخ", ta: "ரத்து", te: "రద్దు", th: "ยกเลิก", zh: "取消", ja: "キャンセル", ko: "취소", id: "Batal", vi: "Hủy", tl: "Kanselahin", sw: "Ghairi", ha: "Soke", yo: "Fagilé", zu: "Khansela", am: "ሰርዝ", bm: "A dabila", wo: "Neenal" };
+EXTRA_UI.delMismatch = { fr: "Le texte tapé ne correspond pas.", en: "The text you typed does not match.", es: "El texto escrito no coincide.", pt: "O texto escrito não corresponde.", de: "Der eingegebene Text stimmt nicht überein.", it: "Il testo digitato non corrisponde.", nl: "De getypte tekst komt niet overeen.", pl: "Wpisany tekst się nie zgadza.", ru: "Введённый текст не совпадает.", tr: "Yazdığınız metin eşleşmiyor.", ar: "النص المكتوب غير مطابق.", hi: "लिखा गया पाठ मेल नहीं खाता।", bn: "লেখা টেক্সট মিলছে না।", ur: "لکھا گیا متن میل نہیں کھاتا۔", ta: "தட்டச்சு செய்த உரை பொருந்தவில்லை.", te: "టైప్ చేసిన వచనం సరిపోలడం లేదు.", th: "ข้อความที่พิมพ์ไม่ตรงกัน", zh: "输入的内容不匹配。", ja: "入力内容が一致しません。", ko: "입력한 내용이 일치하지 않습니다.", id: "Teks yang diketik tidak cocok.", vi: "Nội dung nhập không khớp.", tl: "Hindi tugma ang tinype ninyo.", sw: "Maandishi uliyoandika hayalingani.", ha: "Rubutun da kuka shigar bai dace ba.", yo: "Ọ̀rọ̀ tí ẹ tẹ kò bá a mu.", zu: "Umbhalo owuthayiphile awufani.", am: "የጻፉት ጽሑፍ አይመሳሰልም።", bm: "Aw ye min sɛbɛn, o tɛ bɛn.", wo: "Li ngeen bind dëppoowul." };
+EXTRA_UI.delError = { fr: "La suppression n'a pas pu se faire. Vérifiez votre connexion et réessayez.", en: "Deletion failed. Check your connection and try again.", es: "No se pudo eliminar. Compruebe su conexión e inténtelo de nuevo.", pt: "Não foi possível eliminar. Verifique a ligação e tente novamente.", de: "Löschen fehlgeschlagen. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut.", it: "Eliminazione non riuscita. Controllate la connessione e riprovate.", nl: "Verwijderen mislukt. Controleer uw verbinding en probeer opnieuw.", pl: "Nie udało się usunąć. Proszę sprawdzić połączenie i spróbować ponownie.", ru: "Не удалось удалить. Проверьте подключение и повторите.", tr: "Silme başarısız. Bağlantınızı kontrol edip tekrar deneyin.", ar: "تعذّر الحذف. تحقّقوا من الاتصال وأعيدوا المحاولة.", hi: "हटाना नहीं हो सका। कनेक्शन जाँचें और फिर कोशिश करें।", bn: "মুছে ফেলা যায়নি। সংযোগ দেখে আবার চেষ্টা করুন।", ur: "حذف نہیں ہو سکا۔ کنکشن چیک کر کے دوبارہ کوشش کریں۔", ta: "நீக்க முடியவில்லை. இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.", te: "తొలగించడం కుదరలేదు. కనెక్షన్ చూసి మళ్లీ ప్రయత్నించండి.", th: "ลบไม่สำเร็จ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง", zh: "删除失败。请检查网络后重试。", ja: "削除できませんでした。接続を確認して再試行してください。", ko: "삭제하지 못했습니다. 연결을 확인하고 다시 시도하세요.", id: "Gagal menghapus. Periksa koneksi dan coba lagi.", vi: "Không xóa được. Hãy kiểm tra kết nối và thử lại.", tl: "Hindi nabura. Suriin ang koneksyon at subukang muli.", sw: "Imeshindwa kufuta. Angalia muunganisho kisha ujaribu tena.", ha: "Gogewar ta kasa. Duba haɗin ku kuma sake gwadawa.", yo: "Píparẹ́ kò ṣeé ṣe. Ẹ ṣàyẹ̀wò ìsopọ̀ kí ẹ sì tún gbìyànjú.", zu: "Ukususa kuhlulekile. Hlola uxhumano bese uzama futhi.", am: "መሰረዝ አልተቻለም። ግንኙነትዎን ፈትሸው እንደገና ይሞክሩ።", bm: "A ma se ka jɔsi. Aw ka aw ka jɛɲɔgɔnya lajɛ ka segin a kan.", wo: "Farub gi antuwul. Seetal seen connexion te jéemaat." };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -8493,7 +8504,7 @@ function stripShopLevelKeys(blob) {
   });
   return out;
 }
-const SETTINGS_KEYS = ["cashFund", "lowStockThreshold", "expiryAlertDays", "dailySummaryHour", "dailySummaryUtcOffsetMinutes", "dailySummaryEnabled", "weeklySummaryEnabled", "weeklySummaryDay", "whatsappSummaryEnabled", "darkMode", "themeMode", "showBalls", "ballColor", "currency", "benchmarkOptIn", "arabicDigits", "shareCardStyleId", "shareCardAskEachTime", "phone", "soundsEnabled", "hapticsEnabled", "soundChoice", "categories", "loyaltyRewardEnabled", "loyaltyRewardThreshold", "loyaltyRewardMode", "debtReminderAutoMode", "defaultPaymentMethod"];
+const SETTINGS_KEYS = ["cashFund", "lowStockThreshold", "expiryAlertDays", "dailySummaryHour", "dailySummaryUtcOffsetMinutes", "dailySummaryEnabled", "weeklySummaryEnabled", "weeklySummaryDay", "whatsappSummaryEnabled", "darkMode", "themeMode", "showBalls", "ballColor", "currency", "benchmarkOptIn", "arabicDigits", "shareCardStyleId", "shareCardAskEachTime", "phone", "soundsEnabled", "hapticsEnabled", "soundChoice", "categories", "loyaltyRewardEnabled", "loyaltyRewardThreshold", "loyaltyRewardMode", "debtReminderAutoMode", "defaultPaymentMethod", "aiDisabled"];
 // ---- Thème (clair/sombre) en dehors d'un compte connecté (écran de connexion, onboarding) ----
 // On se souvient du dernier choix fait à l'intérieur d'un compte (localStorage "app-theme-mode" :
 // "light" / "dark" / "system"), pour que l'écran de connexion garde la même ambiance. Pour un
@@ -9038,6 +9049,7 @@ function mergeSettings(baseShop, localShop, remoteShop) {
     categories: Array.isArray(winner.categories) ? winner.categories : [],
     currency: winner.currency || "XOF",
     benchmarkOptIn: !!winner.benchmarkOptIn,
+    aiDisabled: !!winner.aiDisabled,
     arabicDigits: !!winner.arabicDigits,
     phone: winner.phone || "",
     settingsUpdatedAt: Math.max(localTs, remoteTs),
@@ -11879,6 +11891,56 @@ function DataPromiseCard({ lang, T }) {
   );
 }
 
+
+// ---- Suppression du compte par son propriétaire (exigence Google Play) ----------
+// Le serveur (fonction delete-account) efface les fichiers, les données et le compte Auth.
+function DeleteAccountCard({ lang, T, isDemo, onDeleted }) {
+  const [open, setOpen] = useState(false);
+  const [email, setEmail] = useState(null);
+  const [typed, setTyped] = useState("");
+  const [busy, setBusy] = useState(false);
+  const [err, setErr] = useState("");
+  useEffect(() => {
+    if (!open || isDemo) return;
+    supabase.auth.getUser().then(({ data }) => setEmail((data && data.user && data.user.email) || "")).catch(() => setEmail(""));
+  }, [open, isDemo]);
+  const expected = (isDemo ? "demo@boutipro.com" : (email || "SUPPRIMER")).toLowerCase();
+  const ok = typed.trim().toLowerCase() === expected;
+  const run = async () => {
+    if (!ok) { setErr(tx(lang, "delMismatch")); return; }
+    setBusy(true); setErr("");
+    if (isDemo) { setBusy(false); setOpen(false); setTyped(""); return; }
+    try {
+      const { data, error } = await supabase.functions.invoke("delete-account", { body: { confirm: typed.trim() } });
+      if (error || !data || !data.ok) throw error || new Error("failed");
+      onDeleted();
+    } catch (e) {
+      setErr(tx(lang, "delError"));
+      setBusy(false);
+    }
+  };
+  return (
+    <div style={{ padding: "14px 16px", borderRadius: 14, background: T.input, border: "1px solid rgba(239,68,68,0.45)", marginTop: 8 }}>
+      <div style={{ color: "#ef4444", fontSize: 14, fontWeight: 700 }}>🗑️ {tx(lang, "delTitle")}</div>
+      <div style={{ color: T.muted, fontSize: 11.5, marginTop: 4, lineHeight: 1.5 }}>{tx(lang, "delDesc")}</div>
+      {!open ? (
+        <button onClick={() => { setOpen(true); setErr(""); }} style={{ marginTop: 10, padding: "9px 14px", borderRadius: 10, border: "1px solid rgba(239,68,68,0.6)", background: "transparent", color: "#ef4444", fontSize: 13, fontWeight: 700, cursor: "pointer" }}>{tx(lang, "delTitle")}…</button>
+      ) : (
+        <div style={{ marginTop: 10 }}>
+          <div style={{ color: T.muted, fontSize: 11.5, marginBottom: 8, lineHeight: 1.5 }}>💾 {tx(lang, "delBackupHint")}</div>
+          <div style={{ color: T.text, fontSize: 12.5, marginBottom: 6 }}>{(isDemo || email) ? tx(lang, "delTypeEmail") : tx(lang, "delTypeWord")}{isDemo ? " demo@boutipro.com" : ""}</div>
+          <input value={typed} onChange={(e) => { setTyped(e.target.value); setErr(""); }} autoCapitalize="none" autoCorrect="off" spellCheck={false} disabled={busy || email === null && !isDemo} style={{ width: "100%", padding: "10px 12px", borderRadius: 10, border: `1px solid ${T.border}`, background: T.card || T.input, color: T.text, fontSize: 14, boxSizing: "border-box" }} />
+          {err && <div style={{ color: "#ef4444", fontSize: 12, marginTop: 6 }}>{err}</div>}
+          <div style={{ display: "flex", gap: 8, marginTop: 10 }}>
+            <button onClick={() => { setOpen(false); setTyped(""); setErr(""); }} disabled={busy} style={{ flex: 1, padding: 11, borderRadius: 10, border: `1px solid ${T.border}`, background: "transparent", color: T.text, fontSize: 13, fontWeight: 600, cursor: "pointer" }}>{tx(lang, "delCancel")}</button>
+            <button onClick={run} disabled={busy || !ok} style={{ flex: 1, padding: 11, borderRadius: 10, border: "none", background: ok ? "linear-gradient(135deg, #f87171, #dc2626)" : T.border, color: "white", fontSize: 13, fontWeight: 700, cursor: ok && !busy ? "pointer" : "default" }}>{busy ? "…" : tx(lang, "delBtn")}</button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}
+
 function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, isDemo, lang, setLang }) {
   // Nettoie l'état critique persisté avant de déconnecter : sinon, si un autre
   // compte se connecte ensuite sur le même téléphone, il pourrait se retrouver
@@ -11932,6 +11994,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const { open: keyboardOpen, height: keyboardHeightPx } = useKeyboardOpen();
   const visibleHeight = useVisibleHeight();
   const [loading, setLoading] = useState(true);
+  // Assistant IA désactivé pour tout le commerce (réglage du propriétaire, synchronisé).
+  const [aiDisabled, setAiDisabled] = useState(false);
   const [products, setProducts] = useState([]);
   // Ventes : on garde TOUTES les ventes, y compris annulées (marquées `cancelled`), pour que
   // l'annulation se propage bien à la fusion multi-appareils. `sales` ne contient que les
@@ -14104,7 +14168,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     { id: "debts", hidden: !hasPermission("viewDebts") },
     { id: "history", hidden: false },
     { id: "stats", hidden: !hasPermission("viewStats") },
-    { id: "ai", hidden: !hasPermission("useAI") },
+    { id: "ai", hidden: !(!aiDisabled && hasPermission("useAI")) },
     { id: "employees", hidden: !!activeEmployee },
     { id: "shopcompare", hidden: !hasFeatureAccess("shopComparison") || !!activeEmployee },
     { id: "cashreport", hidden: !hasFeatureAccess("perEmployeeCashReport") || !!activeEmployee },
@@ -15091,6 +15155,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setDebtEvents(shop.debtEvents || []);
     setHistoryLog(shop.historyLog || []);
     setBenchmarkOptIn(!!shop.benchmarkOptIn);
+    setAiDisabled(!!shop.aiDisabled);
     setArabicDigits(!!shop.arabicDigits);
     {
       // Paniers : toujours ceux de CET appareil. Première fois avec cette version : on
@@ -15797,6 +15862,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       debtEvents: overrides.debtEvents ?? allDebtEvents,
       historyLog: overrides.historyLog ?? historyLog,
       benchmarkOptIn: overrides.benchmarkOptIn ?? benchmarkOptIn,
+      aiDisabled: overrides.aiDisabled ?? aiDisabled,
       arabicDigits: overrides.arabicDigits ?? arabicDigits,
       shareCardStyleId: overrides.shareCardStyleId ?? shareCardStyleId,
       shareCardAskEachTime: overrides.shareCardAskEachTime ?? shareCardAskEachTime,
@@ -15849,6 +15915,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setDebtEvents(next.debtEvents);
     setHistoryLog(next.historyLog);
     setBenchmarkOptIn(next.benchmarkOptIn);
+    setAiDisabled(!!next.aiDisabled);
     setArabicDigits(next.arabicDigits);
     setShareCardStyleId(next.shareCardStyleId);
     setShareCardAskEachTime(next.shareCardAskEachTime);
@@ -20056,26 +20123,18 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     if (tab === "stats" && benchmarkOptIn) syncBenchmark();
   }, [tab, benchmarkOptIn]);
   const syncBenchmark = async () => {
-    if (!benchmarkOptIn || !window.storage) return;
+    if (!benchmarkOptIn) return;
     setBenchmarkLoading(true);
     try {
       const last7 = last30Days().slice(-7);
       const revenue7d = sales.filter((s) => last7.includes(dayKeyOf(s.date))).reduce((sum, s) => sum + s.total, 0);
       const myAvgDaily = revenue7d / 7;
-      const myKey = `benchmark:${currency}:${shopKey}`;
-      await window.storage.set(myKey, JSON.stringify({ avgDaily: myAvgDaily, updatedAt: new Date().toISOString() }), true);
-      const listResult = await window.storage.list(`benchmark:${currency}:`, true);
-      const keys = (listResult?.keys || []).slice(0, 25);
-      const values = await Promise.all(keys.map((k) => window.storage.get(k, true).catch(() => null)));
-      const validEntries = values.filter(Boolean).map((v) => { try { return JSON.parse(v.value); } catch (e) { return null; } }).filter((v) => v && typeof v.avgDaily === "number");
-      if (validEntries.length > 0) {
-        const avg = validEntries.reduce((sum, v) => sum + v.avgDaily, 0) / validEntries.length;
-        setBenchmarkAvg(avg);
-        setBenchmarkCount(validEntries.length);
-      } else {
-        setBenchmarkAvg(null);
-        setBenchmarkCount(0);
-      }
+      if (isDemo) { setBenchmarkAvg(null); setBenchmarkCount(0); setBenchmarkLoading(false); return; }
+      // Comparaison anonyme : seule la moyenne est envoyée, et le serveur ne renvoie
+      // qu'une moyenne globale, à partir de 5 commerces (jamais le chiffre d'un autre).
+      const { data: bm } = await supabase.rpc("benchmark_submit", { p_currency: String(currency || "XOF").toUpperCase(), p_avg: Math.max(0, Math.round(myAvgDaily)) });
+      setBenchmarkAvg(bm && typeof bm.avg === "number" ? bm.avg : null);
+      setBenchmarkCount(bm && typeof bm.count === "number" ? bm.count : 0);
     } catch (e) {}
     setBenchmarkLoading(false);
   };
@@ -22205,7 +22264,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               { id: "cash", label: t(lang, "setCaisse"), icon: Wallet, grad: ["#059669", "#047857"], hidden: !hasPermission("viewCash") },
               { id: "history", label: t(lang, "navHistory"), icon: History, grad: ["#d97706", "#b45309"] },
               { id: "stats", label: t(lang, "navStats"), icon: BarChart3, grad: ["#7c3aed", "#6d28d9"], hidden: !hasPermission("viewStats") },
-              { id: "ai", label: t(lang, "navAI"), icon: Bot, grad: ["#00bcd4", "#0097a7"], hidden: !hasPermission("useAI") },
+              { id: "ai", label: t(lang, "navAI"), icon: Bot, grad: ["#00bcd4", "#0097a7"], hidden: !(!aiDisabled && hasPermission("useAI")) },
               { id: "calculator", label: t(lang, "calcTabLabel"), icon: Calculator, grad: ["#10b981", "#059669"] },
               // La gestion des employés reste TOUJOURS exclusive au propriétaire, quel que
               // soit le rôle de l'employé connecté (même un Gérant ne la voit pas).
@@ -27120,7 +27179,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             })()}
           </div>
         )}
-        {tab === "ai" && hasPermission("useAI") && (
+        {tab === "ai" && (!aiDisabled && hasPermission("useAI")) && (
           <div style={{ paddingBottom: isDesktop ? 12 : "calc(160px + env(safe-area-inset-bottom, 0px))" }}>
             <div className="flex items-center gap-2 mb-3">
               <span className="w-8 h-8 rounded-full flex items-center justify-center" style={{ background: darkMode ? "rgba(95,178,255,0.2)" : "rgba(27,58,92,0.1)" }}>
@@ -27428,7 +27487,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
           "fixed" pour la garder ancrée en bas. En la sortant du conteneur défilant,
           elle reste ancrée en bas exactement comme avant (même position/style), mais
           le défilement des messages au-dessus redevient possible. */}
-      {tab === "ai" && hasPermission("useAI") && (
+      {tab === "ai" && (!aiDisabled && hasPermission("useAI")) && (
         <div className="px-4" style={{
           background: T.bg,
           paddingTop: 8,
@@ -28228,6 +28287,26 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               {settingsView === "account" && !settingsField && !activeEmployee && (
                 <ConnectedDevicesCard lang={lang} T={T} darkMode={darkMode} isDemo={isDemo} />
               )}
+              {settingsView === "account" && !settingsField && !activeEmployee && (
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "14px 16px", borderRadius: 14, background: T.input, border: `1px solid ${T.border}`, marginTop: 8 }}>
+                  <div style={{ paddingRight: 12 }}>
+                    <div style={{ color: T.text, fontSize: 14, fontWeight: 600 }}>✨ {tx(lang, "aiToggleTitle")}</div>
+                    <div style={{ color: T.muted, fontSize: 11.5, marginTop: 4, lineHeight: 1.5 }}>{tx(lang, "aiToggleDesc")}</div>
+                  </div>
+                  <button aria-pressed={!aiDisabled} onClick={() => { const next = !aiDisabled; saveAll({ aiDisabled: next }); if (next && tab === "ai") setTab("dashboard"); }} style={{ width: 48, height: 28, borderRadius: 14, background: !aiDisabled ? "#22d3ee" : T.border, display: "flex", alignItems: "center", padding: "0 4px", justifyContent: !aiDisabled ? "flex-end" : "flex-start", border: "none", cursor: "pointer", flexShrink: 0 }}>
+                    <span style={{ width: 20, height: 20, borderRadius: "50%", background: "white", display: "block" }} />
+                  </button>
+                </div>
+              )}
+              {settingsView === "account" && !settingsField && !activeEmployee && (
+                <DeleteAccountCard lang={lang} T={T} isDemo={isDemo} onDeleted={async () => {
+                  clearCriticalState();
+                  try { window.localStorage.clear(); } catch (e) {}
+                  try { if (typeof window !== "undefined" && window.Capacitor) await Preferences.remove({ key: "boutipro_last_shop_cache" }); } catch (e) {}
+                  try { await supabase.auth.signOut({ scope: "local" }); } catch (e) {}
+                  window.location.replace("/supprimer-compte?ok=1");
+                }} />
+              )}
               {settingsView === "appearance" && !settingsField && [
                 { id: "darkmode", label: t(lang, "darkMode"), right: themeMode === "system" ? t(lang, "themeSystem") : themeMode === "dark" ? t(lang, "themeDark") : t(lang, "themeLight") },
                 { id: "lang", label: t(lang, "language"), right: languageLabel(LANGUAGES.find((l) => l.id === lang) || LANGUAGES[0], lang) },
@@ -28819,7 +28898,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <div style={{ color: T.text, fontSize: 14, fontWeight: 600 }}>{t(lang, "benchmarkOptIn")}</div>
                       <div style={{ color: T.muted, fontSize: 11.5, marginTop: 4, lineHeight: 1.5 }}>{t(lang, "benchmarkOptInDesc")}</div>
                     </div>
-                    <button onClick={() => saveAll({ benchmarkOptIn: !benchmarkOptIn })} style={{ width: 48, height: 28, borderRadius: 14, background: benchmarkOptIn ? "#22d3ee" : T.border, display: "flex", alignItems: "center", padding: "0 4px", justifyContent: benchmarkOptIn ? "flex-end" : "flex-start", flexShrink: 0, border: "none", cursor: "pointer" }}>
+                    <button onClick={() => { const nextOpt = !benchmarkOptIn; saveAll({ benchmarkOptIn: nextOpt }); if (!nextOpt && !isDemo) supabase.rpc("benchmark_leave").then(() => {}, () => {}); }} style={{ width: 48, height: 28, borderRadius: 14, background: benchmarkOptIn ? "#22d3ee" : T.border, display: "flex", alignItems: "center", padding: "0 4px", justifyContent: benchmarkOptIn ? "flex-end" : "flex-start", flexShrink: 0, border: "none", cursor: "pointer" }}>
                       <span style={{ width: 20, height: 20, borderRadius: "50%", background: "white", display: "block" }} />
                     </button>
                   </div>
@@ -29972,7 +30051,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               {[
                 { id: "history", label: t(lang, "navHistory"), icon: History, grad: ["#d97706","#b45309"] },
                 { id: "stats", label: t(lang, "navStats"), icon: BarChart3, grad: ["#7c3aed","#6d28d9"], hidden: !hasPermission("viewStats") },
-                { id: "ai", label: t(lang, "navAI"), icon: Bot, grad: ["#00bcd4","#0097a7"], hidden: !hasPermission("useAI") },
+                { id: "ai", label: t(lang, "navAI"), icon: Bot, grad: ["#00bcd4","#0097a7"], hidden: !(!aiDisabled && hasPermission("useAI")) },
                 // La gestion des employés reste TOUJOURS exclusive au propriétaire, quel que
                 // soit le rôle de l'employé connecté (même un Gérant ne la voit pas).
                 { id: "employees", label: t(lang, "empTabLabel"), icon: Users, grad: ["#0ea5e9","#0369a1"], hidden: !!activeEmployee },
@@ -30797,7 +30876,7 @@ const PRIVACY_PDF_SECTIONS = [
     "• L'équipe Boutipro ne consulte pas votre chiffre d'affaires ni le détail de vos ventes. Elle voit seulement votre compte, votre abonnement et un niveau d'activité (par exemple « 11 à 100 ventes ce mois-ci »).",
     "• Besoin d'aide ? C'est vous qui ouvrez l'accès au support, pour 24 heures, et vous voyez chaque consultation.",
     "• Vos données sont chiffrées pendant leur transfert et sauvegardées en ligne : si vous perdez votre téléphone, vous ne perdez rien.",
-    "• Vous pouvez demander à tout moment la suppression de votre compte et de toutes vos données.",
+    "• Vous pouvez supprimer à tout moment votre compte et toutes vos données, dans Paramètres › Gérer le compte.",
   ] },
   { heading: "1. Qui sommes-nous ?", paragraphs: [
     `${PRIVACY_APP_NAME} (boutipro.com) est une application de gestion de commerce : ventes, stock, caisse, dettes et personnel. Pour toute question sur vos données, écrivez-nous à ${PRIVACY_CONTACT_EMAIL}.`,
@@ -30806,7 +30885,7 @@ const PRIVACY_PDF_SECTIONS = [
     "• Votre compte : nom, adresse e-mail, et numéro de téléphone si vous le donnez.",
     "• Votre commerce : nom, pays, secteur d'activité, langue et devise, ainsi que vos réponses facultatives au court questionnaire d'inscription (par exemple : comment vous avez connu Boutipro).",
     "• Ce que vous enregistrez dans l'application : produits, ventes, caisse, dépenses, clients et dettes, membres du personnel.",
-    "• Les messages et pièces jointes que vous envoyez au support.",
+    "• Les messages et pièces jointes que vous envoyez au support (effacés automatiquement au bout de 30 jours).",
     "• Des informations techniques de connexion : type d'appareil et de navigateur, date de dernière activité. Elles servent à la sécurité de votre compte et à la liste « Appareils connectés ».",
     "Nous ne recevons ni votre position, ni vos informations de carte bancaire. Votre empreinte ou votre visage, si vous les utilisez pour déverrouiller l'application, restent sur votre téléphone : ils ne nous sont jamais envoyés.",
   ] },
@@ -30821,9 +30900,10 @@ const PRIVACY_PDF_SECTIONS = [
     "Les statistiques que nous utilisons pour piloter Boutipro sont globales (toutes boutiques confondues) et ne permettent pas de connaître les chiffres d'un commerce en particulier.",
   ] },
   { heading: "5. Nos prestataires", paragraphs: [
-    "• Supabase héberge la base de données et les fichiers. Vos données sont donc stockées sur des serveurs situés hors de votre pays, avec un accès protégé.",
-    "• Google : connexion avec un compte Google (nous recevons alors seulement votre nom et votre e-mail) et Google Gemini pour l'Assistant IA. Quand vous posez une question à l'Assistant IA de l'application, votre question et les informations de votre boutique utiles à la réponse sont envoyées à Gemini pour produire la réponse. Si vous ne le souhaitez pas, n'utilisez pas l'Assistant. Pour nos propres analyses, Gemini ne reçoit que des statistiques sans nom de commerce, sans e-mail et sans montant par boutique.",
+    "• Supabase héberge la base de données et les fichiers, sur des serveurs situés en Europe (Irlande). Vos données sont donc stockées hors de votre pays, avec un accès protégé.",
+    "• Google : connexion avec un compte Google (nous recevons alors seulement votre nom et votre e-mail) et Google Gemini pour l'Assistant IA. Si Gemini ne répond pas, la question part en secours chez Groq ou Cohere. Quand vous posez une question à l'Assistant IA, votre question et les informations de votre commerce utiles à la réponse (par exemple produits, ventes, noms des clients et montants de leurs dettes, mais jamais leurs numéros de téléphone) sont envoyées à l'un de ces services, seulement pour produire la réponse. Vous pouvez désactiver l'Assistant pour tout votre commerce dans Paramètres › Gérer le compte. Pour nos propres analyses, l'IA ne reçoit que des statistiques sans nom de commerce, sans e-mail et sans montant par boutique.",
     "• Resend envoie les e-mails (codes de sécurité, réponses du support).",
+    "• Comparaison anonyme (facultative, à activer dans Paramètres) : seule votre moyenne de ventes par jour est envoyée, et vous ne voyez qu'une moyenne globale, calculée sur au moins 5 commerces. Personne ne voit le chiffre d'un autre commerce.",
     "• Reçus en PDF : quand vous envoyez un reçu en PDF à un client, il est hébergé en ligne et peut être ouvert par toute personne qui possède le lien.",
     "Ces prestataires agissent pour notre compte. Nous ne vendons, ne louons et n'échangeons jamais vos données, et nous ne les utilisons pas pour de la publicité.",
   ] },
@@ -30834,10 +30914,10 @@ const PRIVACY_PDF_SECTIONS = [
     "Quand vous enregistrez le nom, le téléphone ou la dette d'un client, c'est vous qui décidez de ces informations ; Boutipro les conserve pour vous. N'enregistrez que ce qui vous est utile.",
   ] },
   { heading: "8. Conservation et suppression", paragraphs: [
-    `Vos données sont conservées tant que votre compte est actif. Vous pouvez demander la suppression de votre compte et de toutes vos données en écrivant à ${PRIVACY_CONTACT_EMAIL} depuis l'adresse de votre compte. La suppression est faite sous 30 jours.`,
+    `Vos données sont conservées tant que votre compte est actif. Vous pouvez supprimer vous-même votre compte et toutes vos données dans Paramètres › Gérer le compte › Supprimer mon compte : la suppression est immédiate. Vous pouvez aussi la demander en écrivant à ${PRIVACY_CONTACT_EMAIL} depuis l'adresse de votre compte (faite sous 30 jours). Les messages envoyés au support sont effacés automatiquement au bout de 30 jours. Les copies de sécurité techniques disparaissent au plus tard 30 jours après la suppression. Détails : boutipro.com/supprimer-compte.`,
   ] },
   { heading: "9. Vos droits", paragraphs: [
-    `Vous pouvez demander une copie de vos données, les corriger, vous opposer à un traitement ou les faire supprimer en écrivant à ${PRIVACY_CONTACT_EMAIL}. Vous pouvez aussi vous adresser à l'autorité de protection des données de votre pays : APDP (Mali), CDP (Sénégal), ARTCI (Côte d'Ivoire), CNDP (Maroc).`,
+    `Vous pouvez télécharger une copie complète de vos données à tout moment (Paramètres › Sauvegardes). Vous pouvez aussi demander une copie de vos données, les corriger, vous opposer à un traitement ou les faire supprimer en écrivant à ${PRIVACY_CONTACT_EMAIL}. Vous pouvez aussi vous adresser à l'autorité de protection des données de votre pays : APDP (Mali), CDP (Sénégal), ARTCI (Côte d'Ivoire), CNDP (Maroc).`,
   ] },
   { heading: "10. Modifications", paragraphs: [
     "Cette politique peut être mise à jour. Toute modification importante vous sera signalée dans l'application, et la date de mise à jour figure en haut de cette page.",
@@ -30859,6 +30939,62 @@ function PrivacyPolicyScreen() {
         return i === 0 ? (
           <div key={i} style={{ background: `${LEGAL_ACCENT}0d`, border: `1px solid ${LEGAL_ACCENT}33`, borderRadius: 16, padding: "14px 16px 6px", color: "#44485a", fontSize: 15 }}>
             <p style={{ fontWeight: 800, color: "#161a2b", margin: "0 0 8px" }}>🛡️ {sec.heading}</p>
+            {body}
+          </div>
+        ) : (
+          <LegalSection key={i} n={i} title={sec.heading.replace(/^\d+\.\s*/, "")}>{body}</LegalSection>
+        );
+      })}
+    </LegalPageLayout>
+  );
+}
+
+// ---- Page publique /supprimer-compte (exigée par Google Play) ----------------------
+const DELETE_PDF_SECTIONS = [
+  { heading: "En bref", paragraphs: [
+    "• Vous pouvez supprimer vous-même votre compte Boutipro et toutes ses données, à tout moment, gratuitement.",
+    "• La suppression est immédiate et définitive : elle ne peut pas être annulée.",
+  ] },
+  { heading: "1. Depuis l'application (le plus rapide)", paragraphs: [
+    "• Ouvrez Boutipro et connectez-vous avec le compte propriétaire.",
+    "• Allez dans Paramètres › Gérer le compte › Supprimer mon compte.",
+    "• Retapez l'adresse e-mail de votre compte, puis appuyez sur « Supprimer définitivement ».",
+    "Conseil : téléchargez d'abord une sauvegarde complète de vos données (Paramètres › Sauvegardes).",
+  ] },
+  { heading: "2. Vous n'avez plus l'application ?", paragraphs: [
+    "• Ouvrez boutipro.com/app dans un navigateur, connectez-vous, puis suivez le même chemin.",
+    `• Ou écrivez à ${PRIVACY_CONTACT_EMAIL} depuis l'adresse e-mail de votre compte, avec l'objet « Suppression de compte ». La suppression est faite sous 30 jours et nous vous le confirmons par e-mail.`,
+  ] },
+  { heading: "3. Ce qui est supprimé", paragraphs: [
+    "Votre compte de connexion, tous vos commerces, produits, ventes, stock, caisse, dépenses, clients et dettes, membres du personnel et leurs accès, sauvegardes, photos de produits, reçus PDF, messages au support et pièces jointes, appareils connectés et réglages.",
+  ] },
+  { heading: "4. Ce qui peut être conservé", paragraphs: [
+    "• Le journal des actions de l'équipe Boutipro (par exemple « palier modifié »), détaché de votre compte et sans vos données de commerce.",
+    "• Si vous avez payé un abonnement, la preuve de paiement, pendant la durée exigée par la loi.",
+    "• Les copies de sécurité techniques de notre hébergeur, effacées automatiquement au plus tard sous 30 jours.",
+  ] },
+];
+function AccountDeletionScreen() {
+  const done = typeof window !== "undefined" && new URLSearchParams(window.location.search).get("ok") === "1";
+  return (
+    <LegalPageLayout title="Supprimer votre compte Boutipro" emoji="🗑️" pdfSections={DELETE_PDF_SECTIONS} pdfFileName="boutipro-suppression-compte.pdf">
+      {done && (
+        <div style={{ background: "#16a34a14", border: "1px solid #16a34a55", borderRadius: 16, padding: "14px 16px", color: "#14532d", fontSize: 15, fontWeight: 700 }}>
+          ✓ Votre compte et toutes vos données ont été supprimés. Merci d'avoir utilisé Boutipro.
+        </div>
+      )}
+      {DELETE_PDF_SECTIONS.map((sec, i) => {
+        const bullets = sec.paragraphs.filter((x) => x.startsWith("• "));
+        const others = sec.paragraphs.filter((x) => !x.startsWith("• "));
+        const body = (
+          <>
+            {bullets.length > 0 && <ul style={{ paddingLeft: 20, margin: "0 0 8px" }}>{bullets.map((x, j) => <li key={j} style={{ marginBottom: 6 }}>{x.slice(2)}</li>)}</ul>}
+            {others.map((x, j) => <p key={j} style={{ margin: "0 0 8px" }}>{x}</p>)}
+          </>
+        );
+        return i === 0 ? (
+          <div key={i} style={{ background: `${LEGAL_ACCENT}0d`, border: `1px solid ${LEGAL_ACCENT}33`, borderRadius: 16, padding: "14px 16px 6px", color: "#44485a", fontSize: 15 }}>
+            <p style={{ fontWeight: 800, color: "#161a2b", margin: "0 0 8px" }}>{sec.heading}</p>
             {body}
           </div>
         ) : (
@@ -31158,6 +31294,9 @@ export function BoutiqueAppSafe() {
   // pour la future fiche Play Store.
   if (typeof window !== "undefined" && window.location.pathname === "/privacy") {
     return <PrivacyPolicyScreen />;
+  }
+  if (typeof window !== "undefined" && /^\/(supprimer-compte|delete-account)\/?$/.test(window.location.pathname)) {
+    return <AccountDeletionScreen />;
   }
   if (typeof window !== "undefined" && window.location.pathname === "/terms") {
     return <TermsOfServiceScreen />;
