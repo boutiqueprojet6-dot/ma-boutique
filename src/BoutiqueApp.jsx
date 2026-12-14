@@ -6928,6 +6928,21 @@ EXTRA_UI.shareQualHd = { fr: "✨ Haute qualité", en: "✨ High quality", es: "
 EXTRA_UI.shareQualHdHint = { fr: "Très net, plus lourd (≈ 600 Ko). Sur WhatsApp, envoyez en « HD ».", en: "Very sharp, heavier (≈ 600 KB). On WhatsApp, send in “HD”.", es: "Muy nítida, más pesada (≈ 600 KB). En WhatsApp, envíe en «HD».", pt: "Muito nítida, mais pesada (≈ 600 KB). No WhatsApp, envie em «HD».", de: "Sehr scharf, größer (≈ 600 KB). In WhatsApp als „HD“ senden.", it: "Molto nitida, più pesante (≈ 600 KB). Su WhatsApp inviate in «HD».", nl: "Zeer scherp, zwaarder (≈ 600 KB). Op WhatsApp verzenden in „HD”.", pl: "Bardzo ostra, cięższa (≈ 600 KB). W WhatsApp wysyłaj w „HD”.", ru: "Очень чёткое, тяжелее (≈ 600 КБ). В WhatsApp отправляйте в «HD».", tr: "Çok net, daha büyük (≈ 600 KB). WhatsApp'ta “HD” olarak gönderin.", ar: "واضحة جداً وأثقل (≈ 600 ك.ب). في واتساب أرسلوا بخيار «HD».", hi: "बहुत साफ़, भारी (≈ 600 KB)। WhatsApp पर «HD» में भेजें।", bn: "খুব স্পষ্ট, ভারী (≈ 600 KB)। WhatsApp-এ «HD»-তে পাঠান।", ur: "بہت واضح، بھاری (≈ 600 KB)۔ واٹس ایپ پر «HD» میں بھیجیں۔", ta: "மிகத் தெளிவு, கனமானது (≈ 600 KB). WhatsApp-இல் «HD»-இல் அனுப்பவும்.", te: "చాలా స్పష్టం, బరువు (≈ 600 KB). WhatsApp‌లో «HD»లో పంపండి.", th: "คมชัดมาก ไฟล์ใหญ่ขึ้น (≈ 600 KB) ใน WhatsApp ให้ส่งแบบ «HD»", zh: "非常清晰，文件较大（≈ 600 KB）。在 WhatsApp 中请选择“HD”发送。", ja: "とても鮮明、やや重い（約600 KB）。WhatsAppでは「HD」で送信。", ko: "매우 선명, 용량 큼 (≈ 600 KB). WhatsApp에서는 «HD»로 보내세요.", id: "Sangat tajam, lebih besar (≈ 600 KB). Di WhatsApp, kirim dengan «HD».", vi: "Rất nét, nặng hơn (≈ 600 KB). Trên WhatsApp, hãy gửi ở chế độ «HD».", tl: "Napakalinaw, mas mabigat (≈ 600 KB). Sa WhatsApp, ipadala sa «HD».", sw: "Wazi sana, nzito zaidi (≈ 600 KB). Kwenye WhatsApp, tuma kwa «HD».", ha: "Mai haske sosai, ya fi nauyi (≈ 600 KB). A WhatsApp, ku tura da «HD».", yo: "Ó mọ́ kedere, ó wúwo jù (≈ 600 KB). Lórí WhatsApp, ẹ fi ránṣẹ́ ní «HD».", zu: "Kucacile kakhulu, kusinda (≈ 600 KB). Ku-WhatsApp, thumela ngo-«HD».", am: "በጣም ግልጽ፣ ከበድ ያለ (≈ 600 KB)። በWhatsApp «HD» መርጠው ይላኩ።", bm: "A jɛlen kosɛbɛ, a ka girin (≈ 600 KB). WhatsApp kan, a ci « HD » la.", wo: "Leer na lool, diis na (≈ 600 KB). Ci WhatsApp, yónneel ko ci «HD»." };
 EXTRA_UI.shareOrderLink = { fr: "Commander", en: "Order", es: "Pedir", pt: "Encomendar", de: "Bestellen", it: "Ordina", nl: "Bestellen", pl: "Zamów", ru: "Заказать", tr: "Sipariş ver", ar: "اطلب", hi: "ऑर्डर करें", bn: "অর্ডার করুন", ur: "آرڈر کریں", ta: "ஆர்டர் செய்", te: "ఆర్డర్ చేయండి", th: "สั่งซื้อ", zh: "下单", ja: "注文する", ko: "주문하기", id: "Pesan", vi: "Đặt hàng", tl: "Mag-order", sw: "Agiza", ha: "Yi oda", yo: "Ṣe ìbéèrè ọjà", zu: "Oda", am: "ይዘዙ", bm: "Ka ladili kɛ", wo: "Komaande" };
 EXTRA_UI.shareOrderMsg = { fr: "Bonjour, je veux commander : {name}", en: "Hello, I would like to order: {name}", es: "Hola, quiero pedir: {name}", pt: "Olá, quero encomendar: {name}", de: "Hallo, ich möchte bestellen: {name}", it: "Buongiorno, vorrei ordinare: {name}", nl: "Hallo, ik wil bestellen: {name}", pl: "Dzień dobry, chcę zamówić: {name}", ru: "Здравствуйте, хочу заказать: {name}", tr: "Merhaba, sipariş vermek istiyorum: {name}", ar: "مرحباً، أريد أن أطلب: {name}", hi: "नमस्ते, मैं ऑर्डर करना चाहता हूँ: {name}", bn: "নমস্কার, আমি অর্ডার করতে চাই: {name}", ur: "السلام علیکم، میں آرڈر کرنا چاہتا ہوں: {name}", ta: "வணக்கம், நான் ஆர்டர் செய்ய விரும்புகிறேன்: {name}", te: "నమస్కారం, నేను ఆర్డర్ చేయాలనుకుంటున్నాను: {name}", th: "สวัสดีครับ/ค่ะ ต้องการสั่งซื้อ: {name}", zh: "您好，我想订购：{name}", ja: "こんにちは、注文したいです：{name}", ko: "안녕하세요, 주문하고 싶어요: {name}", id: "Halo, saya mau pesan: {name}", vi: "Xin chào, tôi muốn đặt: {name}", tl: "Hello, gusto kong mag-order: {name}", sw: "Habari, nataka kuagiza: {name}", ha: "Sannu, ina so in yi oda: {name}", yo: "Ẹ n lẹ́, mo fẹ́ ra: {name}", zu: "Sawubona, ngifuna ukuoda: {name}", am: "ሰላም፣ ማዘዝ እፈልጋለሁ፦ {name}", bm: "I ni ce, n b'a fɛ ka nin ladili kɛ: {name}", wo: "Salaam aleekum, dama bëgg komaande: {name}" };
+EXTRA_UI.autoCloseUncounted = { fr: "Clôture auto · caisse non comptée", en: "Auto closing · cash not counted", es: "Cierre auto · caja no contada", pt: "Fecho auto · caixa não contada", de: "Auto-Abschluss · Kasse nicht gezählt", it: "Chiusura auto · cassa non contata", nl: "Auto-afsluiting · kas niet geteld", pl: "Zamknięcie auto · kasa nieliczona", ru: "Автозакрытие · касса не пересчитана", tr: "Otomatik kapanış · kasa sayılmadı", ar: "إقفال تلقائي · الصندوق غير معدود", hi: "स्वचालित बंदी · कैश नहीं गिना", bn: "স্বয়ংক্রিয় বন্ধ · ক্যাশ গোনা হয়নি", ur: "خودکار بندش · کیش نہیں گنا", ta: "தானியங்கி முடிவு · பணம் எண்ணப்படவில்லை", te: "ఆటో ముగింపు · నగదు లెక్కించలేదు", th: "ปิดยอดอัตโนมัติ · ยังไม่นับเงิน", zh: "自动日结 · 现金未清点", ja: "自動締め · 現金未計数", ko: "자동 마감 · 현금 미확인", id: "Tutup otomatis · kas belum dihitung", vi: "Chốt tự động · chưa đếm két", tl: "Awtomatikong sara · hindi binilang ang kaha", sw: "Kufunga kiotomatiki · fedha hazijahesabiwa", ha: "Rufewa ta atomatik · ba a ƙirga kuɗi ba", yo: "Pípa láìfọwọ́yí · a kò ka owó", zu: "Ukuvala okuzenzakalelayo · imali ayibalwanga", am: "ራስ-ሰር መዝጊያ · ገንዘብ አልተቆጠረም", bm: "Datugu yɛrɛma · wari ma jate", wo: "Tëj ci boppam · xaalis bi waññiwuñu ko" };
+EXTRA_UI.autoCloseBanner = { fr: "Clôture automatique ({d}) : la caisse n'a pas été comptée. Comptez votre tiroir pour vérifier qu'il ne manque rien.", en: "Automatic closing ({d}): the cash was not counted. Count your drawer to check nothing is missing.", es: "Cierre automático ({d}): la caja no se contó. Cuente su cajón para comprobar que no falta nada.", pt: "Fecho automático ({d}): a caixa não foi contada. Conte a gaveta para verificar se não falta nada.", de: "Automatischer Abschluss ({d}): Die Kasse wurde nicht gezählt. Zählen Sie Ihre Schublade, um sicherzugehen, dass nichts fehlt.", it: "Chiusura automatica ({d}): la cassa non è stata contata. Contate il cassetto per verificare che non manchi nulla.", nl: "Automatische afsluiting ({d}): de kas is niet geteld. Tel uw lade om te controleren dat er niets ontbreekt.", pl: "Automatyczne zamknięcie ({d}): kasa nie została policzona. Proszę policzyć szufladę, aby sprawdzić, czy niczego nie brakuje.", ru: "Автозакрытие ({d}): касса не пересчитана. Пересчитайте ящик, чтобы убедиться, что ничего не пропало.", tr: "Otomatik kapanış ({d}): kasa sayılmadı. Eksik olmadığını görmek için çekmecenizi sayın.", ar: "إقفال تلقائي ({d}): لم يُعَدّ الصندوق. عُدّوا الدرج للتأكد من أن لا شيء ناقص.", hi: "स्वचालित बंदी ({d}): कैश गिना नहीं गया। कुछ कम तो नहीं, यह देखने के लिए दराज़ गिनें।", bn: "স্বয়ংক্রিয় বন্ধ ({d}): ক্যাশ গোনা হয়নি। কিছু কম আছে কিনা দেখতে ড্রয়ার গুনুন।", ur: "خودکار بندش ({d}): کیش نہیں گنا گیا۔ کچھ کم تو نہیں، یہ دیکھنے کے لیے دراز گنیں۔", ta: "தானியங்கி முடிவு ({d}): பணம் எண்ணப்படவில்லை. ஏதும் குறையவில்லை என உறுதிப்படுத்த டிராயரை எண்ணுங்கள்.", te: "ఆటో ముగింపు ({d}): నగదు లెక్కించలేదు. ఏమీ తగ్గలేదని చూడటానికి డ్రాయర్ లెక్కించండి.", th: "ปิดยอดอัตโนมัติ ({d}): ยังไม่ได้นับเงิน นับลิ้นชักเพื่อตรวจว่าไม่มีอะไรขาด", zh: "自动日结（{d}）：现金未清点。请清点钱箱，确认没有短少。", ja: "自動締め（{d}）：現金を数えていません。不足がないか引き出しを数えてください。", ko: "자동 마감 ({d}): 현금을 세지 않았습니다. 부족한 금액이 없는지 서랍을 세어 보세요.", id: "Tutup otomatis ({d}): kas belum dihitung. Hitung laci Anda untuk memastikan tidak ada yang kurang.", vi: "Chốt tự động ({d}): chưa đếm két. Hãy đếm ngăn kéo để chắc không thiếu gì.", tl: "Awtomatikong pagsasara ({d}): hindi binilang ang kaha. Bilangin ang drawer para matiyak na walang kulang.", sw: "Kufunga kiotomatiki ({d}): fedha hazikuhesabiwa. Hesabu droo yako kuhakikisha hakuna kinachokosekana.", ha: "Rufewa ta atomatik ({d}): ba a ƙirga kuɗin akwati ba. Ku ƙirga don tabbatar babu abin da ya ɓace.", yo: "Pípa láìfọwọ́yí ({d}): a kò ka owó. Ẹ ka àpótí owó yín kí ẹ rí i pé kò sí ohun tó dín.", zu: "Ukuvala okuzenzakalelayo ({d}): imali ayibalwanga. Bala idilowa ukuze uqinisekise ukuthi akukho okushodayo.", am: "ራስ-ሰር መዝጊያ ({d})፦ ገንዘቡ አልተቆጠረም። ምንም እንዳልጎደለ ለማረጋገጥ መሳቢያውን ይቁጠሩ።", bm: "Datugu yɛrɛma ({d}): kɛsu wari ma jate. Aw ka aw ka kɛsu jate walasa ka a lajɛ ko foyi ma dɛsɛ.", wo: "Tëj ci boppam ({d}): waññiwuñu xaalisu kees bi. Waññileen seen tiroir ngir xam ne dara ñàkkul." };
+EXTRA_UI.autoCloseStreak = { fr: "{n} clôtures automatiques sans comptage d'affilée : pensez à compter votre caisse.", en: "{n} automatic closings in a row without counting: remember to count your cash.", es: "{n} cierres automáticos seguidos sin contar: recuerde contar su caja.", pt: "{n} fechos automáticos seguidos sem contagem: lembre-se de contar a caixa.", de: "{n} automatische Abschlüsse ohne Zählung hintereinander: Denken Sie daran, die Kasse zu zählen.", it: "{n} chiusure automatiche di fila senza conteggio: ricordate di contare la cassa.", nl: "{n} automatische afsluitingen op rij zonder telling: vergeet niet uw kas te tellen.", pl: "{n} automatycznych zamknięć z rzędu bez liczenia: proszę pamiętać o policzeniu kasy.", ru: "{n} автозакрытий подряд без пересчёта: не забудьте пересчитать кассу.", tr: "Arka arkaya {n} sayımsız otomatik kapanış: kasanızı saymayı unutmayın.", ar: "{n} إقفالات تلقائية متتالية دون عدّ: لا تنسوا عدّ صندوقكم.", hi: "लगातार {n} स्वचालित बंदी बिना गिनती: अपना कैश गिनना न भूलें।", bn: "পরপর {n}টি স্বয়ংক্রিয় বন্ধ গোনা ছাড়া: ক্যাশ গুনতে ভুলবেন না।", ur: "مسلسل {n} خودکار بندشیں بغیر گنتی: کیش گننا نہ بھولیں۔", ta: "தொடர்ந்து {n} தானியங்கி முடிவுகள் எண்ணாமல்: பணத்தை எண்ண மறக்காதீர்கள்.", te: "వరుసగా {n} ఆటో ముగింపులు లెక్కించకుండా: నగదు లెక్కించడం మర్చిపోవద్దు.", th: "ปิดยอดอัตโนมัติติดต่อกัน {n} ครั้งโดยไม่นับเงิน: อย่าลืมนับเงินในลิ้นชัก", zh: "已连续 {n} 次自动日结未清点：请记得清点现金。", ja: "{n}回連続で数えずに自動締め：現金を数えるのを忘れずに。", ko: "{n}번 연속 확인 없이 자동 마감: 현금을 세는 것을 잊지 마세요.", id: "{n} kali tutup otomatis berturut-turut tanpa hitung: jangan lupa hitung kas Anda.", vi: "{n} lần chốt tự động liên tiếp không đếm: nhớ đếm két nhé.", tl: "{n} sunod-sunod na awtomatikong pagsasara nang hindi nagbibilang: huwag kalimutang bilangin ang kaha.", sw: "Kufunga kiotomatiki mara {n} mfululizo bila kuhesabu: kumbuka kuhesabu fedha zako.", ha: "Rufewa ta atomatik sau {n} a jere ba tare da ƙirga ba: ku tuna ku ƙirga kuɗinku.", yo: "Ìgbà {n} lẹ́sẹẹsẹ tí a pa á láìfọwọ́yí láìka: ẹ rántí láti ka owó yín.", zu: "Ukuvala okuzenzakalelayo okungu-{n} kulandelana ngaphandle kokubala: khumbula ukubala imali yakho.", am: "በተከታታይ {n} ራስ-ሰር መዝጊያዎች ሳይቆጠሩ፦ ገንዘብዎን መቁጠር አይርሱ።", bm: "Datugu yɛrɛma {n} ɲɔgɔn kɔ jatebaliya: aw kana ɲinɛ ka aw ka wari jate.", wo: "{n} tëj ci boppam yu toppante te waññiwuñu: bul fàtte waññi sa xaalis." };
+EXTRA_UI.autoCloseCountNow = { fr: "Compter la caisse", en: "Count the cash", es: "Contar la caja", pt: "Contar a caixa", de: "Kasse zählen", it: "Contare la cassa", nl: "Kas tellen", pl: "Policz kasę", ru: "Пересчитать кассу", tr: "Kasayı say", ar: "عدّ الصندوق", hi: "कैश गिनें", bn: "ক্যাশ গুনুন", ur: "کیش گنیں", ta: "பணத்தை எண்ணு", te: "నగదు లెక్కించండి", th: "นับเงิน", zh: "清点现金", ja: "現金を数える", ko: "현금 세기", id: "Hitung kas", vi: "Đếm két", tl: "Bilangin ang kaha", sw: "Hesabu fedha", ha: "Ƙirga kuɗi", yo: "Ka owó", zu: "Bala imali", am: "ገንዘብ ቁጠር", bm: "Wari jate", wo: "Waññi xaalis" };
+EXTRA_UI.shareHideSig = { fr: "Masquer « Créé avec Boutipro »", en: "Hide “Made with Boutipro”", es: "Ocultar «Creado con Boutipro»", pt: "Ocultar «Criado com Boutipro»", de: "„Erstellt mit Boutipro“ ausblenden", it: "Nascondi «Creato con Boutipro»", nl: "„Gemaakt met Boutipro” verbergen", pl: "Ukryj „Stworzono w Boutipro”", ru: "Скрыть «Создано в Boutipro»", tr: "“Boutipro ile hazırlandı” yazısını gizle", ar: "إخفاء «صُنع بواسطة Boutipro»", hi: "«Boutipro से बनाया» छिपाएँ", bn: "«Boutipro দিয়ে তৈরি» লুকান", ur: "«Boutipro سے بنایا گیا» چھپائیں", ta: "«Boutipro மூலம் உருவாக்கப்பட்டது» மறை", te: "«Boutipro తో రూపొందించబడింది» దాచు", th: "ซ่อน «สร้างด้วย Boutipro»", zh: "隐藏“由 Boutipro 制作”", ja: "「Boutipro で作成」を隠す", ko: "«Boutipro로 제작» 숨기기", id: "Sembunyikan «Dibuat dengan Boutipro»", vi: "Ẩn «Tạo bằng Boutipro»", tl: "Itago ang «Ginawa gamit ang Boutipro»", sw: "Ficha «Imetengenezwa na Boutipro»", ha: "Ɓoye «An yi da Boutipro»", yo: "Fi «A ṣe é pẹ̀lú Boutipro» pamọ́", zu: "Fihla «Kwenziwe nge-Boutipro»", am: "«በBoutipro የተሰራ» ደብቅ", bm: "« A dilanna ni Boutipro ye » dogo", wo: "Nëbb «Defar nañ ko ak Boutipro»" };
+EXTRA_UI.empShiftRestHint = { fr: "Un jour sans créneau est un jour de repos : pas de vente ce jour-là. Créneau de nuit possible, par exemple 18:00 → 02:00.", en: "A day without a slot is a day off: no sales that day. Night slots are possible, for example 18:00 → 02:00.", es: "Un día sin franja es de descanso: no hay ventas ese día. Se admiten franjas nocturnas, por ejemplo 18:00 → 02:00.", pt: "Um dia sem horário é de folga: sem vendas nesse dia. Horários noturnos são possíveis, por exemplo 18:00 → 02:00.", de: "Ein Tag ohne Zeitfenster ist ein Ruhetag: an diesem Tag kein Verkauf. Nachtschichten sind möglich, z. B. 18:00 → 02:00.", it: "Un giorno senza fascia è di riposo: nessuna vendita quel giorno. Possibili fasce notturne, es. 18:00 → 02:00.", nl: "Een dag zonder tijdslot is een rustdag: geen verkoop die dag. Nachtdiensten kunnen, bijv. 18:00 → 02:00.", pl: "Dzień bez przedziału to dzień wolny: tego dnia brak sprzedaży. Możliwe zmiany nocne, np. 18:00 → 02:00.", ru: "День без смены — выходной: в этот день продаж нет. Возможна ночная смена, например 18:00 → 02:00.", tr: "Saat aralığı olmayan gün izin günüdür: o gün satış yok. Gece aralığı mümkün, ör. 18:00 → 02:00.", ar: "اليوم بلا فترة هو يوم راحة: لا بيع فيه. الفترة الليلية ممكنة، مثل 18:00 → 02:00.", hi: "बिना समय वाला दिन छुट्टी है: उस दिन बिक्री नहीं। रात की पाली संभव है, जैसे 18:00 → 02:00।", bn: "সময়সীমা ছাড়া দিন ছুটির দিন: সেদিন বিক্রি নয়। রাতের পালা সম্ভব, যেমন 18:00 → 02:00।", ur: "بغیر وقت والا دن چھٹی ہے: اس دن فروخت نہیں۔ رات کی شفٹ ممکن ہے، جیسے 18:00 → 02:00۔", ta: "நேரம் இல்லாத நாள் விடுமுறை: அன்று விற்பனை இல்லை. இரவு நேரம் சாத்தியம், எ.கா. 18:00 → 02:00.", te: "సమయం లేని రోజు సెలవు: ఆ రోజు అమ్మకాలు ఉండవు. రాత్రి షిఫ్ట్ సాధ్యం, ఉదా. 18:00 → 02:00.", th: "วันที่ไม่มีช่วงเวลาคือวันหยุด: ขายไม่ได้ในวันนั้น ตั้งช่วงกลางคืนได้ เช่น 18:00 → 02:00", zh: "没有时段的日子为休息日：当天不能销售。可设夜班，例如 18:00 → 02:00。", ja: "時間帯のない日は休日です（販売不可）。夜勤も設定できます（例：18:00 → 02:00）。", ko: "시간대가 없는 날은 휴무일: 그날은 판매 불가. 야간 근무 가능, 예: 18:00 → 02:00.", id: "Hari tanpa jam kerja adalah hari libur: tidak ada penjualan. Shift malam bisa, mis. 18:00 → 02:00.", vi: "Ngày không có ca là ngày nghỉ: không bán được hôm đó. Có thể đặt ca đêm, ví dụ 18:00 → 02:00.", tl: "Ang araw na walang oras ay araw ng pahinga: walang benta sa araw na iyon. Puwede ang panggabi, hal. 18:00 → 02:00.", sw: "Siku bila muda ni siku ya mapumziko: hakuna mauzo siku hiyo. Zamu ya usiku inawezekana, mfano 18:00 → 02:00.", ha: "Ranar da babu lokaci ranar hutu ce: babu sayarwa a ranar. Ana iya saita na dare, misali 18:00 → 02:00.", yo: "Ọjọ́ tí kò ní àkókò jẹ́ ọjọ́ ìsinmi: kò sí títà lọ́jọ́ náà. Àkókò alẹ́ ṣeé ṣe, bí 18:00 → 02:00.", zu: "Usuku olungenaso isikhathi wusuku lokuphumula: akukho ukuthengisa ngalolo suku. Kungaba ngobusuku, isib. 18:00 → 02:00.", am: "ጊዜ ያልተመደበበት ቀን የዕረፍት ቀን ነው፦ ሽያጭ የለም። የሌሊት ፈረቃ ይቻላል፣ ለምሳሌ 18:00 → 02:00።", bm: "Don min waati tɛ, o ye lafiɲɛ don ye: feereli tɛ kɛ o don. Su baara bɛ se, i n'a fɔ 18:00 → 02:00.", wo: "Bés bu amul waxtu, bésu noppalu la: jaay amul ci bés boobu. Liggéeyu guddi mën na am, misaal 18:00 → 02:00." };
+EXTRA_UI.delOffline = { fr: "Connexion internet nécessaire pour supprimer le compte.", en: "An internet connection is needed to delete the account.", es: "Se necesita conexión a internet para eliminar la cuenta.", pt: "É necessária ligação à internet para eliminar a conta.", de: "Zum Löschen des Kontos ist eine Internetverbindung nötig.", it: "Serve una connessione internet per eliminare l'account.", nl: "Een internetverbinding is nodig om het account te verwijderen.", pl: "Do usunięcia konta potrzebne jest połączenie z internetem.", ru: "Для удаления аккаунта нужен интернет.", tr: "Hesabı silmek için internet bağlantısı gerekir.", ar: "يلزم اتصال بالإنترنت لحذف الحساب.", hi: "खाता हटाने के लिए इंटरनेट चाहिए।", bn: "অ্যাকাউন্ট মুছতে ইন্টারনেট সংযোগ দরকার।", ur: "اکاؤنٹ حذف کرنے کے لیے انٹرنیٹ ضروری ہے۔", ta: "கணக்கை நீக்க இணைய இணைப்பு தேவை.", te: "ఖాతాను తొలగించడానికి ఇంటర్నెట్ అవసరం.", th: "ต้องเชื่อมต่ออินเทอร์เน็ตเพื่อลบบัญชี", zh: "删除账户需要联网。", ja: "アカウントの削除にはインターネット接続が必要です。", ko: "계정을 삭제하려면 인터넷 연결이 필요합니다.", id: "Perlu koneksi internet untuk menghapus akun.", vi: "Cần có internet để xóa tài khoản.", tl: "Kailangan ng internet para burahin ang account.", sw: "Unahitaji intaneti kufuta akaunti.", ha: "Ana buƙatar intanet don goge asusu.", yo: "A nílò íńtánẹ́ẹ̀tì láti pa àkọọ́lẹ̀ rẹ́.", zu: "Kudingeka i-inthanethi ukuze kususwe i-akhawunti.", am: "መለያውን ለመሰረዝ የኢንተርኔት ግንኙነት ያስፈልጋል።", bm: "Ɛntɛrinɛti wajibiyalen don ka jatebɔsɛbɛn jɔsi.", wo: "Soxla na internet ngir far compte bi." };
+EXTRA_UI.delSendCode = { fr: "Recevoir le code par e-mail", en: "Get the code by email", es: "Recibir el código por e-mail", pt: "Receber o código por e-mail", de: "Code per E-Mail erhalten", it: "Ricevi il codice via e-mail", nl: "Code per e-mail ontvangen", pl: "Otrzymaj kod e-mailem", ru: "Получить код по e-mail", tr: "Kodu e-postayla al", ar: "استلام الرمز بالبريد الإلكتروني", hi: "ईमेल से कोड पाएँ", bn: "ইমেইলে কোড পান", ur: "ای میل سے کوڈ حاصل کریں", ta: "மின்னஞ்சலில் குறியீடு பெறு", te: "ఇమెయిల్‌లో కోడ్ పొందండి", th: "รับรหัสทางอีเมล", zh: "通过邮箱获取验证码", ja: "メールでコードを受け取る", ko: "이메일로 코드 받기", id: "Terima kode lewat email", vi: "Nhận mã qua email", tl: "Kunin ang code sa email", sw: "Pata nambari kwa barua pepe", ha: "Karɓi lambar ta imel", yo: "Gba kóòdù nípasẹ̀ ímeèlì", zu: "Thola ikhodi nge-imeyili", am: "ኮዱን በኢሜይል ተቀበል", bm: "Kode sɔrɔ imɛli fɛ", wo: "Jot code bi ci email" };
+EXTRA_UI.delCodeSent = { fr: "Code envoyé à {email}. Il est valable 10 minutes.", en: "Code sent to {email}. It is valid for 10 minutes.", es: "Código enviado a {email}. Es válido 10 minutos.", pt: "Código enviado para {email}. É válido por 10 minutos.", de: "Code an {email} gesendet. Er ist 10 Minuten gültig.", it: "Codice inviato a {email}. È valido 10 minuti.", nl: "Code verstuurd naar {email}. Hij is 10 minuten geldig.", pl: "Kod wysłany na {email}. Jest ważny 10 minut.", ru: "Код отправлен на {email}. Он действует 10 минут.", tr: "Kod {email} adresine gönderildi. 10 dakika geçerlidir.", ar: "أُرسل الرمز إلى {email}. صالح لمدة 10 دقائق.", hi: "कोड {email} पर भेजा गया। यह 10 मिनट मान्य है।", bn: "কোড {email}-এ পাঠানো হয়েছে। ১০ মিনিট বৈধ।", ur: "کوڈ {email} پر بھیجا گیا۔ یہ 10 منٹ کے لیے درست ہے۔", ta: "குறியீடு {email}-க்கு அனுப்பப்பட்டது. 10 நிமிடம் செல்லும்.", te: "కోడ్ {email}కి పంపబడింది. 10 నిమిషాలు చెల్లుతుంది.", th: "ส่งรหัสไปที่ {email} แล้ว ใช้ได้ 10 นาที", zh: "验证码已发送至 {email}，10 分钟内有效。", ja: "{email} にコードを送信しました。10分間有効です。", ko: "{email}(으)로 코드를 보냈습니다. 10분간 유효합니다.", id: "Kode dikirim ke {email}. Berlaku 10 menit.", vi: "Đã gửi mã đến {email}. Mã có hiệu lực 10 phút.", tl: "Naipadala ang code sa {email}. Valid ito nang 10 minuto.", sw: "Nambari imetumwa kwa {email}. Inatumika kwa dakika 10.", ha: "An aika lambar zuwa {email}. Tana aiki na mintuna 10.", yo: "A ti fi kóòdù ránṣẹ́ sí {email}. Ó wúlò fún ìṣẹ́jú 10.", zu: "Ikhodi ithunyelwe ku-{email}. Isebenza imizuzu eyi-10.", am: "ኮዱ ወደ {email} ተልኳል። ለ10 ደቂቃ ያገለግላል።", bm: "Kode cira {email} ma. A bɛ baara miniti 10 kɔnɔ.", wo: "Yónnee nañu code bi ci {email}. Dina dox 10 simili." };
+EXTRA_UI.delCodeLabel = { fr: "Code reçu par e-mail :", en: "Code received by email:", es: "Código recibido por e-mail:", pt: "Código recebido por e-mail:", de: "Per E-Mail erhaltener Code:", it: "Codice ricevuto via e-mail:", nl: "Per e-mail ontvangen code:", pl: "Kod otrzymany e-mailem:", ru: "Код из письма:", tr: "E-postayla gelen kod:", ar: "الرمز المستلم بالبريد:", hi: "ईमेल से मिला कोड:", bn: "ইমেইলে পাওয়া কোড:", ur: "ای میل سے ملا کوڈ:", ta: "மின்னஞ்சலில் பெற்ற குறியீடு:", te: "ఇమెయిల్‌లో వచ్చిన కోడ్:", th: "รหัสที่ได้รับทางอีเมล:", zh: "邮件中的验证码：", ja: "メールで届いたコード：", ko: "이메일로 받은 코드:", id: "Kode dari email:", vi: "Mã nhận qua email:", tl: "Code na natanggap sa email:", sw: "Nambari uliyopokea kwa barua pepe:", ha: "Lambar da aka karɓa ta imel:", yo: "Kóòdù tí ẹ gbà nínú ímeèlì:", zu: "Ikhodi etholwe nge-imeyili:", am: "በኢሜይል የደረሰ ኮድ፦", bm: "Kode min sɔrɔla imɛli fɛ:", wo: "Code bi nga jot ci email:" };
+EXTRA_UI.delWrongCode = { fr: "Code incorrect.", en: "Wrong code.", es: "Código incorrecto.", pt: "Código incorreto.", de: "Falscher Code.", it: "Codice errato.", nl: "Onjuiste code.", pl: "Nieprawidłowy kod.", ru: "Неверный код.", tr: "Kod yanlış.", ar: "رمز غير صحيح.", hi: "गलत कोड।", bn: "ভুল কোড।", ur: "غلط کوڈ۔", ta: "தவறான குறியீடு.", te: "తప్పు కోడ్.", th: "รหัสไม่ถูกต้อง", zh: "验证码错误。", ja: "コードが違います。", ko: "코드가 틀렸습니다.", id: "Kode salah.", vi: "Mã không đúng.", tl: "Maling code.", sw: "Nambari si sahihi.", ha: "Lambar ba daidai ba ce.", yo: "Kóòdù kò tọ̀nà.", zu: "Ikhodi ayilungile.", am: "የተሳሳተ ኮድ።", bm: "Kode man ɲi.", wo: "Code bi baaxul." };
+EXTRA_UI.delCodeExpired = { fr: "Code expiré : demandez-en un nouveau.", en: "Code expired: request a new one.", es: "Código caducado: pida uno nuevo.", pt: "Código expirado: peça um novo.", de: "Code abgelaufen: Fordern Sie einen neuen an.", it: "Codice scaduto: richiedetene uno nuovo.", nl: "Code verlopen: vraag een nieuwe aan.", pl: "Kod wygasł: poproś o nowy.", ru: "Код истёк: запросите новый.", tr: "Kodun süresi doldu: yenisini isteyin.", ar: "انتهت صلاحية الرمز: اطلبوا رمزاً جديداً.", hi: "कोड की अवधि ख़त्म: नया माँगें।", bn: "কোডের মেয়াদ শেষ: নতুন চান।", ur: "کوڈ کی مدت ختم: نیا مانگیں۔", ta: "குறியீடு காலாவதி: புதியது கேளுங்கள்.", te: "కోడ్ గడువు ముగిసింది: కొత్తది అడగండి.", th: "รหัสหมดอายุ: ขอรหัสใหม่", zh: "验证码已过期：请重新获取。", ja: "コードの期限切れ：再度リクエストしてください。", ko: "코드가 만료되었습니다: 새로 요청하세요.", id: "Kode kedaluwarsa: minta yang baru.", vi: "Mã đã hết hạn: hãy yêu cầu mã mới.", tl: "Expired ang code: humingi ng bago.", sw: "Nambari imeisha muda: omba mpya.", ha: "Lambar ta ƙare: nemi sabuwa.", yo: "Kóòdù ti parí: ẹ béèrè tuntun.", zu: "Ikhodi iphelelwe yisikhathi: cela entsha.", am: "ኮዱ ጊዜው አልፎበታል፦ አዲስ ይጠይቁ።", bm: "Kode waati tɛmɛna: kura ɲini.", wo: "Code bi jeex na: laajal beneen." };
+EXTRA_UI.delTooMany = { fr: "Trop d'essais : demandez un nouveau code.", en: "Too many attempts: request a new code.", es: "Demasiados intentos: pida un código nuevo.", pt: "Demasiadas tentativas: peça um novo código.", de: "Zu viele Versuche: Fordern Sie einen neuen Code an.", it: "Troppi tentativi: richiedete un nuovo codice.", nl: "Te veel pogingen: vraag een nieuwe code aan.", pl: "Zbyt wiele prób: poproś o nowy kod.", ru: "Слишком много попыток: запросите новый код.", tr: "Çok fazla deneme: yeni kod isteyin.", ar: "محاولات كثيرة: اطلبوا رمزاً جديداً.", hi: "बहुत कोशिशें: नया कोड माँगें।", bn: "অনেকবার চেষ্টা: নতুন কোড চান।", ur: "بہت زیادہ کوششیں: نیا کوڈ مانگیں۔", ta: "பல முயற்சிகள்: புதிய குறியீடு கேளுங்கள்.", te: "చాలా ప్రయత్నాలు: కొత్త కోడ్ అడగండి.", th: "ลองหลายครั้งเกินไป: ขอรหัสใหม่", zh: "尝试次数过多：请重新获取验证码。", ja: "試行回数が多すぎます：新しいコードをリクエストしてください。", ko: "시도 횟수 초과: 새 코드를 요청하세요.", id: "Terlalu banyak percobaan: minta kode baru.", vi: "Thử quá nhiều lần: hãy yêu cầu mã mới.", tl: "Sobrang daming subok: humingi ng bagong code.", sw: "Majaribio mengi: omba nambari mpya.", ha: "Gwaji ya yi yawa: nemi sabuwar lamba.", yo: "Ìgbìyànjú ti pọ̀ jù: ẹ béèrè kóòdù tuntun.", zu: "Imizamo iningi kakhulu: cela ikhodi entsha.", am: "በጣም ብዙ ሙከራ፦ አዲስ ኮድ ይጠይቁ።", bm: "Ɲɛtaa ca kojugu: kode kura ɲini.", wo: "Jéem bu bari: laajal beneen code." };
+EXTRA_UI.delWait = { fr: "Attendez une minute avant de redemander un code.", en: "Wait a minute before requesting another code.", es: "Espere un minuto antes de pedir otro código.", pt: "Aguarde um minuto antes de pedir outro código.", de: "Warten Sie eine Minute, bevor Sie einen neuen Code anfordern.", it: "Attendete un minuto prima di richiedere un altro codice.", nl: "Wacht een minuut voordat u een nieuwe code aanvraagt.", pl: "Odczekaj minutę przed prośbą o nowy kod.", ru: "Подождите минуту перед новым запросом кода.", tr: "Yeni kod istemeden önce bir dakika bekleyin.", ar: "انتظروا دقيقة قبل طلب رمز آخر.", hi: "दूसरा कोड माँगने से पहले एक मिनट रुकें।", bn: "আরেকটি কোড চাওয়ার আগে এক মিনিট অপেক্ষা করুন।", ur: "دوسرا کوڈ مانگنے سے پہلے ایک منٹ رکیں۔", ta: "மற்றொரு குறியீடு கேட்கும் முன் ஒரு நிமிடம் காத்திருங்கள்.", te: "మరో కోడ్ అడిగే ముందు ఒక నిమిషం ఆగండి.", th: "รอหนึ่งนาทีก่อนขอรหัสใหม่", zh: "请等一分钟再重新获取验证码。", ja: "もう一度リクエストする前に1分お待ちください。", ko: "다시 요청하기 전에 1분 기다리세요.", id: "Tunggu satu menit sebelum meminta kode lagi.", vi: "Đợi một phút rồi hãy yêu cầu mã khác.", tl: "Maghintay ng isang minuto bago humingi ng bagong code.", sw: "Subiri dakika moja kabla ya kuomba nambari nyingine.", ha: "Jira minti ɗaya kafin ku sake neman lamba.", yo: "Ẹ dúró fún ìṣẹ́jú kan kí ẹ tó béèrè kóòdù mìíràn.", zu: "Linda umzuzu ngaphambi kokucela enye ikhodi.", am: "ሌላ ኮድ ከመጠየቅዎ በፊት አንድ ደቂቃ ይጠብቁ።", bm: "Aw ka miniti kelen makɔnɔ sani ka kode wɛrɛ ɲini.", wo: "Xaaral benn simili balaa ngay laajaat code." };
+EXTRA_UI.delResend = { fr: "Renvoyer le code", en: "Resend the code", es: "Reenviar el código", pt: "Reenviar o código", de: "Code erneut senden", it: "Invia di nuovo il codice", nl: "Code opnieuw sturen", pl: "Wyślij kod ponownie", ru: "Отправить код снова", tr: "Kodu yeniden gönder", ar: "إعادة إرسال الرمز", hi: "कोड फिर भेजें", bn: "কোড আবার পাঠান", ur: "کوڈ دوبارہ بھیجیں", ta: "குறியீட்டை மீண்டும் அனுப்பு", te: "కోడ్ మళ్లీ పంపు", th: "ส่งรหัสอีกครั้ง", zh: "重新发送验证码", ja: "コードを再送信", ko: "코드 다시 보내기", id: "Kirim ulang kode", vi: "Gửi lại mã", tl: "Ipadala muli ang code", sw: "Tuma nambari tena", ha: "Sake aika lambar", yo: "Tún kóòdù fi ránṣẹ́", zu: "Thumela ikhodi futhi", am: "ኮዱን እንደገና ላክ", bm: "Kode ci tugun", wo: "Yónneeti code bi" };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -8784,13 +8799,23 @@ function isWithinShiftAt(schedule, when) {
   const dayKeys = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
   const d = when instanceof Date ? when : new Date(when);
   if (isNaN(d.getTime())) return true;
-  const slots = schedule[dayKeys[d.getDay()]];
-  if (!slots || slots.length === 0) return true;
+  // Aucun créneau sur aucun jour : horaires pas encore remplis, pas de restriction.
+  // Dès qu'un jour a un créneau, un jour sans créneau est un jour de repos.
+  const anySlot = dayKeys.some((k) => Array.isArray(schedule[k]) && schedule[k].length > 0);
+  if (!anySlot) return true;
+  const toMin = (t, def) => { const [h, m] = String(t || def).split(":").map(Number); return (h || 0) * 60 + (m || 0); };
   const mins = d.getHours() * 60 + d.getMinutes();
-  return slots.some((slot) => {
-    const [fh, fm] = String(slot.from || "00:00").split(":").map(Number);
-    const [th, tm] = String(slot.to || "23:59").split(":").map(Number);
-    return mins >= fh * 60 + fm && mins <= th * 60 + tm;
+  const today = schedule[dayKeys[d.getDay()]] || [];
+  const yesterday = schedule[dayKeys[(d.getDay() + 6) % 7]] || [];
+  // Créneau du jour (y compris le début d'un créneau de nuit, ex. 18:00 → 02:00).
+  if (today.some((slot) => {
+    const f = toMin(slot.from, "00:00"), t = toMin(slot.to, "23:59");
+    return t >= f ? (mins >= f && mins <= t) : mins >= f;
+  })) return true;
+  // Fin, après minuit, d'un créneau de nuit commencé la veille.
+  return yesterday.some((slot) => {
+    const f = toMin(slot.from, "00:00"), t = toMin(slot.to, "23:59");
+    return t < f && mins <= t;
   });
 }
 function isKitProduct(p) { return !!(p && Array.isArray(p.components) && p.components.length && p.compMode !== "production"); }
@@ -12081,47 +12106,91 @@ function DataPromiseCard({ lang, T }) {
 
 // ---- Suppression du compte par son propriétaire (exigence Google Play) ----------
 // Le serveur (fonction delete-account) efface les fichiers, les données et le compte Auth.
-function DeleteAccountCard({ lang, T, isDemo, onDeleted }) {
+function DeleteAccountCard({ lang, T, isDemo, onDeleted, guard }) {
   const [open, setOpen] = useState(false);
   const [email, setEmail] = useState(null);
   const [typed, setTyped] = useState("");
+  const [code, setCode] = useState("");
+  const [codeSent, setCodeSent] = useState(false);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState("");
+  const [info, setInfo] = useState("");
   useEffect(() => {
     if (!open || isDemo) return;
-    supabase.auth.getUser().then(({ data }) => setEmail((data && data.user && data.user.email) || "")).catch(() => setEmail(""));
+    // E-mail du compte : session locale d'abord (marche même si le réseau hésite).
+    (async () => {
+      let e = "";
+      try { const { data } = await supabase.auth.getSession(); e = (data && data.session && data.session.user && data.session.user.email) || ""; } catch (x) {}
+      if (!e) { try { const { data } = await supabase.auth.getUser(); e = (data && data.user && data.user.email) || ""; } catch (x) {} }
+      setEmail(e);
+    })();
   }, [open, isDemo]);
+  const hasEmail = isDemo || !!email;
   const expected = (isDemo ? "demo@boutipro.com" : (email || "SUPPRIMER")).toLowerCase();
   const ok = typed.trim().toLowerCase() === expected;
+  const ERR = { confirm_mismatch: "delMismatch", wrong_code: "delWrongCode", code_expired: "delCodeExpired", too_many_attempts: "delTooMany", wait_a_minute: "delWait", code_required: "delWrongCode" };
+  const call = async (body) => {
+    const { data, error } = await supabase.functions.invoke("delete-account", { body });
+    if (error) {
+      let code = "";
+      try { const j = await error.context.json(); code = j && j.error; } catch (x) {}
+      throw new Error(code || "failed");
+    }
+    return data;
+  };
+  const fail = (e) => { const k = ERR[e && e.message]; setErr(tx(lang, k || "delError")); setBusy(false); };
+  const sendCode = async () => {
+    if (!ok) { setErr(tx(lang, "delMismatch")); return; }
+    if (typeof navigator !== "undefined" && navigator.onLine === false) { setErr(tx(lang, "delOffline")); return; }
+    setBusy(true); setErr(""); setInfo("");
+    if (isDemo) { setCodeSent(true); setInfo(tx(lang, "delCodeSent").replace("{email}", expected)); setBusy(false); return; }
+    try { await call({ action: "send_code", confirm: typed.trim() }); setCodeSent(true); setInfo(tx(lang, "delCodeSent").replace("{email}", email)); setBusy(false); }
+    catch (e) { fail(e); }
+  };
   const run = async () => {
     if (!ok) { setErr(tx(lang, "delMismatch")); return; }
+    if (hasEmail && code.replace(/\D/g, "").length !== 6) { setErr(tx(lang, "delWrongCode")); return; }
+    if (typeof navigator !== "undefined" && navigator.onLine === false) { setErr(tx(lang, "delOffline")); return; }
     setBusy(true); setErr("");
-    if (isDemo) { setBusy(false); setOpen(false); setTyped(""); return; }
+    if (isDemo) { setBusy(false); setOpen(false); setTyped(""); setCode(""); setCodeSent(false); setInfo(""); return; }
     try {
-      const { data, error } = await supabase.functions.invoke("delete-account", { body: { confirm: typed.trim() } });
-      if (error || !data || !data.ok) throw error || new Error("failed");
+      const data = await call({ action: "delete", confirm: typed.trim(), code: code.trim() });
+      if (!data || !data.ok) throw new Error("failed");
       onDeleted();
-    } catch (e) {
-      setErr(tx(lang, "delError"));
-      setBusy(false);
-    }
+    } catch (e) { fail(e); }
   };
+  const reset = () => { setOpen(false); setTyped(""); setCode(""); setCodeSent(false); setErr(""); setInfo(""); };
+  const inputStyle = { width: "100%", padding: "10px 12px", borderRadius: 10, border: `1px solid ${T.border}`, background: T.card || T.input, color: T.text, fontSize: 14, boxSizing: "border-box" };
+  const canDelete = ok && (!hasEmail || (codeSent && code.replace(/\D/g, "").length === 6));
   return (
     <div style={{ padding: "14px 16px", borderRadius: 14, background: T.input, border: "1px solid rgba(239,68,68,0.45)", marginTop: 8 }}>
       <div style={{ color: "#ef4444", fontSize: 14, fontWeight: 700 }}>🗑️ {tx(lang, "delTitle")}</div>
       <div style={{ color: T.muted, fontSize: 11.5, marginTop: 4, lineHeight: 1.5 }}>{tx(lang, "delDesc")}</div>
       {!open ? (
-        <button onClick={() => { setOpen(true); setErr(""); }} style={{ marginTop: 10, padding: "9px 14px", borderRadius: 10, border: "1px solid rgba(239,68,68,0.6)", background: "transparent", color: "#ef4444", fontSize: 13, fontWeight: 700, cursor: "pointer" }}>{tx(lang, "delTitle")}…</button>
+        // Code PIN de l'app (s'il est activé) avant même d'ouvrir le formulaire.
+        <button onClick={() => (guard ? guard(() => { setOpen(true); setErr(""); }) : setOpen(true))} style={{ marginTop: 10, padding: "9px 14px", borderRadius: 10, border: "1px solid rgba(239,68,68,0.6)", background: "transparent", color: "#ef4444", fontSize: 13, fontWeight: 700, cursor: "pointer" }}>{tx(lang, "delTitle")}…</button>
       ) : (
         <div style={{ marginTop: 10 }}>
           <div style={{ color: T.muted, fontSize: 11.5, marginBottom: 8, lineHeight: 1.5 }}>💾 {tx(lang, "delBackupHint")}</div>
-          <div style={{ color: T.text, fontSize: 12.5, marginBottom: 6 }}>{(isDemo || email) ? tx(lang, "delTypeEmail") : tx(lang, "delTypeWord")}{isDemo ? " demo@boutipro.com" : ""}</div>
-          <input value={typed} onChange={(e) => { setTyped(e.target.value); setErr(""); }} autoCapitalize="none" autoCorrect="off" spellCheck={false} disabled={busy || email === null && !isDemo} style={{ width: "100%", padding: "10px 12px", borderRadius: 10, border: `1px solid ${T.border}`, background: T.card || T.input, color: T.text, fontSize: 14, boxSizing: "border-box" }} />
+          <div style={{ color: T.text, fontSize: 12.5, marginBottom: 6 }}>{hasEmail ? tx(lang, "delTypeEmail") : tx(lang, "delTypeWord")}{isDemo ? " demo@boutipro.com" : ""}</div>
+          <input value={typed} onChange={(e) => { setTyped(e.target.value); setErr(""); }} autoCapitalize="none" autoCorrect="off" spellCheck={false} disabled={busy || codeSent || (email === null && !isDemo)} style={inputStyle} />
+          {hasEmail && codeSent && (
+            <>
+              <div style={{ color: T.text, fontSize: 12.5, margin: "10px 0 6px" }}>{tx(lang, "delCodeLabel")}</div>
+              <input value={code} onChange={(e) => { setCode(e.target.value.replace(/\D/g, "").slice(0, 6)); setErr(""); }} inputMode="numeric" autoComplete="one-time-code" disabled={busy} style={{ ...inputStyle, letterSpacing: 6, fontSize: 18, fontWeight: 700 }} />
+            </>
+          )}
+          {info && !err && <div style={{ color: T.muted, fontSize: 12, marginTop: 6 }}>{info}</div>}
           {err && <div style={{ color: "#ef4444", fontSize: 12, marginTop: 6 }}>{err}</div>}
           <div style={{ display: "flex", gap: 8, marginTop: 10 }}>
-            <button onClick={() => { setOpen(false); setTyped(""); setErr(""); }} disabled={busy} style={{ flex: 1, padding: 11, borderRadius: 10, border: `1px solid ${T.border}`, background: "transparent", color: T.text, fontSize: 13, fontWeight: 600, cursor: "pointer" }}>{tx(lang, "delCancel")}</button>
-            <button onClick={run} disabled={busy || !ok} style={{ flex: 1, padding: 11, borderRadius: 10, border: "none", background: ok ? "linear-gradient(135deg, #f87171, #dc2626)" : T.border, color: "white", fontSize: 13, fontWeight: 700, cursor: ok && !busy ? "pointer" : "default" }}>{busy ? "…" : tx(lang, "delBtn")}</button>
+            <button onClick={reset} disabled={busy} style={{ flex: 1, padding: 11, borderRadius: 10, border: `1px solid ${T.border}`, background: "transparent", color: T.text, fontSize: 13, fontWeight: 600, cursor: "pointer" }}>{tx(lang, "delCancel")}</button>
+            {hasEmail && !codeSent ? (
+              <button onClick={sendCode} disabled={busy || !ok} style={{ flex: 1, padding: 11, borderRadius: 10, border: "none", background: ok ? "linear-gradient(135deg, #f87171, #dc2626)" : T.border, color: "white", fontSize: 13, fontWeight: 700, cursor: ok && !busy ? "pointer" : "default" }}>{busy ? "…" : tx(lang, "delSendCode")}</button>
+            ) : (
+              <button onClick={run} disabled={busy || !canDelete} style={{ flex: 1, padding: 11, borderRadius: 10, border: "none", background: canDelete ? "linear-gradient(135deg, #f87171, #dc2626)" : T.border, color: "white", fontSize: 13, fontWeight: 700, cursor: canDelete && !busy ? "pointer" : "default" }}>{busy ? "…" : tx(lang, "delBtn")}</button>
+            )}
           </div>
+          {hasEmail && codeSent && <button onClick={sendCode} disabled={busy} style={{ marginTop: 8, background: "none", border: "none", color: T.muted, fontSize: 11.5, textDecoration: "underline", cursor: "pointer" }}>{tx(lang, "delResend")}</button>}
         </div>
       )}
     </div>
@@ -12423,7 +12492,10 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // reste utilisable quand même (wa.me/?text=... ouvre WhatsApp sans destinataire
   // pré-rempli, le boutiquier choisit lui-même le contact).
   const normalizePhoneForWhatsApp = (raw) => {
-    let digits = (raw || "").replace(/[^\d]/g, "");
+    // Plusieurs numéros dans le champ (« 77 12 34 56 / 78 00 11 22 ») : on garde le premier.
+    let first = String(raw || "").split(/\s*(?:\/|,|;|\||\bou\b|\bor\b)\s*/i).find((x) => /\d/.test(x)) || "";
+    first = first.trim().replace(/^00/, "+");
+    let digits = first.replace(/[^\d]/g, "");
     if (!digits) return "";
     // Indicatif seul (pré-rempli, rien d'autre tapé) : ce n'est pas un numéro.
     const ownDigits = (ownDialCode || "").replace(/\D/g, "");
@@ -12441,8 +12513,14 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         digits = dialDigits + digits;
       } else if (digits.length === nationalLen + 1 && digits.startsWith("0")) {
         digits = dialDigits + digits.slice(1);
+      } else if (digits.startsWith(dialDigits) && digits.length === dialDigits.length + nationalLen + 1 && digits[dialDigits.length] === "0") {
+        // « +212 06… » : le 0 national ne se garde pas après l'indicatif (sauf pays où il
+        // fait partie du numéro, comme la Côte d'Ivoire : longueur nationale de 10 avec le 0).
+        digits = dialDigits + digits.slice(dialDigits.length + 1);
       }
     }
+    // Un numéro international fait entre 8 et 15 chiffres : sinon pas de lien cassé.
+    if (digits.length < 8 || digits.length > 15) return "";
     return digits;
   };
   // Texte du reçu envoyé sur WhatsApp, mis en forme avec la syntaxe WhatsApp (*gras*,
@@ -13132,9 +13210,13 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     row(tx(lang, "cashOutKindWithdrawal"), -z.withdrawals, { color: CLAY_RGB });
     rule();
     row(t(lang, "cashBalance"), z.expected, { strong: true });
-    row(tx(lang, "cashCountedLabel"), z.counted, { strong: true });
-    const gapColor = z.gap === 0 ? GREEN_RGB : CLAY_RGB;
-    row(tx(lang, "cashGapLabel"), z.gap, { strong: true, color: gapColor, sign: "+", gapAfter: 10 });
+    if (z.counted == null) {
+      row(`${tx(lang, "autoCloseUncounted")}`, z.expected, { strong: true, gapAfter: 10 });
+    } else {
+      row(tx(lang, "cashCountedLabel"), z.counted, { strong: true });
+      const gapColor = z.gap === 0 ? GREEN_RGB : CLAY_RGB;
+      row(tx(lang, "cashGapLabel"), z.gap, { strong: true, color: gapColor, sign: "+", gapAfter: 10 });
+    }
 
     // Ce qui reste dans le tiroir demain, et ce qui en est sorti : c'est la partie que le
     // boutiquier relit le lendemain matin.
@@ -17558,7 +17640,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const APP_SHARE_URL = "https://boutipro.com";
   const SHARE_BADGES = [["none", ""], ["promo", "🔥"], ["new", "🆕"], ["limited", "⏳"], ["arrival", "📦"]];
   const shareProduct = async (p, options) => {
-    const { includePhone = false, includeQty = false, styleId, badge = "none", oldPrice = null, format = "story", hd = false } = options || {};
+    const { includePhone = false, includeQty = false, styleId, badge = "none", oldPrice = null, format = "story", hd = false, hideSignature = false } = options || {};
     try {
       const loadImage = (src) => new Promise((resolve, reject) => {
         const img = new Image();
@@ -17646,7 +17728,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         ctx.fillText(fitFont(`🏪 ${shopName}`, "800", post ? 52 : 60, W - 140, 30), W / 2, L.shopY);
       }
       // ---- Photo, dans un cadre carré propre ----
-      const ph = L.ph, phX = (W - ph) / 2, phY = L.phY;
+      // Ancien prix barré : une ligne de plus, la photo rétrécit un peu pour garder de l'air.
+      const hasOld = badge === "promo" && Number(String(oldPrice || "").replace(",", ".")) > Number(p.price);
+      const ph = L.ph - (hasOld ? 40 : 0), phX = (W - ph) / 2, phY = L.phY;
       ctx.save();
       ctx.shadowColor = "rgba(0,0,0,0.35)";
       ctx.shadowBlur = 36;
@@ -17698,7 +17782,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         ctx.fillStyle = ink.bottomSoft;
         ctx.fillText(ot, W / 2, y);
         const ow = ctx.measureText(ot).width;
-        ctx.strokeStyle = "#ef4444"; ctx.lineWidth = 5;
+        ctx.strokeStyle = ink.bottom; ctx.lineWidth = 5;
         ctx.beginPath(); ctx.moveTo(W / 2 - ow / 2 - 6, y + 2); ctx.lineTo(W / 2 + ow / 2 + 6, y + 2); ctx.stroke();
       }
       y += 104;
@@ -17740,9 +17824,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       } else {
         ctx.fillText(fitFont(`💬 ${tx(lang, "stOrderCta")}`, "700", 44, W - 220, 26), W / 2, bandY + bandH / 2);
       }
-      // ---- Signature discrète ----
+      // ---- Signature discrète (retirable avec un palier payant) ----
       ctx.fillStyle = ink.bottomSoft;
-      ctx.fillText(fitFont(`${tx(lang, "shareMadeWith")} · boutipro.com`, "500", 28, W - 200, 20), W / 2, bandY + bandH + 48);
+      if (!(hideSignature && effectivePlan !== "free")) ctx.fillText(fitFont(`${tx(lang, "shareMadeWith")} · boutipro.com`, "500", 28, W - 200, 20), W / 2, bandY + bandH + 48);
       if (isDemo) {
         ctx.save();
         ctx.translate(W / 2, H / 2);
@@ -17758,7 +17842,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       }
       const blob = await new Promise((resolve) => canvas.toBlob(resolve, "image/jpeg", hd ? 0.95 : 0.9));
       if (!blob) return;
-      const safeName = (p.name || "produit").replace(/[^a-z0-9]+/gi, "-").toLowerCase() || "produit";
+      const safeName = String(p.name || "produit").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/gi, "-").replace(/^-+|-+$/g, "").toLowerCase() || "produit";
       const fileName = `${safeName}.jpg`;
       const file = new File([blob], fileName, { type: "image/jpeg" });
       // Lien « commander » : ouvre une discussion WhatsApp avec le commerçant, message
@@ -17767,6 +17851,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       const waOrderLink = waDigits ? `https://wa.me/${waDigits}?text=${encodeURIComponent(tx(lang, "shareOrderMsg").replace("{name}", p.name || ""))}` : "";
       const shareText = `${p.name} — ${fcfa(p.price)}${unitSuffix}${shopName ? ` ${tx(lang, "shareAtShop").replace("{name}", shopName)}` : ""}${p.description ? `\n${p.description}` : ""}${showPhone ? `\n📞 ${shopPhone}` : ""}${waOrderLink ? `\n💬 ${tx(lang, "shareOrderLink")} : ${waOrderLink}` : ""}\n📲 ${APP_SHARE_URL}`;
       if (await shareFileNative(blob, fileName, shareText, p.name)) return;
+      // Dans l'application Android, un téléchargement ne ferait rien : on prévient.
+      if (isNativeApp()) { setError(t(lang, "genericError")); return; }
       if (navigator.canShare && navigator.canShare({ files: [file] })) {
         try {
           // Le lien est déjà à la fin de shareText : on ne le remet pas dans "url",
@@ -17802,12 +17888,14 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const [shareFormat, setShareFormatState] = useState(() => { try { return window.localStorage.getItem("boutipro_share_format") === "post" ? "post" : "story"; } catch (e) { return "story"; } });
   const [shareHd, setShareHdState] = useState(() => { try { return window.localStorage.getItem("boutipro_share_hd") === "1"; } catch (e) { return false; } });
   const setShareFormat = (v) => { setShareFormatState(v); try { window.localStorage.setItem("boutipro_share_format", v); } catch (e) {} };
+  const [shareHideSig, setShareHideSigState] = useState(() => { try { return window.localStorage.getItem("boutipro_share_nosig") === "1"; } catch (e) { return false; } });
+  const setShareHideSig = (v) => { setShareHideSigState(v); try { window.localStorage.setItem("boutipro_share_nosig", v ? "1" : "0"); } catch (e) {} };
   const setShareHd = (v) => { setShareHdState(v); try { window.localStorage.setItem("boutipro_share_hd", v ? "1" : "0"); } catch (e) {} };
   const [shareDialogStyleId, setShareDialogStyleId] = useState("midnight");
   const confirmShareProduct = () => {
     const p = shareDialogProduct;
     setShareDialogProduct(null);
-    if (p) shareProduct(p, { includePhone: shareIncludePhone, includeQty: shareIncludeQty, styleId: shareCardAskEachTime ? shareDialogStyleId : undefined, badge: shareBadge, oldPrice: shareBadge === "promo" ? shareOldPrice : null, format: shareFormat, hd: shareHd });
+    if (p) shareProduct(p, { includePhone: shareIncludePhone, includeQty: shareIncludeQty, styleId: shareCardAskEachTime ? shareDialogStyleId : undefined, badge: shareBadge, oldPrice: shareBadge === "promo" ? shareOldPrice : null, format: shareFormat, hd: shareHd, hideSignature: shareHideSig });
   };
   const deleteProduct = (...a) => guardSensitive(() => deleteProductNow(...a));
   const deleteProductNow = (id) => {
@@ -20963,20 +21051,30 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   }, []);
   useEffect(() => {
     if (loading || isDemo || !/^\d{2}:\d{2}$/.test(autoCloseTime || "")) return;
+    // Seul un appareil qui a le droit de clôturer le fait : jamais une session du personnel
+    // sans droit sur la caisse ou hors de ses horaires, jamais un commerce en lecture seule.
+    if (shopReadOnly) return;
+    if (activeEmployee && (!hasPermission("editCash") || (activeEmployee.shiftSchedule && hasFeatureAccess("shiftPermissions") && !isWithinShift(activeEmployee.shiftSchedule)))) return;
     const [hh, mm] = autoCloseTime.split(":").map(Number);
+    if (!(hh >= 0 && hh <= 23 && mm >= 0 && mm <= 59)) return;
+    const data = autoCloseDataRef.current || {};
+    // Attendre la fin de la synchronisation : sinon un appareil aux données anciennes
+    // clôturerait une journée incomplète.
+    if (!data.sessionSummaryUntil || !data.ready) return;
     const now = new Date();
     const sched = new Date(now); sched.setHours(hh, mm, 0, 0);
     if (now < sched) sched.setDate(sched.getDate() - 1);
-    const { sessionSummary: ss, lastClosure: lc } = autoCloseDataRef.current || {};
-    if (!ss) return;
+    const lc = data.lastClosure;
     if (lc && new Date(lc.date) >= sched) return;
+    const ss = data.sessionSummaryUntil(sched.getTime());
     const active = ss.salesCount > 0 || ss.debtCollected > 0 || ss.expenses > 0 || ss.withdrawals > 0 || ss.suppliers > 0;
     if (!active) return;
     const id = "z-auto-" + localDayKey(sched);
     if (cashClosures.some((c) => c.id === id)) return;
-    const entry = { id, number: cashClosures.length + 1, date: now.toISOString(), ...ss, counted: ss.expected, gap: 0, carried: ss.expected, deposited: 0, auto: true, actorId: null, actorName: null };
+    // Caisse non comptée : ni montant compté ni écart (pas de faux « écart 0 »). Le
+    // montant attendu est reporté comme point de départ de la journée suivante.
+    const entry = { id, number: cashClosures.length + 1, date: sched.toISOString(), ...ss, counted: null, gap: null, carried: ss.expected, deposited: 0, auto: true, actorId: null, actorName: null, updatedAt: Date.now() };
     saveAll({ cashClosures: [...cashClosures, entry] });
-    logAction(`${tx(lang, "zCloseBtn")} ${tx(lang, "zNumber")}${entry.number} — ${tx(lang, "autoCloseLog")}`);
   }, [minuteTick, autoCloseTime, loading, cashClosures.length]);
   if (loading) {
     return (
@@ -21182,6 +21280,30 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   // dans le rapport Z.
   const sessionSales = sales.filter((s) => afterLastClosure(s.date));
   const sessionExpenseRows = expenses.filter((e) => afterLastClosure(e.date));
+  // Même calcul, mais arrêté à une heure donnée (clôture automatique faite en retard :
+  // les ventes faites après l'heure de clôture appartiennent à la journée suivante).
+  const sessionSummaryUntil = (cutoffMs) => {
+    const inS = (d) => afterLastClosure(d) && new Date(d).getTime() <= cutoffMs;
+    const sS = sales.filter((x) => inS(x.date));
+    const eS = expenses.filter((x) => inS(x.date));
+    const cashS = sS.reduce((sum, x) => sum + payPart(x, "cash"), 0);
+    const outS = eS.filter((x) => isCashMove(x)).reduce((sum, x) => sum + x.amount, 0);
+    const debtS = debtEvents.filter((ev) => (ev.type === "paid" || ev.type === "partialPayment") && isCashMove(ev) && inS(ev.date)).reduce((sum, ev) => sum + (ev.amount || 0), 0);
+    return {
+      fromDate: lastClosure ? lastClosure.date : null,
+      openingBalance,
+      salesCount: sS.length,
+      cashSales: cashS,
+      mobileSales: sS.reduce((sum, x) => sum + payPart(x, "mobile"), 0),
+      cardSales: sS.filter((x) => x.payment === "card").reduce((sum, x) => sum + x.total, 0),
+      creditSales: sS.filter((x) => x.payment === "credit").reduce((sum, x) => sum + x.total, 0),
+      debtCollected: debtS,
+      expenses: eS.filter((x) => isChargeExpense(x)).reduce((sum, x) => sum + x.amount, 0),
+      withdrawals: eS.filter((x) => x.kind === "withdrawal").reduce((sum, x) => sum + x.amount, 0),
+      suppliers: eS.filter((x) => x.kind === "supplier").reduce((sum, x) => sum + x.amount, 0),
+      expected: openingBalance + cashS + debtS - outS,
+    };
+  };
   const sessionSummary = {
     fromDate: lastClosure ? lastClosure.date : null,
     openingBalance,
@@ -21211,7 +21333,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     const exp = todayExpenses.filter(isChargeExpense).reduce((sum, e) => sum + e.amount, 0);
     return { margin, costed, exp, rev, rest: rev - exp, net: margin - exp, coverage: coveragePct(revCosted, rev) };
   })();
-  autoCloseDataRef.current = { sessionSummary, lastClosure };
+  autoCloseDataRef.current = { sessionSummaryUntil, lastClosure, ready: fullPullDoneRef.current === shopKey };
   // Onglet Caisse : tout est calculé uniquement quand l'onglet est ouvert.
   const cashView = tab === "cash" ? (() => {
     const start = cashPeriod === "today" ? todayKey()
@@ -22350,6 +22472,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 </button>
               ))}
             </div>
+            {effectivePlan !== "free" && (
+              <label className="flex items-center gap-3 mb-4 cursor-pointer">
+                <input type="checkbox" checked={shareHideSig} onChange={(e) => setShareHideSig(e.target.checked)} className="w-4 h-4" />
+                <span className="text-sm">{tx(lang, "shareHideSig")}</span>
+              </label>
+            )}
             <div className="mb-5">
               <p className="text-xs font-semibold mb-2" style={{ color: darkMode ? "#c4c7da" : "#6B6D85" }}>{tx(lang, "shareBadgeLabel")}</p>
               <div className="flex flex-wrap gap-1.5">
@@ -26951,6 +27079,20 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 reste téléchargeable en PDF. On n'affiche la carte qu'une fois la première
                 clôture faite, pour ne pas encombrer l'écran des boutiques qui ne s'en
                 servent pas. */}
+            {(() => {
+              // Clôtures automatiques non comptées depuis le dernier vrai comptage de la caisse.
+              const lastCountMs = Math.max(0, ...cashCounts.map((c) => new Date(c.date).getTime() || 0), ...cashClosures.filter((z) => z.counted != null).map((z) => new Date(z.date).getTime() || 0));
+              const uncounted = cashClosures.filter((z) => z.counted == null && new Date(z.date).getTime() > lastCountMs);
+              if (!uncounted.length) return null;
+              const last = uncounted[uncounted.length - 1];
+              return (
+                <div className="rounded-2xl p-3.5" style={{ ...cashCardStyle, border: `1px solid ${darkMode ? "rgba(245,158,11,0.45)" : "#fcd34d"}`, background: darkMode ? "rgba(245,158,11,0.10)" : "#fffbeb" }}>
+                  <p className="text-[12px] font-bold" style={{ color: darkMode ? "#fbbf24" : "#92400e" }}>🤖 {tx(lang, "autoCloseBanner").replace("{d}", new Date(last.date).toLocaleString(getAppLocale(), { weekday: "short", hour: "2-digit", minute: "2-digit" }))}</p>
+                  {uncounted.length >= 3 && <p className="text-[11px] mt-1" style={{ color: darkMode ? "#fde68a" : "#92400e" }}>{tx(lang, "autoCloseStreak").replace("{n}", localizedNumber(uncounted.length))}</p>}
+                  {hasPermission("editCash") && <button onClick={() => setShowCashCount(true)} className="mt-2 px-3 py-1.5 rounded-lg text-xs font-bold text-white" style={{ background: INDIGO }}>{tx(lang, "autoCloseCountNow")}</button>}
+                </div>
+              );
+            })()}
             {cashClosures.length > 0 && (
               <div className="rounded-2xl p-3.5" style={cashCardStyle}>
                 <p className="text-[11px] font-bold mb-2" style={{ color: T.muted }}>{tx(lang, "zHistoryTitle")}</p>
@@ -26961,9 +27103,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         <p className="text-[11px] font-bold truncate" style={{ color: T.text }}>
                           {tx(lang, "zNumber")}{z.number} · {new Date(z.date).toLocaleDateString(getAppLocale(), { day: "2-digit", month: "2-digit", year: "numeric" })}
                         </p>
-                        <p className="text-[10px]" style={{ color: z.gap === 0 ? T.muted : CLAY }}>
-                          {z.auto ? `🤖 ${tx(lang, "autoCloseShort")} · ` : ""}{tx(lang, "cashCountedLabel")} {maskAmount(fcfa(z.counted))}
-                          {z.gap !== 0 ? ` · ${tx(lang, "cashGapLabel")} ${z.gap > 0 ? "+" : "-"}${maskAmount(fcfa(Math.abs(z.gap)))}` : ""}
+                        <p className="text-[10px]" style={{ color: z.gap === 0 || z.gap == null ? T.muted : CLAY }}>
+                          {z.counted == null ? `🤖 ${tx(lang, "autoCloseUncounted")}` : <>{z.auto ? `🤖 ${tx(lang, "autoCloseShort")} · ` : ""}{tx(lang, "cashCountedLabel")} {maskAmount(fcfa(z.counted))}</>}
+                          {z.gap != null && z.gap !== 0 ? ` · ${tx(lang, "cashGapLabel")} ${z.gap > 0 ? "+" : "-"}${maskAmount(fcfa(Math.abs(z.gap)))}` : ""}
                           {z.actorName ? ` · ${z.actorName}` : ""}
                         </p>
                       </div>
@@ -28036,6 +28178,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     {empShiftSchedule ? t(lang, "empShiftDisable") : t(lang, "empShiftEnable")}
                   </button>
                 </div>
+                {empShiftSchedule && <p className="text-[10.5px] mb-1.5 leading-snug" style={{ color: T.muted }}>{tx(lang, "empShiftRestHint")}</p>}
                 {empShiftSchedule && (
                   <div className="space-y-2">
                     {[["mon", "empDayMon"], ["tue", "empDayTue"], ["wed", "empDayWed"], ["thu", "empDayThu"], ["fri", "empDayFri"], ["sat", "empDaySat"], ["sun", "empDaySun"]].map(([dayKey, dayLabelKey]) => (
@@ -28613,9 +28756,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 </div>
               )}
               {settingsView === "account" && !settingsField && !activeEmployee && (
-                <DeleteAccountCard lang={lang} T={T} isDemo={isDemo} onDeleted={async () => {
+                <DeleteAccountCard lang={lang} T={T} isDemo={isDemo} guard={(action) => { if (!isDemo && (sensitiveConfirmEnabled || appLockEnabled)) { setLockPinReason("sensitive"); setPendingLockAction(() => action); setShowLockPinModal(true); } else action(); }} onDeleted={async () => {
                   clearCriticalState();
                   try { window.localStorage.clear(); } catch (e) {}
+                  try { if (typeof indexedDB !== "undefined") indexedDB.deleteDatabase(LOCAL_IDB_NAME); } catch (e) {}
                   try { if (typeof window !== "undefined" && window.Capacitor) await Preferences.remove({ key: "boutipro_last_shop_cache" }); } catch (e) {}
                   try { await supabase.auth.signOut({ scope: "local" }); } catch (e) {}
                   window.location.replace("/supprimer-compte?ok=1");
@@ -31294,7 +31438,9 @@ const DELETE_PDF_SECTIONS = [
   { heading: "1. Depuis l'application (le plus rapide)", paragraphs: [
     "• Ouvrez Boutipro et connectez-vous avec le compte propriétaire.",
     "• Allez dans Paramètres › Gérer le compte › Supprimer mon compte.",
-    "• Retapez l'adresse e-mail de votre compte, puis appuyez sur « Supprimer définitivement ».",
+    "• Si un code PIN protège l'application, saisissez-le.",
+    "• Retapez l'adresse e-mail de votre compte et demandez le code : un code à 6 chiffres vous est envoyé par e-mail (valable 10 minutes).",
+    "• Saisissez ce code, puis appuyez sur « Supprimer définitivement ».",
     "Conseil : téléchargez d'abord une sauvegarde complète de vos données (Paramètres › Sauvegardes).",
   ] },
   { heading: "2. Vous n'avez plus l'application ?", paragraphs: [
