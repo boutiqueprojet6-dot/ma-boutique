@@ -6943,6 +6943,9 @@ EXTRA_UI.delCodeExpired = { fr: "Code expiré : demandez-en un nouveau.", en: "C
 EXTRA_UI.delTooMany = { fr: "Trop d'essais : demandez un nouveau code.", en: "Too many attempts: request a new code.", es: "Demasiados intentos: pida un código nuevo.", pt: "Demasiadas tentativas: peça um novo código.", de: "Zu viele Versuche: Fordern Sie einen neuen Code an.", it: "Troppi tentativi: richiedete un nuovo codice.", nl: "Te veel pogingen: vraag een nieuwe code aan.", pl: "Zbyt wiele prób: poproś o nowy kod.", ru: "Слишком много попыток: запросите новый код.", tr: "Çok fazla deneme: yeni kod isteyin.", ar: "محاولات كثيرة: اطلبوا رمزاً جديداً.", hi: "बहुत कोशिशें: नया कोड माँगें।", bn: "অনেকবার চেষ্টা: নতুন কোড চান।", ur: "بہت زیادہ کوششیں: نیا کوڈ مانگیں۔", ta: "பல முயற்சிகள்: புதிய குறியீடு கேளுங்கள்.", te: "చాలా ప్రయత్నాలు: కొత్త కోడ్ అడగండి.", th: "ลองหลายครั้งเกินไป: ขอรหัสใหม่", zh: "尝试次数过多：请重新获取验证码。", ja: "試行回数が多すぎます：新しいコードをリクエストしてください。", ko: "시도 횟수 초과: 새 코드를 요청하세요.", id: "Terlalu banyak percobaan: minta kode baru.", vi: "Thử quá nhiều lần: hãy yêu cầu mã mới.", tl: "Sobrang daming subok: humingi ng bagong code.", sw: "Majaribio mengi: omba nambari mpya.", ha: "Gwaji ya yi yawa: nemi sabuwar lamba.", yo: "Ìgbìyànjú ti pọ̀ jù: ẹ béèrè kóòdù tuntun.", zu: "Imizamo iningi kakhulu: cela ikhodi entsha.", am: "በጣም ብዙ ሙከራ፦ አዲስ ኮድ ይጠይቁ።", bm: "Ɲɛtaa ca kojugu: kode kura ɲini.", wo: "Jéem bu bari: laajal beneen code." };
 EXTRA_UI.delWait = { fr: "Attendez une minute avant de redemander un code.", en: "Wait a minute before requesting another code.", es: "Espere un minuto antes de pedir otro código.", pt: "Aguarde um minuto antes de pedir outro código.", de: "Warten Sie eine Minute, bevor Sie einen neuen Code anfordern.", it: "Attendete un minuto prima di richiedere un altro codice.", nl: "Wacht een minuut voordat u een nieuwe code aanvraagt.", pl: "Odczekaj minutę przed prośbą o nowy kod.", ru: "Подождите минуту перед новым запросом кода.", tr: "Yeni kod istemeden önce bir dakika bekleyin.", ar: "انتظروا دقيقة قبل طلب رمز آخر.", hi: "दूसरा कोड माँगने से पहले एक मिनट रुकें।", bn: "আরেকটি কোড চাওয়ার আগে এক মিনিট অপেক্ষা করুন।", ur: "دوسرا کوڈ مانگنے سے پہلے ایک منٹ رکیں۔", ta: "மற்றொரு குறியீடு கேட்கும் முன் ஒரு நிமிடம் காத்திருங்கள்.", te: "మరో కోడ్ అడిగే ముందు ఒక నిమిషం ఆగండి.", th: "รอหนึ่งนาทีก่อนขอรหัสใหม่", zh: "请等一分钟再重新获取验证码。", ja: "もう一度リクエストする前に1分お待ちください。", ko: "다시 요청하기 전에 1분 기다리세요.", id: "Tunggu satu menit sebelum meminta kode lagi.", vi: "Đợi một phút rồi hãy yêu cầu mã khác.", tl: "Maghintay ng isang minuto bago humingi ng bagong code.", sw: "Subiri dakika moja kabla ya kuomba nambari nyingine.", ha: "Jira minti ɗaya kafin ku sake neman lamba.", yo: "Ẹ dúró fún ìṣẹ́jú kan kí ẹ tó béèrè kóòdù mìíràn.", zu: "Linda umzuzu ngaphambi kokucela enye ikhodi.", am: "ሌላ ኮድ ከመጠየቅዎ በፊት አንድ ደቂቃ ይጠብቁ።", bm: "Aw ka miniti kelen makɔnɔ sani ka kode wɛrɛ ɲini.", wo: "Xaaral benn simili balaa ngay laajaat code." };
 EXTRA_UI.delResend = { fr: "Renvoyer le code", en: "Resend the code", es: "Reenviar el código", pt: "Reenviar o código", de: "Code erneut senden", it: "Invia di nuovo il codice", nl: "Code opnieuw sturen", pl: "Wyślij kod ponownie", ru: "Отправить код снова", tr: "Kodu yeniden gönder", ar: "إعادة إرسال الرمز", hi: "कोड फिर भेजें", bn: "কোড আবার পাঠান", ur: "کوڈ دوبارہ بھیجیں", ta: "குறியீட்டை மீண்டும் அனுப்பு", te: "కోడ్ మళ్లీ పంపు", th: "ส่งรหัสอีกครั้ง", zh: "重新发送验证码", ja: "コードを再送信", ko: "코드 다시 보내기", id: "Kirim ulang kode", vi: "Gửi lại mã", tl: "Ipadala muli ang code", sw: "Tuma nambari tena", ha: "Sake aika lambar", yo: "Tún kóòdù fi ránṣẹ́", zu: "Thumela ikhodi futhi", am: "ኮዱን እንደገና ላክ", bm: "Kode ci tugun", wo: "Yónneeti code bi" };
+EXTRA_UI.clockWrongBlocked = { fr: "L'heure de ce téléphone semble déréglée : activez « Heure automatique » dans les réglages du téléphone, puis réessayez.", en: "This phone's time seems wrong: turn on “Automatic time” in the phone settings, then try again.", es: "La hora de este teléfono parece incorrecta: active «Hora automática» en los ajustes del teléfono y vuelva a intentarlo.", pt: "A hora deste telemóvel parece errada: ative «Hora automática» nas definições do telemóvel e tente de novo.", de: "Die Uhrzeit dieses Telefons scheint falsch: Aktivieren Sie „Automatische Uhrzeit“ in den Telefoneinstellungen und versuchen Sie es erneut.", it: "L'ora di questo telefono sembra sbagliata: attivate «Ora automatica» nelle impostazioni e riprovate.", nl: "De tijd van deze telefoon lijkt verkeerd: zet „Automatische tijd” aan in de instellingen en probeer opnieuw.", pl: "Godzina w tym telefonie wydaje się błędna: włącz „Automatyczny czas” w ustawieniach i spróbuj ponownie.", ru: "Время на этом телефоне неверное: включите «Автоматическое время» в настройках и повторите.", tr: "Bu telefonun saati yanlış görünüyor: ayarlardan “Otomatik saat”i açıp tekrar deneyin.", ar: "يبدو أن ساعة هذا الهاتف غير صحيحة: فعّلوا «الوقت التلقائي» في إعدادات الهاتف ثم أعيدوا المحاولة.", hi: "इस फ़ोन का समय गलत लगता है: फ़ोन सेटिंग में «स्वचालित समय» चालू करें, फिर कोशिश करें।", bn: "এই ফোনের সময় ভুল মনে হচ্ছে: সেটিংসে «স্বয়ংক্রিয় সময়» চালু করে আবার চেষ্টা করুন।", ur: "اس فون کا وقت غلط لگتا ہے: سیٹنگز میں «خودکار وقت» آن کریں، پھر دوبارہ کوشش کریں۔", ta: "இந்த தொலைபேசியின் நேரம் தவறாகத் தெரிகிறது: அமைப்புகளில் «தானியங்கி நேரம்» இயக்கி மீண்டும் முயலவும்.", te: "ఈ ఫోన్ సమయం తప్పుగా ఉంది: సెట్టింగ్స్‌లో «ఆటోమేటిక్ సమయం» ఆన్ చేసి మళ్లీ ప్రయత్నించండి.", th: "เวลาของโทรศัพท์นี้ดูไม่ถูกต้อง: เปิด «เวลาอัตโนมัติ» ในการตั้งค่าแล้วลองอีกครั้ง", zh: "此手机时间似乎不正确：请在设置中开启“自动设置时间”后重试。", ja: "この電話の時刻が正しくないようです。設定で「時刻を自動設定」をオンにして再試行してください。", ko: "이 휴대폰의 시간이 잘못된 것 같습니다: 설정에서 «자동 시간»을 켜고 다시 시도하세요.", id: "Jam ponsel ini tampaknya salah: aktifkan «Waktu otomatis» di pengaturan, lalu coba lagi.", vi: "Giờ của điện thoại này có vẻ sai: bật «Giờ tự động» trong cài đặt rồi thử lại.", tl: "Mukhang mali ang oras ng teleponong ito: i-on ang «Automatic time» sa settings, saka subukang muli.", sw: "Saa ya simu hii inaonekana si sahihi: washa «Saa otomatiki» kwenye mipangilio, kisha ujaribu tena.", ha: "Lokacin wannan waya kamar ba daidai ba ne: kunna «Lokaci ta atomatik» a saituna, sannan ku sake gwadawa.", yo: "Àkókò fóònù yìí dàbí pé kò tọ̀nà: ẹ tan «Àkókò aládàáṣe» nínú ètò fóònù, kí ẹ tún gbìyànjú.", zu: "Isikhathi saleli foni sibonakala singalungile: vula «Isikhathi esizenzakalelayo» kuzilungiselelo, bese uzama futhi.", am: "የዚህ ስልክ ሰዓት የተሳሳተ ይመስላል፦ በቅንብሮች ውስጥ «ራስ-ሰር ሰዓት»ን አብርተው እንደገና ይሞክሩ።", bm: "Nin telefɔni waati bɛ iko a man ɲi: « Waati yɛrɛma » yeelen telefɔni labɛnw na, ka segin a kan.", wo: "Waxtu wu telefon bii dafa mel ni dafa juum: taalal «Waxtu bu ci boppam» ci paramètres yi, te jéemaat." };
+EXTRA_UI.clockWrongTag = { fr: "heure du téléphone à vérifier", en: "phone time to check", es: "hora del teléfono a revisar", pt: "hora do telemóvel a verificar", de: "Telefonuhrzeit prüfen", it: "ora del telefono da verificare", nl: "telefoontijd controleren", pl: "sprawdź godzinę telefonu", ru: "проверить время телефона", tr: "telefon saati kontrol edilmeli", ar: "وقت الهاتف بحاجة للتحقق", hi: "फ़ोन का समय जाँचें", bn: "ফোনের সময় যাচাই করুন", ur: "فون کا وقت چیک کریں", ta: "தொலைபேசி நேரத்தைச் சரிபார்க்கவும்", te: "ఫోన్ సమయం తనిఖీ చేయండి", th: "ตรวจสอบเวลาโทรศัพท์", zh: "需核对手机时间", ja: "端末時刻を要確認", ko: "휴대폰 시간 확인 필요", id: "cek jam ponsel", vi: "cần kiểm tra giờ điện thoại", tl: "suriin ang oras ng telepono", sw: "angalia saa ya simu", ha: "a duba lokacin waya", yo: "ẹ ṣàyẹ̀wò àkókò fóònù", zu: "hlola isikhathi sefoni", am: "የስልክ ሰዓት ይፈተሽ", bm: "telefɔni waati lajɛ", wo: "seetal waxtu telefon bi" };
+EXTRA_UI.receivedAtTag = { fr: "reçue le {t}", en: "received {t}", es: "recibida el {t}", pt: "recebida em {t}", de: "empfangen {t}", it: "ricevuta il {t}", nl: "ontvangen {t}", pl: "otrzymano {t}", ru: "получено {t}", tr: "alındı {t}", ar: "وصلت في {t}", hi: "{t} को मिली", bn: "{t}-এ পাওয়া", ur: "{t} کو موصول", ta: "{t} அன்று பெறப்பட்டது", te: "{t}న అందింది", th: "ได้รับ {t}", zh: "收到于 {t}", ja: "{t} 受信", ko: "{t} 수신", id: "diterima {t}", vi: "nhận lúc {t}", tl: "natanggap {t}", sw: "ilipokelewa {t}", ha: "an karɓa {t}", yo: "a gbà á {t}", zu: "kutholwe {t}", am: "የደረሰ {t}", bm: "a sɔrɔla {t}", wo: "jot nañu ko {t}" };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -8817,6 +8820,25 @@ function isWithinShiftAt(schedule, when) {
     const f = toMin(slot.from, "00:00"), t = toMin(slot.to, "23:59");
     return t < f && mins <= t;
   });
+}
+// ---- Heure fiable (anti-triche sur les horaires du personnel) ----
+// L'app note régulièrement l'heure du serveur. Un téléphone dont l'heure a été reculée
+// (avant la dernière heure serveur connue) ou décalée de plus de 15 min est repéré.
+const TRUSTED_CLOCK_KEY = "boutipro_trusted_clock";
+function noteServerTime(serverMs) {
+  if (!Number.isFinite(serverMs) || serverMs <= 0) return;
+  try {
+    const prev = JSON.parse(window.localStorage.getItem(TRUSTED_CLOCK_KEY) || "{}") || {};
+    window.localStorage.setItem(TRUSTED_CLOCK_KEY, JSON.stringify({ server: Math.max(serverMs, Number(prev.server) || 0), offset: serverMs - Date.now(), at: Date.now() }));
+  } catch (e) {}
+}
+function phoneClockLooksWrong() {
+  try {
+    const c = JSON.parse(window.localStorage.getItem(TRUSTED_CLOCK_KEY) || "null");
+    if (!c) return false;
+    if (Date.now() < Number(c.server) - 5 * 60000) return true; // heure reculée
+    return Math.abs(Number(c.offset) || 0) > 15 * 60000; // heure du téléphone décalée
+  } catch (e) { return false; }
 }
 function isKitProduct(p) { return !!(p && Array.isArray(p.components) && p.components.length && p.compMode !== "production"); }
 // Produit « sans suivi de stock » (plat préparé, boisson faite à la demande, service) :
@@ -13288,6 +13310,14 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const [expiresAt, setExpiresAt] = useState(null);
   const [employees, setEmployees] = useState([]);
   const employeesRef = useRef([]);
+  // Heure du serveur au démarrage puis toutes les 10 minutes (si en ligne).
+  useEffect(() => {
+    if (isDemo) return;
+    const tick = () => { if (navigator.onLine) supabase.rpc("server_time").then(({ data }) => { if (data) noteServerTime(Number(data)); }, () => {}); };
+    tick();
+    const iv = setInterval(tick, 10 * 60000);
+    return () => clearInterval(iv);
+  }, [isDemo]);
   employeesRef.current = employees;
   const [actionLog, setActionLog] = useState([]);
   // Onglet Personnel (restylage demandé) : recherche/tri de la liste, et repli du journal
@@ -13334,6 +13364,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     // Hors de ses horaires, le membre du personnel peut consulter mais plus rien modifier
     // (vendre, stock, caisse, dettes, prix). Il n'est pas déconnecté.
     if (OFFSHIFT_BLOCKED_PERMS.indexOf(permId) !== -1 && hasFeatureAccess("shiftPermissions") && activeEmployee.shiftSchedule) {
+      // Heure du téléphone non fiable : on ne peut pas savoir s'il est dans ses horaires.
+      if (phoneClockLooksWrong()) return false;
       return isWithinShift(activeEmployee.shiftSchedule);
     }
     return true;
@@ -15544,6 +15576,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         return false;
       }
       pushFailSinceRef.current = 0;
+      if (data.server_now) noteServerTime(Number(data.server_now));
       const cur = readOutbox(shopKey);
       batch.forEach((e) => { const k = e.kind + ":" + e.id; if (cur[k] && cur[k].v === e.v) delete cur[k]; });
       writeOutbox(shopKey, cur);
@@ -16057,10 +16090,10 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     // Boutique en consultation seule : tout changement non autorisé est refusé AVANT de
     // toucher à l'état, pour que l'écran reste fidèle à ce qui est réellement enregistré.
     // Membre du personnel hors de ses horaires : consultation seulement.
-    if (activeEmployee && hasFeatureAccess("shiftPermissions") && activeEmployee.shiftSchedule && !isWithinShift(activeEmployee.shiftSchedule)
+    if (activeEmployee && hasFeatureAccess("shiftPermissions") && activeEmployee.shiftSchedule && (phoneClockLooksWrong() || !isWithinShift(activeEmployee.shiftSchedule))
       && !Object.keys(overrides).every((k) => k === "draftCarts" || k === "activeCartId")) {
       playSound("error"); triggerHaptic("error");
-      setError(tx(lang, "offShiftBlocked"));
+      setError(tx(lang, phoneClockLooksWrong() ? "clockWrongBlocked" : "offShiftBlocked"));
       return;
     }
     if (shopReadOnly && !isReadOnlyAllowedChange(overrides)) {
@@ -27502,7 +27535,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {visible.slice(0, historyLimit).map((entry) => {
               const h = entry.data;
               const cardStyle = { background: T.card, color: T.text, border: darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" };
-              const actorLabel = h.actorName ? h.actorName + (offShiftAt(h.actorId, h.date) ? ` · ⏰ ${tx(lang, "offShiftTag")}` : "") : "";
+              // Heure de réception par le serveur (enregistrements du personnel) : signale une
+              // vente arrivée bien plus tard que sa date, ou datée dans le futur (heure trafiquée).
+              const recvMs = h.receivedAt ? new Date(h.receivedAt).getTime() : NaN;
+              const dMs = new Date(h.date).getTime();
+              const clockTag = Number.isFinite(recvMs) && Number.isFinite(dMs)
+                ? (dMs > recvMs + 5 * 60000 ? ` · ⏰ ${tx(lang, "clockWrongTag")}` : (recvMs - dMs > 15 * 60000 ? ` · ${tx(lang, "receivedAtTag").replace("{t}", new Date(recvMs).toLocaleString(getAppLocale(), { day: "2-digit", month: "2-digit", hour: "2-digit", minute: "2-digit" }))}` : ""))
+                : "";
+              const actorLabel = h.actorName ? h.actorName + (offShiftAt(h.actorId, h.date) ? ` · ⏰ ${tx(lang, "offShiftTag")}` : "") + clockTag : "";
               if (entry.kind === "debt") {
                 const isPaid = h.type === "debtPaid";
                 const isPartial = h.type === "debtPartial";
