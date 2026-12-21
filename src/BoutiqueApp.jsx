@@ -15562,6 +15562,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // été modifié entre-temps (sinon sa nouvelle version repartira au prochain envoi).
   const pushOutbox = async () => {
     if (!blobShopId) return true;
+    let changed = false;
+    try {
     for (let round = 0; round < 40; round++) {
       const box = readOutbox(shopKey);
       const keys = Object.keys(box);
@@ -15576,6 +15578,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         return false;
       }
       pushFailSinceRef.current = 0;
+      if (Number(data.n) > 0) changed = true;
       if (data.server_now) noteServerTime(Number(data.server_now));
       const cur = readOutbox(shopKey);
       batch.forEach((e) => { const k = e.kind + ":" + e.id; if (cur[k] && cur[k].v === e.v) delete cur[k]; });
@@ -15584,6 +15587,11 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       if (mergeServerStockRows(shopKey, data.stock)) applyServerStockToScreen();
     }
     return Object.keys(readOutbox(shopKey)).length === 0;
+    } finally {
+      // Ventes (ou dettes, dépenses, stock...) arrivées au serveur : les autres appareils
+      // connectés de la boutique sont prévenus tout de suite (voir « Ventes en direct »).
+      if (changed) ringLive();
+    }
   };
   // Récupère les éléments enregistrés par les autres appareils depuis la dernière fois
   // (ou tout l'historique sur un nouveau téléphone) et les ajoute à l'affichage.
@@ -15639,9 +15647,11 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     const iv = setInterval(check, 4000);
     return () => clearInterval(iv);
   }, [isDemo, shopKey]);
+  const lastPullAtRef = useRef(0);
   const pullRecords = async () => {
     if (isDemo || !blobShopId || !navigator.onLine || pullBusyRef.current) return;
     pullBusyRef.current = true;
+    lastPullAtRef.current = Date.now();
     try {
       const cursorKey = RECORDS_CURSOR_PREFIX + shopKey;
       let cursor = null;
@@ -15699,10 +15709,113 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   useEffect(() => {
     if (isDemo) return;
     const iv = setInterval(() => {
+      // Quand le direct fonctionne, la relecture régulière n'est plus qu'un filet de sécurité
+      // (appareils encore sur une ancienne version, message perdu) : toutes les 3 minutes.
+      if (liveJoinedRef.current && Date.now() - lastPullAtRef.current < 180000) return;
       if (navigator.onLine && !document.hidden && pullRecordsRef.current) pullRecordsRef.current();
     }, 60000);
     return () => clearInterval(iv);
   }, [isDemo, shopKey]);
+  // ---- Ventes en direct entre les appareils de la boutique (Supabase Realtime) ----
+  // Une « sonnette » qui ne transporte aucune donnée : l'appareil qui vient d'envoyer une vente
+  // fait sonner le canal de la boutique, et chaque autre appareil connecté relit aussitôt ce
+  // qui a changé (pullRecords : petites requêtes, avec ses droits habituels — un vendeur ne
+  // reçoit rien de plus qu'avant). Le nom du canal est secret (clé donnée par le serveur au
+  // propriétaire et à son personnel seulement). Abonnement à la seule boutique affichée,
+  // coupé quand l'app passe en arrière-plan (batterie), rattrapage complet au retour. Si le
+  // direct ne marche pas, la relecture régulière continue comme avant.
+  const liveChannelRef = useRef(null);
+  const liveJoinedRef = useRef(false);
+  const liveRingPendingRef = useRef(false);
+  const livePullTimerRef = useRef(null);
+  const lastLivePullRef = useRef(0);
+  const ringLive = () => {
+    const ch = liveChannelRef.current;
+    if (ch && liveJoinedRef.current) {
+      liveRingPendingRef.current = false;
+      Promise.resolve(ch.send({ type: "broadcast", event: "changed", payload: {} })).catch(() => {});
+    } else {
+      // Canal pas encore ouvert (retour de connexion...) : on sonnera dès qu'il le sera.
+      liveRingPendingRef.current = true;
+    }
+  };
+  const runLivePull = () => {
+    livePullTimerRef.current = null;
+    if (!pullRecordsRef.current) return;
+    // Une relecture déjà en cours : on repasse juste après pour ne rien manquer.
+    if (pullBusyRef.current) { livePullTimerRef.current = setTimeout(runLivePull, 700); return; }
+    lastLivePullRef.current = Date.now();
+    pullRecordsRef.current();
+  };
+  const scheduleLivePull = () => {
+    if (livePullTimerRef.current) return;
+    // Au plus une relecture toutes les 1,5 s : une rafale de ventes = une seule relecture.
+    const wait = Math.max(250, 1500 - (Date.now() - lastLivePullRef.current));
+    livePullTimerRef.current = setTimeout(runLivePull, wait);
+  };
+  useEffect(() => {
+    if (isDemo || !blobShopId) return;
+    let cancelled = false;
+    let channel = null;
+    let starting = false;
+    let errors = 0;
+    const stop = () => {
+      liveJoinedRef.current = false;
+      if (channel) {
+        const c = channel;
+        channel = null;
+        liveChannelRef.current = null;
+        Promise.resolve(supabase.removeChannel(c)).catch(() => {});
+      }
+    };
+    const start = async () => {
+      if (cancelled || channel || starting || document.hidden || !navigator.onLine) return;
+      starting = true;
+      let topic = null;
+      try {
+        const { data } = await supabase.rpc("shop_live_topic", { p_shop_id: blobShopId });
+        topic = typeof data === "string" && data ? data : null;
+      } catch (e) { topic = null; }
+      starting = false;
+      if (cancelled || !topic || channel || document.hidden) return;
+      const c = supabase.channel(topic, { config: { broadcast: { self: false, ack: false }, private: false } });
+      channel = c;
+      liveChannelRef.current = c;
+      c.on("broadcast", { event: "changed" }, () => scheduleLivePull());
+      c.subscribe((status) => {
+        if (channel !== c) return;
+        if (status === "SUBSCRIBED") {
+          errors = 0;
+          liveJoinedRef.current = true;
+          // Rattrapage de ce qui a pu arriver pendant la coupure, puis sonnette en attente.
+          scheduleLivePull();
+          if (liveRingPendingRef.current) ringLive();
+        } else {
+          liveJoinedRef.current = false;
+          // Le client se reconnecte seul ; après 3 échecs d'affilée on arrête jusqu'au
+          // prochain retour au premier plan (pas d'essais en boucle qui videraient la batterie).
+          if (status === "CHANNEL_ERROR" || status === "TIMED_OUT") {
+            errors += 1;
+            if (errors >= 3) stop();
+          }
+        }
+      });
+    };
+    const onVisibility = () => { if (document.hidden) stop(); else start(); };
+    const onOnline = () => start();
+    document.addEventListener("visibilitychange", onVisibility);
+    window.addEventListener("online", onOnline);
+    start();
+    return () => {
+      cancelled = true;
+      document.removeEventListener("visibilitychange", onVisibility);
+      window.removeEventListener("online", onOnline);
+      if (livePullTimerRef.current) { clearTimeout(livePullTimerRef.current); livePullTimerRef.current = null; }
+      liveRingPendingRef.current = false;
+      stop();
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [isDemo, blobShopId]);
   // Deux onglets ouverts sur la même boutique : quand l'autre onglet enregistre quelque chose
   // (vente, stock...), celui-ci affiche aussitôt le même état au lieu d'une version dépassée.
   useEffect(() => {
