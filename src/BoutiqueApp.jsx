@@ -12261,7 +12261,11 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     clearCriticalState();
     setEmployeeSession(null, null);
     try { window.localStorage.removeItem(EMPLOYEE_SESSION_KEY); } catch (e) { /* ignoré */ }
-    try { await supabase.auth.signOut(); } catch (e) { /* déconnexion locale quand même */ }
+    // scope « local » : seule la session de CET appareil est fermée. Sans précision,
+    // Supabase ferme toutes les sessions du compte (« global ») : se déconnecter d'un
+    // téléphone déconnectait aussi les autres téléphones et l'ordinateur du boutiquier.
+    // (Déconnecter les autres appareils reste possible avec le bouton prévu pour ça.)
+    try { await supabase.auth.signOut({ scope: "local" }); } catch (e) { /* déconnexion locale quand même */ }
     try {
       const isCapacitorApp = typeof window !== "undefined" && !!window.Capacitor;
       if (isCapacitorApp) await Preferences.remove({ key: "boutipro_last_shop_cache" });
