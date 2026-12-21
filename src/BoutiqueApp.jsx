@@ -28,6 +28,7 @@ import {
 } from "./backgroundPersistence";
 import {
   LayoutDashboard,
+  ChefHat,
   Package,
   ShoppingCart,
   Users,
@@ -709,6 +710,9 @@ const EMPLOYEE_PERMISSIONS = [
   // Désactivée par défaut (aucun rôle prédéfini ne l'inclut) : l'IA consomme le quota
   // mensuel du propriétaire, à n'ouvrir qu'aux personnes de confiance.
   { id: "useAI", labelKey: "permUseAI" },
+  // Mode restaurant : voir l'écran des commandes en direct et faire avancer leur statut
+  // (proposé seulement quand le commerce est un restaurant).
+  { id: "kitchen", labelKey: "permKitchen" },
 ];
 const EMPLOYEE_ROLES = {
   vendeur: {
@@ -720,6 +724,13 @@ const EMPLOYEE_ROLES = {
     labelKey: "roleGerantLabel",
     descKey: "roleGerantDesc",
     permissions: ["sell", "viewStock", "editStock", "viewDebts", "editDebts", "viewCash", "editCash", "viewStats", "editPrice"],
+  },
+  // Mode restaurant : cuisine ou comptoir qui reçoit les commandes prises par les autres
+  // (ne vend pas, ne voit ni la caisse ni le stock). Proposé seulement pour un restaurant.
+  cuisine: {
+    labelKey: "roleCuisineLabel",
+    descKey: "roleCuisineDesc",
+    permissions: ["kitchen"],
   },
   personnalise: {
     labelKey: "rolePersoLabel",
@@ -740,6 +751,7 @@ const ROLE_COLOR = {
   vendeur: "#2563eb",
   gerant: "#7c3aed",
   superviseur: "#d97706",
+  cuisine: "#ea580c",
   personnalise: "#0d9488",
 };
 // Ce qui reste TOUJOURS exclusif au propriétaire, quel que soit le rôle de l'employé :
@@ -6160,6 +6172,38 @@ EXTRA_UI.expSoon = { fr: "Périme le {date}", en: "Expires {date}", es: "Caduca 
 EXTRA_UI.expDiscardBtn = { fr: "Jeter", en: "Discard", es: "Desechar", pt: "Descartar", de: "Entsorgen", it: "Scarta", nl: "Weggooien", pl: "Wyrzuć", ru: "Списать", tr: "At", ar: "تخلّص منه", hi: "फेंकें", bn: "ফেলে দিন", ur: "پھینکیں", ta: "அகற்று", te: "పారేయి", th: "ทิ้ง", zh: "丢弃", ja: "廃棄", ko: "폐기", id: "Buang", vi: "Bỏ đi", tl: "Itapon", sw: "Tupa", ha: "Zubar", yo: "Dà nù", zu: "Lahla", am: "ጣል", bm: "A fili", wo: "Sànni" };
 EXTRA_UI.expDiscardDone = { fr: "Retiré du stock et compté comme perte.", en: "Removed from stock and counted as a loss.", es: "Retirado del stock y contado como pérdida.", pt: "Retirado do estoque e contado como perda.", de: "Aus dem Bestand entfernt und als Verlust gezählt.", it: "Tolto dallo stock e contato come perdita.", nl: "Uit voorraad gehaald en als verlies geteld.", pl: "Usunięto ze stanu i policzono jako stratę.", ru: "Списано со склада и учтено как убыток.", tr: "Stoktan çıkarıldı ve zarar olarak sayıldı.", ar: "أُزيل من المخزون واحتُسب خسارة.", hi: "स्टॉक से हटाया गया और नुकसान में गिना गया।", bn: "স্টক থেকে সরানো হয়েছে এবং ক্ষতি হিসেবে গণনা হয়েছে।", ur: "اسٹاک سے نکال دیا گیا اور نقصان میں شمار ہوا۔", ta: "இருப்பிலிருந்து நீக்கப்பட்டு இழப்பாகக் கணக்கிடப்பட்டது.", te: "స్టాక్ నుంచి తీసేసి నష్టంగా లెక్కించాం.", th: "นำออกจากสต็อกและนับเป็นของเสีย", zh: "已从库存移除并计为损失。", ja: "在庫から外し、損失として記録しました。", ko: "재고에서 빼고 손실로 계산했습니다.", id: "Dikeluarkan dari stok dan dihitung sebagai kerugian.", vi: "Đã bỏ khỏi kho và tính là hao hụt.", tl: "Inalis sa stock at binilang na lugi.", sw: "Imeondolewa stooni na kuhesabiwa kama hasara.", ha: "An cire daga kaya kuma an ƙidaya a matsayin asara.", yo: "A ti yọ ọ́ kúrò nínú ọjà, a sì kà á sí àdánù.", zu: "Kususiwe esitokweni kwabalwa njengokulahlekelwa.", am: "ከክምችት ተወግዶ እንደ ኪሳራ ተቆጥሯል።", bm: "A bɔra fɛnw cɛma ani a jatera bɔnɛ ye.", wo: "Génne nañu ko ci stock bi te jàppe nañu ko ni ñàkk." };
 EXTRA_UI.permUseAI = { fr: "Utiliser l'assistant IA", en: "Use the AI assistant", es: "Usar el asistente IA", pt: "Usar o assistente de IA", de: "KI-Assistenten nutzen", it: "Usare l'assistente IA", nl: "AI-assistent gebruiken", pl: "Korzystanie z asystenta AI", ru: "Пользоваться ИИ-помощником", tr: "Yapay zekâ asistanını kullan", ar: "استخدام المساعد الذكي", hi: "AI सहायक का उपयोग", bn: "AI সহকারী ব্যবহার", ur: "AI معاون استعمال کرنا", ta: "AI உதவியாளரைப் பயன்படுத்துதல்", te: "AI సహాయకుడిని ఉపయోగించడం", th: "ใช้ผู้ช่วย AI", zh: "使用 AI 助手", ja: "AI アシスタントを使う", ko: "AI 도우미 사용", id: "Gunakan asisten AI", vi: "Dùng trợ lý AI", tl: "Gamitin ang AI assistant", sw: "Kutumia msaidizi wa AI", ha: "Amfani da mataimakin AI", yo: "Lílo olùrànlọ́wọ́ AI", zu: "Ukusebenzisa umsizi we-AI", am: "የAI ረዳትን መጠቀም", bm: "AI dɛmɛbaga baara", wo: "Jëfandikoo ndimbalukaay AI" };
+// ---- Mode restaurant : commandes en cuisine (voir KITCHEN_KIND) ----
+EXTRA_UI.kitchenTab = { fr: "Cuisine", en: "Kitchen", es: "Cocina", pt: "Cozinha", de: "Küche", it: "Cucina", nl: "Keuken", pl: "Kuchnia", ru: "Кухня", tr: "Mutfak", ar: "المطبخ", hi: "रसोई", bn: "রান্নাঘর", ur: "کچن", ta: "சமையலறை", te: "వంటగది", th: "ครัว", zh: "厨房", ja: "厨房", ko: "주방", id: "Dapur", vi: "Bếp", tl: "Kusina", sw: "Jikoni", ha: "Kicin", yo: "Ilé ìdáná", zu: "Ikhishi", am: "ወጥ ቤት", bm: "Gwa", wo: "Waañ" };
+EXTRA_UI.kitchenTitle = { fr: "Commandes en direct", en: "Live orders", es: "Pedidos en directo", pt: "Pedidos ao vivo", de: "Bestellungen live", it: "Ordini in diretta", nl: "Live bestellingen", pl: "Zamówienia na żywo", ru: "Заказы в реальном времени", tr: "Canlı siparişler", ar: "الطلبات المباشرة", hi: "लाइव ऑर्डर", bn: "লাইভ অর্ডার", ur: "لائیو آرڈرز", ta: "நேரடி ஆர்டர்கள்", te: "లైవ్ ఆర్డర్లు", th: "ออเดอร์สด", zh: "实时订单", ja: "リアルタイム注文", ko: "실시간 주문", id: "Pesanan langsung", vi: "Đơn hàng trực tiếp", tl: "Mga order ngayon", sw: "Oda za moja kwa moja", ha: "Odar kai tsaye", yo: "Àwọn ìbéèrè lójú ẹsẹ̀", zu: "Ama-oda abukhoma", am: "የቀጥታ ትዕዛዞች", bm: "Komandi minnu bɛ na sisan", wo: "Komand yu dikk léegi" };
+EXTRA_UI.kitchenSubtitle = { fr: "Les commandes envoyées depuis les autres appareils arrivent ici tout de suite.", en: "Orders sent from the other devices show up here right away.", es: "Los pedidos enviados desde los otros dispositivos aparecen aquí al instante.", pt: "Os pedidos enviados pelos outros aparelhos aparecem aqui na hora.", de: "Bestellungen von den anderen Geräten erscheinen hier sofort.", it: "Gli ordini inviati dagli altri dispositivi compaiono qui subito.", nl: "Bestellingen van de andere apparaten verschijnen hier meteen.", pl: "Zamówienia wysłane z innych urządzeń pojawiają się tu od razu.", ru: "Заказы с других устройств сразу появляются здесь.", tr: "Diğer cihazlardan gönderilen siparişler hemen burada görünür.", ar: "تظهر هنا فورًا الطلبات المرسلة من الأجهزة الأخرى.", hi: "दूसरे डिवाइसों से भेजे गए ऑर्डर यहाँ तुरंत दिखते हैं।", bn: "অন্য ডিভাইস থেকে পাঠানো অর্ডার এখানে সাথে সাথে দেখা যায়।", ur: "دوسرے آلات سے بھیجے گئے آرڈر یہاں فوراً نظر آتے ہیں۔", ta: "மற்ற சாதனங்களிலிருந்து அனுப்பிய ஆர்டர்கள் இங்கே உடனே தோன்றும்.", te: "ఇతర పరికరాల నుండి పంపిన ఆర్డర్లు ఇక్కడ వెంటనే కనిపిస్తాయి.", th: "ออเดอร์ที่ส่งจากอุปกรณ์อื่นจะขึ้นที่นี่ทันที", zh: "其他设备发送的订单会立即显示在这里。", ja: "他の端末から送られた注文がすぐここに表示されます。", ko: "다른 기기에서 보낸 주문이 바로 여기에 표시됩니다.", id: "Pesanan yang dikirim dari perangkat lain langsung muncul di sini.", vi: "Đơn gửi từ các thiết bị khác hiện ngay tại đây.", tl: "Agad na lumalabas dito ang mga order na ipinadala mula sa ibang device.", sw: "Oda zinazotumwa kutoka vifaa vingine zinaonekana hapa mara moja.", ha: "Odar da aka aiko daga sauran na'urori suna bayyana a nan nan take.", yo: "Àwọn ìbéèrè tí a fi ránṣẹ́ láti àwọn ẹ̀rọ mìíràn máa ń hàn níbí lẹ́sẹ̀kẹsẹ̀.", zu: "Ama-oda athunyelwe kwamanye amadivayisi avela lapha ngokushesha.", am: "ከሌሎች መሣሪያዎች የተላኩ ትዕዛዞች ወዲያውኑ እዚህ ይታያሉ።", bm: "Komandi minnu cira ka bɔ minɛn wɛrɛw la, olu bɛ yira yan joona.", wo: "Komand yi ñu yónne ci yeneen masin yi dañuy feeñ fii ci saa si." };
+EXTRA_UI.kitchenColNew = { fr: "Nouvelles", en: "New", es: "Nuevos", pt: "Novos", de: "Neu", it: "Nuovi", nl: "Nieuw", pl: "Nowe", ru: "Новые", tr: "Yeni", ar: "جديدة", hi: "नए", bn: "নতুন", ur: "نئے", ta: "புதியவை", te: "కొత్తవి", th: "ใหม่", zh: "新订单", ja: "新規", ko: "새 주문", id: "Baru", vi: "Mới", tl: "Bago", sw: "Mpya", ha: "Sababbi", yo: "Tuntun", zu: "Amasha", am: "አዲስ", bm: "Kura", wo: "Yu bees" };
+EXTRA_UI.kitchenColPreparing = { fr: "En préparation", en: "Preparing", es: "En preparación", pt: "Em preparo", de: "In Zubereitung", it: "In preparazione", nl: "In bereiding", pl: "W przygotowaniu", ru: "Готовятся", tr: "Hazırlanıyor", ar: "قيد التحضير", hi: "बन रहे हैं", bn: "তৈরি হচ্ছে", ur: "تیار ہو رہے ہیں", ta: "தயாராகிறது", te: "తయారవుతున్నాయి", th: "กำลังทำ", zh: "制作中", ja: "調理中", ko: "준비 중", id: "Sedang disiapkan", vi: "Đang làm", tl: "Inihahanda", sw: "Zinaandaliwa", ha: "Ana shiryawa", yo: "Wọ́n ń sè é", zu: "Kuyalungiswa", am: "በዝግጅት ላይ", bm: "U bɛ ka labɛn", wo: "Ñu ngi koy defar" };
+EXTRA_UI.kitchenColReady = { fr: "Prêtes à servir", en: "Ready to serve", es: "Listos para servir", pt: "Prontos para servir", de: "Fertig zum Servieren", it: "Pronti da servire", nl: "Klaar om te serveren", pl: "Gotowe do podania", ru: "Готовы к подаче", tr: "Servise hazır", ar: "جاهزة للتقديم", hi: "परोसने को तैयार", bn: "পরিবেশনের জন্য তৈরি", ur: "پیش کرنے کے لیے تیار", ta: "பரிமாற தயார்", te: "వడ్డించడానికి సిద్ధం", th: "พร้อมเสิร์ฟ", zh: "待上菜", ja: "提供待ち", ko: "서빙 준비 완료", id: "Siap disajikan", vi: "Sẵn sàng phục vụ", tl: "Handa nang ihain", sw: "Tayari kuhudumiwa", ha: "Shirye don kai wa", yo: "Ó ti ṣe tán", zu: "Sekulungele ukuphakelwa", am: "ለማቅረብ ዝግጁ", bm: "A labɛnna", wo: "Pare na" };
+EXTRA_UI.kitchenServedToday = { fr: "Servies aujourd'hui : {n}", en: "Served today: {n}", es: "Servidos hoy: {n}", pt: "Servidos hoje: {n}", de: "Heute serviert: {n}", it: "Serviti oggi: {n}", nl: "Vandaag geserveerd: {n}", pl: "Podane dziś: {n}", ru: "Подано сегодня: {n}", tr: "Bugün servis edilen: {n}", ar: "قُدِّمت اليوم: {n}", hi: "आज परोसे गए: {n}", bn: "আজ পরিবেশিত: {n}", ur: "آج پیش کیے گئے: {n}", ta: "இன்று பரிமாறியவை: {n}", te: "ఈరోజు వడ్డించినవి: {n}", th: "เสิร์ฟวันนี้: {n}", zh: "今日已上菜：{n}", ja: "本日提供済み：{n}", ko: "오늘 서빙 완료: {n}", id: "Disajikan hari ini: {n}", vi: "Đã phục vụ hôm nay: {n}", tl: "Naihain ngayong araw: {n}", sw: "Zilizohudumiwa leo: {n}", ha: "An kai yau: {n}", yo: "Èyí tí a sìn lónìí: {n}", zu: "Okuphakelwe namuhla: {n}", am: "ዛሬ የቀረቡ፦ {n}", bm: "Minnu dira bi: {n}", wo: "Li ñu joxe tey: {n}" };
+EXTRA_UI.kitchenEmpty = { fr: "Aucune commande en cours. Les nouvelles commandes s'afficheront ici avec un son.", en: "No orders in progress. New orders will show up here with a sound.", es: "No hay pedidos en curso. Los nuevos pedidos aparecerán aquí con un sonido.", pt: "Nenhum pedido em andamento. Os novos pedidos aparecem aqui com um som.", de: "Keine offenen Bestellungen. Neue Bestellungen erscheinen hier mit einem Ton.", it: "Nessun ordine in corso. I nuovi ordini compariranno qui con un suono.", nl: "Geen lopende bestellingen. Nieuwe bestellingen verschijnen hier met een geluid.", pl: "Brak zamówień w toku. Nowe zamówienia pojawią się tu z dźwiękiem.", ru: "Нет текущих заказов. Новые заказы появятся здесь со звуком.", tr: "Devam eden sipariş yok. Yeni siparişler burada sesle görünecek.", ar: "لا توجد طلبات جارية. ستظهر الطلبات الجديدة هنا مع صوت تنبيه.", hi: "कोई ऑर्डर चालू नहीं है। नए ऑर्डर आवाज़ के साथ यहाँ दिखेंगे।", bn: "কোনো চলমান অর্ডার নেই। নতুন অর্ডার শব্দসহ এখানে দেখা যাবে।", ur: "کوئی جاری آرڈر نہیں۔ نئے آرڈر آواز کے ساتھ یہاں نظر آئیں گے۔", ta: "நடப்பில் ஆர்டர் இல்லை. புதிய ஆர்டர்கள் ஒலியுடன் இங்கே தோன்றும்.", te: "ప్రస్తుతం ఆర్డర్లు లేవు. కొత్త ఆర్డర్లు శబ్దంతో ఇక్కడ కనిపిస్తాయి.", th: "ยังไม่มีออเดอร์ ออเดอร์ใหม่จะขึ้นที่นี่พร้อมเสียงแจ้งเตือน", zh: "暂无进行中的订单。新订单会带提示音显示在这里。", ja: "進行中の注文はありません。新しい注文は音とともにここに表示されます。", ko: "진행 중인 주문이 없습니다. 새 주문은 알림음과 함께 여기에 표시됩니다.", id: "Belum ada pesanan. Pesanan baru akan muncul di sini dengan suara.", vi: "Chưa có đơn nào. Đơn mới sẽ hiện tại đây kèm âm báo.", tl: "Walang order sa ngayon. Lalabas dito ang bagong order nang may tunog.", sw: "Hakuna oda inayoendelea. Oda mpya zitaonekana hapa pamoja na sauti.", ha: "Babu odar da ake yi. Sababbin odar za su bayyana a nan tare da sauti.", yo: "Kò sí ìbéèrè kankan lọ́wọ́. Àwọn ìbéèrè tuntun yóò hàn níbí pẹ̀lú ohùn.", zu: "Awekho ama-oda aqhubekayo. Ama-oda amasha azovela lapha nomsindo.", am: "በሂደት ላይ ያለ ትዕዛዝ የለም። አዳዲስ ትዕዛዞች በድምፅ እዚህ ይታያሉ።", bm: "Komandi si tɛ sen na. Komandi kuraw bɛna yira yan ni mankan ye.", wo: "Amul benn komand léegi. Komand yu bees dinañu feeñ fii ak benn coow." };
+EXTRA_UI.kitchenStart = { fr: "Commencer", en: "Start", es: "Empezar", pt: "Começar", de: "Beginnen", it: "Inizia", nl: "Beginnen", pl: "Zacznij", ru: "Начать", tr: "Başla", ar: "ابدأ", hi: "शुरू करें", bn: "শুরু করুন", ur: "شروع کریں", ta: "தொடங்கு", te: "ప్రారంభించు", th: "เริ่มทำ", zh: "开始制作", ja: "調理開始", ko: "시작", id: "Mulai", vi: "Bắt đầu", tl: "Simulan", sw: "Anza", ha: "Fara", yo: "Bẹ̀rẹ̀", zu: "Qala", am: "ጀምር", bm: "A daminɛ", wo: "Tàmbali" };
+EXTRA_UI.kitchenMarkReady = { fr: "Prête", en: "Ready", es: "Listo", pt: "Pronto", de: "Fertig", it: "Pronto", nl: "Klaar", pl: "Gotowe", ru: "Готово", tr: "Hazır", ar: "جاهزة", hi: "तैयार", bn: "তৈরি", ur: "تیار", ta: "தயார்", te: "సిద్ధం", th: "เสร็จแล้ว", zh: "做好了", ja: "完成", ko: "준비 완료", id: "Siap", vi: "Xong", tl: "Handa na", sw: "Tayari", ha: "Ya shirya", yo: "Ó ti ṣe", zu: "Sekulungile", am: "ዝግጁ", bm: "A labɛnna", wo: "Pare na" };
+EXTRA_UI.kitchenMarkServed = { fr: "Servie", en: "Served", es: "Servido", pt: "Servido", de: "Serviert", it: "Servito", nl: "Geserveerd", pl: "Podane", ru: "Подано", tr: "Servis edildi", ar: "قُدِّمت", hi: "परोस दिया", bn: "পরিবেশিত", ur: "پیش کر دیا", ta: "பரிமாறப்பட்டது", te: "వడ్డించారు", th: "เสิร์ฟแล้ว", zh: "已上菜", ja: "提供済み", ko: "서빙 완료", id: "Sudah disajikan", vi: "Đã phục vụ", tl: "Naihain na", sw: "Imehudumiwa", ha: "An kai", yo: "A ti sìn ín", zu: "Kuphakelwe", am: "ቀርቧል", bm: "A dira", wo: "Joxe nañu ko" };
+EXTRA_UI.kitchenCancel = { fr: "Annuler la commande", en: "Cancel the order", es: "Cancelar el pedido", pt: "Cancelar o pedido", de: "Bestellung stornieren", it: "Annulla l'ordine", nl: "Bestelling annuleren", pl: "Anuluj zamówienie", ru: "Отменить заказ", tr: "Siparişi iptal et", ar: "إلغاء الطلب", hi: "ऑर्डर रद्द करें", bn: "অর্ডার বাতিল করুন", ur: "آرڈر منسوخ کریں", ta: "ஆர்டரை ரத்து செய்", te: "ఆర్డర్ రద్దు చేయి", th: "ยกเลิกออเดอร์", zh: "取消订单", ja: "注文を取り消す", ko: "주문 취소", id: "Batalkan pesanan", vi: "Hủy đơn", tl: "Kanselahin ang order", sw: "Ghairi oda", ha: "Soke odar", yo: "Fagilé ìbéèrè náà", zu: "Khansela i-oda", am: "ትዕዛዙን ሰርዝ", bm: "Komandi dabila", wo: "Neenal komand bi" };
+EXTRA_UI.kitchenCancelConfirm = { fr: "Annuler cette commande ? Elle disparaîtra de l'écran de la cuisine.", en: "Cancel this order? It will disappear from the kitchen screen.", es: "¿Cancelar este pedido? Desaparecerá de la pantalla de la cocina.", pt: "Cancelar este pedido? Ele vai sumir da tela da cozinha.", de: "Diese Bestellung stornieren? Sie verschwindet vom Küchenbildschirm.", it: "Annullare questo ordine? Sparirà dallo schermo della cucina.", nl: "Deze bestelling annuleren? Ze verdwijnt van het keukenscherm.", pl: "Anulować to zamówienie? Zniknie z ekranu kuchni.", ru: "Отменить этот заказ? Он исчезнет с экрана кухни.", tr: "Bu sipariş iptal edilsin mi? Mutfak ekranından kaybolacak.", ar: "هل تريد إلغاء هذا الطلب؟ سيختفي من شاشة المطبخ.", hi: "यह ऑर्डर रद्द करें? यह रसोई की स्क्रीन से हट जाएगा।", bn: "এই অর্ডার বাতিল করবেন? এটি রান্নাঘরের স্ক্রিন থেকে সরে যাবে।", ur: "یہ آرڈر منسوخ کریں؟ یہ کچن کی اسکرین سے ہٹ جائے گا۔", ta: "இந்த ஆர்டரை ரத்து செய்யவா? இது சமையலறை திரையிலிருந்து மறையும்.", te: "ఈ ఆర్డర్ రద్దు చేయాలా? ఇది వంటగది తెర నుండి కనిపించదు.", th: "ยกเลิกออเดอร์นี้ไหม ออเดอร์จะหายไปจากหน้าจอครัว", zh: "取消此订单？它将从厨房屏幕上消失。", ja: "この注文を取り消しますか？厨房の画面から消えます。", ko: "이 주문을 취소할까요? 주방 화면에서 사라집니다.", id: "Batalkan pesanan ini? Pesanan akan hilang dari layar dapur.", vi: "Hủy đơn này? Đơn sẽ biến mất khỏi màn hình bếp.", tl: "Kanselahin ang order na ito? Mawawala ito sa screen ng kusina.", sw: "Ghairi oda hii? Itaondoka kwenye skrini ya jikoni.", ha: "A soke wannan odar? Za ta ɓace daga allon kicin.", yo: "Ṣé kí a fagilé ìbéèrè yìí? Yóò pòórá lójú ìbòjú ilé ìdáná.", zu: "Ukhansele le oda? Izonyamalala esikrinini sasekhishini.", am: "ይህ ትዕዛዝ ይሰረዝ? ከወጥ ቤቱ ማያ ገጽ ይጠፋል።", bm: "Nin komandi dabila wa? A bɛna tunun gwa ka ɛkaran kan.", wo: "Ndax ñu neenal komand bii? Dina réer ci ekraanu waañ wi." };
+EXTRA_UI.kitchenAddition = { fr: "Ajout", en: "Add-on", es: "Añadido", pt: "Acréscimo", de: "Nachbestellung", it: "Aggiunta", nl: "Bijbestelling", pl: "Dodatek", ru: "Дозаказ", tr: "Ek sipariş", ar: "إضافة", hi: "अतिरिक्त", bn: "সংযোজন", ur: "اضافہ", ta: "கூடுதல்", te: "అదనం", th: "สั่งเพิ่ม", zh: "加单", ja: "追加", ko: "추가 주문", id: "Tambahan", vi: "Gọi thêm", tl: "Dagdag", sw: "Nyongeza", ha: "Ƙari", yo: "Àfikún", zu: "Okwengeziwe", am: "ተጨማሪ", bm: "Fara", wo: "Yokk" };
+EXTRA_UI.kitchenBy = { fr: "par {name}", en: "by {name}", es: "por {name}", pt: "por {name}", de: "von {name}", it: "da {name}", nl: "door {name}", pl: "przez {name}", ru: "от {name}", tr: "{name} tarafından", ar: "بواسطة {name}", hi: "{name} द्वारा", bn: "{name} দ্বারা", ur: "{name} کی طرف سے", ta: "{name} அனுப்பியது", te: "{name} పంపారు", th: "โดย {name}", zh: "由 {name}", ja: "{name} より", ko: "{name}", id: "oleh {name}", vi: "bởi {name}", tl: "ni {name}", sw: "na {name}", ha: "daga {name}", yo: "láti ọwọ́ {name}", zu: "ngu-{name}", am: "በ{name}", bm: "{name} ka", wo: "ci {name}" };
+EXTRA_UI.kitchenMinAgo = { fr: "il y a {n} min", en: "{n} min ago", es: "hace {n} min", pt: "há {n} min", de: "vor {n} Min.", it: "{n} min fa", nl: "{n} min geleden", pl: "{n} min temu", ru: "{n} мин назад", tr: "{n} dk önce", ar: "منذ {n} د", hi: "{n} मिनट पहले", bn: "{n} মিনিট আগে", ur: "{n} منٹ پہلے", ta: "{n} நிமிடம் முன்", te: "{n} నిమి. క్రితం", th: "{n} นาทีที่แล้ว", zh: "{n} 分钟前", ja: "{n} 分前", ko: "{n}분 전", id: "{n} mnt lalu", vi: "{n} phút trước", tl: "{n} min ang nakalipas", sw: "dak {n} zilizopita", ha: "minti {n} da suka wuce", yo: "ìṣẹ́jú {n} sẹ́yìn", zu: "imiz. {n} edlule", am: "ከ{n} ደቂቃ በፊት", bm: "miniti {n} kɔfɛ", wo: "am na {n} min" };
+EXTRA_UI.kitchenJustNow = { fr: "à l'instant", en: "just now", es: "ahora mismo", pt: "agora mesmo", de: "gerade eben", it: "adesso", nl: "zojuist", pl: "przed chwilą", ru: "только что", tr: "az önce", ar: "الآن", hi: "अभी", bn: "এইমাত্র", ur: "ابھی", ta: "இப்போது", te: "ఇప్పుడే", th: "เมื่อสักครู่", zh: "刚刚", ja: "たった今", ko: "방금", id: "baru saja", vi: "vừa xong", tl: "ngayon lang", sw: "sasa hivi", ha: "yanzu", yo: "nísinsìnyí", zu: "manje", am: "አሁን", bm: "sisan", wo: "léegi" };
+EXTRA_UI.kitchenSendBtn = { fr: "Envoyer en cuisine ({n})", en: "Send to kitchen ({n})", es: "Enviar a cocina ({n})", pt: "Enviar para a cozinha ({n})", de: "An die Küche senden ({n})", it: "Invia in cucina ({n})", nl: "Naar de keuken sturen ({n})", pl: "Wyślij do kuchni ({n})", ru: "Отправить на кухню ({n})", tr: "Mutfağa gönder ({n})", ar: "أرسل إلى المطبخ ({n})", hi: "रसोई में भेजें ({n})", bn: "রান্নাঘরে পাঠান ({n})", ur: "کچن میں بھیجیں ({n})", ta: "சமையலறைக்கு அனுப்பு ({n})", te: "వంటగదికి పంపు ({n})", th: "ส่งเข้าครัว ({n})", zh: "发送到厨房（{n}）", ja: "厨房へ送る（{n}）", ko: "주방으로 보내기 ({n})", id: "Kirim ke dapur ({n})", vi: "Gửi xuống bếp ({n})", tl: "Ipadala sa kusina ({n})", sw: "Tuma jikoni ({n})", ha: "Aika zuwa kicin ({n})", yo: "Fi ránṣẹ́ sí ilé ìdáná ({n})", zu: "Thumela ekhishini ({n})", am: "ወደ ወጥ ቤት ላክ ({n})", bm: "A ci gwa la ({n})", wo: "Yónne ko ci waañ wi ({n})" };
+EXTRA_UI.kitchenSentToast = { fr: "Commande envoyée en cuisine.", en: "Order sent to the kitchen.", es: "Pedido enviado a la cocina.", pt: "Pedido enviado para a cozinha.", de: "Bestellung an die Küche gesendet.", it: "Ordine inviato in cucina.", nl: "Bestelling naar de keuken gestuurd.", pl: "Zamówienie wysłane do kuchni.", ru: "Заказ отправлен на кухню.", tr: "Sipariş mutfağa gönderildi.", ar: "تم إرسال الطلب إلى المطبخ.", hi: "ऑर्डर रसोई में भेज दिया गया।", bn: "অর্ডার রান্নাঘরে পাঠানো হয়েছে।", ur: "آرڈر کچن میں بھیج دیا گیا۔", ta: "ஆர்டர் சமையலறைக்கு அனுப்பப்பட்டது.", te: "ఆర్డర్ వంటగదికి పంపబడింది.", th: "ส่งออเดอร์เข้าครัวแล้ว", zh: "订单已发送到厨房。", ja: "注文を厨房へ送りました。", ko: "주문을 주방으로 보냈습니다.", id: "Pesanan dikirim ke dapur.", vi: "Đã gửi đơn xuống bếp.", tl: "Naipadala na sa kusina ang order.", sw: "Oda imetumwa jikoni.", ha: "An aika odar zuwa kicin.", yo: "A ti fi ìbéèrè ránṣẹ́ sí ilé ìdáná.", zu: "I-oda ithunyelwe ekhishini.", am: "ትዕዛዙ ወደ ወጥ ቤት ተልኳል።", bm: "Komandi cira gwa la.", wo: "Yónne nañu komand bi ci waañ wi." };
+EXTRA_UI.kitchenOffline = { fr: "Hors ligne : la commande partira en cuisine dès le retour du réseau.", en: "Offline: the order will reach the kitchen as soon as the connection is back.", es: "Sin conexión: el pedido llegará a la cocina en cuanto vuelva la red.", pt: "Sem internet: o pedido chega à cozinha assim que a rede voltar.", de: "Offline: Die Bestellung geht an die Küche, sobald das Netz zurück ist.", it: "Offline: l'ordine arriverà in cucina appena torna la rete.", nl: "Offline: de bestelling gaat naar de keuken zodra er weer netwerk is.", pl: "Brak sieci: zamówienie trafi do kuchni, gdy wróci połączenie.", ru: "Нет сети: заказ уйдёт на кухню, как только появится связь.", tr: "Çevrimdışı: sipariş bağlantı gelir gelmez mutfağa gidecek.", ar: "لا يوجد اتصال: سيصل الطلب إلى المطبخ فور عودة الشبكة.", hi: "ऑफ़लाइन: नेटवर्क आते ही ऑर्डर रसोई में पहुँच जाएगा।", bn: "অফলাইন: নেটওয়ার্ক ফিরলেই অর্ডার রান্নাঘরে পৌঁছাবে।", ur: "آف لائن: نیٹ ورک واپس آتے ہی آرڈر کچن پہنچ جائے گا۔", ta: "இணைப்பில்லை: இணைப்பு வந்ததும் ஆர்டர் சமையலறைக்குச் செல்லும்.", te: "ఆఫ్‌లైన్: నెట్‌వర్క్ రాగానే ఆర్డర్ వంటగదికి చేరుతుంది.", th: "ออฟไลน์: ออเดอร์จะถึงครัวทันทีที่มีสัญญาณ", zh: "离线：网络恢复后订单会立即送到厨房。", ja: "オフライン：接続が戻りしだい注文が厨房へ届きます。", ko: "오프라인: 연결되면 바로 주방으로 전달됩니다.", id: "Offline: pesanan akan sampai ke dapur begitu jaringan kembali.", vi: "Mất mạng: đơn sẽ tới bếp ngay khi có mạng lại.", tl: "Offline: makakarating sa kusina ang order kapag bumalik ang koneksyon.", sw: "Nje ya mtandao: oda itafika jikoni mtandao ukirudi.", ha: "Babu intanet: odar za ta isa kicin da zarar an dawo da hanyar sadarwa.", yo: "Kò sí ìkànnì: ìbéèrè yóò dé ilé ìdáná ní kété tí ìkànnì bá padà.", zu: "Awukho ku-inthanethi: i-oda izofika ekhishini lapho uxhumano lubuya.", am: "ከመስመር ውጭ፦ ኔትወርኩ እንደተመለሰ ትዕዛዙ ወጥ ቤት ይደርሳል።", bm: "Rezo tɛ yen: komandi bɛna se gwa la rezo seginni kɔ.", wo: "Amul connexion: komand bi dina agsi ci waañ wi bu connexion bi delloo." };
+EXTRA_UI.kitchenAllSent = { fr: "Tout est envoyé en cuisine.", en: "Everything has been sent to the kitchen.", es: "Todo se ha enviado a la cocina.", pt: "Tudo foi enviado para a cozinha.", de: "Alles wurde an die Küche gesendet.", it: "Tutto è stato inviato in cucina.", nl: "Alles is naar de keuken gestuurd.", pl: "Wszystko wysłano do kuchni.", ru: "Всё отправлено на кухню.", tr: "Her şey mutfağa gönderildi.", ar: "تم إرسال كل شيء إلى المطبخ.", hi: "सब कुछ रसोई में भेज दिया गया है।", bn: "সবকিছু রান্নাঘরে পাঠানো হয়েছে।", ur: "سب کچھ کچن میں بھیج دیا گیا ہے۔", ta: "அனைத்தும் சமையலறைக்கு அனுப்பப்பட்டன.", te: "అన్నీ వంటగదికి పంపబడ్డాయి.", th: "ส่งเข้าครัวครบแล้ว", zh: "已全部发送到厨房。", ja: "すべて厨房へ送信済みです。", ko: "모두 주방으로 보냈습니다.", id: "Semua sudah dikirim ke dapur.", vi: "Đã gửi hết xuống bếp.", tl: "Naipadala na lahat sa kusina.", sw: "Kila kitu kimetumwa jikoni.", ha: "An aika komai zuwa kicin.", yo: "A ti fi gbogbo rẹ̀ ránṣẹ́ sí ilé ìdáná.", zu: "Konke sekuthunyelwe ekhishini.", am: "ሁሉም ወደ ወጥ ቤት ተልኳል።", bm: "A bɛɛ cira gwa la.", wo: "Lépp yónne nañu ko ci waañ wi." };
+EXTRA_UI.kitchenNewToast = { fr: "Nouvelle commande : {label}", en: "New order: {label}", es: "Nuevo pedido: {label}", pt: "Novo pedido: {label}", de: "Neue Bestellung: {label}", it: "Nuovo ordine: {label}", nl: "Nieuwe bestelling: {label}", pl: "Nowe zamówienie: {label}", ru: "Новый заказ: {label}", tr: "Yeni sipariş: {label}", ar: "طلب جديد: {label}", hi: "नया ऑर्डर: {label}", bn: "নতুন অর্ডার: {label}", ur: "نیا آرڈر: {label}", ta: "புதிய ஆர்டர்: {label}", te: "కొత్త ఆర్డర్: {label}", th: "ออเดอร์ใหม่: {label}", zh: "新订单：{label}", ja: "新しい注文：{label}", ko: "새 주문: {label}", id: "Pesanan baru: {label}", vi: "Đơn mới: {label}", tl: "Bagong order: {label}", sw: "Oda mpya: {label}", ha: "Sabuwar oda: {label}", yo: "Ìbéèrè tuntun: {label}", zu: "I-oda entsha: {label}", am: "አዲስ ትዕዛዝ፦ {label}", bm: "Komandi kura: {label}", wo: "Komand bu bees: {label}" };
+EXTRA_UI.kitchenReadyToast = { fr: "Commande prête : {label}", en: "Order ready: {label}", es: "Pedido listo: {label}", pt: "Pedido pronto: {label}", de: "Bestellung fertig: {label}", it: "Ordine pronto: {label}", nl: "Bestelling klaar: {label}", pl: "Zamówienie gotowe: {label}", ru: "Заказ готов: {label}", tr: "Sipariş hazır: {label}", ar: "الطلب جاهز: {label}", hi: "ऑर्डर तैयार: {label}", bn: "অর্ডার তৈরি: {label}", ur: "آرڈر تیار: {label}", ta: "ஆர்டர் தயார்: {label}", te: "ఆర్డర్ సిద్ధం: {label}", th: "ออเดอร์เสร็จแล้ว: {label}", zh: "订单已做好：{label}", ja: "注文ができました：{label}", ko: "주문 준비 완료: {label}", id: "Pesanan siap: {label}", vi: "Đơn đã xong: {label}", tl: "Handa na ang order: {label}", sw: "Oda iko tayari: {label}", ha: "Oda ta shirya: {label}", yo: "Ìbéèrè ti ṣe tán: {label}", zu: "I-oda isilungile: {label}", am: "ትዕዛዙ ዝግጁ ነው፦ {label}", bm: "Komandi labɛnna: {label}", wo: "Komand bi pare na: {label}" };
+EXTRA_UI.kitchenStNew = { fr: "En attente", en: "Waiting", es: "En espera", pt: "Aguardando", de: "Wartet", it: "In attesa", nl: "Wacht", pl: "Oczekuje", ru: "Ожидает", tr: "Bekliyor", ar: "في الانتظار", hi: "इंतज़ार में", bn: "অপেক্ষায়", ur: "انتظار میں", ta: "காத்திருக்கிறது", te: "వేచి ఉంది", th: "รอทำ", zh: "等待中", ja: "待機中", ko: "대기 중", id: "Menunggu", vi: "Đang chờ", tl: "Naghihintay", sw: "Inasubiri", ha: "Ana jira", yo: "Ó ń dúró", zu: "Ilindile", am: "በመጠባበቅ ላይ", bm: "A bɛ makɔnɔ", wo: "Mu ngi xaar" };
+EXTRA_UI.kitchenStPreparing = { fr: "En préparation", en: "Preparing", es: "En preparación", pt: "Em preparo", de: "In Zubereitung", it: "In preparazione", nl: "In bereiding", pl: "W przygotowaniu", ru: "Готовится", tr: "Hazırlanıyor", ar: "قيد التحضير", hi: "बन रहा है", bn: "তৈরি হচ্ছে", ur: "تیار ہو رہا ہے", ta: "தயாராகிறது", te: "తయారవుతోంది", th: "กำลังทำ", zh: "制作中", ja: "調理中", ko: "준비 중", id: "Sedang disiapkan", vi: "Đang làm", tl: "Inihahanda", sw: "Inaandaliwa", ha: "Ana shiryawa", yo: "Wọ́n ń sè é", zu: "Iyalungiswa", am: "በዝግጅት ላይ", bm: "A bɛ ka labɛn", wo: "Ñu ngi koy defar" };
+EXTRA_UI.kitchenStReady = { fr: "Prête", en: "Ready", es: "Listo", pt: "Pronto", de: "Fertig", it: "Pronto", nl: "Klaar", pl: "Gotowe", ru: "Готов", tr: "Hazır", ar: "جاهز", hi: "तैयार", bn: "তৈরি", ur: "تیار", ta: "தயார்", te: "సిద్ధం", th: "เสร็จแล้ว", zh: "已做好", ja: "完成", ko: "준비 완료", id: "Siap", vi: "Đã xong", tl: "Handa na", sw: "Tayari", ha: "Ta shirya", yo: "Ó ti ṣe", zu: "Isilungile", am: "ዝግጁ", bm: "A labɛnna", wo: "Pare na" };
+EXTRA_UI.kitchenStServed = { fr: "Servie", en: "Served", es: "Servido", pt: "Servido", de: "Serviert", it: "Servito", nl: "Geserveerd", pl: "Podane", ru: "Подан", tr: "Servis edildi", ar: "قُدِّم", hi: "परोसा गया", bn: "পরিবেশিত", ur: "پیش کیا گیا", ta: "பரிமாறப்பட்டது", te: "వడ్డించబడింది", th: "เสิร์ฟแล้ว", zh: "已上菜", ja: "提供済み", ko: "서빙 완료", id: "Sudah disajikan", vi: "Đã phục vụ", tl: "Naihain", sw: "Imehudumiwa", ha: "An kai", yo: "A ti sìn ín", zu: "Iphakelwe", am: "ቀርቧል", bm: "A dira", wo: "Joxe nañu ko" };
+EXTRA_UI.kitchenStCancelled = { fr: "Annulée", en: "Cancelled", es: "Cancelado", pt: "Cancelado", de: "Storniert", it: "Annullato", nl: "Geannuleerd", pl: "Anulowane", ru: "Отменён", tr: "İptal edildi", ar: "ملغى", hi: "रद्द", bn: "বাতিল", ur: "منسوخ", ta: "ரத்து", te: "రద్దయింది", th: "ยกเลิกแล้ว", zh: "已取消", ja: "取消済み", ko: "취소됨", id: "Dibatalkan", vi: "Đã hủy", tl: "Kinansela", sw: "Imeghairiwa", ha: "An soke", yo: "A ti fagilé", zu: "Ikhanseliwe", am: "ተሰርዟል", bm: "A dabilara", wo: "Neenal nañu ko" };
+EXTRA_UI.permKitchen = { fr: "Écran des commandes (cuisine)", en: "Orders screen (kitchen)", es: "Pantalla de pedidos (cocina)", pt: "Tela de pedidos (cozinha)", de: "Bestellbildschirm (Küche)", it: "Schermo degli ordini (cucina)", nl: "Bestelscherm (keuken)", pl: "Ekran zamówień (kuchnia)", ru: "Экран заказов (кухня)", tr: "Sipariş ekranı (mutfak)", ar: "شاشة الطلبات (المطبخ)", hi: "ऑर्डर स्क्रीन (रसोई)", bn: "অর্ডার স্ক্রিন (রান্নাঘর)", ur: "آرڈر اسکرین (کچن)", ta: "ஆர்டர் திரை (சமையலறை)", te: "ఆర్డర్ల తెర (వంటగది)", th: "หน้าจอออเดอร์ (ครัว)", zh: "订单屏幕（厨房）", ja: "注文画面（厨房）", ko: "주문 화면(주방)", id: "Layar pesanan (dapur)", vi: "Màn hình đơn (bếp)", tl: "Screen ng mga order (kusina)", sw: "Skrini ya oda (jikoni)", ha: "Allon odar (kicin)", yo: "Ìbòjú ìbéèrè (ilé ìdáná)", zu: "Isikrini sama-oda (ikhishi)", am: "የትዕዛዝ ማያ ገጽ (ወጥ ቤት)", bm: "Komandiw ɛkaran (gwa)", wo: "Ekraanu komand yi (waañ)" };
+EXTRA_UI.roleCuisineLabel = { fr: "Cuisine / comptoir", en: "Kitchen / counter", es: "Cocina / mostrador", pt: "Cozinha / balcão", de: "Küche / Theke", it: "Cucina / bancone", nl: "Keuken / toonbank", pl: "Kuchnia / lada", ru: "Кухня / стойка", tr: "Mutfak / tezgâh", ar: "المطبخ / الكاونتر", hi: "रसोई / काउंटर", bn: "রান্নাঘর / কাউন্টার", ur: "کچن / کاؤنٹر", ta: "சமையலறை / கவுண்டர்", te: "వంటగది / కౌంటర్", th: "ครัว / เคาน์เตอร์", zh: "厨房 / 柜台", ja: "厨房 / カウンター", ko: "주방 / 카운터", id: "Dapur / konter", vi: "Bếp / quầy", tl: "Kusina / counter", sw: "Jikoni / kaunta", ha: "Kicin / kanti", yo: "Ilé ìdáná / káńtà", zu: "Ikhishi / ikhawunta", am: "ወጥ ቤት / ቆጣሪ", bm: "Gwa / kontuwari", wo: "Waañ / kontuwaar" };
+EXTRA_UI.roleCuisineDesc = { fr: "Reçoit les commandes prises par les autres et indique où elles en sont (en préparation, prête). Ne vend pas, ne voit ni la caisse ni le stock.", en: "Receives the orders taken by others and shows where they stand (preparing, ready). Does not sell and sees neither the cash register nor the stock.", es: "Recibe los pedidos tomados por otros e indica cómo van (en preparación, listo). No vende y no ve ni la caja ni el stock.", pt: "Recebe os pedidos anotados pelos outros e indica como estão (em preparo, pronto). Não vende e não vê o caixa nem o estoque.", de: "Empfängt die von anderen aufgenommenen Bestellungen und zeigt ihren Stand (in Zubereitung, fertig). Verkauft nicht und sieht weder Kasse noch Lager.", it: "Riceve gli ordini presi dagli altri e ne indica lo stato (in preparazione, pronto). Non vende e non vede né la cassa né il magazzino.", nl: "Ontvangt de bestellingen die anderen opnemen en geeft aan hoe ver ze zijn (in bereiding, klaar). Verkoopt niet en ziet kassa noch voorraad.", pl: "Odbiera zamówienia przyjęte przez innych i pokazuje ich stan (w przygotowaniu, gotowe). Nie sprzedaje i nie widzi kasy ani magazynu.", ru: "Получает заказы, принятые другими, и отмечает их статус (готовится, готов). Не продаёт и не видит ни кассу, ни склад.", tr: "Başkalarının aldığı siparişleri alır ve durumunu gösterir (hazırlanıyor, hazır). Satış yapmaz, kasayı ve stoğu görmez.", ar: "يستقبل الطلبات التي يأخذها الآخرون ويبيّن حالتها (قيد التحضير، جاهزة). لا يبيع ولا يرى الصندوق ولا المخزون.", hi: "दूसरों के लिए ऑर्डर पाता है और उनकी स्थिति बताता है (बन रहा है, तैयार)। बेचता नहीं, न कैश देखता है न स्टॉक।", bn: "অন্যদের নেওয়া অর্ডার পান এবং অবস্থা জানান (তৈরি হচ্ছে, তৈরি)। বিক্রি করেন না, ক্যাশ বা স্টক দেখেন না।", ur: "دوسروں کے لیے گئے آرڈر وصول کرتا ہے اور ان کی حالت بتاتا ہے (تیار ہو رہا ہے، تیار)۔ فروخت نہیں کرتا، نہ کیش دیکھتا ہے نہ اسٹاک۔", ta: "மற்றவர்கள் எடுத்த ஆர்டர்களைப் பெற்று அவற்றின் நிலையைக் காட்டுவார் (தயாராகிறது, தயார்). விற்பனை செய்யமாட்டார்; கல்லாவையும் இருப்பையும் பார்க்கமாட்டார்.", te: "ఇతరులు తీసుకున్న ఆర్డర్లను అందుకుని వాటి స్థితిని చూపుతారు (తయారవుతోంది, సిద్ధం). అమ్మకం చేయరు, క్యాష్‌నూ స్టాక్‌నూ చూడరు.", th: "รับออเดอร์ที่คนอื่นจดมา และอัปเดตสถานะ (กำลังทำ, เสร็จแล้ว) ไม่ขายของ และไม่เห็นทั้งเงินในลิ้นชักและสต็อก", zh: "接收他人点的订单并更新状态（制作中、已做好）。不能销售，也看不到收银和库存。", ja: "他の人が受けた注文を受け取り、状況（調理中、完成）を更新します。販売はできず、レジも在庫も見られません。", ko: "다른 사람이 받은 주문을 받아 상태(준비 중, 준비 완료)를 표시합니다. 판매할 수 없고 금고와 재고도 볼 수 없습니다.", id: "Menerima pesanan yang dicatat orang lain dan menandai statusnya (sedang disiapkan, siap). Tidak berjualan dan tidak melihat kas maupun stok.", vi: "Nhận đơn do người khác ghi và cập nhật trạng thái (đang làm, đã xong). Không bán hàng, không xem quỹ tiền và kho.", tl: "Tumatanggap ng mga order na kinuha ng iba at ipinapakita ang estado nito (inihahanda, handa na). Hindi nagbebenta at hindi nakikita ang kaha o stock.", sw: "Hupokea oda zilizochukuliwa na wengine na kuonyesha hali yake (inaandaliwa, tayari). Haiuzi na haioni sanduku la pesa wala stoo.", ha: "Yana karɓar odar da wasu suka ɗauka yana nuna matsayinsu (ana shiryawa, ta shirya). Ba ya sayarwa, ba ya ganin akwatin kuɗi ko kaya.", yo: "Ó ń gba àwọn ìbéèrè tí àwọn míì gbà, ó sì ń fi ipò wọn hàn (wọ́n ń sè é, ó ti ṣe). Kì í tà, kò sì rí àpótí owó tàbí ọjà.", zu: "Uthola ama-oda athathwe abanye futhi akhombise isimo sawo (iyalungiswa, isilungile). Akadayisi futhi akaboni imali nesitoko.", am: "ሌሎች የወሰዱትን ትዕዛዝ ይቀበላል፣ ያለበትን ሁኔታ ያሳያል (በዝግጅት ላይ፣ ዝግጁ)። አይሸጥም፤ ገንዘብ ሳጥኑንም ዕቃውንም አያይም።", bm: "A bɛ komandi minnu tɔw ye ta, olu sɔrɔ ka u cogo yira (a bɛ ka labɛn, a labɛnna). A tɛ feere kɛ, a tɛ kɛsu wala marifɛnw ye.", wo: "Day jot komand yi yeneen ñi jël, te wone fan lañu tollu (ñu ngi koy defar, pare na). Du jaay, du gis kees bi walla stock bi." };
 EXTRA_UI.notifPromptTitle = { fr: "Suivez l'essentiel de votre commerce", en: "Never miss what's happening in your shop", es: "No te pierdas nada de tu tienda", pt: "Não perca nada da sua loja", de: "Verpassen Sie nichts in Ihrem Laden", it: "Non perdere nulla del tuo negozio", nl: "Mis niets van je winkel", pl: "Nie przegap niczego w swoim sklepie", ru: "Ничего не пропускайте в своём магазине", tr: "Dükkânınızda hiçbir şeyi kaçırmayın", ar: "لا يفوتك شيء من متجرك", hi: "अपनी दुकान की कोई बात न चूकें", bn: "আপনার দোকানের কিছুই মিস করবেন না", ur: "اپنی دکان کی کوئی بات نہ چھوڑیں", ta: "உங்கள் கடையில் எதையும் தவறவிடாதீர்கள்", te: "మీ దుకాణంలో ఏదీ మిస్ కాకండి", th: "ไม่พลาดทุกเรื่องในร้านของคุณ", zh: "店里的事一件都不错过", ja: "お店の出来事を見逃さない", ko: "가게 소식을 놓치지 마세요", id: "Jangan lewatkan apa pun di toko Anda", vi: "Không bỏ lỡ điều gì ở cửa hàng", tl: "Huwag palampasin ang nangyayari sa tindahan mo", sw: "Usikose chochote dukani kwako", ha: "Kada ka rasa komai na shagonka", yo: "Má ṣe pàdánù ohunkóhun nínú ṣọ́ọ̀bù rẹ", zu: "Ungaphuthelwa yilutho esitolo sakho", am: "የሱቅዎን ምንም ነገር አያምልጥዎ", bm: "I ka butiki kunnafoni si kana i jɔ", wo: "Bul ñàkk dara ci sa butig" };
 EXTRA_UI.notifPromptDaily = { fr: "Votre résumé chaque matin : ventes, stock bas, dettes", en: "Your summary every morning: sales, low stock, debts", es: "Tu resumen cada mañana: ventas, stock bajo, deudas", pt: "Seu resumo toda manhã: vendas, estoque baixo, dívidas", de: "Ihre Übersicht jeden Morgen: Verkäufe, niedriger Bestand, Schulden", it: "Il riepilogo ogni mattina: vendite, scorte basse, debiti", nl: "Elke ochtend je overzicht: verkopen, lage voorraad, schulden", pl: "Codzienne podsumowanie rano: sprzedaż, niski stan, długi", ru: "Сводка каждое утро: продажи, мало товара, долги", tr: "Her sabah özetiniz: satışlar, azalan stok, borçlar", ar: "ملخصك كل صباح: المبيعات، المخزون المنخفض، الديون", hi: "हर सुबह आपका सारांश: बिक्री, कम स्टॉक, उधार", bn: "প্রতিদিন সকালে সারাংশ: বিক্রি, কম স্টক, বাকি", ur: "ہر صبح آپ کا خلاصہ: فروخت، کم اسٹاک، ادھار", ta: "ஒவ்வொரு காலையும் சுருக்கம்: விற்பனை, குறைந்த இருப்பு, கடன்கள்", te: "ప్రతి ఉదయం సారాంశం: అమ్మకాలు, తక్కువ స్టాక్, బాకీలు", th: "สรุปทุกเช้า: ยอดขาย สต็อกต่ำ หนี้", zh: "每天早上的总结：销售、低库存、欠款", ja: "毎朝のまとめ：売上・在庫不足・ツケ", ko: "매일 아침 요약: 판매, 재고 부족, 외상", id: "Ringkasan setiap pagi: penjualan, stok menipis, utang", vi: "Tóm tắt mỗi sáng: doanh thu, hàng sắp hết, công nợ", tl: "Buod tuwing umaga: benta, paubos na stock, utang", sw: "Muhtasari kila asubuhi: mauzo, stoo ndogo, madeni", ha: "Taƙaitawa kowace safiya: tallace-tallace, ƙarancin kaya, bashi", yo: "Àkópọ̀ ní òwúrọ̀ kọ̀ọ̀kan: títà, ọjà tó ń tán, gbèsè", zu: "Isifinyezo njalo ekuseni: ukuthengisa, isitokwe esiphansi, izikweletu", am: "በየማለዳው ማጠቃለያ፦ ሽያጭ፣ ዝቅተኛ ክምችት፣ ዕዳ", bm: "Sɔgɔma o sɔgɔma kunnafoni: feere, fɛn dɔgɔyalenw, juruw", wo: "Sa tënk suba su nekk: jaay, stock bu tuuti, bor" };
 EXTRA_UI.notifPromptAlerts = { fr: "Les alertes importantes, dès qu'elles arrivent", en: "Important alerts as soon as they happen", es: "Las alertas importantes en cuanto ocurren", pt: "Os alertas importantes assim que acontecem", de: "Wichtige Warnungen, sobald sie auftreten", it: "Gli avvisi importanti appena arrivano", nl: "Belangrijke meldingen zodra ze gebeuren", pl: "Ważne alerty od razu, gdy się pojawią", ru: "Важные оповещения сразу, как только они появятся", tr: "Önemli uyarılar, olur olmaz", ar: "التنبيهات المهمة فور حدوثها", hi: "ज़रूरी अलर्ट, तुरंत", bn: "গুরুত্বপূর্ণ সতর্কবার্তা, সঙ্গে সঙ্গে", ur: "اہم الرٹس، فوراً", ta: "முக்கிய எச்சரிக்கைகள், உடனே", te: "ముఖ్యమైన హెచ్చరికలు, వెంటనే", th: "การแจ้งเตือนสำคัญทันทีที่เกิดขึ้น", zh: "重要提醒，第一时间送达", ja: "大事なお知らせをすぐに", ko: "중요한 알림을 바로", id: "Peringatan penting begitu terjadi", vi: "Cảnh báo quan trọng ngay khi xảy ra", tl: "Mahahalagang alerto agad-agad", sw: "Arifa muhimu mara moja", ha: "Muhimman sanarwa nan take", yo: "Àwọn ìkìlọ̀ pàtàkì lẹ́sẹ̀kẹsẹ̀", zu: "Izexwayiso ezibalulekile ngokushesha", am: "አስፈላጊ ማንቂያዎች ወዲያውኑ", bm: "Lasɔmini nafamaw, joona", wo: "Yeesal yu am solo, ci saa si" };
@@ -8149,7 +8193,7 @@ const OFFLINE_QUEUE_KEY = "offline-sync-queue";
 // aux fonctions payantes gratuitement.
 const DEV_TEST_MODE_ENABLED = true;
 const LAST_TAB_KEY = "mb_last_tab";
-const VALID_TABS = ["dashboard", "sale", "stock", "debts", "cash", "history", "stats", "ai", "employees", "shopcompare", "cashreport", "calculator"];
+const VALID_TABS = ["dashboard", "sale", "stock", "debts", "cash", "history", "stats", "ai", "employees", "shopcompare", "cashreport", "calculator", "kitchen"];
 // Raccourcis clavier (ordinateur) : une touche seule, hors d'un champ de saisie.
 // Lettres choisies d'après les noms français (A = Accueil, V = Vente…), affichées
 // dans le menu de gauche et dans l'aide (touche ?) dans la langue de l'utilisateur.
@@ -11300,6 +11344,190 @@ function AdminPanel({ onLogout }) {
   );
 }
 // ---------- CALCULATOR TAB ----------
+// ---- Mode restaurant : commandes envoyées en cuisine (écran de réception) ----
+// Une personne prend la commande (le panier d'une table) et l'envoie ; les autres appareils
+// de la boutique (cuisine, comptoir, caisse) la voient arriver tout de suite et la suivent :
+// nouvelle → en préparation → prête → servie. Chaque envoi est un élément « kitchenOrder » de
+// shop_records : il part par la boîte d'envoi habituelle et les autres appareils le relisent
+// aussitôt grâce à la sonnette des ventes en direct. Il reste à part du gros JSON de la
+// boutique (rien de plus à sauvegarder à chaque vente) et l'appareil n'en garde que 24 h.
+// Le panier, lui, reste sur le téléphone de celui qui a pris la commande : l'encaissement ne
+// change pas. Le serveur refuse qu'un statut recule et fige les plats après l'envoi (un
+// ajout de plats = une nouvelle commande, marquée « Ajout »).
+const KITCHEN_KIND = "kitchenOrder";
+const KITCHEN_CACHE_PREFIX = "mb_kitchen:";
+const KITCHEN_KEEP_MS = 24 * 3600 * 1000;
+const KITCHEN_STEPS = ["new", "preparing", "ready", "served"];
+function kitchenRank(st) {
+  if (st === "cancelled") return 9;
+  const i = KITCHEN_STEPS.indexOf(st);
+  return i < 0 ? 0 : i;
+}
+function kitchenCreatedMs(o) {
+  const d = Date.parse((o && o.createdAt) || "");
+  return isFinite(d) ? d : 0;
+}
+function pruneKitchenOrders(list) {
+  const limit = Date.now() - KITCHEN_KEEP_MS;
+  return (Array.isArray(list) ? list : [])
+    .filter((o) => o && o.id && kitchenCreatedMs(o) >= limit)
+    .sort((a, b) => kitchenCreatedMs(a) - kitchenCreatedMs(b));
+}
+function readKitchenCache(key) {
+  try {
+    const raw = window.localStorage.getItem(KITCHEN_CACHE_PREFIX + key);
+    return pruneKitchenOrders(raw ? JSON.parse(raw) : []);
+  } catch (e) { return []; }
+}
+function writeKitchenCache(key, list) {
+  try { window.localStorage.setItem(KITCHEN_CACHE_PREFIX + key, JSON.stringify(pruneKitchenOrders(list))); } catch (e) {}
+}
+// Fusionne les commandes relues sur le serveur. Le serveur fait foi ; seul un changement de
+// statut fait sur cet appareil et pas encore envoyé reste prioritaire. Renvoie null si rien
+// n'a changé.
+function mergeKitchenRows(list, rows, pendingBox) {
+  const map = new Map((list || []).map((o) => [String(o.id), o]));
+  let changed = false;
+  (rows || []).forEach((r) => {
+    if (!r || r.id == null) return;
+    const id = String(r.id);
+    if (r.deleted) { if (map.delete(id)) changed = true; return; }
+    const remote = { ...(r.data || {}), id: (r.data && r.data.id) || r.id };
+    const local = map.get(id);
+    const pending = pendingBox && pendingBox[KITCHEN_KIND + ":" + id];
+    if (local && pending && !pending.deleted && kitchenRank(local.status) > kitchenRank(remote.status)) return;
+    if (!local || JSON.stringify(local) !== JSON.stringify(remote)) { map.set(id, remote); changed = true; }
+  });
+  return changed ? pruneKitchenOrders([...map.values()]) : null;
+}
+// Sonnerie d'une nouvelle commande : deux notes, répétées, assez nettes pour une cuisine
+// bruyante (suit le réglage Sons de l'app).
+function playKitchenBell() {
+  if (!soundsFxEnabled()) return;
+  try {
+    [0, 0.7].forEach((d) => {
+      playTone(988, 0.28, { gain: 0.22, delay: d });
+      playTone(740, 0.42, { gain: 0.22, delay: d + 0.26 });
+    });
+  } catch (e) { /* son indisponible : ignoré */ }
+}
+const KITCHEN_STATUS_STYLE = {
+  new: { bg: "#fef3c7", bgDark: "rgba(217,119,6,0.18)", fg: "#92400e", fgDark: "#fbbf24", key: "kitchenStNew" },
+  preparing: { bg: "#dbeafe", bgDark: "rgba(37,99,235,0.2)", fg: "#1e40af", fgDark: "#93c5fd", key: "kitchenStPreparing" },
+  ready: { bg: "#dcfce7", bgDark: "rgba(22,163,74,0.2)", fg: "#166534", fgDark: "#86efac", key: "kitchenStReady" },
+  served: { bg: "#f1f5f9", bgDark: "rgba(148,163,184,0.15)", fg: "#475569", fgDark: "#cbd5e1", key: "kitchenStServed" },
+  cancelled: { bg: "#ffe4e6", bgDark: "rgba(225,29,72,0.18)", fg: "#9f1239", fgDark: "#fda4af", key: "kitchenStCancelled" },
+};
+function KitchenStatusBadge({ status, lang, darkMode }) {
+  const s = KITCHEN_STATUS_STYLE[status] || KITCHEN_STATUS_STYLE.new;
+  return (
+    <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold" style={{ background: darkMode ? s.bgDark : s.bg, color: darkMode ? s.fgDark : s.fg }}>
+      {tx(lang, s.key)}
+    </span>
+  );
+}
+function kitchenAgoText(lang, createdMs, now) {
+  const mins = Math.max(0, Math.floor((now - createdMs) / 60000));
+  return mins < 1 ? tx(lang, "kitchenJustNow") : tx(lang, "kitchenMinAgo").replace("{n}", String(mins));
+}
+// Écran « Commandes en direct » : ce que voit la cuisine (ou le comptoir).
+function KitchenBoard({ orders, lang, T, darkMode, isDesktop, now, canAct, onSetStatus, onCancel }) {
+  const [showServed, setShowServed] = useState(false);
+  const todayKey = localDayKey(new Date(now));
+  const today = (orders || []).filter((o) => localDayKey(new Date(kitchenCreatedMs(o))) === todayKey || (o.status !== "served" && o.status !== "cancelled"));
+  const cols = [
+    { status: "new", titleKey: "kitchenColNew", next: "preparing", btnKey: "kitchenStart", grad: ["#f59e0b", "#d97706"] },
+    { status: "preparing", titleKey: "kitchenColPreparing", next: "ready", btnKey: "kitchenMarkReady", grad: ["#2563eb", "#1d4ed8"] },
+    { status: "ready", titleKey: "kitchenColReady", next: "served", btnKey: "kitchenMarkServed", grad: ["#16a34a", "#15803d"] },
+  ];
+  const served = today.filter((o) => o.status === "served").slice().reverse();
+  const active = today.filter((o) => o.status === "new" || o.status === "preparing" || o.status === "ready");
+  const card = (o, col) => {
+    const created = kitchenCreatedMs(o);
+    const mins = Math.floor((now - created) / 60000);
+    const late = col.status !== "ready" && mins >= 15;
+    return (
+      <div key={o.id} className="rounded-2xl p-3.5" style={{ background: T.card, border: `1px solid ${late ? "#f43f5e" : T.border}`, boxShadow: darkMode ? "none" : "0 2px 10px rgba(0,0,0,0.05)" }}>
+        <div className="flex items-start justify-between gap-2 mb-1.5">
+          <div className="min-w-0">
+            <p className="text-base font-extrabold truncate" style={{ color: T.text }}>{o.label || "—"}</p>
+            <p className="text-[11px]" style={{ color: T.muted }}>
+              {o.addition && <span className="font-bold mr-1" style={{ color: darkMode ? "#fbbf24" : "#b45309" }}>➕ {tx(lang, "kitchenAddition")} ·</span>}
+              {o.by ? tx(lang, "kitchenBy").replace("{name}", o.by) + " · " : ""}{new Date(created).toTimeString().slice(0, 5)}
+            </p>
+          </div>
+          <span className="shrink-0 text-[11px] font-bold px-2 py-0.5 rounded-full" style={{ background: late ? "#f43f5e" : (darkMode ? "rgba(255,255,255,0.08)" : "#f1f5f9"), color: late ? "white" : T.muted }}>
+            ⏱ {kitchenAgoText(lang, created, now)}
+          </span>
+        </div>
+        <ul className="mb-2">
+          {(o.items || []).map((it, i) => (
+            <li key={i} className="text-sm flex gap-2 py-0.5" style={{ color: T.text }}>
+              <span className="font-extrabold" style={{ minWidth: 28 }}>{it.qty} ×</span>
+              <span className="min-w-0 break-words">{it.productName}</span>
+            </li>
+          ))}
+        </ul>
+        {o.note && <p className="text-xs italic mb-2 px-2 py-1 rounded-lg" style={{ background: darkMode ? "rgba(217,119,6,0.12)" : "#fffbeb", color: darkMode ? "#fbbf24" : "#92400e" }}>📝 {o.note}</p>}
+        {canAct && (
+          <div className="flex items-center gap-2">
+            <button onClick={() => onSetStatus(o, col.next)} className="flex-1 py-2.5 rounded-xl text-sm font-bold text-white" style={{ background: `linear-gradient(135deg, ${col.grad[0]}, ${col.grad[1]})` }}>
+              {tx(lang, col.btnKey)}
+            </button>
+            {col.status !== "ready" && (
+              <button onClick={() => onCancel(o)} className="px-3 py-2.5 rounded-xl text-xs font-semibold" style={{ color: "#e11d48", border: "1px solid #e11d48" }} aria-label={tx(lang, "kitchenCancel")}>
+                <X size={14} />
+              </button>
+            )}
+          </div>
+        )}
+      </div>
+    );
+  };
+  return (
+    <div className="space-y-3">
+      <div className="rounded-2xl px-4 py-3" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}` }}>
+        <p className="text-sm font-bold" style={{ color: T.text }}>🍳 {tx(lang, "kitchenTitle")}</p>
+        <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "kitchenSubtitle")}</p>
+      </div>
+      {active.length === 0 && (
+        <div className="rounded-3xl p-6 text-center" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}` }}>
+          <span style={{ fontSize: 40 }}>🍽️</span>
+          <p className="text-sm mt-2" style={{ color: T.muted }}>{tx(lang, "kitchenEmpty")}</p>
+        </div>
+      )}
+      <div className={isDesktop ? "grid grid-cols-3 gap-3 items-start" : "space-y-4"}>
+        {cols.map((col) => {
+          const list = active.filter((o) => o.status === col.status);
+          if (!isDesktop && list.length === 0) return null;
+          return (
+            <div key={col.status} className="space-y-2">
+              <p className="text-[11px] font-bold uppercase tracking-wide px-1" style={{ color: T.muted }}>{tx(lang, col.titleKey)} ({list.length})</p>
+              {list.map((o) => card(o, col))}
+            </div>
+          );
+        })}
+      </div>
+      {served.length > 0 && (
+        <div className="rounded-2xl px-4 py-3" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}` }}>
+          <button onClick={() => setShowServed((v) => !v)} className="w-full flex items-center justify-between text-xs font-bold" style={{ color: T.muted }}>
+            <span>✅ {tx(lang, "kitchenServedToday").replace("{n}", String(served.length))}</span>
+            {showServed ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
+          </button>
+          {showServed && (
+            <div className="mt-2 space-y-1">
+              {served.map((o) => (
+                <p key={o.id} className="text-[11px]" style={{ color: T.muted }}>
+                  <b style={{ color: T.text }}>{o.label || "—"}</b> · {new Date(kitchenCreatedMs(o)).toTimeString().slice(0, 5)} · {(o.items || []).map((it) => `${it.qty} × ${it.productName}`).join(", ")}
+                </p>
+              ))}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
 function CalculatorTab({ T, darkMode, lang, products }) {
   const [display, setDisplayRaw] = useState("0");
   // Opération complète affichée à l'écran (ex : « 5000 + 300 × ») : on la garde pour que les nombres
@@ -14470,6 +14698,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const swipeTabOrder = [
     { id: "dashboard", hidden: false },
     { id: "sale", hidden: !hasBasePermission("sell") },
+    { id: "kitchen", hidden: !(productSectorId === "restaurant" && hasBasePermission("kitchen")) },
     { id: "stock", hidden: !hasPermission("viewStock") },
     { id: "debts", hidden: !hasPermission("viewDebts") },
     { id: "history", hidden: false },
@@ -15671,7 +15900,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       const fullPull = fullPullDoneRef.current !== shopKey;
       if (fullPull) since = null;
       for (let page = 0; page < 50; page++) {
-        let q = supabase.from("shop_records").select("kind, id, data, deleted, ts, updated_at").eq("shop_id", blobShopId).neq("kind", "stockMove").order("updated_at", { ascending: true }).limit(1000);
+        // Commandes envoyées en cuisine : seules celles des dernières 24 h servent encore.
+        let q = supabase.from("shop_records").select("kind, id, data, deleted, ts, updated_at").eq("shop_id", blobShopId).neq("kind", "stockMove").or(`kind.neq.${KITCHEN_KIND},ts.gt.${Date.now() - KITCHEN_KEEP_MS}`).order("updated_at", { ascending: true }).limit(1000);
         if (since) q = q.gt("updated_at", since);
         const { data, error } = await q;
         if (error || !data) break;
@@ -15688,6 +15918,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
         const keep = [...pullSeenRef.current.entries()].slice(-1500);
         pullSeenRef.current = new Map(keep);
       }
+      // Commandes du mode restaurant : gardées à part (voir KITCHEN_KIND).
+      const kitchenRows = all.filter((r) => r.kind === KITCHEN_KIND);
+      if (kitchenRows.length && kitchenApplyRef.current) kitchenApplyRef.current(kitchenRows);
       if (all.length) {
         // On repart de l'état le plus récent de l'appareil (cache écrit à chaque action).
         const current = readLocalCache(shopKey) || latestShopRef.current;
@@ -15820,6 +16053,156 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isDemo, blobShopId]);
+  // ---- Mode restaurant : commandes envoyées en cuisine (voir KITCHEN_KIND) ----
+  // kitchenFeature : la boutique est un restaurant. kitchenEnabled : cet utilisateur voit
+  // l'écran des commandes (propriétaire, ou membre du personnel avec le droit « kitchen »).
+  const kitchenFeature = productSectorId === "restaurant";
+  const kitchenEnabled = kitchenFeature && hasBasePermission("kitchen");
+  // Sur téléphone, la barre du bas n'a que quatre places : l'écran des commandes y prend la
+  // place libre de qui ne voit pas Vente, Stock et Dettes (ex. la cuisine) ; sinon il est
+  // dans le menu « Plus ».
+  const kitchenInMoreMenu = hasBasePermission("sell") && hasPermission("viewStock") && hasPermission("viewDebts");
+  const [kitchenOrders, setKitchenOrders] = useState([]);
+  const kitchenOrdersRef = useRef([]);
+  const kitchenApplyRef = useRef(null);
+  const kitchenFlushBusyRef = useRef(false);
+  const kitchenFlushAgainRef = useRef(false);
+  const [kitchenNow, setKitchenNow] = useState(() => Date.now());
+  const [kitchenToast, setKitchenToast] = useState(null);
+  const kitchenToastTimerRef = useRef(null);
+  const showKitchenToast = (text, goTab) => {
+    if (kitchenToastTimerRef.current) clearTimeout(kitchenToastTimerRef.current);
+    setKitchenToast({ text, goTab: goTab || null, at: Date.now() });
+    kitchenToastTimerRef.current = setTimeout(() => setKitchenToast(null), 5000);
+  };
+  useEffect(() => () => { if (kitchenToastTimerRef.current) clearTimeout(kitchenToastTimerRef.current); }, []);
+  // Commandes gardées sur l'appareil pour la boutique affichée (24 h).
+  useEffect(() => {
+    const list = isDemo || !shopKey ? [] : readKitchenCache(shopKey);
+    kitchenOrdersRef.current = list;
+    setKitchenOrders(list);
+  }, [isDemo, shopKey]);
+  const commitKitchen = (list) => {
+    const pruned = pruneKitchenOrders(list);
+    kitchenOrdersRef.current = pruned;
+    setKitchenOrders(pruned);
+    if (!isDemo && shopKey) writeKitchenCache(shopKey, pruned);
+  };
+  // Horloge des « il y a n min » (et des commandes en retard), seulement en restaurant.
+  useEffect(() => {
+    if (!kitchenFeature) return;
+    const iv = setInterval(() => setKitchenNow(Date.now()), 30000);
+    return () => clearInterval(iv);
+  }, [kitchenFeature]);
+  // Commandes relues sur le serveur (appelé par pullRecords) : fusion, puis sonnerie en
+  // cuisine pour une nouvelle commande d'un autre appareil, et alerte au serveur quand une
+  // commande qu'il a envoyée est prête.
+  kitchenApplyRef.current = (rows) => {
+    const prev = kitchenOrdersRef.current;
+    const next = mergeKitchenRows(prev, rows, isDemo ? {} : readOutbox(shopKey));
+    if (!next) return;
+    const prevById = new Map(prev.map((o) => [String(o.id), o]));
+    commitKitchen(next);
+    if (!kitchenFeature) return;
+    const myDevice = receiptSeries();
+    const fresh = next.filter((o) => !prevById.has(String(o.id)) && o.status === "new" && o.device !== myDevice && Date.now() - kitchenCreatedMs(o) < 15 * 60000);
+    if (fresh.length && kitchenEnabled) {
+      playKitchenBell();
+      triggerHaptic("heavy");
+      showKitchenToast("🔔 " + tx(lang, "kitchenNewToast").replace("{label}", fresh.map((o) => o.label || "—").join(", ")), "kitchen");
+    }
+    const nowReady = next.filter((o) => o.device === myDevice && o.status === "ready" && prevById.has(String(o.id)) && prevById.get(String(o.id)).status !== "ready");
+    if (nowReady.length) {
+      playSound("success");
+      triggerHaptic("success");
+      showKitchenToast("✅ " + tx(lang, "kitchenReadyToast").replace("{label}", nowReady.map((o) => o.label || "—").join(", ")), "sale");
+    }
+  };
+  // Envoie tout de suite les changements de statut (sans attendre une sauvegarde complète),
+  // puis relit la commande sur le serveur : s'il a refusé le changement (un autre appareil
+  // est passé avant), l'écran se recale sur sa version.
+  const flushKitchen = async (checkId) => {
+    if (isDemo || !blobShopId || !navigator.onLine) return;
+    if (kitchenFlushBusyRef.current) { kitchenFlushAgainRef.current = true; return; }
+    kitchenFlushBusyRef.current = true;
+    try {
+      do {
+        kitchenFlushAgainRef.current = false;
+        await pushOutbox();
+      } while (kitchenFlushAgainRef.current);
+      if (checkId) {
+        const { data } = await supabase.from("shop_records").select("kind, id, data, deleted, ts, updated_at").eq("shop_id", blobShopId).eq("kind", KITCHEN_KIND).eq("id", checkId).maybeSingle();
+        if (data && kitchenApplyRef.current) kitchenApplyRef.current([data]);
+      }
+    } catch (e) {
+      /* renvoyé avec la prochaine sauvegarde */
+    } finally {
+      kitchenFlushBusyRef.current = false;
+    }
+  };
+  const kitchenLineKey = (it) => String(it.productId) + "|" + (it.mode || "pack");
+  // Plats du panier pas encore envoyés en cuisine (quantité restante par ligne).
+  const kitchenUnsent = (cart) => {
+    if (!cart || !Array.isArray(cart.items)) return [];
+    const sent = cart.kitchenSent || {};
+    return cart.items
+      .filter((it) => it && it.mode !== "return")
+      .map((it) => ({ it, qty: (Number(it.qty) || 0) - (sent[kitchenLineKey(it)] || 0) }))
+      .filter((x) => x.qty > 0);
+  };
+  const sendCartToKitchen = (cart) => {
+    if (!cart || shopReadOnly || !hasPermission("sell")) return;
+    const lines = kitchenUnsent(cart);
+    if (!lines.length) return;
+    const nowMs = Date.now();
+    const device = receiptSeries();
+    const order = {
+      id: nowMs.toString(36) + "-" + device + "-" + Math.random().toString(36).slice(2, 7),
+      cartId: cart.id,
+      label: cart.label || "",
+      note: cart.note || "",
+      items: lines.map(({ it, qty }) => ({ productId: it.productId, productName: it.productName, qty, mode: it.mode || "pack" })),
+      status: "new",
+      addition: Object.keys(cart.kitchenSent || {}).length > 0,
+      createdAt: new Date(nowMs).toISOString(),
+      updatedAt: nowMs,
+      device,
+      by: activeEmployee ? activeEmployee.name : null,
+    };
+    commitKitchen([...kitchenOrdersRef.current, order]);
+    if (!isDemo) outboxAdd(shopKey, [{ kind: KITCHEN_KIND, id: order.id, data: order, deleted: false, ts: nowMs }]);
+    const sent = { ...(cart.kitchenSent || {}) };
+    lines.forEach(({ it, qty }) => { const k = kitchenLineKey(it); sent[k] = (sent[k] || 0) + qty; });
+    // La sauvegarde du panier envoie aussi la boîte d'envoi (donc la commande) en premier.
+    saveAll({ draftCarts: draftCarts.map((c) => (c.id === cart.id ? { ...c, kitchenSent: sent } : c)) });
+    playSound("success");
+    triggerHaptic("success");
+    showKitchenToast(navigator.onLine ? "🍳 " + tx(lang, "kitchenSentToast") : "📶 " + tx(lang, "kitchenOffline"));
+  };
+  const setKitchenStatus = (order, status) => {
+    if (shopReadOnly || !(hasPermission("kitchen") || hasPermission("sell"))) return;
+    const cur = kitchenOrdersRef.current.find((o) => o.id === order.id);
+    if (!cur || cur.status === status || cur.status === "served" || cur.status === "cancelled") return;
+    const nowMs = Date.now();
+    const updated = { ...cur, status, statusAt: new Date(nowMs).toISOString(), updatedAt: nowMs };
+    commitKitchen(kitchenOrdersRef.current.map((o) => (o.id === cur.id ? updated : o)));
+    if (!isDemo) {
+      outboxAdd(shopKey, [{ kind: KITCHEN_KIND, id: cur.id, data: updated, deleted: false, ts: nowMs }]);
+      flushKitchen(cur.id);
+    }
+    triggerHaptic("light");
+  };
+  const cancelKitchenOrder = (order) => {
+    setConfirmModal({ message: tx(lang, "kitchenCancelConfirm"), onConfirm: () => setKitchenStatus(order, "cancelled") });
+  };
+  // Onglet « Cuisine » resté ouvert alors qu'il n'est plus disponible (autre boutique, droit
+  // retiré) : retour à l'accueil plutôt qu'un écran vide.
+  useEffect(() => {
+    if (!loading && tab === "kitchen" && !kitchenEnabled) setTab("dashboard");
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [tab, kitchenEnabled, loading]);
+  const kitchenActiveCount = kitchenOrders.filter((o) => o.status === "new" || o.status === "preparing" || o.status === "ready").length;
+  const kitchenOrdersOfCart = (cartId) => kitchenOrders.filter((o) => o.cartId === cartId && o.status !== "cancelled");
   // Deux onglets ouverts sur la même boutique : quand l'autre onglet enregistre quelque chose
   // (vente, stock...), celui-ci affiche aussitôt le même état au lieu d'une version dépassée.
   useEffect(() => {
@@ -22820,6 +23203,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               // icônes-trait blanches peu visibles sur le fond bleu foncé.
               { id: "dashboard", label: t(lang, "navDashboard"), emoji: "🏪", grad: ["#4f46e5", "#7c3aed"] },
               { id: "sale", label: t(lang, "navSale"), emoji: "🛒", grad: ["#2563eb", "#1d4ed8"], hidden: !hasBasePermission("sell") },
+              { id: "kitchen", label: tx(lang, "kitchenTab") + (kitchenActiveCount ? ` (${localizedNumber(kitchenActiveCount)})` : ""), emoji: "🍳", grad: ["#ea580c", "#c2410c"], hidden: !kitchenEnabled },
               { id: "stock", label: t(lang, "navStock"), emoji: "📦", grad: ["#0891b2", "#0e7490"], hidden: !hasPermission("viewStock") },
               { id: "debts", label: t(lang, "navDebts"), emoji: "👥", grad: ["#dc2626", "#b91c1c"], hidden: !hasPermission("viewDebts") },
               { id: "cash", label: t(lang, "setCaisse"), icon: Wallet, grad: ["#059669", "#047857"], hidden: !hasPermission("viewCash") },
@@ -25170,6 +25554,11 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             {/* Chips des paniers */}
             {(activeCart || draftCarts.length > 0 || pendingPickups.length > 0) && (
             <div className={"flex items-center gap-2 pb-1 " + (isDesktop ? "flex-wrap" : "overflow-x-auto")}>
+              {kitchenEnabled && kitchenActiveCount > 0 && (
+                <button onClick={() => setTab("kitchen")} className="shrink-0 px-4 py-2.5 rounded-2xl text-xs font-bold flex items-center gap-1.5" style={{ background: darkMode ? "rgba(234,88,12,0.18)" : "#ffedd5", color: darkMode ? "#fdba74" : "#9a3412" }}>
+                  🍳 {tx(lang, "kitchenTab")} ({localizedNumber(kitchenActiveCount)})
+                </button>
+              )}
               {ordersCount > 0 && (
                 <button onClick={() => setShowOrders(true)} className="shrink-0 px-4 py-2.5 rounded-2xl text-xs font-bold flex items-center gap-1.5" style={{ background: darkMode ? "rgba(217,119,6,0.18)" : "#fef3c7", color: darkMode ? "#fbbf24" : "#92400e" }}>
                   📋 {tx(lang, "ordersBtn")} ({localizedNumber(ordersCount)})
@@ -25187,7 +25576,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     border: c.id === activeCartId ? "none" : `1px solid ${T.border}`,
                   }}
                 >
-                  🛒 {c.label} {c.items.length > 0 && <span className="opacity-80">({c.items.length})</span>}{c.dueAt && <span className="opacity-90">⏰ {String(c.dueAt).slice(0, 10) === localDayKey(new Date()) ? String(c.dueAt).slice(11, 16) : `${String(c.dueAt).slice(8, 10)}/${String(c.dueAt).slice(5, 7)} ${String(c.dueAt).slice(11, 16)}`}</span>}
+                  🛒 {c.label} {c.items.length > 0 && <span className="opacity-80">({c.items.length})</span>}{kitchenFeature && (() => { const ko = kitchenOrdersOfCart(c.id).filter((o) => o.status !== "served"); return ko.some((o) => o.status === "ready") ? <span title={tx(lang, "kitchenStReady")}>✅</span> : ko.length ? <span title={tx(lang, "kitchenStPreparing")}>🍳</span> : null; })()}{c.dueAt && <span className="opacity-90">⏰ {String(c.dueAt).slice(0, 10) === localDayKey(new Date()) ? String(c.dueAt).slice(11, 16) : `${String(c.dueAt).slice(8, 10)}/${String(c.dueAt).slice(5, 7)} ${String(c.dueAt).slice(11, 16)}`}</span>}
                 </button>
               ))}
               <button onClick={createCart} className="shrink-0 px-4 py-2.5 rounded-2xl text-xs font-bold flex items-center gap-1.5" style={{ background: "linear-gradient(135deg, #16a34a, #15803d)", color: "white", boxShadow: "0 6px 14px rgba(22,163,74,0.3)" }}>
@@ -25219,6 +25608,33 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <Trash2 size={12} /> {t(lang, "abandonCart")}
                   </button>
                 </div>
+                {/* Mode restaurant : envoyer en cuisine les plats pas encore envoyés, et suivre
+                    où en sont les commandes de cette table (prête → « Servie »). */}
+                {kitchenFeature && (() => {
+                  const unsent = kitchenUnsent(activeCart);
+                  const unsentQty = unsent.reduce((sum, x) => sum + x.qty, 0);
+                  const cartOrders = kitchenOrdersOfCart(activeCart.id).filter((o) => o.status !== "served");
+                  if (!unsentQty && !cartOrders.length) return null;
+                  return (
+                    <div className="rounded-2xl px-4 py-3 space-y-2" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}` }}>
+                      {unsentQty > 0 && hasPermission("sell") && !shopReadOnly && (
+                        <button onClick={() => sendCartToKitchen(activeCart)} className="w-full py-3 rounded-xl text-sm font-bold text-white flex items-center justify-center gap-2" style={{ background: "linear-gradient(135deg, #ea580c, #c2410c)", boxShadow: "0 6px 14px rgba(234,88,12,0.3)" }}>
+                          <ChefHat size={16} /> {tx(lang, "kitchenSendBtn").replace("{n}", localizedNumber(unsentQty))}
+                        </button>
+                      )}
+                      {unsentQty === 0 && <p className="text-[11px] font-semibold" style={{ color: T.muted }}>✓ {tx(lang, "kitchenAllSent")}</p>}
+                      {cartOrders.map((o) => (
+                        <div key={o.id} className="flex items-center gap-2">
+                          <KitchenStatusBadge status={o.status} lang={lang} darkMode={darkMode} />
+                          <span className="text-[11px] flex-1 min-w-0 truncate" style={{ color: T.muted }}>{o.addition ? "➕ " : ""}{(o.items || []).map((it) => `${it.qty} × ${it.productName}`).join(", ")}</span>
+                          {o.status === "ready" && !shopReadOnly && (
+                            <button onClick={() => setKitchenStatus(o, "served")} className="shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-bold text-white" style={{ background: "#16a34a" }}>{tx(lang, "kitchenMarkServed")}</button>
+                          )}
+                        </div>
+                      ))}
+                    </div>
+                  );
+                })()}
                 {(() => { return null; /* Barre de progression déplacée en haut de l'onglet, toujours visible — voir plus haut. */ })()}
                 {false && showNewSaleFeaturesTip && (
                   <div className="rounded-2xl p-3.5 relative" style={{ background: darkMode ? "rgba(37,99,235,0.1)" : "#eff6ff", border: `1px solid ${darkMode ? "rgba(37,99,235,0.3)" : "#bfdbfe"}` }}>
@@ -28087,6 +28503,19 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
         {tab === "calculator" && (
           <CalculatorTab T={T} darkMode={darkMode} lang={lang} products={products} />
         )}
+        {tab === "kitchen" && kitchenEnabled && (
+          <KitchenBoard
+            orders={kitchenOrders}
+            lang={lang}
+            T={T}
+            darkMode={darkMode}
+            isDesktop={isDesktop}
+            now={kitchenNow}
+            canAct={!shopReadOnly && (hasPermission("kitchen") || hasPermission("sell"))}
+            onSetStatus={setKitchenStatus}
+            onCancel={cancelKitchenOrder}
+          />
+        )}
       </div>
       </div>
       {/* Barre de saisie de l'Assistant IA : rendue ICI, en dehors du conteneur
@@ -28281,7 +28710,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             )}
             <label className="text-xs font-semibold block mb-1.5" style={{ color: T.muted }}>{t(lang, "empRoleLabel")}</label>
             <div className="space-y-2 mb-3">
-              {Object.entries(EMPLOYEE_ROLES).filter(([id]) => id !== "superviseur" || hasFeatureAccess("supervisorRole")).map(([id, role]) => (
+              {Object.entries(EMPLOYEE_ROLES).filter(([id]) => (id !== "superviseur" || hasFeatureAccess("supervisorRole")) && (id !== "cuisine" || productSectorId === "restaurant" || empRole === "cuisine")).map(([id, role]) => (
                 <button
                   key={id}
                   onClick={() => setEmpRole(id)}
@@ -28297,7 +28726,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <div className="mb-3">
                 <label className="text-xs font-semibold block mb-1.5" style={{ color: T.muted }}>{t(lang, "empPermissionsLabel")}</label>
                 <div className="space-y-1.5">
-                  {EMPLOYEE_PERMISSIONS.map((perm) => {
+                  {EMPLOYEE_PERMISSIONS.filter((perm) => perm.id !== "kitchen" || productSectorId === "restaurant" || empCustomPerms.includes("kitchen")).map((perm) => {
                     const checked = empCustomPerms.includes(perm.id);
                     return (
                       <button
@@ -30579,6 +31008,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
           {[
             { id: "dashboard", label: t(lang, "navDashboard"), emoji: "🏪", grad: ["#4f46e5","#7c3aed"] },
             { id: "sale", label: t(lang, "navSale"), emoji: "🛒", grad: ["#2563eb","#1d4ed8"], hidden: !hasBasePermission("sell") },
+            { id: "kitchen", label: tx(lang, "kitchenTab"), emoji: "🍳", grad: ["#ea580c","#c2410c"], hidden: !kitchenEnabled || kitchenInMoreMenu },
             { id: "stock", label: t(lang, "navStock"), emoji: "📦", grad: ["#0891b2","#0e7490"], hidden: !hasPermission("viewStock") },
             { id: "debts", label: t(lang, "navDebts"), emoji: "👥", grad: ["#dc2626","#b91c1c"], hidden: !hasPermission("viewDebts") },
           ].filter((navItem) => !navItem.hidden).map((navItem) => {
@@ -30675,6 +31105,17 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
         </div>,
         document.body
       )}
+      {/* Mode restaurant : nouvelle commande arrivée (cuisine) ou commande prête (serveur). */}
+      {kitchenToast && (
+        <button
+          key={kitchenToast.at}
+          onClick={() => { if (kitchenToast.goTab && (kitchenToast.goTab !== "kitchen" || kitchenEnabled)) setTab(kitchenToast.goTab); setKitchenToast(null); }}
+          className="fixed left-1/2 z-50 px-4 py-3 rounded-2xl text-sm font-bold text-left"
+          style={{ top: "calc(env(safe-area-inset-top, 0px) + 12px)", transform: "translateX(-50%)", width: "min(92vw, 420px)", background: darkMode ? "#1f2937" : "#111827", color: "white", boxShadow: "0 10px 30px rgba(0,0,0,0.35)" }}
+        >
+          {kitchenToast.text}
+        </button>
+      )}
       {showMoreMenu && (
         <div className="absolute inset-0 z-40 flex items-end justify-center" style={{ background: "rgba(0,0,0,0.5)" }} onClick={() => setShowMoreMenu(false)}>
           <div
@@ -30686,6 +31127,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             <p className="text-sm font-bold mb-4" style={{ color: T.text }}>{t(lang, "moreOptionsTitle")}</p>
             <div className="grid grid-cols-4 gap-2.5">
               {[
+                { id: "kitchen", label: tx(lang, "kitchenTab"), icon: ChefHat, grad: ["#ea580c","#c2410c"], hidden: !kitchenEnabled || !kitchenInMoreMenu },
                 { id: "history", label: t(lang, "navHistory"), icon: History, grad: ["#d97706","#b45309"] },
                 { id: "stats", label: t(lang, "navStats"), icon: BarChart3, grad: ["#7c3aed","#6d28d9"], hidden: !hasPermission("viewStats") },
                 { id: "ai", label: t(lang, "navAI"), icon: Bot, grad: ["#00bcd4","#0097a7"], hidden: !(!aiDisabled && hasPermission("useAI")) },
