@@ -16143,6 +16143,21 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       kitchenFlushBusyRef.current = false;
     }
   };
+  // Commande prise hors ligne : renvoyée dès le retour du réseau (et vérifiée toutes les 20 s),
+  // sans attendre la prochaine vente ou sauvegarde.
+  const flushKitchenRef = useRef(null);
+  flushKitchenRef.current = flushKitchen;
+  useEffect(() => {
+    if (isDemo || !kitchenFeature || !shopKey) return;
+    const tick = () => {
+      if (!navigator.onLine || !flushKitchenRef.current) return;
+      const box = readOutbox(shopKey);
+      if (Object.keys(box).some((k) => k.indexOf(KITCHEN_KIND + ":") === 0)) flushKitchenRef.current();
+    };
+    window.addEventListener("online", tick);
+    const iv = setInterval(tick, 20000);
+    return () => { window.removeEventListener("online", tick); clearInterval(iv); };
+  }, [isDemo, kitchenFeature, shopKey, blobShopId]);
   const kitchenLineKey = (it) => String(it.productId) + "|" + (it.mode || "pack");
   // Plats du panier pas encore envoyés en cuisine (quantité restante par ligne).
   const kitchenUnsent = (cart) => {
@@ -16176,8 +16191,11 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     if (!isDemo) outboxAdd(shopKey, [{ kind: KITCHEN_KIND, id: order.id, data: order, deleted: false, ts: nowMs }]);
     const sent = { ...(cart.kitchenSent || {}) };
     lines.forEach(({ it, qty }) => { const k = kitchenLineKey(it); sent[k] = (sent[k] || 0) + qty; });
-    // La sauvegarde du panier envoie aussi la boîte d'envoi (donc la commande) en premier.
+    // Le panier reste sur cet appareil (une modification de panier n'est jamais envoyée au
+    // serveur) : la commande part donc tout de suite par la boîte d'envoi (flushKitchen) ;
+    // hors ligne, elle partira avec la prochaine sauvegarde ou le retour du réseau.
     saveAll({ draftCarts: draftCarts.map((c) => (c.id === cart.id ? { ...c, kitchenSent: sent } : c)) });
+    flushKitchen();
     playSound("success");
     triggerHaptic("success");
     showKitchenToast(navigator.onLine ? "🍳 " + tx(lang, "kitchenSentToast") : "📶 " + tx(lang, "kitchenOffline"));
