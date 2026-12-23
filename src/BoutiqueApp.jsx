@@ -14695,6 +14695,10 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // Recalculé à chaque rendu : les onglets masqués selon les permissions/le rôle de
   // l'employé connecté le sont aussi pour le glissement, jamais de saut vers un
   // onglet auquel l'utilisateur n'a pas accès.
+  // Secteur du commerce (profil) : déclaré ici car l'ordre des onglets (mode restaurant :
+  // onglet Cuisine) en dépend dès le rendu.
+  const [shopSector, setShopSector] = useState("");
+  const productSectorId = sectorIdOf(shopSector);
   const swipeTabOrder = [
     { id: "dashboard", hidden: false },
     { id: "sale", hidden: !hasBasePermission("sell") },
@@ -15111,10 +15115,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const [ownerFirstInput, setOwnerFirstInput] = useState("");
   const [ownerLastInput, setOwnerLastInput] = useState("");
   const [ownerNameMsg, setOwnerNameMsg] = useState("");
-  const [shopSector, setShopSector] = useState("");
   // Fiche produit : options conseillées pour le secteur (voir SECTOR_MODES). null = secteur
   // non choisi ou « Autre » : toutes les options sont affichées, comme avant.
-  const productSectorId = sectorIdOf(shopSector);
+  // (shopSector et productSectorId sont déclarés plus haut, avant swipeTabOrder qui en a besoin.)
   const productSectorModes = productSectorId && SECTOR_MODES[productSectorId] ? SECTOR_MODES[productSectorId] : null;
   const noStockBadge = tx(lang, productSectorId === "restaurant" ? "nsBadgeMenu" : productSectorId === "services" ? "nsBadgeService" : "nsBadge");
   const productModeOrder = productSectorModes ? [...productSectorModes, ...PRODUCT_MODES.filter((m) => productSectorModes.indexOf(m) === -1)] : PRODUCT_MODES;
