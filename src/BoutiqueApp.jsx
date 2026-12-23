@@ -11496,7 +11496,7 @@ function KitchenBoard({ orders, lang, T, darkMode, isDesktop, now, canAct, onSet
           <p className="text-sm mt-2" style={{ color: T.muted }}>{tx(lang, "kitchenEmpty")}</p>
         </div>
       )}
-      <div className={isDesktop ? "grid grid-cols-3 gap-3 items-start" : "space-y-4"}>
+      {active.length > 0 && <div className={isDesktop ? "grid grid-cols-3 gap-3 items-start" : "space-y-4"}>
         {cols.map((col) => {
           const list = active.filter((o) => o.status === col.status);
           if (!isDesktop && list.length === 0) return null;
@@ -11507,7 +11507,7 @@ function KitchenBoard({ orders, lang, T, darkMode, isDesktop, now, canAct, onSet
             </div>
           );
         })}
-      </div>
+      </div>}
       {served.length > 0 && (
         <div className="rounded-2xl px-4 py-3" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}` }}>
           <button onClick={() => setShowServed((v) => !v)} className="w-full flex items-center justify-between text-xs font-bold" style={{ color: T.muted }}>
@@ -16214,7 +16214,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     triggerHaptic("light");
   };
   const cancelKitchenOrder = (order) => {
-    setConfirmModal({ message: tx(lang, "kitchenCancelConfirm"), onConfirm: () => setKitchenStatus(order, "cancelled") });
+    setConfirmModal({ title: tx(lang, "kitchenCancel"), message: tx(lang, "kitchenCancelConfirm"), confirmLabel: tx(lang, "kitchenCancel"), cancelLabel: t(lang, "backBtn"), onConfirm: () => setKitchenStatus(order, "cancelled") });
   };
   // Onglet « Cuisine » resté ouvert alors qu'il n'est plus disponible (autre boutique, droit
   // retiré) : retour à l'accueil plutôt qu'un écran vide.
@@ -29113,7 +29113,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <div className="w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4" style={{ background: "rgba(184,86,47,0.12)" }}>
                 <Trash2 size={22} color={CLAY} />
               </div>
-              <p className="text-sm font-semibold mb-1" style={{ color: T.text }}>{t(lang, "confirmDelete")}</p>
+              <p className="text-sm font-semibold mb-1" style={{ color: T.text }}>{confirmModal.title || t(lang, "confirmDelete")}</p>
               <p className="text-xs mt-2" style={{ color: T.muted }}>{confirmModal.message}</p>
             </div>
             <div className="flex border-t" style={{ borderColor: T.border }}>
@@ -29122,14 +29122,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 className="flex-1 py-4 text-sm font-semibold border-r"
                 style={{ color: T.muted, borderColor: T.border, background: T.card }}
               >
-                {t(lang, "noCancel")}
+                {confirmModal.cancelLabel || t(lang, "noCancel")}
               </button>
               <button
                 onClick={() => { confirmModal.onConfirm(); setConfirmModal(null); }}
                 className="flex-1 py-4 text-sm font-bold"
                 style={{ color: CLAY, background: "rgba(184,86,47,0.06)" }}
               >
-                {t(lang, "yesDelete")}
+                {confirmModal.confirmLabel || t(lang, "yesDelete")}
               </button>
             </div>
           </div>
