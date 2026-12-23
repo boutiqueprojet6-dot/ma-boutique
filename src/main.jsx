@@ -36,6 +36,16 @@ if (!isCapacitorApp && typeof window !== "undefined" && /^\/admin(\/|$)/.test(wi
   }).catch(() => {});
 }
 
+// Écran Clients (/ecran, télé du restaurant) : page à part, comme /admin. Un ancien service
+// worker de l'app peut encore servir l'app à la place : on le désactive une fois puis on recharge.
+if (!isCapacitorApp && typeof window !== "undefined" && /^\/ecran(\.html)?$/.test(window.location.pathname) && "serviceWorker" in navigator) {
+  navigator.serviceWorker.getRegistrations().then((regs) => {
+    if (!regs.length || sessionStorage.getItem("ecran_sw_reset")) return;
+    sessionStorage.setItem("ecran_sw_reset", "1");
+    Promise.all(regs.map((r) => r.unregister())).then(() => window.location.reload());
+  }).catch(() => {});
+}
+
 // Mesure d'audience Vercel (Web Analytics) : visites du site et de la PWA, sans cookie.
 // Pas dans l'APK (fichiers locaux, pas de serveur Vercel derrière).
 if (!isCapacitorApp && typeof window !== "undefined" && /boutipro\.com$|vercel\.app$/.test(window.location.hostname)) {

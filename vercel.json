@@ -20,7 +20,11 @@
       "destination": "/admin/index.html"
     },
     {
-      "source": "/((?!api/|admin/|sitemap\\.xml|robots\\.txt|icon-192\\.png|icon-512\\.png|auth-callback\\.html|\\.well-known/).*)",
+      "source": "/ecran",
+      "destination": "/ecran.html"
+    },
+    {
+      "source": "/((?!api/|admin/|sitemap\\.xml|robots\\.txt|icon-192\\.png|icon-512\\.png|auth-callback\\.html|ecran\\.html|\\.well-known/).*)",
       "destination": "/index.html"
     }
   ],
@@ -93,6 +97,40 @@
         {
           "key": "Service-Worker-Allowed",
           "value": "/admin/"
+        }
+      ]
+    },
+    {
+      "source": "/ecran",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        }
+      ]
+    },
+    {
+      "source": "/ecran.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
         }
       ]
     }
