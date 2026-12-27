@@ -9114,7 +9114,8 @@ function outboxAdd(key, entries) {
   if (!entries || !entries.length) return;
   const box = readOutbox(key);
   const stamp = Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
-  entries.forEach((e) => { box[e.kind + ":" + e.id] = { ...e, v: stamp }; });
+  const epoch = readKnownEpoch(key);
+  entries.forEach((e) => { box[e.kind + ":" + e.id] = { ...e, v: stamp, epoch }; });
   writeOutbox(key, box);
 }
 // Éléments à envoyer après une action : nouveaux, modifiés (nouvel objet) ou supprimés.
@@ -9356,6 +9357,25 @@ function mergeSettings(baseShop, localShop, remoteShop) {
 // les produits et les dépenses depuis le serveur ou un autre téléphone. L'historique,
 // permanent, est conservé.
 const RESET_MARK_ID = "__reset__";
+// Restauration d'une sauvegarde : le serveur (restore_shop_backup) ajoute cette marque, avec un
+// numéro d'époque qui augmente à chaque restauration. Un appareil qui voit une époque plus
+// récente que la sienne reprend la version du serveur au lieu de fusionner (sinon il y
+// remettrait ses ventes et ses dettes d'avant la restauration), et chaque élément envoyé porte
+// l'époque connue de l'appareil : le serveur met de côté ceux d'une ancienne époque.
+const RESTORE_MARK_ID = "__restore__";
+const SHOP_EPOCH_PREFIX = "mb_epoch:";
+function shopEpoch(shop) {
+  const list = shop && Array.isArray(shop.deletedProducts) ? shop.deletedProducts : [];
+  let ep = 0;
+  list.forEach((d) => { if (d && d.id === RESTORE_MARK_ID) ep = Math.max(ep, Number(d.epoch) || 0); });
+  return ep;
+}
+function readKnownEpoch(key) {
+  try { return parseInt(window.localStorage.getItem(SHOP_EPOCH_PREFIX + key) || "0", 10) || 0; } catch (e) { return 0; }
+}
+function writeKnownEpoch(key, ep) {
+  try { window.localStorage.setItem(SHOP_EPOCH_PREFIX + key, String(ep)); } catch (e) {}
+}
 // Une dépense ou un remboursement de dette payé par Mobile Money ne passe pas par le tiroir :
 // seul ce qui est en espèces compte dans le solde de caisse (sans choix = espèces, comme avant).
 // Emplacement (rayon, étagère) et référence constructeur d'un produit : affichés sous le nom
@@ -9408,6 +9428,12 @@ function applyResetCutoff(shop) {
 // modifier) avec l'état distant ("remote", récupéré du serveur), par rapport
 // à la dernière version connue en commun ("base").
 function mergeShop(baseShop, localShop, remoteShop) {
+  // Boutique restaurée ailleurs depuis la dernière fois : la version du serveur fait foi
+  // (on ne garde que les paniers en cours de cet appareil, qui ne partent jamais au serveur).
+  if (remoteShop && shopEpoch(remoteShop) > shopEpoch(localShop)) {
+    const local = localShop || {};
+    return applyResetCutoff({ ...remoteShop, draftCarts: local.draftCarts || [], activeCartId: local.activeCartId || null });
+  }
   return applyResetCutoff(mergeShopRaw(baseShop, localShop, remoteShop));
 }
 function mergeShopRaw(baseShop, localShop, remoteShop) {
@@ -9423,8 +9449,9 @@ function mergeShopRaw(baseShop, localShop, remoteShop) {
     // ligne. Un produit modifié APRÈS sa suppression (recréé) est gardé.
     deletedProducts: (() => {
       const all = mergeById(base.deletedProducts, local.deletedProducts, remote.deletedProducts);
-      const mark = all.filter((d) => d && d.id === RESET_MARK_ID);
-      return [...all.filter((d) => !d || d.id !== RESET_MARK_ID).slice(-500), ...mark];
+      const isMark = (d) => d && (d.id === RESET_MARK_ID || d.id === RESTORE_MARK_ID);
+      const mark = all.filter(isMark);
+      return [...all.filter((d) => !isMark(d)).slice(-500), ...mark];
     })(),
     products: (() => {
       const del = new Map(mergeById(base.deletedProducts, local.deletedProducts, remote.deletedProducts).map((d) => [d.id, d]));
@@ -15716,6 +15743,19 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     // aussi à jour cette copie de secours, donc pas de faux positif possible.
     // Boutique réinitialisée (sur cet appareil ou un autre) : on retire tout ce qui date d'avant.
     shop = applyResetCutoff(shop) || shop;
+    // Boutique restaurée (sur cet appareil ou un autre) : tout est relu depuis le serveur
+    // (éléments un par un et stock), au lieu de repartir de ce que l'appareil avait gardé.
+    if (!isDemo) {
+      const ep = shopEpoch(shop);
+      if (ep > readKnownEpoch(shopKey)) {
+        writeKnownEpoch(shopKey, ep);
+        try { window.localStorage.removeItem(RECORDS_CURSOR_PREFIX + shopKey); } catch (e) {}
+        writeServerStock(shopKey, { rows: {}, cursor: null });
+        if (fullPullDoneRef.current === shopKey) fullPullDoneRef.current = null;
+        if (pullSeenRef.current) pullSeenRef.current = new Map();
+        setTimeout(() => { if (pullRecordsRef.current) pullRecordsRef.current(); }, 0);
+      }
+    }
     let restoredProducts = shop.products || [];
     if (!isDemo) restoredProducts = overlayServerStock(shopKey, restoredProducts);
     if (restoredProducts.length === 0) {
@@ -15917,7 +15957,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       const batch = keys.slice(0, 300).map((k) => box[k]);
       const { data, error } = await supabase.rpc("push_shop_records", {
         p_shop_id: blobShopId,
-        p_records: batch.map((e) => ({ kind: e.kind, id: e.id, data: e.data, deleted: !!e.deleted, ts: e.ts || 0 })),
+        p_records: batch.map((e) => ({ kind: e.kind, id: e.id, data: e.data, deleted: !!e.deleted, ts: e.ts || 0, epoch: Number(e.epoch) || 0 })),
       });
       if (error || !data || !data.ok) {
         if (!pushFailSinceRef.current) pushFailSinceRef.current = Date.now();
@@ -15925,6 +15965,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       }
       pushFailSinceRef.current = 0;
       if (Number(data.n) > 0) changed = true;
+      // La boutique a été restaurée depuis un autre appareil : les éléments d'avant sont gardés
+      // à part par le serveur, et on reprend tout de suite la version du serveur.
+      if (Number(data.epoch) > readKnownEpoch(shopKey) && refreshFromServerBlobRef.current) setTimeout(() => refreshFromServerBlobRef.current && refreshFromServerBlobRef.current(), 0);
       if (data.server_now) noteServerTime(Number(data.server_now));
       const cur = readOutbox(shopKey);
       batch.forEach((e) => { const k = e.kind + ":" + e.id; if (cur[k] && cur[k].v === e.v) delete cur[k]; });
@@ -16056,6 +16099,39 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   };
   const pullRecordsRef = useRef(null);
   pullRecordsRef.current = pullRecords;
+  // Relit le gros fichier de la boutique sur le serveur et l'applique (fusion habituelle ; si la
+  // boutique a été restaurée ailleurs, la version du serveur est reprise telle quelle).
+  // Appelé quand un autre appareil vient de restaurer une sauvegarde.
+  const refreshBusyRef = useRef(false);
+  const refreshFromServerBlob = async () => {
+    if (isDemo || !blobShopId || !navigator.onLine || refreshBusyRef.current) return;
+    refreshBusyRef.current = true;
+    try {
+      const genAtStart = shopEditGenRef.current;
+      const { data: userData } = await getUserFast();
+      const ownerId = userData && userData.user ? userData.user.id : null;
+      const { data: row, error } = await fetchShopBlobRow(ownerId, blobShopId);
+      if (error || !row || !row.data) return;
+      const local = readLocalCache(shopKey) || latestShopRef.current;
+      if (!local) return;
+      if (shopEpoch(row.data) <= shopEpoch(local)) return;
+      if (genAtStart !== shopEditGenRef.current) return; // action en cours : la prochaine sauvegarde s'en charge
+      const { account } = splitShopBlob(local);
+      const remoteShop = { ...account, ...row.data };
+      const merged = mergeShop(readLocalCache(shopSyncBaseKey) || local, local, remoteShop);
+      remoteAtRef.current = row.updated_at;
+      writeLocalCache(shopKey, merged);
+      writeLocalCache(shopSyncBaseKey, remoteShop);
+      latestShopRef.current = merged;
+      applyShop(merged, null, null);
+    } catch (e) {
+      /* réessayé à la prochaine sauvegarde ou ouverture */
+    } finally {
+      refreshBusyRef.current = false;
+    }
+  };
+  const refreshFromServerBlobRef = useRef(null);
+  refreshFromServerBlobRef.current = refreshFromServerBlob;
   useEffect(() => {
     if (isDemo) return;
     const iv = setInterval(() => {
@@ -16079,8 +16155,11 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const liveRingPendingRef = useRef(false);
   const livePullTimerRef = useRef(null);
   const lastLivePullRef = useRef(0);
-  const ringLive = () => {
+  const ringLive = (event) => {
     const ch = liveChannelRef.current;
+    // « restored » : une sauvegarde vient d'être restaurée, les autres appareils relisent aussi
+    // le gros fichier de la boutique (pas seulement les ventes).
+    if (event === "restored" && ch && liveJoinedRef.current) Promise.resolve(ch.send({ type: "broadcast", event: "restored", payload: {} })).catch(() => {});
     if (ch && liveJoinedRef.current) {
       liveRingPendingRef.current = false;
       Promise.resolve(ch.send({ type: "broadcast", event: "changed", payload: {} })).catch(() => {});
@@ -16132,6 +16211,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       channel = c;
       liveChannelRef.current = c;
       c.on("broadcast", { event: "changed" }, () => scheduleLivePull());
+      c.on("broadcast", { event: "restored" }, () => { if (refreshFromServerBlobRef.current) refreshFromServerBlobRef.current(); });
       c.subscribe((status) => {
         if (channel !== c) return;
         if (status === "SUBSCRIBED") {
@@ -22427,25 +22507,28 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
       // Une sauvegarde ne se restaure que dans sa propre boutique (sans shop_id : boutique
       // principale). Sinon elle écraserait une autre boutique avec ses données.
       if ((backupRow.shop_id || primaryShopId || null) !== (blobShopId || null)) throw new Error("other_shop");
-      const restoredData = backupRow.data || {};
+      let restoredData = backupRow.data || {};
       const { account: restoredAccount, shop: restoredShop } = splitShopBlob(restoredData);
       const hasShopPart = Object.keys(restoredShop).length > 0;
       // Données de boutique (produits, ventes, dettes...) : remplacées ENTIÈREMENT dans
       // shop_blobs, la table réellement lue au démarrage. Avant, la restauration écrivait
       // tout dans shop_data, donc rien ne revenait après rechargement. Une ancienne
       // sauvegarde sans données de boutique ne touche pas à la boutique (pas d'effacement).
+      // Le serveur fait tout d'un coup (restore_shop_backup, réservée au propriétaire) : gros
+      // fichier, stock, et éléments un par un (ventes, dettes, dépenses, caisse...) remis comme
+      // dans la sauvegarde. Avant, ces éléments n'étaient pas touchés et revenaient à la
+      // prochaine ouverture. Il ajoute une marque de restauration (nouvelle époque) que les
+      // autres appareils reconnaissent.
+      let restoreMark = null;
       if (hasShopPart && blobShopId) {
-        const { error: blobErr } = await supabase
-          .from("shop_blobs").update({ data: restoredShop, updated_at: new Date().toISOString() })
-          .eq("owner_id", userData.user.id).eq("shop_id", blobShopId);
-        if (blobErr) throw blobErr;
-        // Le stock tenu par le serveur repart des quantités de la sauvegarde.
+        const { data: rr, error: rrErr } = await supabase.rpc("restore_shop_backup", { p_shop_id: blobShopId, p_backup_id: backupId, p_shop_data: restoredShop });
+        if (rrErr || !rr || !rr.ok) throw rrErr || new Error((rr && rr.error) || "restore_failed");
+        restoreMark = rr.mark || null;
+        remoteAtRef.current = rr.at || undefined;
         if (Array.isArray(restoredShop.products)) {
-          const { data: rs } = await supabase.rpc("reset_product_stock", { p_shop_id: blobShopId, p_products: restoredShop.products.map((x) => ({ id: x.id, quantity: x.quantity, looseUnits: x.looseUnits })) });
           writeServerStock(shopKey, { rows: Object.fromEntries(restoredShop.products.filter((x) => x && x.id != null).map((x) => [String(x.id), { q: Number(x.quantity) || 0, l: Number(x.looseUnits) || 0 }])), cursor: null });
           // Mouvements locaux non envoyés : sans objet après une restauration.
           try { const box = readOutbox(shopKey); Object.keys(box).forEach((k) => { if (box[k] && box[k].kind === "stockMove") delete box[k]; }); writeOutbox(shopKey, box); } catch (e) {}
-          void rs;
         }
       }
       // Partie compte (réglages, profil) : fusionnée, pour ne pas perdre le code PIN ni
@@ -22453,6 +22536,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
       if (Object.keys(restoredAccount).length > 0) {
         const { error: writeError } = await supabase.rpc("save_shop_data", { p_data: restoredAccount });
         if (writeError) throw writeError;
+      }
+      if (hasShopPart && blobShopId && restoreMark) {
+        restoredData = { ...restoredData, draftCarts: [], activeCartId: null, deletedProducts: [...(Array.isArray(restoredData.deletedProducts) ? restoredData.deletedProducts : []).filter((d) => !d || d.id !== RESTORE_MARK_ID), restoreMark] };
       }
       if (hasShopPart && blobShopId) {
         writeLocalCache(shopKey, restoredData);
@@ -22463,6 +22549,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
         try { if (window.storage) await window.storage.set(shopKey, JSON.stringify(restoredData), true); } catch (e) {}
       }
       applyShop(restoredData);
+      // Les autres appareils ouverts relisent tout de suite (gros fichier et ventes).
+      if (restoreMark) ringLive("restored");
       logAction(tx(lang, "logBackupRestored").replace("{date}", `${fullDate(backupRow.created_at)} ${fullTime(backupRow.created_at)}`));
       setConfirmRestoreId(null);
       setBackupActionMsg(tx(lang, "backupRestoreDone"));
