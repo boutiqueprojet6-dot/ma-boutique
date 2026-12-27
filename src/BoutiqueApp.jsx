@@ -21698,22 +21698,31 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   const [backupActionMsg, setBackupActionMsg] = useState("");
   // Toujours relue directement depuis Supabase (jamais reconstruite à partir de l'état
   // local) pour être certain d'exporter/sauvegarder exactement ce qui est persisté.
+  // Seulement les sauvegardes de la boutique affichée : avant, la liste mélangeait celles de
+  // toutes les boutiques du compte, et restaurer celle d'une autre boutique écrasait la
+  // boutique affichée. Les anciennes sauvegardes sans shop_id datent d'avant le
+  // multi-boutique : elles appartiennent à la boutique principale.
   const loadShopBackups = async () => {
     try {
       const { data: userData } = await getUserFast();
       if (!userData || !userData.user) return;
-      const { data: rows } = await supabase
+      let q = supabase
         .from("shop_backups")
-        .select("id, created_at, kind")
-        .eq("owner_id", userData.user.id)
-        .order("created_at", { ascending: false })
-        .limit(20);
+        .select("id, created_at, kind, shop_id")
+        .eq("owner_id", userData.user.id);
+      if (!blobShopId) q = q.is("shop_id", null);
+      else if (blobShopId === primaryShopId) q = q.or(`shop_id.eq.${blobShopId},shop_id.is.null`);
+      else q = q.eq("shop_id", blobShopId);
+      const { data: rows } = await q.order("created_at", { ascending: false }).limit(20);
       setShopBackups(rows || []);
     } catch (e) { /* best-effort */ }
   };
   useEffect(() => {
+    // Changement de boutique : on vide la liste et on la relit pour la nouvelle boutique.
+    setShopBackups([]);
+    setConfirmRestoreId(null);
     if (settingsField === "backup") loadShopBackups();
-  }, [settingsField]);
+  }, [settingsField, blobShopId, primaryShopId]);
   // Mémoïsation des gros calculs dérivés (historique, transactions, prévisions...). Ils étaient
   // refaits à CHAQUE affichage — donc à chaque appui sur « + » dans un panier — alors qu'ils
   // ne dépendent que des ventes/dettes/dépenses. Les hooks ne peuvent pas être appelés après
@@ -22392,7 +22401,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
       const { data: userData } = await getUserFast();
       if (!userData || !userData.user) throw new Error("no_user");
       const snap = await readFullShopSnapshot(userData.user.id);
-      const { error: insErr } = await supabase.from("shop_backups").insert({ owner_id: userData.user.id, kind: "manual", data: snap.full });
+      const { error: insErr } = await supabase.from("shop_backups").insert({ owner_id: userData.user.id, shop_id: blobShopId || null, kind: "manual", data: snap.full });
       if (insErr) throw insErr;
       logAction(tx(lang, "logBackupCreated"));
       await loadShopBackups();
@@ -22413,8 +22422,11 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
       const { data: userData } = await getUserFast();
       if (!userData || !userData.user) throw new Error("no_user");
       const { data: backupRow, error: readError } = await supabase
-        .from("shop_backups").select("data, created_at").eq("id", backupId).eq("owner_id", userData.user.id).single();
+        .from("shop_backups").select("data, created_at, shop_id").eq("id", backupId).eq("owner_id", userData.user.id).single();
       if (readError || !backupRow) throw readError || new Error("not_found");
+      // Une sauvegarde ne se restaure que dans sa propre boutique (sans shop_id : boutique
+      // principale). Sinon elle écraserait une autre boutique avec ses données.
+      if ((backupRow.shop_id || primaryShopId || null) !== (blobShopId || null)) throw new Error("other_shop");
       const restoredData = backupRow.data || {};
       const { account: restoredAccount, shop: restoredShop } = splitShopBlob(restoredData);
       const hasShopPart = Object.keys(restoredShop).length > 0;
