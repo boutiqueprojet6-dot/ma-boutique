@@ -15667,7 +15667,14 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // grâce terminée) : on peut tout consulter et encaisser des remboursements de dettes,
   // mais plus vendre ni modifier le stock, les dépenses, etc. Tout se débloque dès que
   // l'abonnement est renouvelé, rien n'est perdu.
-  const shopReadOnly = isSecondaryShop && !hasFeatureAccess("multiShop");
+  // Le verrou suit la boutique elle-même (is_primary en base) et non sa place dans la liste :
+  // sur l'appareil d'un employé, la liste ne contient que SA boutique (droits de lecture),
+  // donc isSecondaryShop y vaut toujours faux, même pour l'employé d'une boutique secondaire
+  // qui continuait alors à vendre après l'expiration du Business. shopKey et blobShopId
+  // restent calculés comme avant (sinon le cache local de l'employé changerait de clé).
+  const activeShopRow = shops.find((s) => s.id === activeShopId);
+  const isSecondaryForPlan = activeShopRow && typeof activeShopRow.is_primary === "boolean" ? !activeShopRow.is_primary : isSecondaryShop;
+  const shopReadOnly = isSecondaryForPlan && !hasFeatureAccess("multiShop");
   // Au démarrage seulement : si la boutique mémorisée est en consultation seule, on ouvre
   // plutôt la boutique principale, où l'on peut vendre — un commerçant pressé ne doit pas
   // tomber sur une boutique où la vente est bloquée. Il peut toujours y revenir par le
@@ -15691,6 +15698,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // données sont réellement chargées.
   const primaryShopId = shops.length > 0 ? shops[0].id : null;
   const blobShopId = isSecondaryShop ? activeShopId : primaryShopId;
+  // Nom de la boutique réellement affichée (celui de l'en-tête), pour préremplir le renommage.
+  const activeShopDisplayName = shops.find((s) => s.id === (blobShopId || activeShopId))?.name || shopName;
   // Compteur incrémenté à CHAQUE action locale (saveAll). Toute opération réseau note sa
   // valeur au départ : si elle a changé à l'arrivée, le boutiquier a agi entre-temps, et la
   // réponse (déjà dépassée) ne doit pas écraser ce qu'il voit à l'écran.
@@ -18862,13 +18871,37 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     if (!shopNameInput.trim()) return;
     try {
       const newName = shopNameInput.trim();
+      // L'en-tête affiche en priorité le nom enregistré dans la table shops : c'est donc là
+      // qu'il faut écrire, pour la boutique réellement affichée (avant, ce nom n'était jamais
+      // mis à jour, et renommer une boutique secondaire renommait la principale).
+      const targetShopId = blobShopId || activeShopId;
+      if (targetShopId) {
+        if (shops.some((s) => s.id !== targetShopId && (s.name || "").trim().toLowerCase() === newName.toLowerCase())) {
+          setShopNameMsg(tx(lang, "shopNameTaken"));
+          return;
+        }
+        const { data: updRows, error: updErr } = await supabase.from("shops").update({ name: newName }).eq("id", targetShopId).select("id, name");
+        if (updErr) {
+          const msg = `${updErr.message || ""} ${updErr.code || ""}`;
+          setShopNameMsg(msg.includes("shop_name_taken") || msg.includes("23505") ? tx(lang, "shopNameTaken") : t(lang, "genericError"));
+          return;
+        }
+        if (!updRows || updRows.length === 0) { setShopNameMsg(t(lang, "genericError")); return; }
+        const savedName = updRows[0].name || newName;
+        const nextShops = shops.map((s) => (s.id === targetShopId ? { ...s, name: savedName } : s));
+        setShops(nextShops);
+        try { window.localStorage.setItem(shopsCacheKey, JSON.stringify(nextShops)); } catch (e) {}
+      }
+      // Boutique secondaire : son nom vit seulement dans shops, on ne touche ni au compte ni à
+      // la boutique principale.
+      if (isSecondaryShop) { setShopNameMsg(tx(lang, "syncSaved") + " ✓"); return; }
       const raw = await window.storage.get(`accounts:${username}`, true);
       const account = raw ? JSON.parse(raw.value) : { shopName: username };
       account.shopName = newName;
       await window.storage.set(`accounts:${username}`, JSON.stringify(account), true);
       // La connexion relit le nom dans shop_data.shop_name : sans cette écriture, l'ancien nom
-      // revenait à la reconnexion. (Boutiques secondaires : leur nom vit ailleurs, on n'y touche pas.)
-      if (!isSecondaryShop) {
+      // revenait à la reconnexion.
+      {
         const saved = await saveProfileFields({}, newName);
         if (!saved.ok) { setShopNameMsg(t(lang, "genericError")); return; }
         if (isCapacitorApp) {
@@ -23451,7 +23484,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   // On ouvre l'écran immédiatement, comme un changement d'onglet
                   // normal — la lecture de l'email (juste pour préremplir le
                   // champ) se fait ensuite en arrière-plan, sans bloquer l'affichage.
-                  setShopNameInput(shopName);
+                  setShopNameInput(activeShopDisplayName);
                   setShopPhoneInput(shopPhone);
                   setEmailInput("");
                   setShowSettings(true);
@@ -29418,7 +29451,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <button key={item.id} onClick={() => {
                   // Préremplit le champ avec la valeur actuelle à chaque ouverture (évite d'afficher une saisie périmée).
                   if (item.id === "ownername") { setOwnerFirstInput(ownerFirstName); setOwnerLastInput(ownerLastName); setOwnerNameMsg(""); }
-                  if (item.id === "name") { setShopNameInput(shopName); setShopNameMsg(""); }
+                  if (item.id === "name") { setShopNameInput(activeShopDisplayName); setShopNameMsg(""); }
                   if (item.id === "phone") { setShopPhoneInput(shopPhone || (shopCountry && COUNTRY_DIAL_CODE[shopCountry] ? COUNTRY_DIAL_CODE[shopCountry] + " " : "")); setShopPhoneMsg(""); }
                   if (item.id === "receiptinfo") { setReceiptInfoDraft({ taxId: (receiptInfo && receiptInfo.taxId) || "", rccm: (receiptInfo && receiptInfo.rccm) || "", address: (receiptInfo && receiptInfo.address) || "" }); setReceiptInfoMsg(""); }
                   if (item.id === "authphoneinfo") return;
