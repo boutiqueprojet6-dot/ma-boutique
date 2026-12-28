@@ -8891,6 +8891,67 @@ function noteServerTime(serverMs) {
     window.localStorage.setItem(TRUSTED_CLOCK_KEY, JSON.stringify({ server: Math.max(serverMs, Number(prev.server) || 0), offset: serverMs - Date.now(), at: Date.now() }));
   } catch (e) {}
 }
+// ---- Palier d'abonnement gardé sur l'appareil (usage hors ligne) ----
+// Le dernier palier CONFIRMÉ par le serveur (plan, expires_at, suspended) est gardé par compte.
+// Hors ligne, l'app le réutilise en recomptant elle-même expiration + jours de grâce, au lieu
+// de repasser en Gratuit un client qui a payé. Jamais plus que ce que le serveur a confirmé.
+// Heure utilisée pour ce calcul : jamais avant la dernière heure serveur connue ni avant la
+// plus haute heure déjà vue sur l'appareil (reculer l'heure du téléphone ne rallonge rien),
+// et cette heure avance avec le temps réellement passé app ouverte, même si l'heure du
+// téléphone est bloquée. Sans confirmation du serveur depuis PLAN_CACHE_MAX_OFFLINE_DAYS,
+// le palier gardé n'est plus utilisé (Gratuit jusqu'au retour du réseau).
+const PLAN_CACHE_MAX_OFFLINE_DAYS = 14;
+const PLAN_CLOCK_KEY = "mb_plan_clock";
+const planCacheKey = (username) => `mb_plan_cache:${username || ""}`;
+let planClockPerfBase = null;
+// Heure « sûre » (ms) pour juger une expiration : max(heure du téléphone, dernière heure serveur,
+// plus haute heure déjà vue + temps écoulé depuis). Mémorisée à chaque appel.
+function planTrustedNow() {
+  let stored = 0, server = 0;
+  try { stored = Number(window.localStorage.getItem(PLAN_CLOCK_KEY)) || 0; } catch (e) {}
+  try { server = Number((JSON.parse(window.localStorage.getItem(TRUSTED_CLOCK_KEY) || "null") || {}).server) || 0; } catch (e) {}
+  let elapsed = 0;
+  try {
+    const p = performance.now();
+    if (planClockPerfBase !== null && p >= planClockPerfBase) elapsed = p - planClockPerfBase;
+    planClockPerfBase = p;
+  } catch (e) {}
+  const now = Math.max(Date.now(), server, stored + elapsed);
+  try { window.localStorage.setItem(PLAN_CLOCK_KEY, String(Math.round(now))); } catch (e) {}
+  return now;
+}
+// Heure serveur fraîche : elle remplace la référence (corrige un téléphone qui avait été mis
+// en avance puis remis à l'heure).
+function planClockSetServer(serverMs) {
+  if (!Number.isFinite(serverMs) || serverMs <= 0) return;
+  try { window.localStorage.setItem(PLAN_CLOCK_KEY, String(Math.round(serverMs))); } catch (e) {}
+  try { planClockPerfBase = performance.now(); } catch (e) {}
+}
+function readPlanCache(username, uid) {
+  try {
+    const c = JSON.parse(window.localStorage.getItem(planCacheKey(username)) || "null");
+    if (!c || typeof c !== "object" || !c.plan) return null;
+    if (uid && c.uid && c.uid !== uid) return null; // autre compte sur ce téléphone
+    return c;
+  } catch (e) { return null; }
+}
+function writePlanCache(username, entry) {
+  try {
+    const raw = JSON.stringify(entry);
+    window.localStorage.setItem(planCacheKey(username), raw);
+    mirrorToNativeStorage(planCacheKey(username), raw);
+  } catch (e) {}
+}
+// Calcule le palier à appliquer à partir d'une ligne { plan, expires_at, suspended }.
+// Renvoie { plan, graceUntil, suspended, expiresAt }.
+function evaluateSubscription(row, nowMs) {
+  const plan = normalizePlanId(row.plan);
+  const expiresMs = row.expires_at ? new Date(row.expires_at).getTime() : null;
+  const graceEndMs = expiresMs !== null && Number.isFinite(expiresMs) ? expiresMs + SUBSCRIPTION_GRACE_DAYS * 86400000 : null;
+  const lapsed = graceEndMs !== null && nowMs >= graceEndMs;
+  const inGrace = expiresMs !== null && nowMs >= expiresMs && !lapsed && plan !== "free";
+  return { plan: lapsed ? "free" : plan, graceUntil: inGrace ? graceEndMs : null, suspended: !!row.suspended, expiresAt: row.expires_at || null };
+}
 function phoneClockLooksWrong() {
   try {
     const c = JSON.parse(window.localStorage.getItem(TRUSTED_CLOCK_KEY) || "null");
@@ -13930,45 +13991,122 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // Charge le vrai palier depuis Supabase (table subscriptions). Indépendant du reste du
   // chargement (window.storage) pour rester simple et ne pas perturber cette mécanique existante.
   // En mode démo, on force "free" (pas de vrai compte Supabase à interroger).
+  // Hors ligne : le dernier palier confirmé par le serveur, gardé sur l'appareil, est réutilisé
+  // (expiration + grâce recomptées par l'app, voir planTrustedNow). Sans palier gardé : Gratuit.
+  // Revérifié pendant que l'app reste ouverte : toutes les 2 heures, au retour au premier plan
+  // et au retour du réseau (au plus une fois toutes les 5 minutes) ; le palier gardé est
+  // recompté toutes les 10 minutes, pour qu'une échéance passe aussi app ouverte sans réseau.
+  // Le personnel lit le palier du propriétaire (règle subscriptions_select_employee) ; il garde
+  // le sien sous la même clé de compte que la liste des boutiques.
+  const planCheckRef = useRef(null);
   useEffect(() => {
     if (isDemo) { setCurrentPlan("free"); return; }
     let cancelled = false;
-    (async () => {
+    let lastServerCheck = 0;
+    let running = false;
+    const apply = (ev) => {
+      if (cancelled) return;
+      setCurrentPlan(ev.plan);
+      setSubscriptionGraceUntil(ev.graceUntil);
+      // Alimente l'affichage "Abonnement jusqu'au..." (en-tête et Réglages).
+      setExpiresAt(ev.expiresAt);
+      setAccountSuspended(ev.suspended);
+      setPlanLoaded(true);
+    };
+    // Recompte depuis le palier gardé (sans réseau). Un palier jamais confirmé reste en Gratuit.
+    const applyFromCache = async (uid) => {
+      let cached = readPlanCache(username, uid);
+      if (!cached && typeof window !== "undefined" && window.Capacitor) {
+        // Filet Android : localStorage vidé par le système, miroir natif conservé.
+        try {
+          const { value } = await Preferences.get({ key: planCacheKey(username) });
+          if (value) {
+            const c = JSON.parse(value);
+            if (c && c.plan && (!uid || !c.uid || c.uid === uid)) { cached = c; try { window.localStorage.setItem(planCacheKey(username), value); } catch (e) {} }
+          }
+        } catch (e) {}
+      }
+      if (!cached || cancelled) return;
+      const now = planTrustedNow();
+      const checkedAt = Number(cached.checkedAt) || 0;
+      const ev = evaluateSubscription(cached, now);
+      // Trop longtemps sans confirmation du serveur : on ne débloque plus rien, mais une
+      // suspension reste appliquée.
+      if (!checkedAt || now - checkedAt > PLAN_CACHE_MAX_OFFLINE_DAYS * 86400000) {
+        apply({ plan: "free", graceUntil: null, suspended: ev.suspended, expiresAt: ev.expiresAt });
+        return;
+      }
+      apply(ev);
+    };
+    const check = async (force) => {
+      if (running) return;
+      if (!force && Date.now() - lastServerCheck < 5 * 60000 && Date.now() >= lastServerCheck) return;
+      running = true;
+      let uid = employeeSessionOwnerId || null;
       try {
+        // Sans réseau : palier gardé tout de suite (getUserFast peut attendre un rafraîchissement
+        // de session impossible hors ligne).
+        if (typeof navigator !== "undefined" && navigator.onLine === false) {
+          await applyFromCache(uid);
+          getUserFast().then(({ data }) => { if (!cancelled && data && data.user && data.user.created_at) setAccountCreatedAt(data.user.created_at); }, () => {});
+          return;
+        }
         const { data: userData } = await getUserFast();
-        if (!userData || !userData.user) return;
-        if (userData.user.created_at) setAccountCreatedAt(userData.user.created_at);
-        const { data: subRow } = await supabase
-          .from("subscriptions")
-          .select("plan, suspended, expires_at")
-          .eq("owner_id", userData.user.id)
-          .single();
-        if (!cancelled && subRow && subRow.plan) {
-          // Un palier payant n'est valable que jusqu'à sa date d'expiration (le tableau de
-          // bord admin l'accorde "pour N jours"). Avant, la date n'était jamais lue : un
-          // palier payant restait actif pour toujours. Sans date (accord manuel), il reste
-          // actif — même règle que le déclencheur enforce_shop_rules côté base.
+        uid = userData && userData.user ? userData.user.id : null;
+        if (userData && userData.user && userData.user.created_at) setAccountCreatedAt(userData.user.created_at);
+        if (!uid) { await applyFromCache(null); return; }
+        const [{ data: subRow, error }, timeRes] = await Promise.all([
+          supabase.from("subscriptions").select("plan, suspended, expires_at").eq("owner_id", uid).maybeSingle(),
+          supabase.rpc("server_time").then((r) => r, () => ({ data: null })),
+        ]);
+        if (cancelled) return;
+        if (error) { await applyFromCache(uid); return; } // réseau ou serveur indisponible
+        lastServerCheck = Date.now();
+        const serverMs = timeRes && timeRes.data ? Number(timeRes.data) : 0;
+        if (serverMs > 0) { noteServerTime(serverMs); planClockSetServer(serverMs); }
+        const nowMs = serverMs > 0 ? serverMs : planTrustedNow();
+        if (subRow && subRow.plan) {
           // Palier payant : actif jusqu'à expires_at, puis encore SUBSCRIPTION_GRACE_DAYS de
           // grâce (même règle que le déclencheur enforce_shop_rules côté base), puis Gratuit.
-          const expiresMs = subRow.expires_at ? new Date(subRow.expires_at).getTime() : null;
-          const graceEndMs = expiresMs !== null ? expiresMs + SUBSCRIPTION_GRACE_DAYS * 86400000 : null;
-          const now = Date.now();
-          const lapsed = graceEndMs !== null && now >= graceEndMs;
-          const inGrace = expiresMs !== null && now >= expiresMs && !lapsed && normalizePlanId(subRow.plan) !== "free";
-          setCurrentPlan(lapsed ? "free" : normalizePlanId(subRow.plan));
-          setSubscriptionGraceUntil(inGrace ? graceEndMs : null);
-          // Alimente l'affichage "Abonnement jusqu'au..." (en-tête et Réglages), qui
-          // restait toujours vide faute de source.
-          setExpiresAt(subRow.expires_at || null);
-          setPlanLoaded(true);
+          // Sans date (accord manuel), il reste actif.
+          apply(evaluateSubscription(subRow, nowMs));
+          writePlanCache(username, { uid, plan: subRow.plan, expires_at: subRow.expires_at || null, suspended: !!subRow.suspended, checkedAt: Math.round(nowMs) });
+        } else {
+          // Aucune ligne d'abonnement : Gratuit, et l'ancien palier gardé ne sert plus.
+          try { window.localStorage.removeItem(planCacheKey(username)); } catch (e) {}
+          try { if (window.Capacitor) Preferences.remove({ key: planCacheKey(username) }).catch(() => {}); } catch (e) {}
+          if (!cancelled) { setCurrentPlan("free"); setSubscriptionGraceUntil(null); setAccountSuspended(!!(subRow && subRow.suspended)); }
         }
-        if (!cancelled && subRow && subRow.suspended) setAccountSuspended(true);
       } catch (e) {
-        // en cas d'échec (hors ligne, etc.), on reste sur "free" par sécurité — jamais
-        // débloquer une fonctionnalité payante par défaut sans confirmation du serveur.
+        // Échec inattendu : palier gardé s'il existe, sinon on reste sur "free" par sécurité.
+        try { await applyFromCache(uid); } catch (e2) {}
+      } finally {
+        running = false;
       }
-    })();
-    return () => { cancelled = true; };
+    };
+    planCheckRef.current = check;
+    check(true);
+    const ivServer = setInterval(() => check(true), 2 * 3600000);
+    const ivLocal = setInterval(() => {
+      // Sans réseau : recompte l'échéance depuis le palier gardé.
+      if (typeof navigator !== "undefined" && navigator.onLine === false) {
+        applyFromCache(employeeSessionOwnerId || null);
+      } else {
+        planTrustedNow(); // fait avancer l'heure sûre
+      }
+    }, 10 * 60000);
+    const onVisible = () => { if (document.visibilityState === "visible") check(false); };
+    const onOnline = () => check(false);
+    document.addEventListener("visibilitychange", onVisible);
+    window.addEventListener("online", onOnline);
+    return () => {
+      cancelled = true;
+      clearInterval(ivServer);
+      clearInterval(ivLocal);
+      document.removeEventListener("visibilitychange", onVisible);
+      window.removeEventListener("online", onOnline);
+    };
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isDemo]);
   // ---- Multi-boutique (Business 2) ----
   // shops = liste des boutiques du compte ; activeShopId = celle actuellement affichée.
