@@ -6200,6 +6200,8 @@ EXTRA_UI.kitchenOffline = { fr: "Hors ligne : la commande partira en cuisine dè
 EXTRA_UI.kitchenAllSent = { fr: "Tout est envoyé en cuisine.", en: "Everything has been sent to the kitchen.", es: "Todo se ha enviado a la cocina.", pt: "Tudo foi enviado para a cozinha.", de: "Alles wurde an die Küche gesendet.", it: "Tutto è stato inviato in cucina.", nl: "Alles is naar de keuken gestuurd.", pl: "Wszystko wysłano do kuchni.", ru: "Всё отправлено на кухню.", tr: "Her şey mutfağa gönderildi.", ar: "تم إرسال كل شيء إلى المطبخ.", hi: "सब कुछ रसोई में भेज दिया गया है।", bn: "সবকিছু রান্নাঘরে পাঠানো হয়েছে।", ur: "سب کچھ کچن میں بھیج دیا گیا ہے۔", ta: "அனைத்தும் சமையலறைக்கு அனுப்பப்பட்டன.", te: "అన్నీ వంటగదికి పంపబడ్డాయి.", th: "ส่งเข้าครัวครบแล้ว", zh: "已全部发送到厨房。", ja: "すべて厨房へ送信済みです。", ko: "모두 주방으로 보냈습니다.", id: "Semua sudah dikirim ke dapur.", vi: "Đã gửi hết xuống bếp.", tl: "Naipadala na lahat sa kusina.", sw: "Kila kitu kimetumwa jikoni.", ha: "An aika komai zuwa kicin.", yo: "A ti fi gbogbo rẹ̀ ránṣẹ́ sí ilé ìdáná.", zu: "Konke sekuthunyelwe ekhishini.", am: "ሁሉም ወደ ወጥ ቤት ተልኳል።", bm: "A bɛɛ cira gwa la.", wo: "Lépp yónne nañu ko ci waañ wi." };
 EXTRA_UI.kitchenNewToast = { fr: "Nouvelle commande : {label}", en: "New order: {label}", es: "Nuevo pedido: {label}", pt: "Novo pedido: {label}", de: "Neue Bestellung: {label}", it: "Nuovo ordine: {label}", nl: "Nieuwe bestelling: {label}", pl: "Nowe zamówienie: {label}", ru: "Новый заказ: {label}", tr: "Yeni sipariş: {label}", ar: "طلب جديد: {label}", hi: "नया ऑर्डर: {label}", bn: "নতুন অর্ডার: {label}", ur: "نیا آرڈر: {label}", ta: "புதிய ஆர்டர்: {label}", te: "కొత్త ఆర్డర్: {label}", th: "ออเดอร์ใหม่: {label}", zh: "新订单：{label}", ja: "新しい注文：{label}", ko: "새 주문: {label}", id: "Pesanan baru: {label}", vi: "Đơn mới: {label}", tl: "Bagong order: {label}", sw: "Oda mpya: {label}", ha: "Sabuwar oda: {label}", yo: "Ìbéèrè tuntun: {label}", zu: "I-oda entsha: {label}", am: "አዲስ ትዕዛዝ፦ {label}", bm: "Komandi kura: {label}", wo: "Komand bu bees: {label}" };
 EXTRA_UI.kitchenReadyToast = { fr: "Commande prête : {label}", en: "Order ready: {label}", es: "Pedido listo: {label}", pt: "Pedido pronto: {label}", de: "Bestellung fertig: {label}", it: "Ordine pronto: {label}", nl: "Bestelling klaar: {label}", pl: "Zamówienie gotowe: {label}", ru: "Заказ готов: {label}", tr: "Sipariş hazır: {label}", ar: "الطلب جاهز: {label}", hi: "ऑर्डर तैयार: {label}", bn: "অর্ডার তৈরি: {label}", ur: "آرڈر تیار: {label}", ta: "ஆர்டர் தயார்: {label}", te: "ఆర్డర్ సిద్ధం: {label}", th: "ออเดอร์เสร็จแล้ว: {label}", zh: "订单已做好：{label}", ja: "注文ができました：{label}", ko: "주문 준비 완료: {label}", id: "Pesanan siap: {label}", vi: "Đơn đã xong: {label}", tl: "Handa na ang order: {label}", sw: "Oda iko tayari: {label}", ha: "Oda ta shirya: {label}", yo: "Ìbéèrè ti ṣe tán: {label}", zu: "I-oda isilungile: {label}", am: "ትዕዛዙ ዝግጁ ነው፦ {label}", bm: "Komandi labɛnna: {label}", wo: "Komand bi pare na: {label}" };
+EXTRA_UI.kitchenCancelledToast = { fr: "Commande annulée en cuisine : {label}. Les plats sont à renvoyer ou à retirer du panier.", en: "Order cancelled in the kitchen: {label}. Please send the dishes again or remove them from the cart.", es: "Pedido cancelado en cocina: {label}. Vuelva a enviar los platos o quítelos del carrito.", pt: "Pedido cancelado na cozinha: {label}. Envie os pratos novamente ou retire-os do carrinho.", de: "Bestellung in der Küche storniert: {label}. Bitte senden Sie die Gerichte erneut oder entfernen Sie sie aus dem Warenkorb.", it: "Ordine annullato in cucina: {label}. Rinvii i piatti o li tolga dal carrello.", nl: "Bestelling geannuleerd in de keuken: {label}. Stuur de gerechten opnieuw of haal ze uit het winkelmandje.", pl: "Zamówienie anulowane w kuchni: {label}. Proszę wysłać dania ponownie lub usunąć je z koszyka.", ru: "Заказ отменён на кухне: {label}. Отправьте блюда ещё раз или уберите их из корзины.", tr: "Sipariş mutfakta iptal edildi: {label}. Lütfen yemekleri yeniden gönderin veya sepetten çıkarın.", ar: "أُلغي الطلب في المطبخ: {label}. يُرجى إرسال الأطباق مجددًا أو إزالتها من السلة.", hi: "रसोई में ऑर्डर रद्द हुआ: {label}। कृपया व्यंजन फिर से भेजें या उन्हें कार्ट से हटाएँ।", bn: "রান্নাঘরে অর্ডার বাতিল হয়েছে: {label}। অনুগ্রহ করে খাবারগুলো আবার পাঠান বা কার্ট থেকে সরান।", ur: "باورچی خانے میں آرڈر منسوخ ہو گیا: {label}۔ براہ کرم کھانے دوبارہ بھیجیں یا انہیں ٹوکری سے نکال دیں۔", ta: "சமையலறையில் ஆர்டர் ரத்து செய்யப்பட்டது: {label}. உணவுகளை மீண்டும் அனுப்பவும் அல்லது கூடையிலிருந்து நீக்கவும்.", te: "వంటగదిలో ఆర్డర్ రద్దయింది: {label}. దయచేసి వంటకాలను మళ్లీ పంపండి లేదా కార్ట్ నుండి తీసివేయండి.", th: "ครัวยกเลิกออเดอร์: {label} กรุณาส่งรายการอาหารอีกครั้งหรือนำออกจากตะกร้า", zh: "厨房已取消订单：{label}。请重新发送这些菜品，或将其从购物车中移除。", ja: "キッチンで注文が取り消されました：{label}。料理をもう一度送るか、カートから削除してください。", ko: "주방에서 주문이 취소되었습니다: {label}. 요리를 다시 보내시거나 장바구니에서 빼 주세요.", id: "Pesanan dibatalkan di dapur: {label}. Silakan kirim ulang hidangannya atau hapus dari keranjang.", vi: "Bếp đã hủy đơn: {label}. Vui lòng gửi lại các món hoặc xóa chúng khỏi giỏ hàng.", tl: "Kinansela ang order sa kusina: {label}. Pakipadala muli ang mga pagkain o alisin ang mga ito sa cart.", sw: "Oda imeghairiwa jikoni: {label}. Tafadhali tuma vyakula tena au viondoe kwenye kikapu.", ha: "An soke oda a kicin: {label}. Da fatan za a sake aika abincin ko a cire su daga kwando.", yo: "Wọ́n fagi lé ìbéèrè ní ilé ìdáná: {label}. Ẹ jọ̀ọ́ ẹ fi oúnjẹ náà ránṣẹ́ lẹ́ẹ̀kan sí i tàbí kí ẹ yọ wọ́n kúrò nínú agbọ̀n.", zu: "I-oda ikhanseliwe ekhishini: {label}. Sicela uphinde uthumele ukudla noma ukukhiphe enqoleni.", am: "ትዕዛዙ በወጥ ቤት ተሰርዟል፦ {label}። እባክዎ ምግቦቹን እንደገና ይላኩ ወይም ከጋሪው ያስወግዷቸው።", bm: "Komandi dabilara tobilikɛyɔrɔ la: {label}. Aw ye dumuniw ci tugun walima k'u bɔ pañe kɔnɔ.", wo: "Komand bi dañu ko neenal ci waañ wi: {label}. Yónnee leen ñam yi ci kanam walla nga génne leen ci pañe bi." };
+EXTRA_UI.aiRateLimitWait = { fr: "Trop de demandes d'un coup. Patientez une minute, puis réessayez.", en: "Too many requests at once. Please wait a minute, then try again.", es: "Demasiadas solicitudes a la vez. Espere un minuto y vuelva a intentarlo.", pt: "Demasiados pedidos de uma vez. Aguarde um minuto e tente novamente.", de: "Zu viele Anfragen auf einmal. Bitte warten Sie eine Minute und versuchen Sie es dann erneut.", it: "Troppe richieste in una volta. Attenda un minuto, poi riprovi.", nl: "Te veel verzoeken tegelijk. Wacht een minuut en probeer het dan opnieuw.", pl: "Zbyt wiele próśb naraz. Proszę odczekać minutę i spróbować ponownie.", ru: "Слишком много запросов сразу. Подождите минуту и попробуйте снова.", tr: "Aynı anda çok fazla istek. Lütfen bir dakika bekleyin, sonra yeniden deneyin.", ar: "طلبات كثيرة دفعة واحدة. يُرجى الانتظار دقيقة ثم المحاولة مجددًا.", hi: "एक साथ बहुत अधिक अनुरोध। कृपया एक मिनट प्रतीक्षा करें, फिर दोबारा कोशिश करें।", bn: "একসাথে অনেক বেশি অনুরোধ। অনুগ্রহ করে এক মিনিট অপেক্ষা করুন, তারপর আবার চেষ্টা করুন।", ur: "ایک ساتھ بہت زیادہ درخواستیں۔ براہ کرم ایک منٹ انتظار کریں، پھر دوبارہ کوشش کریں۔", ta: "ஒரே நேரத்தில் அதிகமான கோரிக்கைகள். ஒரு நிமிடம் காத்திருந்து மீண்டும் முயற்சிக்கவும்.", te: "ఒకేసారి చాలా అభ్యర్థనలు. దయచేసి ఒక నిమిషం ఆగి, మళ్లీ ప్రయత్నించండి.", th: "มีคำขอมากเกินไปในครั้งเดียว กรุณารอหนึ่งนาทีแล้วลองอีกครั้ง", zh: "一次请求过多。请等待一分钟后再试。", ja: "一度にリクエストが多すぎます。1分ほどお待ちになってから、もう一度お試しください。", ko: "한 번에 요청이 너무 많습니다. 1분 정도 기다리신 후 다시 시도해 주세요.", id: "Terlalu banyak permintaan sekaligus. Silakan tunggu satu menit, lalu coba lagi.", vi: "Quá nhiều yêu cầu cùng lúc. Vui lòng đợi một phút rồi thử lại.", tl: "Masyadong maraming kahilingan nang sabay-sabay. Pakihintay ang isang minuto, saka subukan muli.", sw: "Maombi mengi mno kwa wakati mmoja. Tafadhali subiri dakika moja, kisha ujaribu tena.", ha: "Buƙatu sun yi yawa a lokaci ɗaya. Da fatan za a jira minti ɗaya, sannan a sake gwadawa.", yo: "Ìbéèrè ti pọ̀ jù lẹ́ẹ̀kan náà. Ẹ jọ̀ọ́ ẹ dúró fún ìṣẹ́jú kan, lẹ́yìn náà ẹ tún gbìyànjú.", zu: "Izicelo eziningi kakhulu ngesikhathi esisodwa. Sicela ulinde umzuzu, bese uzama futhi.", am: "በአንድ ጊዜ በጣም ብዙ ጥያቄዎች። እባክዎ አንድ ደቂቃ ይጠብቁ፣ ከዚያ እንደገና ይሞክሩ።", bm: "Ɲinini caman bɛ yen waati kelen na. Aw ye miniti kelen makɔnɔ, o kɔ aw ye a lajɛ tugun.", wo: "Laaj yi dañoo bare ci benn yoon. Néegal benn minit, ba noppi nga jéemaat." };
 EXTRA_UI.kitchenStNew = { fr: "En attente", en: "Waiting", es: "En espera", pt: "Aguardando", de: "Wartet", it: "In attesa", nl: "Wacht", pl: "Oczekuje", ru: "Ожидает", tr: "Bekliyor", ar: "في الانتظار", hi: "इंतज़ार में", bn: "অপেক্ষায়", ur: "انتظار میں", ta: "காத்திருக்கிறது", te: "వేచి ఉంది", th: "รอทำ", zh: "等待中", ja: "待機中", ko: "대기 중", id: "Menunggu", vi: "Đang chờ", tl: "Naghihintay", sw: "Inasubiri", ha: "Ana jira", yo: "Ó ń dúró", zu: "Ilindile", am: "በመጠባበቅ ላይ", bm: "A bɛ makɔnɔ", wo: "Mu ngi xaar" };
 EXTRA_UI.kitchenStPreparing = { fr: "En préparation", en: "Preparing", es: "En preparación", pt: "Em preparo", de: "In Zubereitung", it: "In preparazione", nl: "In bereiding", pl: "W przygotowaniu", ru: "Готовится", tr: "Hazırlanıyor", ar: "قيد التحضير", hi: "बन रहा है", bn: "তৈরি হচ্ছে", ur: "تیار ہو رہا ہے", ta: "தயாராகிறது", te: "తయారవుతోంది", th: "กำลังทำ", zh: "制作中", ja: "調理中", ko: "준비 중", id: "Sedang disiapkan", vi: "Đang làm", tl: "Inihahanda", sw: "Inaandaliwa", ha: "Ana shiryawa", yo: "Wọ́n ń sè é", zu: "Iyalungiswa", am: "በዝግጅት ላይ", bm: "A bɛ ka labɛn", wo: "Ñu ngi koy defar" };
 EXTRA_UI.kitchenStReady = { fr: "Prête", en: "Ready", es: "Listo", pt: "Pronto", de: "Fertig", it: "Pronto", nl: "Klaar", pl: "Gotowe", ru: "Готов", tr: "Hazır", ar: "جاهز", hi: "तैयार", bn: "তৈরি", ur: "تیار", ta: "தயார்", te: "సిద్ధం", th: "เสร็จแล้ว", zh: "已做好", ja: "完成", ko: "준비 완료", id: "Siap", vi: "Đã xong", tl: "Handa na", sw: "Tayari", ha: "Ta shirya", yo: "Ó ti ṣe", zu: "Isilungile", am: "ዝግጁ", bm: "A labɛnna", wo: "Pare na" };
@@ -16482,6 +16484,14 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       triggerHaptic("heavy");
       showKitchenToast("🔔 " + tx(lang, "kitchenNewToast").replace("{label}", fresh.map((o) => o.label || "—").join(", ")), "kitchen");
     }
+    // Commande prise sur cet appareil et annulée en cuisine : le serveur est prévenu, et les
+    // plats redeviennent « à envoyer » dans le panier de la table (voir kitchenSentAdjusted).
+    const nowCancelled = next.filter((o) => o.device === myDevice && o.status === "cancelled" && prevById.has(String(o.id)) && prevById.get(String(o.id)).status !== "cancelled");
+    if (nowCancelled.length) {
+      playSound("error");
+      triggerHaptic("heavy");
+      showKitchenToast("❌ " + tx(lang, "kitchenCancelledToast").replace("{label}", nowCancelled.map((o) => o.label || "—").join(", ")), "sale");
+    }
     const nowReady = next.filter((o) => o.device === myDevice && o.status === "ready" && prevById.has(String(o.id)) && prevById.get(String(o.id)).status !== "ready");
     if (nowReady.length) {
       playSound("success");
@@ -16527,10 +16537,24 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     return () => { window.removeEventListener("online", tick); clearInterval(iv); };
   }, [isDemo, kitchenFeature, shopKey, blobShopId]);
   const kitchenLineKey = (it) => String(it.productId) + "|" + (it.mode || "pack");
+  // Quantités déjà envoyées en cuisine pour ce panier, moins celles des commandes annulées
+  // en cuisine (pas encore prises en compte : ids gardés dans cart.kitchenCancelDone).
+  // Sans cela, les plats d'une commande annulée restaient « envoyés » : encaissés sans être
+  // cuisinés et impossibles à renvoyer.
+  const kitchenSentAdjusted = (cart) => {
+    const sent = { ...((cart && cart.kitchenSent) || {}) };
+    const done = new Set((cart && cart.kitchenCancelDone) || []);
+    const ids = [];
+    kitchenOrdersRef.current.filter((o) => cart && o.cartId === cart.id && o.status === "cancelled" && !done.has(o.id)).forEach((o) => {
+      ids.push(o.id);
+      (o.items || []).forEach((x) => { const k = kitchenLineKey(x); sent[k] = Math.max(0, (sent[k] || 0) - (Number(x.qty) || 0)); });
+    });
+    return { sent, ids };
+  };
   // Plats du panier pas encore envoyés en cuisine (quantité restante par ligne).
   const kitchenUnsent = (cart) => {
     if (!cart || !Array.isArray(cart.items)) return [];
-    const sent = cart.kitchenSent || {};
+    const sent = kitchenSentAdjusted(cart).sent;
     return cart.items
       .filter((it) => it && it.mode !== "return")
       .map((it) => ({ it, qty: (Number(it.qty) || 0) - (sent[kitchenLineKey(it)] || 0) }))
@@ -16540,6 +16564,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     if (!cart || shopReadOnly || !hasPermission("sell")) return;
     const lines = kitchenUnsent(cart);
     if (!lines.length) return;
+    const adj = kitchenSentAdjusted(cart);
     const nowMs = Date.now();
     const device = receiptSeries();
     const order = {
@@ -16549,7 +16574,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       note: cart.note || "",
       items: lines.map(({ it, qty }) => ({ productId: it.productId, productName: it.productName, qty, mode: it.mode || "pack" })),
       status: "new",
-      addition: Object.keys(cart.kitchenSent || {}).length > 0,
+      addition: Object.values(adj.sent).some((v) => v > 0),
       createdAt: new Date(nowMs).toISOString(),
       updatedAt: nowMs,
       device,
@@ -16557,12 +16582,13 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     };
     commitKitchen([...kitchenOrdersRef.current, order]);
     if (!isDemo) outboxAdd(shopKey, [{ kind: KITCHEN_KIND, id: order.id, data: order, deleted: false, ts: nowMs }]);
-    const sent = { ...(cart.kitchenSent || {}) };
+    const sent = { ...adj.sent };
     lines.forEach(({ it, qty }) => { const k = kitchenLineKey(it); sent[k] = (sent[k] || 0) + qty; });
+    const cancelDone = [...(cart.kitchenCancelDone || []), ...adj.ids].slice(-50);
     // Le panier reste sur cet appareil (une modification de panier n'est jamais envoyée au
     // serveur) : la commande part donc tout de suite par la boîte d'envoi (flushKitchen) ;
     // hors ligne, elle partira avec la prochaine sauvegarde ou le retour du réseau.
-    saveAll({ draftCarts: draftCarts.map((c) => (c.id === cart.id ? { ...c, kitchenSent: sent } : c)) });
+    saveAll({ draftCarts: draftCarts.map((c) => (c.id === cart.id ? { ...c, kitchenSent: sent, kitchenCancelDone: cancelDone } : c)) });
     flushKitchen();
     playSound("success");
     triggerHaptic("success");
@@ -20456,7 +20482,10 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const callClaudeApi = async (msgHistory, systemPrompt) => {
     // Appelle l'Edge Function Supabase "ai-assistant", qui appelle Gemini côté serveur
     // (la clé API reste secrète, jamais exposée dans ce code frontend).
-    const MAX_ATTEMPTS = 3;
+    // 2026-12-28 : un seul nouvel essai, et seulement sur erreur réseau ou panne passagère
+    // du serveur (500/502/503). Avant, toute erreur (même « quota atteint ») était retentée
+    // 3 fois : une panne coûtait jusqu'à 3 messages du quota et ~1,5 min d'attente.
+    const MAX_ATTEMPTS = 2;
     let lastErr = null;
     // On sépare le dernier message (celui de l'utilisateur) du reste de l'historique,
     // car l'Edge Function attend { prompt } plutôt qu'un tableau de messages.
@@ -20486,24 +20515,45 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
             // Le systemPrompt construit dans sendAiMessage est déjà complet et
             // spécifique à Ma Boutique (données de stock, ventes, dettes, caisse...).
             prompt: `${systemPrompt}\n\n${history.map((h) => `${h.role === "user" ? "Utilisateur" : "Assistant"}: ${h.content}`).join("\n")}\n\nUtilisateur: ${lastUserMessage}`,
+            // La question seule : le serveur s'en sert pour décider d'une recherche web
+            // (le prompt complet contient toujours la date du jour).
+            question: lastUserMessage,
           },
         });
         if (error) {
           const status = error?.context?.status;
-          const retriable = status === 429 || status === 500 || status === 502 || status === 503 || status === 529;
+          // Le serveur dit pourquoi il refuse : quota du mois atteint (messages pris aussi
+          // par le personnel, que la jauge de cet appareil ne voit pas) ou trop de demandes
+          // d'un coup. Ces cas ne se règlent pas en réessayant.
+          let code = "";
+          try {
+            if (error?.context && typeof error.context.json === "function") {
+              const b = await error.context.clone().json();
+              code = (b && b.error) || "";
+            }
+          } catch (_) { /* corps illisible : on garde le cas général */ }
+          if (status === 429 || code === "quota_exceeded" || code === "rate_limit") {
+            const err = new Error(code || "rate_limit");
+            err.aiCode = code === "quota_exceeded" ? "quota_exceeded" : "rate_limit";
+            throw err;
+          }
+          const retriable = !status || status === 500 || status === 502 || status === 503;
           if (retriable && attempt < MAX_ATTEMPTS) {
-            await new Promise((r) => setTimeout(r, attempt * 1200));
+            await new Promise((r) => setTimeout(r, 1500));
             continue;
           }
           throw error;
         }
         const reply = (data?.result ?? "").trim();
         if (reply) return reply;
-        if (attempt < MAX_ATTEMPTS) { await new Promise((r) => setTimeout(r, attempt * 800)); continue; }
         return null;
       } catch (e) {
+        if (e && e.aiCode) throw e;
         lastErr = e;
-        if (attempt < MAX_ATTEMPTS) { await new Promise((r) => setTimeout(r, attempt * 1200)); continue; }
+        const st = e?.context?.status;
+        const retriable = !st || st === 500 || st === 502 || st === 503;
+        if (retriable && attempt < MAX_ATTEMPTS) { await new Promise((r) => setTimeout(r, 1500)); continue; }
+        break;
       }
     }
     throw lastErr || new Error("failed");
@@ -21262,8 +21312,17 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
         setAiMessages([...newMessages, { role: "assistant", content: t(lang, "othJeNaiPasTrouveDe") }]);
       }
     } catch (e) {
+      if (e && e.aiCode === "quota_exceeded") {
+        // Même réaction que le contrôle local : on ouvre les paliers.
+        setAiMessages(newMessages.length && newMessages[newMessages.length - 1].role === "user" ? newMessages.slice(0, -1) : newMessages);
+        setAiInput(textToSend);
+        setAiLoading(false);
+        setShowSettings(true);
+        setSettingsView("subscription");
+        return;
+      }
       setAiLastFailed(textToSend);
-      setAiMessages([...newMessages, { role: "assistant", content: t(lang, "othSouciDeConnexionApresPlusieurs") }]);
+      setAiMessages([...newMessages, { role: "assistant", content: e && e.aiCode === "rate_limit" ? tx(lang, "aiRateLimitWait") : t(lang, "othSouciDeConnexionApresPlusieurs") }]);
     }
     setAiLoading(false);
   };
