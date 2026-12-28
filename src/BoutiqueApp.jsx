@@ -12675,6 +12675,14 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       if (!isDemo && pending === 0 && isShopUnsynced(shopKey)) pending = 1;
       if (pending > 0 && !window.confirm(tx(lang, "logoutPendingWarn").replace("{n}", pending))) return;
     } catch (e) { /* file illisible : on ne bloque pas la déconnexion */ }
+    // Notifications : ce téléphone ne doit plus recevoir les résumés et alertes de ce compte.
+    try {
+      const pushToken = window.localStorage.getItem("mb_push_token");
+      if (pushToken) {
+        await supabase.from("push_tokens").delete().eq("token", pushToken);
+        window.localStorage.removeItem("mb_push_token");
+      }
+    } catch (e) { /* best-effort */ }
     clearCriticalState();
     setEmployeeSession(null, null);
     try { window.localStorage.removeItem(EMPLOYEE_SESSION_KEY); } catch (e) { /* ignoré */ }
@@ -14161,7 +14169,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
           try {
             const { data: userData } = await getUserFast();
             if (!userData || !userData.user || !t || !t.value) return;
-            await supabase.from("push_tokens").upsert({ owner_id: userData.user.id, token: t.value }, { onConflict: "token" });
+            // claim_push_token : le jeton passe au compte connecté, même s'il était à un autre compte.
+            const { data: claimed } = await supabase.rpc("claim_push_token", { p_token: t.value });
+            if (claimed) { try { window.localStorage.setItem("mb_push_token", t.value); } catch (e) { /* ignoré */ } }
           } catch (e) { /* best-effort */ }
         });
         await PushNotifications.addListener("registrationError", (err) => {
@@ -14196,7 +14206,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       if (!token) return;
       const { data: userData } = await getUserFast();
       if (!userData || !userData.user) return;
-      await supabase.from("push_tokens").upsert({ owner_id: userData.user.id, token }, { onConflict: "token" });
+      const { data: claimed } = await supabase.rpc("claim_push_token", { p_token: token });
+      if (claimed) { try { window.localStorage.setItem("mb_push_token", token); } catch (e) { /* ignoré */ } }
     } catch (e) {
       // best-effort : si l'enregistrement échoue, l'app reste utilisable sans notifications.
     }
