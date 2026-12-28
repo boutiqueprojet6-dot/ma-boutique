@@ -22285,7 +22285,15 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   // (point de départ = fond de caisse, période = tout l'historique).
   const lastClosure = cashClosures.length ? cashClosures[cashClosures.length - 1] : null;
   const sessionStartMs = lastClosure ? new Date(lastClosure.date).getTime() : null;
-  const afterLastClosure = (d) => sessionStartMs == null || new Date(d).getTime() > sessionStartMs;
+  // 2026-12-28 : un élément daté de plus de 10 min dans le futur (horloge en avance ou saisie
+  // forcée) n'entre pas dans la journée en cours. Sinon une dépense datée 2099 serait retirée du
+  // solde attendu à chaque nouvelle journée de caisse, sans fin.
+  const sessionFutureLimitMs = Date.now() + 10 * 60 * 1000;
+  const afterLastClosure = (d) => {
+    const t = new Date(d).getTime();
+    if (t > sessionFutureLimitMs) return false;
+    return sessionStartMs == null || t > sessionStartMs;
+  };
   // Point de départ : ce que le boutiquier a déclaré laisser en caisse à la clôture
   // précédente, sinon son fond de caisse.
   const openingBalance = lastClosure ? Number(lastClosure.carried) || 0 : cashFund;
