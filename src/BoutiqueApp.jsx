@@ -14480,21 +14480,46 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // Écrit avec la session Supabase du PROPRIÉTAIRE (les employés n'ont pas leur propre
   // compte Supabase Auth — voir le commentaire sur activeEmployee) : la policy RLS
   // "auth.uid() = owner_id" laisse donc toujours passer cette mise à jour.
+  // Le même battement relit aussi les droits à jour de l'employé (employee_me) : rôle,
+  // permissions et horaires changés par le propriétaire arrivent sur cet appareil en
+  // 3 minutes au plus, sans nouvelle connexion par code. Si la fonction n'existe pas
+  // (ancien serveur) ou si le réseau manque, on garde les droits connus.
+  const activeEmployeeId = activeEmployee ? activeEmployee.id : null;
   useEffect(() => {
-    if (isDemo || !activeEmployee || !activeShopId) return;
+    if (isDemo || !activeEmployeeId || !activeShopId) return;
     let cancelled = false;
     const ping = async () => {
       try {
         if (cancelled) return;
         const { data: stillValid, error: pingErr } = await supabase.rpc("employee_ping");
         // false = le propriétaire a désactivé/supprimé l'employé ou déconnecté son appareil.
-        if (!pingErr && stillValid === false) handleLogoutClean();
+        if (!pingErr && stillValid === false) { handleLogoutClean(); return; }
+        if (pingErr || stillValid !== true || cancelled) return;
+        const { data: me, error: meErr } = await supabase.rpc("employee_me");
+        if (cancelled || meErr || !me || me.id !== activeEmployeeId) return;
+        const fresh = {
+          name: me.name, role: me.role,
+          permissions: Array.isArray(me.permissions) ? me.permissions : [],
+          shiftSchedule: me.shift_schedule || null,
+        };
+        setActiveEmployee((cur) => {
+          if (!cur || cur.id !== activeEmployeeId) return cur;
+          const next = { ...cur, ...fresh };
+          return JSON.stringify(next) === JSON.stringify(cur) ? cur : next;
+        });
+        try {
+          const stored = JSON.parse(window.localStorage.getItem(EMPLOYEE_SESSION_KEY) || "null");
+          if (stored && stored.employee && stored.employee.id === activeEmployeeId) {
+            stored.employee = { ...stored.employee, ...fresh };
+            window.localStorage.setItem(EMPLOYEE_SESSION_KEY, JSON.stringify(stored));
+          }
+        } catch (e) { /* stockage indisponible : les droits seront relus au prochain battement */ }
       } catch (e) { /* best-effort */ }
     };
     ping();
     const interval = setInterval(ping, 3 * 60 * 1000);
     return () => { cancelled = true; clearInterval(interval); };
-  }, [isDemo, activeEmployee, activeShopId]);
+  }, [isDemo, activeEmployeeId, activeShopId]);
   const [showAddEmployee, setShowAddEmployee] = useState(false);
   const [editingEmployeeId, setEditingEmployeeId] = useState(null);
   const [empName, setEmpName] = useState("");
