@@ -19776,6 +19776,11 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       })];
     }
     saveAll(overrides);
+    // Table abandonnée : ses plats pas encore prêts sont annulés en cuisine (et sur la télé),
+    // pour que la cuisine ne prépare pas ce que personne ne paiera. Prêts ou servis : inchangés.
+    kitchenOrdersRef.current
+      .filter((o) => o.cartId === cartId && (o.status === "new" || o.status === "preparing"))
+      .forEach((o) => setKitchenStatus(o, "cancelled"));
     if (hadItems) logAction(`${tx(lang, "histSaleCancelled")} : ${cartToCancel.items.map((i) => `${i.productName} x${i.qty}`).join(", ")} — ${localizedNumber(overrides.historyLog[overrides.historyLog.length - 1].amount)}`);
   };
   // Recalcule le prix des lignes « normales » d'un panier selon le tarif choisi (détail,
