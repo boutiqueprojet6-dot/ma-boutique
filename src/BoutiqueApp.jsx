@@ -18941,11 +18941,16 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       actorId: activeEmployee ? activeEmployee.id : null,
       actorName: activeEmployee ? activeEmployee.name : null,
     };
-    // "Corriger le solde" : on déplace le fond de caisse de l'écart, pour que le solde estimé
-    // reparte du montant réellement compté. L'écart reste inscrit dans le journal : la
-    // correction ne l'efface jamais.
+    // "Corriger le solde" : sans clôture, on déplace le fond de caisse de l'écart, pour que le
+    // solde estimé reparte du montant réellement compté. L'écart reste inscrit dans le journal :
+    // la correction ne l'efface jamais.
+    // 2026-12-30 : après une clôture, le fond de caisse n'est plus le point de départ du solde
+    // (c'est le montant laissé à la dernière clôture) et le changer décalait après coup l'écart
+    // des anciennes clôtures. Le comptage corrigé devient alors lui-même le nouveau point de
+    // départ (voir cashResets) et le fond de caisse ne bouge pas.
+    if (entry.adjusted && lastClosure) entry.resetAfterClosure = true;
     const overrides = { cashCounts: [...cashCounts, entry] };
-    if (entry.adjusted) overrides.cashFund = cashFund + gap;
+    if (entry.adjusted && !entry.resetAfterClosure) overrides.cashFund = cashFund + gap;
     saveAll(overrides);
     logAction(`${tx(lang, "cashCountBtn")} : ${localizedNumber(counted)} — ${tx(lang, "cashGapLabel")} ${gap >= 0 ? "+" : "-"}${localizedNumber(Math.abs(gap))}`);
     setCountInput(""); setCountAdjust(false); setShowCashCount(false);
@@ -22311,6 +22316,18 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   // espèces. On ne reprend plus l'attendu, l'écart ni le montant laissé envoyés par le téléphone :
   // une fausse clôture « non comptée » avec 0 laissé ne remet plus la caisse à 0 (le montant laissé
   // d'une clôture non comptée est l'attendu), et une clôture comptée montre son vrai écart.
+  // 2026-12-30 : comptages « corriger le solde » faits après une clôture. Le montant compté
+  // devient le solde de caisse à l'heure du comptage (nouveau point de départ). Seuls les
+  // comptages du propriétaire comptent (sans actorId) : un employé ne remet pas l'attendu à
+  // son propre chiffre. Un comptage daté de plus de 10 min dans le futur est ignoré.
+  const cashResets = (() => {
+    const limit = Date.now() + 10 * 60 * 1000;
+    return cashCounts
+      .filter((c) => c && c.resetAfterClosure && c.adjusted && !c.actorId && c.counted != null && c.counted !== "" && Number.isFinite(Number(c.counted)))
+      .map((c) => ({ ms: new Date(c.date).getTime(), counted: Number(c.counted) }))
+      .filter((r) => Number.isFinite(r.ms) && r.ms <= limit)
+      .sort((a, b) => a.ms - b.ms);
+  })();
   const checkedClosures = (() => {
     const okMs = (d) => { const t = new Date(d).getTime(); return Number.isFinite(t) ? t : null; };
     const flows = [];
@@ -22320,12 +22337,19 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     flows.sort((a, b) => a[0] - b[0]);
     const nowLimit = Date.now() + 10 * 60 * 1000;
     const list = cashClosures.filter((z) => z && okMs(z.date) != null).slice().sort((a, b) => okMs(a.date) - okMs(b.date));
-    let i = 0, opening = cashFund;
+    let i = 0, r = 0, opening = cashFund;
     return list.map((z) => {
       const zMs = okMs(z.date);
-      let net = 0;
-      while (i < flows.length && flows[i][0] <= zMs) { if (flows[i][0] <= nowLimit) net += flows[i][1]; i++; }
-      const expected = opening + net;
+      // Solde courant depuis la clôture précédente ; un comptage corrigé du propriétaire le
+      // remplace par le montant compté (les mouvements faits jusqu'à l'heure du comptage sont
+      // déjà dans ce montant).
+      let running = opening;
+      while (r < cashResets.length && cashResets[r].ms <= zMs) {
+        while (i < flows.length && flows[i][0] <= cashResets[r].ms) { if (flows[i][0] <= nowLimit) running += flows[i][1]; i++; }
+        running = cashResets[r].counted; r++;
+      }
+      while (i < flows.length && flows[i][0] <= zMs) { if (flows[i][0] <= nowLimit) running += flows[i][1]; i++; }
+      const expected = running;
       const counted = z.counted == null || z.counted === "" || isNaN(Number(z.counted)) ? null : Number(z.counted);
       const carried = counted == null ? expected : Math.max(0, Math.min(counted, Number(z.carried) || 0));
       const out = { ...z, openingBalance: opening, expected, counted, gap: counted == null ? null : counted - expected, carried, deposited: counted == null ? 0 : counted - carried };
@@ -22355,7 +22379,22 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   const totalDebtCollected = debtEvents
     .filter((ev) => (ev.type === "paid" || ev.type === "partialPayment") && isCashMove(ev) && afterLastClosure(ev.date))
     .reduce((sum, ev) => sum + (ev.amount || 0), 0);
-  const cashBalance = openingBalance + totalCashSales + totalDebtCollected - totalExpenses;
+  // 2026-12-30 : correction de solde faite après la dernière clôture (cashResets) : le solde
+  // repart du montant compté à l'heure du comptage. On garde le calcul brut et on ajoute
+  // l'écart corrigé (compté − solde brut au moment du comptage).
+  const sessionNetUntil = (cutoffMs) => {
+    const inS = (d) => afterLastClosure(d) && new Date(d).getTime() <= cutoffMs;
+    const cashS = sales.filter((x) => inS(x.date)).reduce((sum, x) => sum + payPart(x, "cash"), 0);
+    const outS = expenses.filter((x) => isCashMove(x) && inS(x.date)).reduce((sum, x) => sum + x.amount, 0);
+    const debtS = debtEvents.filter((ev) => (ev.type === "paid" || ev.type === "partialPayment") && isCashMove(ev) && inS(ev.date)).reduce((sum, ev) => sum + (ev.amount || 0), 0);
+    return cashS + debtS - outS;
+  };
+  const resetAdjustUntil = (cutoffMs) => {
+    const last = cashResets.filter((x) => (sessionStartMs == null || x.ms > sessionStartMs) && x.ms <= cutoffMs).pop();
+    return last ? last.counted - (openingBalance + sessionNetUntil(last.ms)) : 0;
+  };
+  const cashResetAdjust = resetAdjustUntil(Infinity);
+  const cashBalance = openingBalance + totalCashSales + totalDebtCollected - totalExpenses + cashResetAdjust;
   // Détail de la journée en cours, affiché dans la fenêtre de clôture et repris tel quel
   // dans le rapport Z.
   const sessionSales = sales.filter((s) => afterLastClosure(s.date));
@@ -22381,7 +22420,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
       expenses: eS.filter((x) => isChargeExpense(x)).reduce((sum, x) => sum + x.amount, 0),
       withdrawals: eS.filter((x) => x.kind === "withdrawal").reduce((sum, x) => sum + x.amount, 0),
       suppliers: eS.filter((x) => x.kind === "supplier").reduce((sum, x) => sum + x.amount, 0),
-      expected: openingBalance + cashS + debtS - outS,
+      expected: openingBalance + cashS + debtS - outS + resetAdjustUntil(cutoffMs),
     };
   };
   const sessionSummary = {
