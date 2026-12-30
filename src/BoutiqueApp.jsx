@@ -22288,7 +22288,34 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   // tiroir, et un comptage de caisse impossible à faire tomber juste.
   // Tant qu'aucune clôture n'a été faite, le comportement est exactement l'ancien
   // (point de départ = fond de caisse, période = tout l'historique).
-  const lastClosure = cashClosures.length ? cashClosures[cashClosures.length - 1] : null;
+  // 2026-12-30 : chaque clôture est recalculée ici, dans l'ordre des dates, à partir du fond de
+  // caisse, des ventes en espèces, des dépenses/retraits en espèces et des dettes encaissées en
+  // espèces. On ne reprend plus l'attendu, l'écart ni le montant laissé envoyés par le téléphone :
+  // une fausse clôture « non comptée » avec 0 laissé ne remet plus la caisse à 0 (le montant laissé
+  // d'une clôture non comptée est l'attendu), et une clôture comptée montre son vrai écart.
+  const checkedClosures = (() => {
+    const okMs = (d) => { const t = new Date(d).getTime(); return Number.isFinite(t) ? t : null; };
+    const flows = [];
+    sales.forEach((x) => { const t = okMs(x.date); const v = payPart(x, "cash"); if (t != null && v) flows.push([t, v]); });
+    expenses.forEach((x) => { const t = okMs(x.date); if (t != null && isCashMove(x) && x.amount) flows.push([t, -x.amount]); });
+    debtEvents.forEach((ev) => { const t = okMs(ev.date); if (t != null && (ev.type === "paid" || ev.type === "partialPayment") && isCashMove(ev) && ev.amount) flows.push([t, ev.amount]); });
+    flows.sort((a, b) => a[0] - b[0]);
+    const nowLimit = Date.now() + 10 * 60 * 1000;
+    const list = cashClosures.filter((z) => z && okMs(z.date) != null).slice().sort((a, b) => okMs(a.date) - okMs(b.date));
+    let i = 0, opening = cashFund;
+    return list.map((z) => {
+      const zMs = okMs(z.date);
+      let net = 0;
+      while (i < flows.length && flows[i][0] <= zMs) { if (flows[i][0] <= nowLimit) net += flows[i][1]; i++; }
+      const expected = opening + net;
+      const counted = z.counted == null || z.counted === "" || isNaN(Number(z.counted)) ? null : Number(z.counted);
+      const carried = counted == null ? expected : Math.max(0, Math.min(counted, Number(z.carried) || 0));
+      const out = { ...z, openingBalance: opening, expected, counted, gap: counted == null ? null : counted - expected, carried, deposited: counted == null ? 0 : counted - carried };
+      opening = carried;
+      return out;
+    });
+  })();
+  const lastClosure = checkedClosures.length ? checkedClosures[checkedClosures.length - 1] : null;
   const sessionStartMs = lastClosure ? new Date(lastClosure.date).getTime() : null;
   // 2026-12-28 : un élément daté de plus de 10 min dans le futur (horloge en avance ou saisie
   // forcée) n'entre pas dans la journée en cours. Sinon une dépense datée 2099 serait retirée du
@@ -28180,7 +28207,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <div className="rounded-2xl p-3.5" style={cashCardStyle}>
                 <p className="text-[11px] font-bold mb-2" style={{ color: T.muted }}>{tx(lang, "zHistoryTitle")}</p>
                 <div className="flex flex-col gap-1.5">
-                  {[...cashClosures].slice(-6).reverse().map((z) => (
+                  {[...checkedClosures].slice(-6).reverse().map((z) => (
                     <button key={z.id} onClick={() => shareZReport(z)} className="flex items-center justify-between gap-2 rounded-xl px-2.5 py-2 text-left" style={{ background: T.input }}>
                       <div className="min-w-0">
                         <p className="text-[11px] font-bold truncate" style={{ color: T.text }}>
