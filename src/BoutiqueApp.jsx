@@ -84,6 +84,7 @@ import {
   Gift,
   ClipboardCheck,
   Megaphone,
+  Home,
 } from "lucide-react";
 // Génère le QR code de connexion employé. Nécessite le package "qrcode.react"
 // (npm install qrcode.react) — composant standard, largement utilisé, pas de logique QR maison.
@@ -7030,6 +7031,8 @@ EXTRA_UI.receivedAtTag = { fr: "reçue le {t}", en: "received {t}", es: "recibid
 EXTRA_UI.empRevokeTitle = { fr: "Déconnecter l'appareil de {name} ?", en: "Sign out {name}'s device?", es: "¿Desconectar el dispositivo de {name}?", pt: "Desconectar o aparelho de {name}?", de: "Gerät von {name} abmelden?", it: "Disconnettere il dispositivo di {name}?", nl: "Het apparaat van {name} afmelden?", pl: "Wylogować urządzenie osoby {name}?", ru: "Отключить устройство сотрудника {name}?", tr: "{name} adlı kişinin cihazının oturumu kapatılsın mı?", ar: "تسجيل خروج جهاز {name}؟", hi: "{name} के डिवाइस से लॉग आउट करें?", bn: "{name}-এর ডিভাইস থেকে লগ আউট করবেন?", ur: "{name} کے آلے سے لاگ آؤٹ کریں؟", ta: "{name} அவர்களின் சாதனத்தை வெளியேற்றவா?", te: "{name} పరికరం నుండి లాగ్ అవుట్ చేయాలా?", th: "ออกจากระบบอุปกรณ์ของ {name} หรือไม่?", zh: "要让 {name} 的设备退出登录吗？", ja: "{name} さんの端末をログアウトしますか？", ko: "{name}님의 기기를 로그아웃할까요?", id: "Keluarkan perangkat {name}?", vi: "Đăng xuất thiết bị của {name}?", tl: "I-sign out ang device ni {name}?", sw: "Ondoa kifaa cha {name}?", ha: "Fitar da na'urar {name}?", yo: "Ṣé kí a jáde kúrò lórí ẹ̀rọ {name}?", zu: "Khipha idivayisi ka-{name}?", am: "የ{name}ን መሣሪያ ከመለያ ይውጣ?", bm: "{name} ka minɛn bɔ a la wa?", wo: "Ndax nu génne masin bu {name}?" };
 EXTRA_UI.empRevokeBody = { fr: "Son téléphone sera déconnecté de la boutique tout de suite. Pour revenir, il devra se reconnecter avec un nouveau code ou QR que vous lui donnerez. Son compte, ses droits et ses ventes ne changent pas. Utile si l'appareil est perdu, volé ou utilisé par quelqu'un d'autre.", en: "Their phone will be signed out of the shop right away. To come back, they will need a new code or QR that you give them. Their account, permissions and sales stay the same. Useful if the device is lost, stolen or used by someone else.", es: "Su teléfono se desconectará de la tienda de inmediato. Para volver, necesitará un nuevo código o QR que usted le dé. Su cuenta, sus permisos y sus ventas no cambian. Útil si el dispositivo se pierde, lo roban o lo usa otra persona.", pt: "O telefone dele será desconectado da loja imediatamente. Para voltar, ele precisará de um novo código ou QR que o senhor lhe dará. A conta, as permissões e as vendas dele não mudam. Útil se o aparelho for perdido, roubado ou usado por outra pessoa.", de: "Sein Telefon wird sofort vom Geschäft abgemeldet. Um zurückzukommen, braucht er einen neuen Code oder QR-Code, den Sie ihm geben. Sein Konto, seine Rechte und seine Verkäufe bleiben unverändert. Nützlich, wenn das Gerät verloren, gestohlen oder von jemand anderem benutzt wird.", it: "Il suo telefono verrà disconnesso subito dal negozio. Per rientrare, gli servirà un nuovo codice o QR che gli darete. Il suo account, i suoi permessi e le sue vendite non cambiano. Utile se il dispositivo è perso, rubato o usato da qualcun altro.", nl: "Zijn telefoon wordt meteen afgemeld van de winkel. Om terug te komen heeft hij een nieuwe code of QR nodig die u hem geeft. Zijn account, rechten en verkopen blijven hetzelfde. Handig als het apparaat verloren, gestolen of door iemand anders gebruikt wordt.", pl: "Jego telefon zostanie od razu wylogowany ze sklepu. Aby wrócić, będzie potrzebował nowego kodu lub QR, który Pan/Pani mu przekaże. Jego konto, uprawnienia i sprzedaż pozostają bez zmian. Przydatne, gdy urządzenie zostało zgubione, skradzione lub używa go ktoś inny.", ru: "Его телефон будет сразу отключён от магазина. Чтобы вернуться, ему понадобится новый код или QR, который вы ему дадите. Его учётная запись, права и продажи не меняются. Полезно, если устройство потеряно, украдено или им пользуется кто-то другой.", tr: "Telefonunun mağaza oturumu hemen kapatılır. Geri dönmek için ona vereceğiniz yeni bir kod veya QR gerekir. Hesabı, yetkileri ve satışları değişmez. Cihaz kaybolduysa, çalındıysa veya başkası kullanıyorsa işe yarar.", ar: "سيتم تسجيل خروج هاتفه من المتجر فورًا. للعودة، سيحتاج إلى رمز أو QR جديد تعطونه إياه. حسابه وصلاحياته ومبيعاته لا تتغير. مفيد إذا فُقد الجهاز أو سُرق أو استخدمه شخص آخر.", hi: "उनका फ़ोन तुरंत दुकान से लॉग आउट हो जाएगा। वापस आने के लिए उन्हें आपके द्वारा दिया गया नया कोड या QR चाहिए होगा। उनका खाता, अनुमतियाँ और बिक्री नहीं बदलतीं। उपयोगी, अगर डिवाइस खो गया हो, चोरी हो गया हो या कोई और इस्तेमाल कर रहा हो।", bn: "তাঁর ফোন সঙ্গে সঙ্গে দোকান থেকে লগ আউট হবে। ফিরে আসতে আপনার দেওয়া নতুন কোড বা QR লাগবে। তাঁর অ্যাকাউন্ট, অনুমতি ও বিক্রি বদলায় না। ডিভাইস হারালে, চুরি হলে বা অন্য কেউ ব্যবহার করলে কাজে লাগে।", ur: "ان کا فون فوراً دکان سے لاگ آؤٹ ہو جائے گا۔ واپس آنے کے لیے انہیں آپ کا دیا ہوا نیا کوڈ یا QR درکار ہوگا۔ ان کا اکاؤنٹ، اجازتیں اور فروخت نہیں بدلتیں۔ مفید ہے اگر آلہ گم، چوری یا کسی اور کے استعمال میں ہو۔", ta: "அவரது தொலைபேசி உடனே கடையிலிருந்து வெளியேற்றப்படும். திரும்ப வர, நீங்கள் தரும் புதிய குறியீடு அல்லது QR தேவைப்படும். அவரது கணக்கு, உரிமைகள், விற்பனைகள் மாறாது. சாதனம் தொலைந்தால், திருடப்பட்டால் அல்லது வேறொருவர் பயன்படுத்தினால் உதவும்.", te: "వారి ఫోన్ వెంటనే దుకాణం నుండి లాగ్ అవుట్ అవుతుంది. తిరిగి రావడానికి మీరు ఇచ్చే కొత్త కోడ్ లేదా QR అవసరం. వారి ఖాతా, అనుమతులు, అమ్మకాలు మారవు. పరికరం పోయినా, దొంగిలించబడినా లేదా వేరొకరు వాడుతున్నా ఉపయోగపడుతుంది.", th: "โทรศัพท์ของเขาจะออกจากระบบร้านทันที หากต้องการกลับเข้ามา ต้องใช้รหัสหรือ QR ใหม่ที่คุณให้ บัญชี สิทธิ์ และยอดขายของเขาไม่เปลี่ยนแปลง มีประโยชน์เมื่ออุปกรณ์หาย ถูกขโมย หรือมีคนอื่นใช้", zh: "他的手机会立即退出店铺。要重新登录，需要您给他的新验证码或二维码。他的账户、权限和销售记录不变。适用于设备丢失、被盗或被他人使用的情况。", ja: "この方の端末はすぐに店舗からログアウトされます。戻るには、あなたが渡す新しいコードまたはQRが必要です。アカウント、権限、売上は変わりません。端末の紛失・盗難や、他人が使っている場合に便利です。", ko: "이분의 휴대폰은 즉시 매장에서 로그아웃됩니다. 다시 들어오려면 사장님이 주는 새 코드나 QR이 필요합니다. 계정, 권한, 판매 기록은 그대로입니다. 기기를 잃어버렸거나 도난당했거나 다른 사람이 쓰는 경우에 유용합니다.", id: "Ponselnya akan langsung keluar dari toko. Untuk kembali, ia perlu kode atau QR baru yang Anda berikan. Akun, izin, dan penjualannya tidak berubah. Berguna jika perangkat hilang, dicuri, atau dipakai orang lain.", vi: "Điện thoại của người này sẽ bị đăng xuất khỏi cửa hàng ngay. Để quay lại, họ cần mã hoặc QR mới do bạn đưa. Tài khoản, quyền và doanh số của họ không thay đổi. Hữu ích khi thiết bị bị mất, bị đánh cắp hoặc người khác đang dùng.", tl: "Agad na mai-sign out sa tindahan ang telepono niya. Para makabalik, kakailanganin niya ng bagong code o QR na ibibigay ninyo. Hindi nagbabago ang kanyang account, mga pahintulot at benta. Kapaki-pakinabang kung nawala, ninakaw o ginagamit ng iba ang device.", sw: "Simu yake itaondolewa dukani mara moja. Ili kurudi, atahitaji msimbo mpya au QR mtakayompa. Akaunti yake, ruhusa zake na mauzo yake hayabadiliki. Inafaa ikiwa kifaa kimepotea, kimeibiwa au kinatumiwa na mtu mwingine.", ha: "Za a fitar da wayarsa daga shagon nan take. Don ya dawo, zai bukaci sabon lamba ko QR da za ku ba shi. Asusunsa, izininsa da tallace-tallacensa ba sa canzawa. Yana da amfani idan na'urar ta ɓace, an sace ta ko wani ne ke amfani da ita.", yo: "Fóònù rẹ̀ yóò jáde kúrò nínú ṣọ́ọ̀bù lẹ́sẹ̀kẹsẹ̀. Láti padà wọlé, yóò nílò kóòdù tàbí QR tuntun tí ẹ bá fún un. Àkọọ́lẹ̀ rẹ̀, àṣẹ rẹ̀ àti títà rẹ̀ kò yí padà. Ó wúlò tí ẹ̀rọ náà bá sọnù, tí wọ́n jí i tàbí tí ẹlòmíràn ń lò ó.", zu: "Ifoni yakhe izokhishwa esitolo khona manjalo. Ukuze abuye, uzodinga ikhodi entsha noma i-QR ozomnika yona. I-akhawunti yakhe, amalungelo akhe nokuthengisa kwakhe akushintshi. Kuyasiza uma idivayisi ilahlekile, intshontshiwe noma isetshenziswa ngomunye umuntu.", am: "ስልኩ ወዲያውኑ ከሱቁ ይወጣል። ለመመለስ እርስዎ የሚሰጡት አዲስ ኮድ ወይም QR ያስፈልገዋል። መለያው፣ ፈቃዶቹ እና ሽያጮቹ አይቀየሩም። መሣሪያው ከጠፋ፣ ከተሰረቀ ወይም ሌላ ሰው ከተጠቀመበት ጠቃሚ ነው።", bm: "A ka telefɔni bɛna bɔ butiki la sisan kelen. Walasa ka segin, a mago bɛna kɔdi kura walima QR kura la, aw bɛna min di a ma. A ka kɔnti, a ka sariyaw ani a ka feereliw tɛ yɛlɛma. A nafa ka bon ni minɛn tununna, a sonyalen don walima mɔgɔ wɛrɛ b'a baara la.", wo: "Sa telefoon dina génn ci bitig bi léegi-léegi. Ngir dellusi, dina soxla benn kood bu bees walla QR bu ngeen ko jox. Kontam, ay sañ-sañam ak ay jaayam du soppiku. Am na njariñ su masin bi réeree, ñu sàcc ko walla keneen di ko jëfandikoo." };
 EXTRA_UI.empRevokeYes = { fr: "Oui, déconnecter", en: "Yes, sign out", es: "Sí, desconectar", pt: "Sim, desconectar", de: "Ja, abmelden", it: "Sì, disconnetti", nl: "Ja, afmelden", pl: "Tak, wyloguj", ru: "Да, отключить", tr: "Evet, oturumu kapat", ar: "نعم، تسجيل الخروج", hi: "हाँ, लॉग आउट करें", bn: "হ্যাঁ, লগ আউট করুন", ur: "جی ہاں، لاگ آؤٹ کریں", ta: "ஆம், வெளியேற்று", te: "అవును, లాగ్ అవుట్ చేయండి", th: "ใช่ ออกจากระบบ", zh: "是，退出登录", ja: "はい、ログアウト", ko: "네, 로그아웃", id: "Ya, keluarkan", vi: "Có, đăng xuất", tl: "Oo, i-sign out", sw: "Ndiyo, ondoa", ha: "Eh, fitar", yo: "Bẹ́ẹ̀ni, jáde", zu: "Yebo, khipha", am: "አዎ፣ ይውጣ", bm: "Ɔwɔ, a bɔ", wo: "Waaw, génne ko" };
+EXTRA_UI.empRemoveTitle = { fr: "Supprimer {name} ?", en: "Delete {name}?", es: "¿Eliminar a {name}?", pt: "Excluir {name}?", de: "{name} löschen?", it: "Eliminare {name}?", nl: "{name} verwijderen?", pl: "Usunąć {name}?", ru: "Удалить сотрудника {name}?", tr: "{name} silinsin mi?", ar: "حذف {name}؟", hi: "{name} को हटाएँ?", bn: "{name}-কে মুছবেন?", ur: "{name} کو حذف کریں؟", ta: "{name} அவர்களை நீக்கவா?", te: "{name}ను తొలగించాలా?", th: "ลบ {name} หรือไม่?", zh: "要删除 {name} 吗？", ja: "{name} さんを削除しますか？", ko: "{name}님을 삭제할까요?", id: "Hapus {name}?", vi: "Xóa {name}?", tl: "Burahin si {name}?", sw: "Futa {name}?", ha: "Goge {name}?", yo: "Ṣé kí a pa {name} rẹ́?", zu: "Susa u-{name}?", am: "{name}ን ይሰረዝ?", bm: "{name} bɔ yen wa?", wo: "Ndax nu far {name}?" };
+EXTRA_UI.empRemoveBody = { fr: "Ce membre du personnel ne pourra plus se connecter. Ses ventes passées restent dans l'historique et les rapports. Pour l'arrêter seulement un moment, utilisez plutôt « Suspendre ».", en: "This staff member will no longer be able to sign in. Their past sales stay in the history and reports. To stop them only for a while, use “Suspend” instead.", es: "Este miembro del personal ya no podrá conectarse. Sus ventas pasadas quedan en el historial y los informes. Para detenerlo solo un tiempo, use mejor «Suspender».", pt: "Este membro da equipe não poderá mais entrar. As vendas anteriores dele continuam no histórico e nos relatórios. Para pausá-lo só por um tempo, use «Suspender».", de: "Dieses Personalmitglied kann sich nicht mehr anmelden. Seine bisherigen Verkäufe bleiben im Verlauf und in den Berichten. Um es nur vorübergehend zu stoppen, nutzen Sie lieber „Sperren“.", it: "Questo membro del personale non potrà più accedere. Le sue vendite passate restano nella cronologia e nei rapporti. Per fermarlo solo per un po', usate piuttosto «Sospendi».", nl: "Dit personeelslid kan niet meer inloggen. Eerdere verkopen blijven in de geschiedenis en rapporten. Om alleen tijdelijk te stoppen, gebruikt u liever „Opschorten”.", pl: "Ten pracownik nie będzie mógł się już logować. Jego wcześniejsza sprzedaż zostaje w historii i raportach. Aby zatrzymać go tylko na chwilę, użyj raczej „Zawieś”.", ru: "Этот сотрудник больше не сможет входить. Его прошлые продажи остаются в истории и отчётах. Чтобы остановить его лишь на время, лучше используйте «Приостановить».", tr: "Bu personel artık giriş yapamaz. Geçmiş satışları geçmişte ve raporlarda kalır. Yalnızca bir süreliğine durdurmak için «Askıya al»ı kullanın.", ar: "لن يتمكن هذا الموظف من تسجيل الدخول بعد الآن. تبقى مبيعاته السابقة في السجل والتقارير. لإيقافه مؤقتًا فقط، استخدموا «تعليق» بدلًا من ذلك.", hi: "यह स्टाफ़ सदस्य अब लॉग इन नहीं कर पाएगा। उसकी पिछली बिक्री इतिहास और रिपोर्ट में रहेगी। उसे केवल कुछ समय के लिए रोकने हेतु «निलंबित करें» का उपयोग करें।", bn: "এই কর্মী আর লগ ইন করতে পারবেন না। তাঁর আগের বিক্রি ইতিহাস ও রিপোর্টে থাকবে। শুধু কিছুদিন থামাতে চাইলে «স্থগিত করুন» ব্যবহার করুন।", ur: "یہ عملہ رکن اب لاگ ان نہیں کر سکے گا۔ اس کی پچھلی فروخت تاریخ اور رپورٹس میں رہے گی۔ صرف کچھ دیر روکنے کے لیے «معطل کریں» استعمال کریں۔", ta: "இந்த ஊழியர் இனி உள்நுழைய முடியாது. அவரது முந்தைய விற்பனைகள் வரலாறு மற்றும் அறிக்கைகளில் இருக்கும். சிறிது காலம் மட்டும் நிறுத்த «இடைநிறுத்து» பயன்படுத்துங்கள்.", te: "ఈ సిబ్బంది ఇక లాగిన్ కాలేరు. వారి గత అమ్మకాలు చరిత్రలో, నివేదికల్లో ఉంటాయి. కొంతకాలం మాత్రమే ఆపాలంటే «నిలిపివేయి» వాడండి.", th: "พนักงานคนนี้จะเข้าสู่ระบบไม่ได้อีก ยอดขายที่ผ่านมายังอยู่ในประวัติและรายงาน หากต้องการหยุดชั่วคราว ให้ใช้ «ระงับ» แทน", zh: "该员工将无法再登录。其过去的销售仍保留在历史记录和报表中。如只想暂时停用，请改用「暂停」。", ja: "このスタッフはログインできなくなります。過去の売上は履歴とレポートに残ります。一時的に止めるだけなら「一時停止」を使ってください。", ko: "이 직원은 더 이상 로그인할 수 없습니다. 지난 판매 기록은 기록과 보고서에 남습니다. 잠시만 멈추려면 「일시 정지」를 사용하세요.", id: "Anggota staf ini tidak bisa masuk lagi. Penjualannya yang lalu tetap ada di riwayat dan laporan. Untuk menghentikannya sementara saja, gunakan «Tangguhkan».", vi: "Nhân viên này sẽ không thể đăng nhập nữa. Doanh số trước đây vẫn còn trong lịch sử và báo cáo. Nếu chỉ muốn tạm dừng, hãy dùng «Tạm ngưng».", tl: "Hindi na makakapag-sign in ang staff na ito. Mananatili sa kasaysayan at mga ulat ang mga nakaraang benta niya. Para pansamantala lang siyang ihinto, gamitin ang «Suspindihin».", sw: "Mfanyakazi huyu hataweza kuingia tena. Mauzo yake ya zamani yanabaki kwenye historia na ripoti. Kumsimamisha kwa muda tu, tumieni «Simamisha».", ha: "Wannan ma'aikaci ba zai iya shiga ba kuma. Tallace-tallacensa na baya suna nan a tarihi da rahotanni. Don dakatar da shi na ɗan lokaci kawai, ku yi amfani da «Dakatar».", yo: "Òṣìṣẹ́ yìí kò ní lè wọlé mọ́. Àwọn títà rẹ̀ àtẹ̀yìnwá wà nínú ìtàn àti ìjábọ̀. Láti dá a dúró fún ìgbà díẹ̀ nìkan, ẹ lo «Dá dúró».", zu: "Lesi sisebenzi ngeke esakwazi ukungena. Ukuthengisa kwaso kwangaphambili kuhlala emlandweni nasemibikweni. Ukusimisa okwesikhashana nje, sebenzisani «Misa okwesikhashana».", am: "ይህ ሠራተኛ ከእንግዲህ መግባት አይችልም። ያለፉት ሽያጮቹ በታሪክና በሪፖርቶች ውስጥ ይቆያሉ። ለጊዜው ብቻ ለማቆም «አግድ»ን ይጠቀሙ።", bm: "Baarakɛla nin tɛna se ka don tugun. A ka feereli tɛmɛnenw bɛ to tariku ni rapɔrw kɔnɔ. Walasa k'a lajɔ waati dɔɔnin dɔrɔn, aw ka «Lajɔ» ta.", wo: "Liggéeykat bii du mënati duggu. Ay jaayam yu weesu dinañ des ci jaar-jaar bi ak ay rapoor. Ngir taxawal ko ab diir rekk, jëfandikool «Taxawal»." };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -8198,17 +8201,35 @@ function resizeImageFileWithTimeout(file, maxSize, quality, timeoutMs = 12000) {
     new Promise((_, reject) => setTimeout(() => reject(new Error("resize-timeout")), timeoutMs)),
   ]);
 }
-function ZigzagStrip() {
+// 2026-12-31 : produit sans photo = pastille avec ses initiales sur une couleur douce
+// (toujours la même pour un nom donné), au lieu du même carton pour tous les produits.
+const MONO_COLORS = [["#DBEAFE", "#1D4ED8"], ["#DCFCE7", "#15803D"], ["#FEF3C7", "#B45309"], ["#F3E8FF", "#7E22CE"], ["#FCE7F3", "#BE185D"]];
+const MONO_COLORS_DARK = [["rgba(59,130,246,0.20)", "#93C5FD"], ["rgba(34,197,94,0.20)", "#86EFAC"], ["rgba(245,158,11,0.20)", "#FCD34D"], ["rgba(168,85,247,0.22)", "#D8B4FE"], ["rgba(236,72,153,0.20)", "#F9A8D4"]];
+function monogramOf(name) {
+  const words = String(name || "").replace(/\([^)]*\)|\[[^\]]*\]/g, " ").replace(/[()\[\]{}.,;:!?«»"'’\-_/]+/g, " ").trim().split(/\s+/).filter(Boolean);
+  if (!words.length) return "?";
+  const first = Array.from(words[0]);
+  const nextWord = words.slice(1).find((w) => Array.from(w).length > 2 && !/^\d/.test(w));
+  const second = nextWord ? Array.from(nextWord)[0] : first[1];
+  return ((first[0] || "") + (second || "")).toLocaleUpperCase();
+}
+function ProductMonogram({ name, darkMode, fontSize = 15, className = "", style }) {
+  let h = 0; for (const ch of String(name || "")) h = (h * 31 + ch.codePointAt(0)) >>> 0;
+  const [bg, fg] = (darkMode ? MONO_COLORS_DARK : MONO_COLORS)[h % MONO_COLORS.length];
   return (
-    <svg width="100%" height="10" viewBox="0 0 200 10" preserveAspectRatio="none">
-      <polyline
-        points="0,10 10,0 20,10 30,0 40,10 50,0 60,10 70,0 80,10 90,0 100,10 110,0 120,10 130,0 140,10 150,0 160,10 170,0 180,10 190,0 200,10"
-        fill="none"
-        stroke={OCHRE}
-        strokeWidth="1.5"
-      />
-    </svg>
+    <div className={`flex items-center justify-center shrink-0 ${className}`} style={{ background: bg, color: fg, fontWeight: 800, fontSize, letterSpacing: 0.3, ...style }} aria-hidden="true">
+      {monogramOf(name)}
+    </div>
   );
+}
+// 2026-12-31 : couleurs de la barre du bas (une seule couleur active pour tous les onglets).
+const NAV_ACTIVE = (dark) => (dark ? "#60A5FA" : "#2563EB");
+const NAV_ACTIVE_BG = (dark) => (dark ? "rgba(59,130,246,0.16)" : "#EFF6FF");
+const NAV_IDLE = (dark) => (dark ? "#94A3B8" : "#64748B");
+// 2026-12-31 : l'ancien zigzag doré sous l'en-tête est remplacé par un filet droit discret
+// (même identité sobre que la version ordinateur).
+function ZigzagStrip() {
+  return <div style={{ height: 2, background: OCHRE, opacity: 0.9 }} />;
 }
 // ===== Mode hors-ligne : cache local + file de synchronisation =====
 // Téléphone d'entrée de gamme (peu de mémoire ou peu de cœurs) : on coupe l'animation
@@ -9604,7 +9625,7 @@ function SavedBadge({ saving, isOnline, pendingCount, lang }) {
     label = tx(lang, "syncSaving");
   }
   return (
-    <span className="text-[10px] flex items-center gap-1" style={{ color: color === GREEN ? "#9fdcb4" : color }}>
+    <span className="text-[11px] flex items-center gap-1" style={{ color: color === GREEN ? "#9fdcb4" : color }}>
       <span className="inline-block w-1.5 h-1.5 rounded-full" style={{ background: color }} />
       {label}
     </span>
@@ -9832,7 +9853,7 @@ function LanguagePickerScreen({ onChoose, darkMode }) {
             >
               {l.label}
               {l.id !== systemLang && (
-                <span className="block text-[11px] font-normal mt-0.5" style={{ color: AT.muted }}>{languageLabel(l, systemLang)}</span>
+                <span className="block text-[12px] font-normal mt-0.5" style={{ color: AT.muted }}>{languageLabel(l, systemLang)}</span>
               )}
             </button>
           ))}
@@ -10528,7 +10549,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
             <style>{"@keyframes spin { to { transform: rotate(360deg); } }"}</style>
             <div className="flex items-center gap-3 mb-3">
               <div className="flex-1 h-px" style={{ background: AT.border }} />
-              <span className="text-[11px] font-semibold" style={{ color: AT.muted }}>{t(lang, "orSeparator")}</span>
+              <span className="text-[12px] font-semibold" style={{ color: AT.muted }}>{t(lang, "orSeparator")}</span>
               <div className="flex-1 h-px" style={{ background: AT.border }} />
             </div>
             {!loginOtpSent ? (
@@ -10618,11 +10639,11 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
                   {loginOtpVerifying ? t(lang, "wait") : t(lang, "otpVerifyBtn")}
                 </button>
                 {loginMethod === "phone" && loginOtpChannel === "whatsapp" && (
-                  <button disabled={loginOtpSending} onClick={() => sendLoginPhoneOtp("sms")} className="block w-full text-center text-[11px] mt-3 font-semibold" style={{ color: darkMode ? "#8B85F2" : INDIGO }}>
+                  <button disabled={loginOtpSending} onClick={() => sendLoginPhoneOtp("sms")} className="block w-full text-center text-[12px] mt-3 font-semibold" style={{ color: darkMode ? "#8B85F2" : INDIGO }}>
                     {tx(lang, "authResendSms")}
                   </button>
                 )}
-                <button onClick={changeLoginEmail} className="block w-full text-center text-[11px] mt-3 underline" style={{ color: darkMode ? "#8B85F2" : INDIGO }}>
+                <button onClick={changeLoginEmail} className="block w-full text-center text-[12px] mt-3 underline" style={{ color: darkMode ? "#8B85F2" : INDIGO }}>
                   {loginMethod === "phone" ? tx(lang, "authChangePhone") : t(lang, "changeEmailLink")}
                 </button>
               </>
@@ -10717,7 +10738,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
           )}
           <button
             onClick={() => { setEmpScanMode(empScanMode === "camera" ? "manual" : "camera"); setEmpScanCameraError(false); setEmpScanError(""); }}
-            className="text-[11px] font-semibold underline mb-3"
+            className="text-[12px] font-semibold underline mb-3"
             style={{ color: darkMode ? "#8B85F2" : INDIGO }}
           >
             {empScanMode === "camera" ? tx(lang, "empTypeCodeBtn") : t(lang, "empScanTitle")}
@@ -10831,14 +10852,14 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
                 </React.Fragment>
               ))}
             </div>
-            <p className="text-[11px] font-semibold uppercase tracking-wide mt-3" style={{ color: "rgba(255,255,255,0.7)" }}>
+            <p className="text-[12px] font-semibold uppercase tracking-wide mt-3" style={{ color: "rgba(255,255,255,0.7)" }}>
               {t(lang, "othEtapeObstepSurTotalsteps").replace("{obStep}", String(obIdx + 1)).replace("{totalSteps}", String(obOrder.length))} · {obStepLabel(obOrder[obIdx])}
             </p>
           </div>
         )}
         <div className={isDesktop ? "w-full max-w-xl mx-auto px-10 py-14" : "px-6 py-6 md:px-10"}>
         {isDesktop && (
-          <p className="text-[11px] font-bold uppercase tracking-wide mb-3" style={{ color: "#2563eb" }}>
+          <p className="text-[12px] font-bold uppercase tracking-wide mb-3" style={{ color: "#2563eb" }}>
             {t(lang, "othEtapeObstepSurTotalsteps").replace("{obStep}", String(obIdx + 1)).replace("{totalSteps}", String(obOrder.length))}
           </p>
         )}
@@ -10865,7 +10886,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
               <label className="text-xs font-semibold block mb-1.5" style={{ color: AT.muted }}>{t(lang, "sector")} <span style={{ fontWeight: 400 }}>({tx(lang, "obOptional")})</span></label>
               {/* Grosses tuiles plutôt qu'une liste déroulante : on les voit tout de suite et on
                   comprend ce que le secteur change (options proposées en premier sur les produits). */}
-              <p className="text-[11px] mb-2" style={{ color: AT.muted }}>{tx(lang, "sectorModesHint")}</p>
+              <p className="text-[12px] mb-2" style={{ color: AT.muted }}>{tx(lang, "sectorModesHint")}</p>
               <div className="grid grid-cols-2 gap-2">
                 {SECTORS.map((s) => {
                   const on = obSecteur === s.id;
@@ -10882,7 +10903,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
                     >
                       <span style={{ fontSize: 22, lineHeight: 1.1 }}>{SECTOR_ICON[s.id] || "🏪"}</span>
                       <span className="text-[12px] font-bold leading-tight" style={{ color: on ? (darkMode ? "#93c5fd" : "#1d4ed8") : AT.text }}>{sectorName(s.id, lang)}</span>
-                      {modes.length > 0 && <span className="text-[10px] leading-tight" style={{ color: AT.muted }}>{modes.slice(0, 2).map((m) => tx(lang, "mode_" + m)).join(" · ")}</span>}
+                      {modes.length > 0 && <span className="text-[11px] leading-tight" style={{ color: AT.muted }}>{modes.slice(0, 2).map((m) => tx(lang, "mode_" + m)).join(" · ")}</span>}
                     </button>
                   );
                 })}
@@ -10922,7 +10943,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
                 style={{ background: AT.input, color: AT.text, ...fieldStyle(obErrors.phone) }}
               />
               {phoneDigitsInfo(obPays) && (
-                <p className="text-[11px] mt-1" style={{ color: AT.muted }}>
+                <p className="text-[12px] mt-1" style={{ color: AT.muted }}>
                   {phoneDigitsInfo(obPays).dial} + {phoneDigitsInfo(obPays).national} {t(lang, "digitsHint")}
                 </p>
               )}
@@ -11058,7 +11079,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
                 <input autoComplete="off" value={obLockPin} onChange={(e) => setObLockPin(e.target.value.replace(/\D/g, "").slice(0, 4))} type={showObLockPin ? "text" : "password"} inputMode="numeric" placeholder="••••" maxLength={4} className="w-full border rounded-xl px-3 py-2.5 text-sm pr-10" style={{ background: AT.input, color: AT.text, ...fieldStyle(obErrors.lockPin) }} />
                 <button type="button" onClick={() => setShowObLockPin(!showObLockPin)} className="absolute right-2 top-1/2 -translate-y-1/2 text-xs" style={{ color: AT.muted }}>{showObLockPin ? "🙈" : "👁"}</button>
               </div>
-              <p className="text-[11px] mt-1.5" style={{ color: AT.muted }}>{t(lang, "lockPinHint")}</p>
+              <p className="text-[12px] mt-1.5" style={{ color: AT.muted }}>{t(lang, "lockPinHint")}</p>
             </div>
             <div className="mb-2">
               <label className="text-xs font-semibold block mb-1.5" style={{ color: AT.muted }}>{t(lang, "confirmLockPinPlaceholder")}</label>
@@ -11067,7 +11088,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
                 <button type="button" onClick={() => setShowObConfirmLockPin(!showObConfirmLockPin)} className="absolute right-2 top-1/2 -translate-y-1/2 text-xs" style={{ color: AT.muted }}>{showObConfirmLockPin ? "🙈" : "👁"}</button>
               </div>
             </div>
-            <p className="text-[11px] mt-2" style={{ color: AT.muted }}>{t(lang, "privacyNote")}</p>
+            <p className="text-[12px] mt-2" style={{ color: AT.muted }}>{t(lang, "privacyNote")}</p>
             {error && <p className="text-xs mt-2" style={{ color: CLAY }}>{error}</p>}
             <div className="flex gap-3 mt-5">
               <button onClick={obBack} className="flex-1 py-3 rounded-xl font-semibold text-sm border" style={{ borderColor: AT.border, color: AT.text }}>{t(lang, "backBtn")}</button>
@@ -11117,14 +11138,14 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
             <p className="text-xs mb-5" style={{ color: AT.muted }}>{t(lang, "obStep3Desc")}</p>
             <div className="py-3" style={{ borderTop: `1px solid ${AT.border}` }}>
               <div className="flex justify-between items-center mb-2">
-                <span className="text-[10px] font-bold uppercase tracking-wide" style={{ color: AT.muted }}>{t(lang, "recapYou")}</span>
+                <span className="text-[11px] font-bold uppercase tracking-wide" style={{ color: AT.muted }}>{t(lang, "recapYou")}</span>
                 <button onClick={() => setObStep(1)} className="text-xs font-bold" style={{ color: INDIGO }}>{t(lang, "editBtn")}</button>
               </div>
               <div className="flex justify-between text-sm py-1"><span style={{ color: AT.muted }}>{t(lang, "recapFullName")}</span><span className="font-semibold">{obPrenom} {obNom}</span></div>
             </div>
             <div className="py-3" style={{ borderTop: `1px solid ${AT.border}` }}>
               <div className="flex justify-between items-center mb-2">
-                <span className="text-[10px] font-bold uppercase tracking-wide" style={{ color: AT.muted }}>{t(lang, "recapShop")}</span>
+                <span className="text-[11px] font-bold uppercase tracking-wide" style={{ color: AT.muted }}>{t(lang, "recapShop")}</span>
                 <button onClick={() => setObStep(1)} className="text-xs font-bold" style={{ color: INDIGO }}>{t(lang, "editBtn")}</button>
               </div>
               <div className="flex justify-between text-sm py-1"><span style={{ color: AT.muted }}>{t(lang, "shopName")}</span><span className="font-semibold">{obShopName}</span></div>
@@ -11135,7 +11156,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
             {!isGoogleFlow && (
               <div className="py-3" style={{ borderTop: `1px solid ${AT.border}` }}>
                 <div className="flex justify-between items-center mb-2">
-                  <span className="text-[10px] font-bold uppercase tracking-wide" style={{ color: AT.muted }}>{t(lang, "recapAccount")}</span>
+                  <span className="text-[11px] font-bold uppercase tracking-wide" style={{ color: AT.muted }}>{t(lang, "recapAccount")}</span>
                   <button onClick={() => setObStep(3)} className="text-xs font-bold" style={{ color: INDIGO }}>{t(lang, "editBtn")}</button>
                 </div>
                 <div className="flex justify-between text-sm py-1"><span style={{ color: AT.muted }}>{t(lang, "emailLabel")}</span><span className="font-semibold">{obUsername}</span></div>
@@ -11162,7 +11183,7 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
                     <input autoComplete="off" value={obLockPin} onChange={(e) => setObLockPin(e.target.value.replace(/\D/g, "").slice(0, 4))} type={showObLockPin ? "text" : "password"} inputMode="numeric" placeholder="••••" maxLength={4} className="w-full border rounded-xl px-3 py-2.5 text-sm pr-10" style={{ background: AT.input, color: AT.text, ...fieldStyle(obErrors.lockPin) }} />
                     <button type="button" onClick={() => setShowObLockPin(!showObLockPin)} className="absolute right-2 top-1/2 -translate-y-1/2 text-xs" style={{ color: AT.muted }}>{showObLockPin ? "🙈" : "👁"}</button>
                   </div>
-                  <p className="text-[11px] mt-1.5" style={{ color: AT.muted }}>{t(lang, "lockPinHint")}</p>
+                  <p className="text-[12px] mt-1.5" style={{ color: AT.muted }}>{t(lang, "lockPinHint")}</p>
                 </div>
                 <div className="mb-2">
                   <label className="text-xs font-semibold block mb-1.5" style={{ color: AT.muted }}>{t(lang, "confirmLockPinPlaceholder")}</label>
@@ -11314,25 +11335,25 @@ function AdminPanel({ onLogout }) {
       {loading && <p className="text-sm text-gray-400">Chargement…</p>}
       {!loading && adminTab === "stats" && (
         <div className="space-y-4">
-          <p className="text-[11px] mb-1 rounded-lg p-2" style={{ background: "#fdf2df", color: CHARCOAL }}>
+          <p className="text-[12px] mb-1 rounded-lg p-2" style={{ background: "#fdf2df", color: CHARCOAL }}>
             🔒 Ces statistiques sont agrégées (comptages uniquement). Le stock, les ventes et la caisse de chaque boutique restent privés.
           </p>
           {/* Compteurs principaux */}
           <div className="grid grid-cols-2 gap-2.5">
             <div className="bg-white rounded-2xl p-3.5 shadow-sm">
-              <p className="text-[11px] font-semibold text-gray-500">Boutiques inscrites</p>
+              <p className="text-[12px] font-semibold text-gray-500">Boutiques inscrites</p>
               <p className="text-2xl font-bold mt-1" style={{ color: INDIGO }}>{stats.total}</p>
             </div>
             <div className="bg-white rounded-2xl p-3.5 shadow-sm">
-              <p className="text-[11px] font-semibold text-gray-500">Abonnements actifs</p>
+              <p className="text-[12px] font-semibold text-gray-500">Abonnements actifs</p>
               <p className="text-2xl font-bold mt-1" style={{ color: GREEN }}>{stats.active}</p>
             </div>
             <div className="bg-white rounded-2xl p-3.5 shadow-sm">
-              <p className="text-[11px] font-semibold text-gray-500">Nouvelles aujourd'hui</p>
+              <p className="text-[12px] font-semibold text-gray-500">Nouvelles aujourd'hui</p>
               <p className="text-2xl font-bold mt-1" style={{ color: OCHRE }}>{stats.newToday}</p>
             </div>
             <div className="bg-white rounded-2xl p-3.5 shadow-sm">
-              <p className="text-[11px] font-semibold text-gray-500">Nouvelles cette semaine</p>
+              <p className="text-[12px] font-semibold text-gray-500">Nouvelles cette semaine</p>
               <p className="text-2xl font-bold mt-1" style={{ color: OCHRE }}>{stats.newThisWeek}</p>
             </div>
           </div>
@@ -11442,7 +11463,7 @@ function AdminPanel({ onLogout }) {
           <p className="text-xs text-gray-500 mb-4">
             Après avoir reçu un paiement (Mobile Money / virement), prolonge l'abonnement de la boutique correspondante ici.
           </p>
-          <p className="text-[11px] mb-4 rounded-lg p-2" style={{ background: "#fdf2df", color: CHARCOAL }}>
+          <p className="text-[12px] mb-4 rounded-lg p-2" style={{ background: "#fdf2df", color: CHARCOAL }}>
             🔒 Cet espace ne montre que le nom de boutique et le statut d'abonnement. Le stock, les ventes et la caisse de chaque boutique restent privés — même toi, tu n'y as pas accès.
           </p>
           {shops.length === 0 && <p className="text-sm text-gray-400">Aucune boutique inscrite pour l'instant.</p>}
@@ -11457,7 +11478,7 @@ function AdminPanel({ onLogout }) {
                   <p className="font-semibold text-sm">{s.shopName}</p>
                   <p className="text-xs text-gray-500">@{s.username}</p>
                 </div>
-                <span className="text-[10px] font-bold px-2 py-1 rounded-full" style={{ background: active ? "#e5f0e8" : isNew ? "#fdf2df" : "#fbe9e2", color: active ? GREEN : isNew ? OCHRE : CLAY }}>
+                <span className="text-[11px] font-bold px-2 py-1 rounded-full" style={{ background: active ? "#e5f0e8" : isNew ? "#fdf2df" : "#fbe9e2", color: active ? GREEN : isNew ? OCHRE : CLAY }}>
                   {active ? "Payant · actif" : isNew ? "Gratuit" : "Gratuit (ex-payant expiré)"}
                 </span>
               </div>
@@ -11477,10 +11498,10 @@ function AdminPanel({ onLogout }) {
               </div>
               {resetFor === s.username && (
                 <div className="mt-2 p-3 rounded-lg" style={{ background: SAND }}>
-                  <p className="text-[11px] text-gray-500 mb-2">Nouveau code PIN pour {s.shopName}</p>
+                  <p className="text-[12px] text-gray-500 mb-2">Nouveau code PIN pour {s.shopName}</p>
                   <input autoComplete="off" type="password" placeholder="Nouveau code PIN" value={resetPin} onChange={(e) => setResetPin(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-2 bg-white" />
                   <input autoComplete="off" type="password" placeholder="Confirmer le code PIN" value={resetConfirm} onChange={(e) => setResetConfirm(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-2 bg-white" />
-                  {resetMsg && <p className="text-[11px] mb-2" style={{ color: resetMsg.startsWith("Nouveau code") ? GREEN : CLAY }}>{resetMsg}</p>}
+                  {resetMsg && <p className="text-[12px] mb-2" style={{ color: resetMsg.startsWith("Nouveau code") ? GREEN : CLAY }}>{resetMsg}</p>}
                   <button onClick={() => resetPassword(s.username)} className="w-full py-2 rounded-lg text-white font-semibold text-xs" style={{ background: INDIGO }}>Réinitialiser</button>
                 </div>
               )}
@@ -11571,7 +11592,7 @@ const KITCHEN_STATUS_STYLE = {
 function KitchenStatusBadge({ status, lang, darkMode }) {
   const s = KITCHEN_STATUS_STYLE[status] || KITCHEN_STATUS_STYLE.new;
   return (
-    <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold" style={{ background: darkMode ? s.bgDark : s.bg, color: darkMode ? s.fgDark : s.fg }}>
+    <span className="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-bold" style={{ background: darkMode ? s.bgDark : s.bg, color: darkMode ? s.fgDark : s.fg }}>
       {tx(lang, s.key)}
     </span>
   );
@@ -11645,12 +11666,12 @@ function KitchenBoard({ orders, lang, T, darkMode, isDesktop, now, canAct, onSet
         <div className="flex items-start justify-between gap-2 mb-1.5">
           <div className="min-w-0">
             <p className="text-base font-extrabold truncate" style={{ color: T.text }}>{o.num ? <span className="mr-1.5 px-1.5 py-0.5 rounded-md text-sm" style={{ background: "#0f172a", color: "white" }}>#{o.num}</span> : null}{o.label || "—"}</p>
-            <p className="text-[11px]" style={{ color: T.muted }}>
+            <p className="text-[12px]" style={{ color: T.muted }}>
               {o.addition && <span className="font-bold mr-1" style={{ color: darkMode ? "#fbbf24" : "#b45309" }}>➕ {tx(lang, "kitchenAddition")} ·</span>}
               {o.by ? tx(lang, "kitchenBy").replace("{name}", o.by) + " · " : ""}{new Date(created).toTimeString().slice(0, 5)}
             </p>
           </div>
-          <span className="shrink-0 text-[11px] font-bold px-2 py-0.5 rounded-full" style={{ background: late ? "#f43f5e" : (darkMode ? "rgba(255,255,255,0.08)" : "#f1f5f9"), color: late ? "white" : T.muted }}>
+          <span className="shrink-0 text-[12px] font-bold px-2 py-0.5 rounded-full" style={{ background: late ? "#f43f5e" : (darkMode ? "rgba(255,255,255,0.08)" : "#f1f5f9"), color: late ? "white" : T.muted }}>
             ⏱ {kitchenAgoText(lang, created, now)}
           </span>
         </div>
@@ -11684,7 +11705,7 @@ function KitchenBoard({ orders, lang, T, darkMode, isDesktop, now, canAct, onSet
         <div className="flex items-start justify-between gap-2">
           <div className="min-w-0">
             <p className="text-sm font-bold" style={{ color: T.text }}>🍳 {tx(lang, "kitchenTitle")}</p>
-            <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "kitchenSubtitle")}</p>
+            <p className="text-[12px]" style={{ color: T.muted }}>{tx(lang, "kitchenSubtitle")}</p>
           </div>
           {canManageDisplay && displayShopId && (
             <button onClick={() => setDisplayOpen((v) => !v)} className="shrink-0 text-xs font-bold px-3 py-1.5 rounded-xl" style={{ background: displayOpen ? "#0f172a" : (darkMode ? "rgba(255,255,255,0.08)" : "#f1f5f9"), color: displayOpen ? "white" : T.text }}>
@@ -11704,14 +11725,14 @@ function KitchenBoard({ orders, lang, T, darkMode, isDesktop, now, canAct, onSet
             {displayToken && (
               <>
                 <div>
-                  <p className="text-[11px] font-bold mb-1" style={{ color: T.muted }}>{tx(lang, "kdShowTitle")}</p>
+                  <p className="text-[12px] font-bold mb-1" style={{ color: T.muted }}>{tx(lang, "kdShowTitle")}</p>
                   <div className="grid grid-cols-2 gap-1 p-1 rounded-xl" style={{ background: darkMode ? "rgba(255,255,255,0.06)" : "#f1f5f9" }}>
                     {[["number", "kdShowNumber"], ["name", "kdShowName"]].map(([v, k]) => (
                       <button key={v} onClick={() => changeDisplayShow(v)} className="py-2 rounded-lg text-xs font-bold" style={{ background: displayShow === v ? T.card : "transparent", color: displayShow === v ? T.text : T.muted, boxShadow: displayShow === v ? "0 1px 4px rgba(0,0,0,0.12)" : "none" }}>{tx(lang, k)}</button>
                     ))}
                   </div>
                 </div>
-                <input readOnly value={displayUrl} onFocus={(e) => e.target.select()} className="w-full text-[11px] px-3 py-2 rounded-lg" style={{ background: darkMode ? "rgba(255,255,255,0.06)" : "#f8fafc", color: T.text, border: `1px solid ${T.border}` }} />
+                <input readOnly value={displayUrl} onFocus={(e) => e.target.select()} className="w-full text-[12px] px-3 py-2 rounded-lg" style={{ background: darkMode ? "rgba(255,255,255,0.06)" : "#f8fafc", color: T.text, border: `1px solid ${T.border}` }} />
                 <div className="grid grid-cols-2 gap-2">
                   <button onClick={copyDisplay} className="py-2.5 rounded-xl text-sm font-bold text-white" style={{ background: "linear-gradient(135deg, #2563eb, #1d4ed8)" }}>{tx(lang, "kdCopy")}</button>
                   <a href={displayUrl} target="_blank" rel="noopener noreferrer" className="py-2.5 rounded-xl text-sm font-bold text-center" style={{ background: darkMode ? "rgba(255,255,255,0.08)" : "#f1f5f9", color: T.text }}>{tx(lang, "kdOpen")}</a>
@@ -11738,7 +11759,7 @@ function KitchenBoard({ orders, lang, T, darkMode, isDesktop, now, canAct, onSet
           if (!isDesktop && list.length === 0) return null;
           return (
             <div key={col.status} className="space-y-2">
-              <p className="text-[11px] font-bold uppercase tracking-wide px-1" style={{ color: T.muted }}>{tx(lang, col.titleKey)} ({list.length})</p>
+              <p className="text-[12px] font-bold uppercase tracking-wide px-1" style={{ color: T.muted }}>{tx(lang, col.titleKey)} ({list.length})</p>
               {list.map((o) => card(o, col))}
             </div>
           );
@@ -11753,7 +11774,7 @@ function KitchenBoard({ orders, lang, T, darkMode, isDesktop, now, canAct, onSet
           {showServed && (
             <div className="mt-2 space-y-1">
               {served.map((o) => (
-                <p key={o.id} className="text-[11px]" style={{ color: T.muted }}>
+                <p key={o.id} className="text-[12px]" style={{ color: T.muted }}>
                   <b style={{ color: T.text }}>{o.num ? `#${o.num} ` : ""}{o.label || "—"}</b> · {new Date(kitchenCreatedMs(o)).toTimeString().slice(0, 5)} · {(o.items || []).map((it) => `${it.qty} × ${it.productName}`).join(", ")}
                 </p>
               ))}
@@ -12196,7 +12217,7 @@ function CalculatorTab({ T, darkMode, lang, products }) {
           <div className="flex items-center justify-between mb-2">
             <p className="text-xs font-bold" style={{ color: T.text }}>{t(lang, "calcHistoryTitle")}</p>
             {history.length > 0 && (
-              <button onClick={() => setHistory([])} className="text-[11px] font-semibold" style={{ color: "#e11d48" }}>
+              <button onClick={() => setHistory([])} className="text-[12px] font-semibold" style={{ color: "#e11d48" }}>
                 {t(lang, "calcHistoryClear")}
               </button>
             )}
@@ -12229,13 +12250,13 @@ function CalculatorTab({ T, darkMode, lang, products }) {
         style={{ background: T.card, height: 88, marginBottom: 8, border: darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" }}
       >
         {memory !== null && (
-          <span className="absolute top-2 left-3 text-[10px] font-bold" style={{ color: darkMode ? "#7fb2ff" : "#2563eb" }}>M</span>
+          <span className="absolute top-2 left-3 text-[11px] font-bold" style={{ color: darkMode ? "#7fb2ff" : "#2563eb" }}>M</span>
         )}
         {settingTaxRate && (
-          <span className="absolute top-2 right-3 text-[10px] font-bold" style={{ color: darkMode ? "#fbbf24" : "#b45309" }}>{t(lang, "calcSetPercent")}</span>
+          <span className="absolute top-2 right-3 text-[11px] font-bold" style={{ color: darkMode ? "#fbbf24" : "#b45309" }}>{t(lang, "calcSetPercent")}</span>
         )}
         {lastOperation && (
-          <span dir="ltr" className="text-[11px] font-semibold" style={{ color: T.muted, whiteSpace: "nowrap", overflow: "hidden", maxWidth: "100%", textAlign: "right", paddingLeft: 20 }}>
+          <span dir="ltr" className="text-[12px] font-semibold" style={{ color: T.muted, whiteSpace: "nowrap", overflow: "hidden", maxWidth: "100%", textAlign: "right", paddingLeft: 20 }}>
             {toDisplayDigits(lastOperation.length > 34 ? "…" + lastOperation.slice(-33) : lastOperation)}
           </span>
         )}
@@ -15898,7 +15919,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
             className="absolute right-0 mt-1.5 rounded-2xl overflow-hidden z-50"
             style={{ minWidth: 200, background: darkMode ? "#16161f" : "white", border: `1px solid ${T.border}`, boxShadow: "0 10px 30px rgba(0,0,0,0.2)" }}
           >
-            <p className="text-[11px] font-bold px-3.5 pt-3 pb-1.5" style={{ color: T.muted }}>{t(lang, "sortMenuTitle")}</p>
+            <p className="text-[12px] font-bold px-3.5 pt-3 pb-1.5" style={{ color: T.muted }}>{t(lang, "sortMenuTitle")}</p>
             {SORT_OPTIONS.map((opt) => (
               <button
                 key={opt.id}
@@ -17374,6 +17395,12 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     icon: <LogOut size={22} color={CLAY} />,
     onConfirm: () => revokeEmployeeDevice(emp.id),
   });
+  // 2026-12-31 : confirmation avant de supprimer un membre du personnel.
+  const askRemoveEmployee = (emp) => setConfirmModal({
+    title: tx(lang, "empRemoveTitle").replace("{name}", emp.name || ""),
+    message: tx(lang, "empRemoveBody"),
+    onConfirm: () => removeEmployee(emp.id),
+  });
   const removeEmployee = (...a) => guardSensitive(() => removeEmployeeNow(...a));
   const removeEmployeeNow = async (id) => {
     const { error } = await supabase.from("employees").delete().eq("id", id);
@@ -18114,7 +18141,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // ventes faites entre le comptage d'un produit et la validation.
   const ARW = lang === "ar" || lang === "ur" ? "←" : "→";
   // Aperçu lisible d'une date saisie (le champ date du téléphone suit parfois le format américain).
-  const datePreview = (v) => (v ? <p className="text-[11px] font-semibold -mt-1 mb-2" style={{ color: T.muted }}>📅 {fullDateLong(v + "T12:00:00")}</p> : null);
+  const datePreview = (v) => (v ? <p className="text-[12px] font-semibold -mt-1 mb-2" style={{ color: T.muted }}>📅 {fullDateLong(v + "T12:00:00")}</p> : null);
   const expiredQtyOf = (p) => { if (hasNoOwnStock(p)) return 0; const f = fefoInfo(p, localDayKey(new Date())); return f ? f.expiredQty : 0; };
   const invUnitQty = (p) => (p.sellByUnit ? (Number(p.quantity) || 0) * (p.unitsPerPack || 1) + (Number(p.looseUnits) || 0) : Number(p.quantity) || 0);
   const invUnitCost = (p) => { const c = p.costPrice != null && p.costPrice !== "" ? Number(p.costPrice) || 0 : Number(p.price) || 0; return p.sellByUnit ? c / (p.unitsPerPack || 1) : c; };
@@ -22209,7 +22236,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   const isActive = expiresAt && new Date(expiresAt) > new Date();
   const T = darkMode
     ? { bg: "#0a0a14", card: "#16161f", text: "#eceef5", muted: "#c4c7da", input: "#1f1f2c", nav: "#12121a", border: "#2a2a3a", accent: "#8B85F2" }
-    : { bg: "#ffffff", card: "white", text: "#0f172a", muted: "#64748b", input: "#f1f5f9", nav: "white", border: "#e5e7eb", accent: INDIGO };
+    : { bg: "#F4F6FA", card: "white", text: "#0f172a", muted: "#475569", input: "#f1f5f9", nav: "white", border: "#e2e8f0", accent: INDIGO };
   const todaySales = sales.filter((s) => dayKeyOf(s.date) === todayKey());
   const todayTotal = todaySales.reduce((sum, s) => sum + s.total, 0);
   const yesterdayKeyStr = dayKeyOf(new Date(Date.now() - 86400000));
@@ -23533,7 +23560,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             <p className={`${grid ? "text-sm" : "text-base"} font-bold truncate`} style={{ color: T.text }}>{first.groupName || first.name}</p>
             <p className="text-xs" style={{ color: T.muted }}>{priceRangeLabel(row.members)}</p>
             {productPriceTiers(first).length > 0 && (
-              <p className="text-[10px] font-semibold" style={{ color: darkMode ? "#4ade80" : "#15803d" }}>
+              <p className="text-[11px] font-semibold" style={{ color: darkMode ? "#4ade80" : "#15803d" }}>
                 {productPriceTiers(first).map((x) => `${tx(lang, "tierName_" + x.kind)} ${fcfa(x.price)}${x.min > 0 ? " " + tx(lang, "tierFromN").replace("{n}", localizedQty(x.min)) : ""}`).join(" · ")}
               </p>
             )}
@@ -23834,9 +23861,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             {!sidebarCollapsed && (
             <div className="min-w-0">
               <p className="text-white font-bold text-sm truncate">{shops.find((s) => s.id === (blobShopId || activeShopId))?.name || shopName}</p>
-              <p className="text-[10px]" style={{ color: "rgba(255,255,255,0.6)" }}>{t(lang, "appName")}</p>
+              <p className="text-[11px]" style={{ color: "rgba(255,255,255,0.6)" }}>{t(lang, "appName")}</p>
               {(hasFeatureAccess("multiShop") || shops.length > 1) && (!activeEmployee || (hasFeatureAccess("supervisorRole") && activeEmployee.role === "superviseur")) && (
-                <button onClick={() => setShowShopSwitcher(true)} className="text-[10px] underline mt-0.5" style={{ color: "rgba(255,255,255,0.75)" }}>
+                <button onClick={() => setShowShopSwitcher(true)} className="text-[11px] underline mt-0.5" style={{ color: "rgba(255,255,255,0.75)" }}>
                   {t(lang, "switchShopBtn")}
                 </button>
               )}
@@ -23963,7 +23990,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <h1 className="text-lg font-bold tracking-tight">{shops.find((s) => s.id === (blobShopId || activeShopId))?.name || shopName}</h1>
               {expiresAt && currentPlan !== "free" && <span className="text-xs opacity-80">{t(lang, "subscriptionUntil")} {fullDate(expiresAt)}</span>}
               {(hasFeatureAccess("multiShop") || shops.length > 1) && (!activeEmployee || (hasFeatureAccess("supervisorRole") && activeEmployee.role === "superviseur")) && (
-                <button onClick={() => setShowShopSwitcher(true)} className="block text-[11px] underline mt-0.5 opacity-90">
+                <button onClick={() => setShowShopSwitcher(true)} className="block text-[12px] underline mt-0.5 opacity-90">
                   {t(lang, "switchShopBtn")}
                 </button>
               )}
@@ -23996,7 +24023,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             </div>
             <SavedBadge saving={saving} isOnline={isOnline} pendingCount={pendingCount} lang={lang} />
             {simOffline && (
-              <button onClick={() => { setSimulatedOffline(false); setSimOffline(false); }} className="text-[10px] font-bold px-1.5 py-0.5 rounded" style={{ background: "#e11d48", color: "white", border: "none" }}>📴 TEST hors ligne ✕</button>
+              <button onClick={() => { setSimulatedOffline(false); setSimOffline(false); }} className="text-[11px] font-bold px-1.5 py-0.5 rounded" style={{ background: "#e11d48", color: "white", border: "none" }}>📴 TEST hors ligne ✕</button>
             )}
           </div>
         </div>
@@ -24039,9 +24066,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
         <div className="mx-4 mt-3 rounded-xl p-3 flex items-center gap-3" style={{ background: darkMode ? "#3a2c10" : "#fff4e0", border: darkMode ? "1px solid #7a5a1c" : "1px solid #f5c26b" }}>
           <div className="flex-1 min-w-0">
             <p className="text-xs font-bold" style={{ color: darkMode ? "#fbbf24" : "#b45309" }}>👀 {t(lang, "demoMode")}</p>
-            <p className="text-[11px] mt-0.5" style={{ color: darkMode ? "#fcd9a0" : "#92400e" }}>{tx(lang, "demoBannerDesc")}</p>
+            <p className="text-[12px] mt-0.5" style={{ color: darkMode ? "#fcd9a0" : "#92400e" }}>{tx(lang, "demoBannerDesc")}</p>
           </div>
-          <button onClick={() => onLogout()} className="flex-shrink-0 px-3 py-2 rounded-lg text-[11px] font-bold text-white" style={{ background: "#d97706", maxWidth: isDesktop ? "none" : 150, whiteSpace: isDesktop ? "nowrap" : "normal", lineHeight: 1.2 }}>{tx(lang, "demoCreateCta")}</button>
+          <button onClick={() => onLogout()} className="flex-shrink-0 px-3 py-2 rounded-lg text-[12px] font-bold text-white" style={{ background: "#d97706", maxWidth: isDesktop ? "none" : 150, whiteSpace: isDesktop ? "nowrap" : "normal", lineHeight: 1.2 }}>{tx(lang, "demoCreateCta")}</button>
         </div>
       )}
       {serialScan && typeof document !== "undefined" && createPortal(
@@ -24146,7 +24173,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             )}
             <div className="px-1 mb-1" style={{ columnSpan: "all" }}>
               <p className="font-black" style={{ fontSize: 17, color: T.text }}>👋 {tx(lang, "debtReminderGreeting")}, {activeEmployee && activeEmployee.name ? activeEmployee.name : (shopName || PRIVACY_APP_NAME)}</p>
-              <p className="text-[11px]" style={{ color: T.text }}>
+              <p className="text-[12px]" style={{ color: T.text }}>
                 {fullDateLong()}
               </p>
             </div>
@@ -24164,7 +24191,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <div className="flex items-start justify-between gap-2">
                     <div>
                       <p className="text-sm font-extrabold" style={{ color: T.text }}>🚀 {tx(lang, "fdTitle")}</p>
-                      <p className="text-[11px] mt-0.5" style={{ color: T.muted }}>{tx(lang, "fdProgress").replace("{n}", localizedNumber(doneCount)).replace("{s}", localizedNumber(missions.length))}</p>
+                      <p className="text-[12px] mt-0.5" style={{ color: T.muted }}>{tx(lang, "fdProgress").replace("{n}", localizedNumber(doneCount)).replace("{s}", localizedNumber(missions.length))}</p>
                     </div>
                     <button onClick={hide} aria-label={tx(lang, "fdHide")} className="flex-shrink-0" style={{ color: T.muted }}><X size={16} /></button>
                   </div>
@@ -24220,7 +24247,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <div key={p.id + b.id} className="flex items-center justify-between gap-3 py-2.5" style={{ borderBottom: `1px solid ${T.border}` }}>
                         <div className="min-w-0">
                           <p className="text-sm font-bold truncate" style={{ color: T.text }}>{p.name} <span style={{ color: T.muted, fontWeight: 600 }}>×{localizedQty ? localizedQty(b.remaining) : localizedNumber(b.remaining)}</span></p>
-                          <p className="text-[11px] font-semibold" style={{ color: expired ? (darkMode ? "#fda4af" : "#e11d48") : (darkMode ? "#f0c869" : "#b45309") }}>{tx(lang, expired ? "expExpired" : "expSoon").replace("{date}", fullDate(b.date + "T12:00:00"))}</p>
+                          <p className="text-[12px] font-semibold" style={{ color: expired ? (darkMode ? "#fda4af" : "#e11d48") : (darkMode ? "#f0c869" : "#b45309") }}>{tx(lang, expired ? "expExpired" : "expSoon").replace("{date}", fullDate(b.date + "T12:00:00"))}</p>
                         </div>
                         {expired && hasPermission("editStock") && (
                           <button type="button" onClick={() => discardExpired(p.id)} className="shrink-0 px-3 py-2 rounded-xl text-xs font-bold text-white" style={{ background: "#e11d48" }}>🗑️ {tx(lang, "expDiscardBtn")}</button>
@@ -24240,7 +24267,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <p className="font-black tracking-tight" style={{ fontSize: 24, color: darkMode ? "#7fb2ff" : INDIGO, letterSpacing: -0.8, marginTop: 1 }}>{fcfa(todayTotal)}</p>
                     {salesVsYesterdayPct !== null && (
                       <span
-                        className="text-[10px] font-bold px-1.5 py-0.5 rounded-full"
+                        className="text-[11px] font-bold px-1.5 py-0.5 rounded-full"
                         style={{
                           color: darkMode ? (salesVsYesterdayPct >= 0 ? "#86efac" : "#fca5a5") : (salesVsYesterdayPct >= 0 ? "#16a34a" : "#dc2626"),
                           background: darkMode ? (salesVsYesterdayPct >= 0 ? "rgba(34,197,94,0.16)" : "rgba(239,68,68,0.18)") : (salesVsYesterdayPct >= 0 ? "#dcfce7" : "#fee2e2"),
@@ -24250,7 +24277,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       </span>
                     )}
                   </div>
-                  <p className="text-[10px] mt-0.5" style={{ color: T.muted }}>{localizedNumber(Math.round(todaySales.reduce((n, s) => n + (Number(s.qty) || 0), 0) * 100) / 100)} {t(lang, "articlesSold")}</p>
+                  <p className="text-[11px] mt-0.5" style={{ color: T.muted }}>{localizedNumber(Math.round(todaySales.reduce((n, s) => n + (Number(s.qty) || 0), 0) * 100) / 100)} {t(lang, "articlesSold")}</p>
                 </div>
                 {usualDay ? (() => {
                   // Anneau de progression vers une journée habituelle (plein et vert à 100 %).
@@ -24273,7 +24300,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 )}
               </div>
               {usualDay && (
-                <p className="text-[10px] px-4 -mt-1.5 pb-2.5" style={{ color: T.muted }}>
+                <p className="text-[11px] px-4 -mt-1.5 pb-2.5" style={{ color: T.muted }}>
                   <span className="font-bold" style={{ color: usualDay.pct >= 100 ? "#16a34a" : T.text }}>{tx(lang, "homeUsualDay").replace("{pct}", localizedNumber(usualDay.pct) + " %")}</span> · ≈ {fcfa(Math.round(usualDay.avg))}
                 </p>
               )}
@@ -24294,10 +24321,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   </div>
                   <div className="flex" style={{ gap: 6, marginTop: 3 }}>
                     {week7.map((d, i) => (
-                      <span key={d.day} className="flex-1 text-center text-[9px]" style={{ color: i === 6 ? T.text : T.muted, fontWeight: i === 6 ? 800 : 500 }}>{fmtDateCached(parseDayOrIso(d.day), { weekday: "narrow" }, "date")}</span>
+                      <span key={d.day} className="flex-1 text-center text-[10px]" style={{ color: i === 6 ? T.text : T.muted, fontWeight: i === 6 ? 800 : 500 }}>{fmtDateCached(parseDayOrIso(d.day), { weekday: "narrow" }, "date")}</span>
                     ))}
                   </div>
-                  <p className="text-[10px] mt-1.5" dir="auto" style={{ color: T.muted }}>
+                  <p className="text-[11px] mt-1.5" dir="auto" style={{ color: T.muted }}>
                     {homeBarSel && week7.find((d) => d.day === homeBarSel)
                       ? <><span className="font-bold" style={{ color: T.text }}>{fullDate(homeBarSel)}</span> · {fcfa(week7.find((d) => d.day === homeBarSel).total)}</>
                       : tx(lang, "homeLast7")}
@@ -24322,16 +24349,16 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     >
                       {maskAmount(fcfa(todayProfit.net))}
                     </p>
-                    <p className="text-[10px] mt-1" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "cashProfitNote")}</p>
-                    {todayProfit.coverage < 100 && <p className="text-[10px] mt-0.5 font-semibold" style={{ color: darkMode ? "#f0c869" : "#b45309", lineHeight: 1.35 }}>{tx(lang, "profitCoverage").replace("{p}", localizedNumber(todayProfit.coverage))}</p>}
+                    <p className="text-[11px] mt-1" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "cashProfitNote")}</p>
+                    {todayProfit.coverage < 100 && <p className="text-[11px] mt-0.5 font-semibold" style={{ color: darkMode ? "#f0c869" : "#b45309", lineHeight: 1.35 }}>{tx(lang, "profitCoverage").replace("{p}", localizedNumber(todayProfit.coverage))}</p>}
                   </>
                 ) : (
-                  <p className="text-[11px] mt-1.5" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "cashProfitNoCost")}</p>
+                  <p className="text-[12px] mt-1.5" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "cashProfitNoCost")}</p>
                 )}
                 {(todayProfit.rev > 0 || todayProfit.exp > 0) && (todayProfit.coverage < 100 || todayProfit.costed === 0) && (
                   <div className="mt-2 pt-2" style={{ borderTop: `1px solid ${T.border}` }}>
-                    <p className="text-[11px] font-bold" style={{ color: T.text }}>{tx(lang, "dayRest")} : <span style={{ color: amountsHidden ? T.muted : (todayProfit.rest < 0 ? CLAY : (darkMode ? "#8fd6a3" : "#16a34a")) }}>{maskAmount(fcfa(todayProfit.rest))}</span></p>
-                    <p className="text-[10px] mt-0.5" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "dayRestHint")}</p>
+                    <p className="text-[12px] font-bold" style={{ color: T.text }}>{tx(lang, "dayRest")} : <span style={{ color: amountsHidden ? T.muted : (todayProfit.rest < 0 ? CLAY : (darkMode ? "#8fd6a3" : "#16a34a")) }}>{maskAmount(fcfa(todayProfit.rest))}</span></p>
+                    <p className="text-[11px] mt-0.5" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "dayRestHint")}</p>
                   </div>
                 )}
               </div>
@@ -24370,7 +24397,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         <span className="text-xs font-black" style={{ color: T.muted, width: 14 }}>{i + 1}</span>
                         <span className="text-xs font-semibold" style={{ color: T.text }}>{name}</span>
                       </div>
-                      <span className="text-[11px] font-bold" style={{ color: T.muted }}>{tx(lang, "aiLocalSoldUnits").replace("{n}", localizedQty(qty))}</span>
+                      <span className="text-[12px] font-bold" style={{ color: T.muted }}>{tx(lang, "aiLocalSoldUnits").replace("{n}", localizedQty(qty))}</span>
                     </div>
                   ))}
                 </div>
@@ -24379,11 +24406,11 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             {overpaidDebts.length > 0 && (!activeEmployee || hasPermission("editDebts")) && (
               <div className="rounded-2xl p-3.5" style={{ background: T.card, border: `1px solid ${darkMode ? "rgba(225,29,72,0.4)" : "#fecdd3"}` }}>
                 <p className="text-sm font-extrabold mb-1" style={{ color: darkMode ? "#fda4af" : "#e11d48" }}>⚠️ {tx(lang, "overpaidTitle")}</p>
-                <p className="text-[11px] mb-2" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "overpaidHint")}</p>
+                <p className="text-[12px] mb-2" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "overpaidHint")}</p>
                 {overpaidDebts.map((d) => (
                   <div key={d.id} className="flex items-center justify-between gap-2 py-1">
                     <span className="text-xs font-semibold min-w-0 truncate" style={{ color: T.text }}>{d.customer} · {fcfa((d.paidAmount || 0) - (d.amount || 0))}</span>
-                    <button type="button" onClick={() => ackOverpaid(d.id)} className="shrink-0 text-[11px] font-bold px-2.5 py-1 rounded-lg" style={{ background: darkMode ? "rgba(255,255,255,0.08)" : "#f1f5f9", color: T.text }}>{tx(lang, "overpaidAck")}</button>
+                    <button type="button" onClick={() => ackOverpaid(d.id)} className="shrink-0 text-[12px] font-bold px-2.5 py-1 rounded-lg" style={{ background: darkMode ? "rgba(255,255,255,0.08)" : "#f1f5f9", color: T.text }}>{tx(lang, "overpaidAck")}</button>
                   </div>
                 ))}
               </div>
@@ -24403,7 +24430,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {lowStock.some((p) => p.quantity < 0) && (
                     // Stock négatif : vendu plus que le stock enregistré (souvent deux téléphones
                     // hors ligne qui ont vendu la même dernière unité, ou une livraison pas saisie).
-                    <p className="text-[11px] font-semibold mb-1" style={{ color: darkMode ? "#fda4af" : "#e11d48", lineHeight: 1.35 }}>{tx(lang, "negStockHint")}</p>
+                    <p className="text-[12px] font-semibold mb-1" style={{ color: darkMode ? "#fda4af" : "#e11d48", lineHeight: 1.35 }}>{tx(lang, "negStockHint")}</p>
                   )}
                   {/* Liste numérotée : n° · nom du produit · pastille de quantité (rouge = épuisé, orange = critique) */}
                   <div className="mt-1">
@@ -24414,7 +24441,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       const badgeColor = isOut ? (darkMode ? "#fda4af" : "#e11d48") : isCritical ? (darkMode ? "#f0c869" : "#c2410c") : (darkMode ? "#f0c869" : "#a16207");
                       return (
                         <div key={p.id} className="flex items-center gap-2.5 py-1.5" style={{ borderTop: idx === 0 ? "none" : `1px solid ${T.border}` }}>
-                          <span className="flex items-center justify-center text-[10px] font-extrabold flex-shrink-0" style={{ width: 20, height: 20, borderRadius: 10, background: darkMode ? "rgba(255,255,255,0.08)" : "#f3f4f6", color: T.muted }}>{localizedNumber(idx + 1)}</span>
+                          <span className="flex items-center justify-center text-[11px] font-extrabold flex-shrink-0" style={{ width: 20, height: 20, borderRadius: 10, background: darkMode ? "rgba(255,255,255,0.08)" : "#f3f4f6", color: T.muted }}>{localizedNumber(idx + 1)}</span>
                           <span className="text-xs font-semibold min-w-0 flex-1 truncate" style={{ color: T.text }}>{p.name}</span>
                           <span className="text-xs font-extrabold flex-shrink-0 px-2 py-0.5 rounded-full" style={{ background: badgeBg, color: badgeColor, minWidth: 30, textAlign: "center" }}>{localizedNumber(p.quantity)}</span>
                         </div>
@@ -24446,13 +24473,13 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       restockForecast.forEach((p) => lines.push("• " + p.name + " × " + localizedNumber(p.suggestedReorder) + (p.sellByMeasure && p.measureUnit ? " " + p.measureUnit : "")));
                       window.open("https://wa.me/?text=" + encodeURIComponent(lines.join("\n")), "_blank");
                     }}
-                    className="flex items-center gap-1 text-[10px] font-bold px-2.5 py-1 rounded-full flex-shrink-0 active:scale-95 transition-transform"
+                    className="flex items-center gap-1 text-[11px] font-bold px-2.5 py-1 rounded-full flex-shrink-0 active:scale-95 transition-transform"
                     style={{ background: "#15803d", color: "white", border: "none" }}
                   >
                     <MessageSquare size={11} /> {tx(lang, "reorderShareBtn")}
                   </button>
                 </div>
-                <button onClick={openShopList} className="text-[10px] font-bold mb-1" style={{ color: darkMode ? "#7fb2ff" : INDIGO, background: "transparent", border: "none", padding: 0 }}>🛒 {tx(lang, "shopListOpenFull")}</button>
+                <button onClick={openShopList} className="text-[11px] font-bold mb-1" style={{ color: darkMode ? "#7fb2ff" : INDIGO, background: "transparent", border: "none", padding: 0 }}>🛒 {tx(lang, "shopListOpenFull")}</button>
                 {restockForecast.map((p, idx) => {
                   const days = Math.max(0, Math.round(p.daysLeft));
                   const urgent = days <= 3;
@@ -24460,9 +24487,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <div key={p.id} className="flex items-center justify-between gap-2 py-1.5" style={{ borderTop: idx === 0 ? "none" : `1px solid ${T.border}` }}>
                       <div className="min-w-0">
                         <p className="text-xs font-semibold truncate" style={{ color: T.text }}>{p.name}</p>
-                        <p className="text-[10px]" style={{ color: T.muted }}>{t(lang, "suggestedOrder")} <span className="font-bold" style={{ color: darkMode ? "#7fb2ff" : INDIGO }}>{localizedNumber(p.suggestedReorder)}</span></p>
+                        <p className="text-[11px]" style={{ color: T.muted }}>{t(lang, "suggestedOrder")} <span className="font-bold" style={{ color: darkMode ? "#7fb2ff" : INDIGO }}>{localizedNumber(p.suggestedReorder)}</span></p>
                       </div>
-                      <span className="text-[10px] font-extrabold flex-shrink-0 px-2 py-0.5 rounded-full" style={{ background: urgent ? (darkMode ? "rgba(225,29,72,0.25)" : "#ffe4e6") : (darkMode ? "rgba(212,160,23,0.25)" : "#ffedd5"), color: urgent ? (darkMode ? "#fda4af" : "#e11d48") : (darkMode ? "#f0c869" : "#c2410c") }}>
+                      <span className="text-[11px] font-extrabold flex-shrink-0 px-2 py-0.5 rounded-full" style={{ background: urgent ? (darkMode ? "rgba(225,29,72,0.25)" : "#ffe4e6") : (darkMode ? "rgba(212,160,23,0.25)" : "#ffedd5"), color: urgent ? (darkMode ? "#fda4af" : "#e11d48") : (darkMode ? "#f0c869" : "#c2410c") }}>
                         {localizedNumber(days)} {t(lang, "daysLeft")}
                       </span>
                     </div>
@@ -24500,7 +24527,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 ))}
               </div>
               {eKind === "withdrawal" && (
-                <p className="text-[11px] mb-2 rounded-lg p-2" style={{ background: T.input, color: T.muted }}>{tx(lang, "cashOutKindHint")}</p>
+                <p className="text-[12px] mb-2 rounded-lg p-2" style={{ background: T.input, color: T.muted }}>{tx(lang, "cashOutKindHint")}</p>
               )}
               {/* Payé en espèces (sort du tiroir) ou par Mobile Money (ne touche pas au tiroir). */}
               <div className="flex gap-1.5 mb-2">
@@ -24524,7 +24551,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <button onClick={() => setShowEditFund(false)}><X size={18} /></button>
               </div>
               <p className="text-xs mb-2" style={{ color: T.muted }}>{t(lang, "fundExplain")}</p>
-              <p className="text-[11px] mb-3 rounded-lg p-2 font-medium" style={{ background: darkMode ? "rgba(52,211,153,0.15)" : "#ecfdf5", color: darkMode ? "#6ee7b7" : "#065f46", border: `1px solid ${darkMode ? "rgba(52,211,153,0.3)" : "#a7f3d0"}` }}>{t(lang, "fundPrivate")}</p>
+              <p className="text-[12px] mb-3 rounded-lg p-2 font-medium" style={{ background: darkMode ? "rgba(52,211,153,0.15)" : "#ecfdf5", color: darkMode ? "#6ee7b7" : "#065f46", border: `1px solid ${darkMode ? "rgba(52,211,153,0.3)" : "#a7f3d0"}` }}>{t(lang, "fundPrivate")}</p>
               <input autoComplete="off" placeholder={t(lang, "amountInCash")} type="number" value={fundInput} onChange={(e) => setFundInput(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
               <button onClick={saveFund} className="w-full py-3 rounded-lg text-white font-semibold text-sm" style={{ background: INDIGO }}>{t(lang, "save")}</button>
             </div>
@@ -24564,7 +24591,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <div className="rounded flex items-center justify-center flex-shrink-0" style={{ width: 18, height: 18, marginTop: 1, border: `1.5px solid ${countAdjust ? INDIGO : T.border}`, background: countAdjust ? INDIGO : "transparent" }}>
                       {countAdjust && <Check size={12} color="white" />}
                     </div>
-                    <span className="text-[11px] leading-snug" style={{ color: T.muted }}>{tx(lang, "cashCountAdjust")}</span>
+                    <span className="text-[12px] leading-snug" style={{ color: T.muted }}>{tx(lang, "cashCountAdjust")}</span>
                   </button>
                 )}
                 <button onClick={saveCashCount} disabled={!hasCount} className="w-full py-3 rounded-lg text-white font-semibold text-sm" style={{ background: hasCount ? INDIGO : T.border, opacity: hasCount ? 1 : 0.7 }}>{t(lang, "save")}</button>
@@ -24586,7 +24613,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
           // quelque chose — sinon il suffit de recopier le chiffre affiché.
           const blind = !!activeEmployee;
           const line = (label, value, opts = {}) => (
-            <div className="flex items-center justify-between text-[11px] py-0.5">
+            <div className="flex items-center justify-between text-[12px] py-0.5">
               <span style={{ color: T.muted }}>{label}</span>
               <span className="font-bold" style={{ color: opts.color || T.text }}>{opts.sign && value > 0 ? "+" : ""}{fcfa(value)}</span>
             </div>
@@ -24598,7 +24625,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <h3 className="font-bold text-sm">{tx(lang, "zModalTitle")}</h3>
                   <button onClick={() => { setShowCloseDay(false); setCloseCountInput(""); setCloseCarryInput(""); }}><X size={18} /></button>
                 </div>
-                <p className="text-[11px] mb-3" style={{ color: T.muted }}>{tx(lang, "zModalIntro")}</p>
+                <p className="text-[12px] mb-3" style={{ color: T.muted }}>{tx(lang, "zModalIntro")}</p>
                 {!blind && (
                   <div className="rounded-xl p-2.5 mb-3" style={{ background: T.input }}>
                     {line(tx(lang, "zOpeningBalance"), sessionSummary.openingBalance)}
@@ -24624,9 +24651,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   </div>
                 )}
                 <input autoComplete="off" placeholder={tx(lang, "zCarried")} type="number" inputMode="decimal" value={closeCarryInput} onChange={(e) => setCloseCarryInput(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-1" style={{ background: T.input, color: T.text, borderColor: T.border }} />
-                <p className="text-[10px] mb-2" style={{ color: T.muted }}>{tx(lang, "zCarriedHint")}</p>
+                <p className="text-[11px] mb-2" style={{ color: T.muted }}>{tx(lang, "zCarriedHint")}</p>
                 {hasCount && deposited > 0 && (
-                  <div className="flex items-center justify-between text-[11px] rounded-lg p-2 mb-3" style={{ background: T.input }}>
+                  <div className="flex items-center justify-between text-[12px] rounded-lg p-2 mb-3" style={{ background: T.input }}>
                     <span style={{ color: T.muted }}>{tx(lang, "zDeposited")}</span>
                     <span className="font-bold">{fcfa(deposited)}</span>
                   </div>
@@ -24657,7 +24684,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <input autoComplete="off" autoFocus placeholder={`${tx(lang, "measureQtyPlaceholder")} (${p.measureUnit || ""})`} type="number" inputMode="decimal" step="any" value={measureQty} onChange={(e) => { setMeasureQty(e.target.value); setMeasureAmount(""); }} className="w-full border rounded-lg px-3 py-2 text-base mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                 {p.price > 0 && (
                   <>
-                    <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "measureByAmountLabel")} ({CURRENT_CURRENCY.symbol})</label>
+                    <label className="text-[12px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "measureByAmountLabel")} ({CURRENT_CURRENCY.symbol})</label>
                     <input autoComplete="off" type="number" inputMode="decimal" step="any" value={measureAmount} onChange={(e) => {
                       const raw = e.target.value;
                       setMeasureAmount(raw);
@@ -24702,18 +24729,18 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <p className="text-xs mb-3" style={{ color: T.muted }}>{p.name}</p>
                 {remaining > 0 && (
                   <div className="rounded-xl p-2.5 mb-3" style={{ background: darkMode ? "rgba(184,86,47,0.15)" : "#fef2f2" }}>
-                    <div className="flex items-center justify-between text-[11px]">
+                    <div className="flex items-center justify-between text-[12px]">
                       <span style={{ color: T.muted }}>{tx(lang, "bakeUnsoldToLog")}</span>
                       <span className="font-extrabold" style={{ color: CLAY }}>{localizedNumber(remaining)}</span>
                     </div>
-                    <div className="flex items-center justify-between text-[11px] mt-1">
+                    <div className="flex items-center justify-between text-[12px] mt-1">
                       <span style={{ color: T.muted }}>{tx(lang, "bakeLossValue")}</span>
                       <span className="font-bold" style={{ color: CLAY }}>{maskAmount(fcfa(remaining * unitCost))}</span>
                     </div>
                   </div>
                 )}
                 <input autoComplete="off" placeholder={tx(lang, "bakeProductionPlaceholder")} type="number" inputMode="numeric" value={newDayQty} onChange={(e) => setNewDayQty(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-1" style={{ background: T.input, color: T.text, borderColor: T.border }} />
-                <p className="text-[10px] mb-3" style={{ color: T.muted }}>{tx(lang, "bakeProductionHint")}</p>
+                <p className="text-[11px] mb-3" style={{ color: T.muted }}>{tx(lang, "bakeProductionHint")}</p>
                 <button onClick={() => startNewDay(newDayTarget, newDayQty)} className="w-full py-3 rounded-lg text-white font-semibold text-sm" style={{ background: INDIGO }}>{tx(lang, "startNewDayBtn")}</button>
               </div>
             </div>
@@ -24729,7 +24756,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <p className="text-xs mb-3" style={{ color: T.muted }}>{tx(lang, "qtyChangeLine").replace("{from}", localizedQty(qtyChangePrompt.from)).replace("{to}", localizedQty(qtyChangePrompt.to))}</p>
               <div className="flex flex-wrap gap-1.5 mb-4">
                 {(qtyChangePrompt.to > qtyChangePrompt.from ? ["restock", "adjust"] : ["adjust", ...LOSS_REASONS]).map((r) => (
-                  <button key={r} onClick={() => setQtyChangeReason(r)} className="px-2.5 py-1.5 rounded-full text-[11px] font-bold" style={{ background: qtyChangeReason === r ? INDIGO : T.input, color: qtyChangeReason === r ? "white" : T.text }}>
+                  <button key={r} onClick={() => setQtyChangeReason(r)} className="px-2.5 py-1.5 rounded-full text-[12px] font-bold" style={{ background: qtyChangeReason === r ? INDIGO : T.input, color: qtyChangeReason === r ? "white" : T.text }}>
                     {tx(lang, "removeReason_" + r)}
                   </button>
                 ))}
@@ -24754,7 +24781,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <input autoComplete="off" autoFocus inputMode="decimal" type="number" value={removeStockQty} onChange={(e) => setRemoveStockQty(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                 <div className="flex flex-wrap gap-1.5 mb-4">
                   {["adjust", ...LOSS_REASONS].map((r) => (
-                    <button key={r} onClick={() => setRemoveStockReason(r)} className="px-2.5 py-1.5 rounded-full text-[11px] font-bold" style={{ background: removeStockReason === r ? INDIGO : T.input, color: removeStockReason === r ? "white" : T.text }}>
+                    <button key={r} onClick={() => setRemoveStockReason(r)} className="px-2.5 py-1.5 rounded-full text-[12px] font-bold" style={{ background: removeStockReason === r ? INDIGO : T.input, color: removeStockReason === r ? "white" : T.text }}>
                       {tx(lang, "removeReason_" + r)}
                     </button>
                   ))}
@@ -24783,7 +24810,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <input autoComplete="off" autoFocus type="text" inputMode="decimal" value={produceQty} onChange={(e) => { setProduceQty(e.target.value.replace(/[^0-9.,]/g, "").slice(0, 7)); setProduceError(""); }} className="w-full border rounded-lg px-3 py-2 text-lg font-bold text-center mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                 {uses.length > 0 && (
                   <div className="rounded-lg p-2.5 mb-3" style={{ background: T.input }}>
-                    <p className="text-[11px] font-semibold mb-1" style={{ color: T.muted }}>{tx(lang, "produceUses")}</p>
+                    <p className="text-[12px] font-semibold mb-1" style={{ color: T.muted }}>{tx(lang, "produceUses")}</p>
                     {uses.map((u) => { const c = products.find((x) => x.id === u.id); const lbl = c ? (c.sellByUnit ? t(lang, "sellUnit") : (c.sellByMeasure && c.measureUnit) || "") : ""; const have = c ? (c.sellByUnit ? (c.quantity || 0) * (c.unitsPerPack || 1) + (c.looseUnits || 0) : c.quantity || 0) : 0; return <p key={u.id} className="text-xs" style={{ color: T.text }}>− {localizedQty(u.qty)} {lbl} {c ? c.name : "?"} <span style={{ color: have + 1e-9 < u.qty ? "#e11d48" : T.muted }}>· {tx(lang, "lotInStock")} : {localizedQty(have)} {lbl}</span></p>; })}
                     {rc.cost > 0 && <p className="text-xs mt-1.5 font-semibold" style={{ color: T.text }}>{tx(lang, "recipeCostLabel")} {fcfa(rc.cost)} · {tx(lang, "produceTotalCost")} {fcfa(rc.cost * n)}</p>}
                   </div>
@@ -24819,7 +24846,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       return (
                         <div key={r.line.id} className="rounded-lg px-2.5 py-2" style={{ background: T.input }}>
                           <p className="text-[12px] font-semibold truncate">{r.line.productName}</p>
-                          <p className="text-[10px] mb-1.5" style={{ color: T.muted }}>{fcfa(r.line.unitPrice)} · {tx(lang, "returnPickSerials")}</p>
+                          <p className="text-[11px] mb-1.5" style={{ color: T.muted }}>{fcfa(r.line.unitPrice)} · {tx(lang, "returnPickSerials")}</p>
                           <div className="flex flex-col gap-1">
                             {left.map((sn) => {
                               const on = chosen.includes(sn);
@@ -24842,7 +24869,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <div key={r.line.id} className="flex items-center gap-2 rounded-lg px-2.5 py-2" style={{ background: T.input, opacity: r.max > 0 ? 1 : 0.45 }}>
                         <div className="flex-1 min-w-0">
                           <p className="text-[12px] font-semibold truncate">{r.line.productName}</p>
-                          <p className="text-[10px]" style={{ color: T.muted }}>{fcfa(r.line.unitPrice)} · {r.max > 0 ? tx(lang, "returnMaxQty").replace("{n}", localizedQty(r.max)) : tx(lang, "returnAllDone")}</p>
+                          <p className="text-[11px]" style={{ color: T.muted }}>{fcfa(r.line.unitPrice)} · {r.max > 0 ? tx(lang, "returnMaxQty").replace("{n}", localizedQty(r.max)) : tx(lang, "returnAllDone")}</p>
                         </div>
                         <button type="button" disabled={v <= 0} onClick={() => setReturnQty({ ...returnQty, [r.line.id]: Math.max(0, Math.round((v - step) * 1000) / 1000) })} className="w-8 h-8 rounded-full flex items-center justify-center disabled:opacity-30" style={{ background: T.card }}><Minus size={14} /></button>
                         {r.line.measureUnit ? (
@@ -24874,18 +24901,18 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <h3 className="font-bold text-sm">{tx(lang, "cartDetailsTitle")}</h3>
                 <button onClick={() => setCartDetailsId(null)}><X size={18} /></button>
               </div>
-              <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "cartNameLabel")}</label>
+              <label className="text-[12px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "cartNameLabel")}</label>
               <input autoComplete="off" value={cdLabel} onChange={(e) => setCdLabel(e.target.value.slice(0, 40))} placeholder={tx(lang, "cartNamePlaceholder")} className={"w-full border rounded-lg px-3 py-2 text-sm " + (productSectorId === "restaurant" ? "mb-2" : "mb-3")} style={{ background: T.input, color: T.text, borderColor: T.border }} />
               {productSectorId === "restaurant" && (
                 <div className="flex flex-wrap gap-1.5 mb-3">
                   {[tx(lang, "tableN").replace("{n}", "1"), tx(lang, "tableN").replace("{n}", "2"), tx(lang, "tableN").replace("{n}", "3"), tx(lang, "tableN").replace("{n}", "4"), tx(lang, "tableCounter"), tx(lang, "tableTerrace"), tx(lang, "tableTakeaway")].map((lbl) => (
-                    <button key={lbl} type="button" onClick={() => setCdLabel(lbl)} className="px-2.5 py-1 rounded-full text-[11px] font-semibold" style={{ background: cdLabel === lbl ? INDIGO : T.input, color: cdLabel === lbl ? "white" : T.text, border: `1px solid ${T.border}` }}>{lbl}</button>
+                    <button key={lbl} type="button" onClick={() => setCdLabel(lbl)} className="px-2.5 py-1 rounded-full text-[12px] font-semibold" style={{ background: cdLabel === lbl ? INDIGO : T.input, color: cdLabel === lbl ? "white" : T.text, border: `1px solid ${T.border}` }}>{lbl}</button>
                   ))}
                 </div>
               )}
-              <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "cartDueLabel")}</label>
+              <label className="text-[12px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "cartDueLabel")}</label>
               <input type="datetime-local" value={cdDue} onChange={(e) => setCdDue(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
-              <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "cartNoteLabel")}</label>
+              <label className="text-[12px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "cartNoteLabel")}</label>
               <textarea rows={2} value={cdNote} onChange={(e) => setCdNote(e.target.value.slice(0, 200))} placeholder={tx(lang, "cartNotePlaceholder")} className="w-full border rounded-lg px-3 py-2 text-sm mb-4" style={{ background: T.input, color: T.text, borderColor: T.border }} />
               <button onClick={saveCartDetails} className="w-full py-3 rounded-lg text-white font-semibold text-sm" style={{ background: INDIGO }}>{t(lang, "save")}</button>
             </div>
@@ -24901,7 +24928,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               {ordersCount === 0 && <p className="text-xs text-center py-6" style={{ color: T.muted }}>{tx(lang, "ordersEmpty")}</p>}
               {openOrderCarts.length > 0 && (
                 <>
-                  <p className="text-[11px] font-bold uppercase tracking-wide mb-1.5" style={{ color: T.muted }}>{tx(lang, "ordersOpenSection")}</p>
+                  <p className="text-[12px] font-bold uppercase tracking-wide mb-1.5" style={{ color: T.muted }}>{tx(lang, "ordersOpenSection")}</p>
                   <div className="flex flex-col gap-1.5 mb-4">
                     {openOrderCarts.slice().sort((a, b) => String(a.dueAt || "9").localeCompare(String(b.dueAt || "9"))).map((c) => {
                       const total = c.items.reduce((s, i) => s + i.qty * i.unitPrice, 0);
@@ -24913,8 +24940,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                             <span className="text-[13px] font-bold truncate">🛒 {c.label}</span>
                             <span className="text-xs font-bold flex-shrink-0">{fcfa(total)}</span>
                           </div>
-                          <p className="text-[11px] truncate" style={{ color: T.muted }}>{c.items.map((i) => `${i.productName} x${localizedQty(i.qty)}`).join(", ") || "—"}</p>
-                          <p className="text-[10px] mt-0.5" style={{ color: late ? "#e11d48" : T.muted }}>
+                          <p className="text-[12px] truncate" style={{ color: T.muted }}>{c.items.map((i) => `${i.productName} x${localizedQty(i.qty)}`).join(", ") || "—"}</p>
+                          <p className="text-[11px] mt-0.5" style={{ color: late ? "#e11d48" : T.muted }}>
                             {c.dueAt ? `⏰ ${dueAtText(c.dueAt)}` : mins != null ? tx(lang, "orderOpenSince").replace("{n}", localizedNumber(mins)) : ""}{c.note ? ` · ${c.note}` : ""}
                           </p>
                         </button>
@@ -24925,7 +24952,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               )}
               {pendingPickups.length > 0 && (
                 <>
-                  <p className="text-[11px] font-bold uppercase tracking-wide mb-1.5" style={{ color: T.muted }}>{tx(lang, "ordersPickupSection")}</p>
+                  <p className="text-[12px] font-bold uppercase tracking-wide mb-1.5" style={{ color: T.muted }}>{tx(lang, "ordersPickupSection")}</p>
                   <div className="flex flex-col gap-1.5">
                     {pendingPickups.map((o) => {
                       const late = o.due !== "later" && o.due < todayKeyOrders;
@@ -24936,14 +24963,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                             <span className="text-[13px] font-bold truncate">👤 {o.customer || "—"}</span>
                             <span className="text-xs font-bold flex-shrink-0">{fcfa(o.total)}</span>
                           </div>
-                          <p className="text-[11px]" style={{ color: T.muted }}>{o.items.join(", ")}</p>
-                          <p className="text-[11px] font-semibold mt-0.5" style={{ color: late ? "#e11d48" : today ? (darkMode ? "#fbbf24" : "#b45309") : T.muted }}>📦 {pickupDueText(o.due)}{late ? ` · ${tx(lang, "orderLate")}` : ""}</p>
+                          <p className="text-[12px]" style={{ color: T.muted }}>{o.items.join(", ")}</p>
+                          <p className="text-[12px] font-semibold mt-0.5" style={{ color: late ? "#e11d48" : today ? (darkMode ? "#fbbf24" : "#b45309") : T.muted }}>📦 {pickupDueText(o.due)}{late ? ` · ${tx(lang, "orderLate")}` : ""}</p>
                           {o.rest > 0 && <p className="text-xs font-bold mt-0.5" style={{ color: darkMode ? "#7dd3fc" : "#0369a1" }}>{tx(lang, "orderRestToPay").replace("{p}", fcfa(o.rest))}</p>}
                           <div className="flex gap-2 mt-2">
                             {o.rest > 0 && hasPermission("viewDebts") && (
-                              <button onClick={() => { setShowOrders(false); setTab("debts"); }} className="flex-1 py-2 rounded-lg text-[11px] font-bold" style={{ background: darkMode ? "rgba(2,132,199,0.18)" : "#e0f2fe", color: darkMode ? "#7dd3fc" : "#0369a1" }}>{tx(lang, "orderCollectRest")}</button>
+                              <button onClick={() => { setShowOrders(false); setTab("debts"); }} className="flex-1 py-2 rounded-lg text-[12px] font-bold" style={{ background: darkMode ? "rgba(2,132,199,0.18)" : "#e0f2fe", color: darkMode ? "#7dd3fc" : "#0369a1" }}>{tx(lang, "orderCollectRest")}</button>
                             )}
-                            <button onClick={() => setConfirmModal({ message: tx(lang, "orderDeliveredConfirm").replace("{name}", o.customer || "—") + (o.rest > 0 ? " ⚠️ " + tx(lang, "orderRestToPay").replace("{p}", fcfa(o.rest)) : ""), onConfirm: () => markOrderDelivered(o) })} className="flex-1 py-2 rounded-lg text-[11px] font-bold text-white" style={{ background: "#15803d" }}>✓ {tx(lang, "orderDeliveredBtn")}</button>
+                            <button onClick={() => setConfirmModal({ message: tx(lang, "orderDeliveredConfirm").replace("{name}", o.customer || "—") + (o.rest > 0 ? " ⚠️ " + tx(lang, "orderRestToPay").replace("{p}", fcfa(o.rest)) : ""), onConfirm: () => markOrderDelivered(o) })} className="flex-1 py-2 rounded-lg text-[12px] font-bold text-white" style={{ background: "#15803d" }}>✓ {tx(lang, "orderDeliveredBtn")}</button>
                           </div>
                         </div>
                       );
@@ -24967,7 +24994,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <p className="text-xs mb-3" style={{ color: T.muted }}>{members[0].groupName} · {members.map((m) => m.variantLabel).join(", ")}</p>
                 <input autoComplete="off" autoFocus value={addVariantLabel} onChange={(e) => { setAddVariantLabel(e.target.value.slice(0, 40)); setAddVariantErr(""); }} placeholder={tx(lang, "variantLabelField")} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                 <input autoComplete="off" type="text" inputMode="decimal" value={addVariantQty} onChange={(e) => setAddVariantQty(e.target.value.replace(/[^0-9.,]/g, ""))} placeholder={t(lang, "quantity")} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
-                <p className="text-[11px] mb-3" style={{ color: T.muted }}>{tx(lang, "variantAddHint")}</p>
+                <p className="text-[12px] mb-3" style={{ color: T.muted }}>{tx(lang, "variantAddHint")}</p>
                 {addVariantErr && <p className="text-xs mb-2" style={{ color: "#e11d48" }}>{addVariantErr}</p>}
                 <button onClick={confirmAddVariant} disabled={!addVariantLabel.trim()} className="w-full py-3 rounded-lg text-white font-semibold text-sm" style={{ background: INDIGO, opacity: addVariantLabel.trim() ? 1 : 0.4 }}>{t(lang, "save")}</button>
               </div>
@@ -24993,7 +25020,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <input autoComplete="off" value={bulkSearch} onChange={(e) => { setBulkSearch(e.target.value); setBulkMsg(""); }} placeholder={t(lang, "search")} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                 <div className="flex flex-wrap gap-1.5 mb-2">
                   {[["add", "+ " + CURRENT_CURRENCY.symbol], ["sub", "− " + CURRENT_CURRENCY.symbol], ["pctUp", "+ %"], ["pctDown", "− %"], ["set", tx(lang, "bulkPriceModeSet")]].map(([m, lbl]) => (
-                    <button key={m} type="button" onClick={() => { setBulkMode(m); setBulkMsg(""); }} className="px-3 py-1.5 rounded-full text-[11px] font-bold" style={{ background: bulkMode === m ? INDIGO : T.input, color: bulkMode === m ? "white" : T.text }}>{lbl}</button>
+                    <button key={m} type="button" onClick={() => { setBulkMode(m); setBulkMsg(""); }} className="px-3 py-1.5 rounded-full text-[12px] font-bold" style={{ background: bulkMode === m ? INDIGO : T.input, color: bulkMode === m ? "white" : T.text }}>{lbl}</button>
                   ))}
                 </div>
                 <input autoComplete="off" type="text" inputMode="decimal" value={bulkValue} onChange={(e) => { setBulkValue(e.target.value.replace(/[^0-9.,]/g, "")); setBulkMsg(""); }} placeholder={bulkMode === "pctUp" || bulkMode === "pctDown" ? "%" : CURRENT_CURRENCY.symbol} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
@@ -25006,7 +25033,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <label key={p.id} className="flex items-center gap-2 rounded-lg px-2.5 py-1.5 cursor-pointer" style={{ background: T.input, opacity: off ? 0.5 : 1 }}>
                         <input type="checkbox" checked={!off} onChange={() => setBulkExcluded({ ...bulkExcluded, [p.id]: !off })} />
                         <span className="flex-1 min-w-0 text-[12px] font-semibold truncate">{p.name}</span>
-                        <span className="text-[11px] flex-shrink-0" style={{ color: T.muted }}>{fcfa(p.price)}{np != null && !off && np !== Number(p.price) ? <> → <b style={{ color: T.text }}>{fcfa(np)}</b></> : null}</span>
+                        <span className="text-[12px] flex-shrink-0" style={{ color: T.muted }}>{fcfa(p.price)}{np != null && !off && np !== Number(p.price) ? <> → <b style={{ color: T.text }}>{fcfa(np)}</b></> : null}</span>
                       </label>
                     );
                   })}
@@ -25049,7 +25076,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <h3 className="font-bold text-sm flex items-center gap-1.5"><ShoppingCart size={15} /> {tx(lang, "shopListBtn")}</h3>
                   <button onClick={() => setShowShopList(false)}><X size={18} /></button>
                 </div>
-                <p className="text-[11px] mb-3" style={{ color: T.muted }}>{tx(lang, "shopListHint")}</p>
+                <p className="text-[12px] mb-3" style={{ color: T.muted }}>{tx(lang, "shopListHint")}</p>
                 {rows.length === 0 && <p className="text-xs text-center py-6" style={{ color: T.muted }}>✓ {tx(lang, "shopListEmpty")}</p>}
                 <div className="flex flex-col gap-1.5 mb-3">
                   {rows.map((r) => (
@@ -25057,7 +25084,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <input type="checkbox" checked={!r.off} onChange={() => setShopListOff({ ...shopListOff, [r.p.id]: !r.off })} />
                       <div className="flex-1 min-w-0">
                         <p className="text-[12px] font-semibold truncate">{r.p.name}</p>
-                        <p className="text-[10px]" style={{ color: T.muted }}>{tx(lang, "shopListInStock").replace("{n}", localizedQty(r.p.quantity))}{r.fc ? ` · ≈ ${localizedNumber(Math.max(0, Math.round(r.fc.daysLeft)))} ${t(lang, "daysLeft")}` : ""}</p>
+                        <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "shopListInStock").replace("{n}", localizedQty(r.p.quantity))}{r.fc ? ` · ≈ ${localizedNumber(Math.max(0, Math.round(r.fc.daysLeft)))} ${t(lang, "daysLeft")}` : ""}</p>
                       </div>
                       <input autoComplete="off" type="text" inputMode="decimal" value={shopListQty[r.p.id] !== undefined ? shopListQty[r.p.id] : String(r.suggested)} onChange={(e) => setShopListQty({ ...shopListQty, [r.p.id]: e.target.value.replace(/[^0-9.,]/g, "") })} className="w-16 border rounded-lg px-2 py-1.5 text-sm text-center flex-shrink-0" style={{ background: T.card, color: T.text, borderColor: T.border }} />
                     </div>
@@ -25095,14 +25122,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <button onClick={() => setRestockTarget(null)} aria-label="Fermer" className="w-8 h-8 rounded-full flex items-center justify-center shrink-0" style={{ background: T.input }}><X size={16} /></button>
                 </div>
                 <p className="text-xs mb-3" style={{ color: T.muted }}>{restockProduct.name}</p>
-                <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>🔢 {tx(lang, "restockQtyLabel")}</label>
+                <label className="text-[12px] font-semibold block mb-1" style={{ color: T.muted }}>🔢 {tx(lang, "restockQtyLabel")}</label>
                 <input autoComplete="off" placeholder={t(lang, "quantity")} type="number" value={restockQty} onChange={(e) => setRestockQty(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
-                <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>💰 {tx(lang, "restockPriceLabel")}</label>
+                <label className="text-[12px] font-semibold block mb-1" style={{ color: T.muted }}>💰 {tx(lang, "restockPriceLabel")}</label>
                 <input autoComplete="off" placeholder={tx(lang, "restockPriceLabel")} type="number" value={restockPrice} onChange={(e) => setRestockPrice(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
-                <p className="text-[11px] mb-3" style={{ color: T.muted }}>{tx(lang, "restockPriceHint")}</p>
+                <p className="text-[12px] mb-3" style={{ color: T.muted }}>{tx(lang, "restockPriceHint")}</p>
                 {((Array.isArray(restockProduct.batches) && restockProduct.batches.length > 0) || restockProduct.lotTracked || (productSectorModes || []).includes("expiry")) && (
                   <div className="mb-3">
-                    <label className="text-[11px] block mb-1" style={{ color: T.muted }}>📅 {tx(lang, "expDateLabel")}</label>
+                    <label className="text-[12px] block mb-1" style={{ color: T.muted }}>📅 {tx(lang, "expDateLabel")}</label>
                     <input type="date" value={restockDate} onChange={(e) => setRestockDate(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border, colorScheme: darkMode ? "dark" : "light" }} />
                     {datePreview(restockDate)}
                     <input autoComplete="off" value={restockLotNo} onChange={(e) => setRestockLotNo(e.target.value)} placeholder={tx(lang, "lotNoLabel")} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.input, color: T.text, borderColor: T.border }} />
@@ -25116,13 +25143,13 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     </label>
                     {restockCredit && (
                       <div className="mt-2 flex flex-col gap-2">
-                        <label className="text-[11px] font-semibold -mb-1" style={{ color: T.muted }}>👤 {tx(lang, "supNameLabel")}</label>
+                        <label className="text-[12px] font-semibold -mb-1" style={{ color: T.muted }}>👤 {tx(lang, "supNameLabel")}</label>
                         <input autoComplete="off" list="sup-names" value={restockSupName} onChange={(e) => { setRestockSupName(e.target.value); setRestockErr(""); }} placeholder={tx(lang, "supNameLabel")} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.card, color: T.text, borderColor: T.border }} />
-                        <label className="text-[11px] font-semibold -mb-1" style={{ color: T.muted }}>💰 {tx(lang, "supAmountLabel")}</label>
+                        <label className="text-[12px] font-semibold -mb-1" style={{ color: T.muted }}>💰 {tx(lang, "supAmountLabel")}</label>
                         <input autoComplete="off" type="text" inputMode="decimal" value={restockSupAmount} onChange={(e) => { setRestockSupAmount(e.target.value.replace(/[^0-9.,]/g, "")); setRestockErr(""); }} placeholder={(() => { const q = parseFloat(String(restockQty).replace(",", ".")); const c = parseFloat(restockPrice); return q > 0 && c > 0 ? `${tx(lang, "supAmountLabel")} : ${localizedNumber(q * c)}` : tx(lang, "supAmountLabel"); })()} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.card, color: T.text, borderColor: T.border }} />
-                        <label className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "supDueLabel")}</label>
+                        <label className="text-[12px]" style={{ color: T.muted }}>{tx(lang, "supDueLabel")}</label>
                         <input type="date" value={restockSupDue} onChange={(e) => setRestockSupDue(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.card, color: T.text, borderColor: T.border, colorScheme: darkMode ? "dark" : "light" }} />
-                        {restockSupDue ? <p className="text-[11px] font-semibold" style={{ color: T.muted }}>📅 {fullDateLong(restockSupDue + "T12:00:00")}</p> : null}
+                        {restockSupDue ? <p className="text-[12px] font-semibold" style={{ color: T.muted }}>📅 {fullDateLong(restockSupDue + "T12:00:00")}</p> : null}
                       </div>
                     )}
                     <datalist id="sup-names">{supKnownNames.map((n) => <option key={n} value={n} />)}</datalist>
@@ -25144,10 +25171,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
           const chip = (on) => ({ background: on ? "#16a34a" : T.input, color: on ? "white" : T.text });
           const row = (p, on) => (
             <button key={p.id} type="button" onClick={() => toggle(p.id)} disabled={!on && stSel.length >= ST_MAX} className="w-full flex items-center gap-3 px-3 py-2 text-start disabled:opacity-40" style={{ borderTop: `1px solid ${T.border}` }}>
-              {p.photo ? <img src={p.photo} alt="" className="w-10 h-10 rounded-lg object-cover shrink-0" /> : <span className="w-10 h-10 rounded-lg flex items-center justify-center shrink-0" style={{ background: T.input }}>📦</span>}
+              {p.photo ? <img src={p.photo} alt="" className="w-10 h-10 rounded-lg object-cover shrink-0" /> : <ProductMonogram name={p.name} darkMode={darkMode} fontSize={13} className="w-10 h-10 rounded-lg" />}
               <span className="flex-1 min-w-0">
                 <span className="text-sm font-bold block truncate">{p.name}</span>
-                <span className="text-[11px]" style={{ color: T.muted }}>{fcfa(p.price)}</span>
+                <span className="text-[12px]" style={{ color: T.muted }}>{fcfa(p.price)}</span>
               </span>
               <span className="w-6 h-6 rounded-full flex items-center justify-center text-xs font-black shrink-0" style={{ background: on ? "#16a34a" : T.input, color: "white", border: on ? "none" : `2px solid ${T.border}` }}>{on ? "✓" : ""}</span>
             </button>
@@ -25163,7 +25190,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <div>
                     <img src={stPreview} alt="" className="mx-auto rounded-2xl mb-3" style={{ maxHeight: "42vh", boxShadow: "0 10px 30px rgba(0,0,0,0.25)" }} />
                     <button type="button" onClick={() => shareStatusImage(false)} className="w-full py-3 rounded-xl text-white font-bold text-sm mb-1.5" style={{ background: "#16a34a" }}>📤 {tx(lang, "stShare")}</button>
-                    <p className="text-[11px] text-center mb-2" style={{ color: T.muted }}>{tx(lang, "stShareHint")}</p>
+                    <p className="text-[12px] text-center mb-2" style={{ color: T.muted }}>{tx(lang, "stShareHint")}</p>
                     <div className="flex gap-2">
                       <button type="button" onClick={clearStPreview} className="flex-1 py-2.5 rounded-xl font-bold text-xs" style={{ background: T.input, color: T.text }}>{lang === "ar" || lang === "ur" ? "→" : "←"} {tx(lang, "stEdit")}</button>
                       <button type="button" onClick={() => shareStatusImage(true)} className="flex-1 py-2.5 rounded-xl font-bold text-xs" style={{ background: T.input, color: T.text }}>⬇️ {tx(lang, "stDownload")}</button>
@@ -25172,7 +25199,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 ) : (
                   <>
                     <p className="text-xs mb-3" style={{ color: T.muted }}>{tx(lang, "stHint")}</p>
-                    <p className="text-[11px] font-bold mb-1.5" style={{ color: T.muted }}>{tx(lang, "stHeadline")}</p>
+                    <p className="text-[12px] font-bold mb-1.5" style={{ color: T.muted }}>{tx(lang, "stHeadline")}</p>
                     <div className="flex flex-wrap gap-1.5 mb-3">
                       {ST_HEADLINES.map(([k, emo]) => (
                         <button key={k} type="button" onClick={() => setStHeadline(k)} className="text-xs font-bold px-3 py-1.5 rounded-full" style={chip(stHeadline === k)}>{emo} {tx(lang, "stH_" + k)}</button>
@@ -25183,8 +25210,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       {shopPhone && <button type="button" onClick={() => setStShowPhone(!stShowPhone)} className="text-xs font-bold px-3 py-1.5 rounded-full" style={chip(stShowPhone)}>{stShowPhone ? "✓ " : ""}{tx(lang, "stShowPhone")}</button>}
                       <button type="button" onClick={() => setShareHd(!shareHd)} className="text-xs font-bold px-3 py-1.5 rounded-full" style={chip(shareHd)}>{shareHd ? "✓ " : ""}{tx(lang, "shareQualHd")}</button>
                     </div>
-                    <p className="text-[11px] font-bold mb-1.5" style={{ color: T.muted }}>{tx(lang, "stPickProducts").replace("{n}", localizedNumber(stSel.length)).replace("{p}", localizedNumber(ST_MAX))}</p>
-                    {selected.some((p) => !p.photo) && <p className="text-[11px] font-semibold mb-2 px-2.5 py-2 rounded-lg" style={{ background: darkMode ? "rgba(245,158,11,0.15)" : "#fef3c7", color: darkMode ? "#fbbf24" : "#92400e" }}>📸 {tx(lang, "stPhotoTip")}</p>}
+                    <p className="text-[12px] font-bold mb-1.5" style={{ color: T.muted }}>{tx(lang, "stPickProducts").replace("{n}", localizedNumber(stSel.length)).replace("{p}", localizedNumber(ST_MAX))}</p>
+                    {selected.some((p) => !p.photo) && <p className="text-[12px] font-semibold mb-2 px-2.5 py-2 rounded-lg" style={{ background: darkMode ? "rgba(245,158,11,0.15)" : "#fef3c7", color: darkMode ? "#fbbf24" : "#92400e" }}>📸 {tx(lang, "stPhotoTip")}</p>}
                     <button type="button" onClick={buildStatusImage} disabled={!stSel.length || stBusy} className="w-full py-3 rounded-xl text-white font-bold text-sm mb-3 disabled:opacity-40" style={{ background: "#16a34a" }}>{stBusy ? "…" : "✨ " + tx(lang, "stCreate")}</button>
                     <div className="mb-2"><SearchBox compact value={stSearch} onChange={setStSearch} placeholder={t(lang, "search")} darkMode={darkMode} /></div>
                     <div className="rounded-2xl overflow-hidden" style={box}>
@@ -25235,22 +25262,22 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <button type="button" onClick={() => setInvPastOpen(invPastOpen === h.id ? null : h.id)} className="w-full flex items-center justify-between gap-2 text-start">
                       <span className="min-w-0">
                         <span className="text-xs font-bold block">{fullDate(h.date)}{h.actorName ? ` · ${h.actorName}` : ""}</span>
-                        <span className="text-[11px] block" style={{ color: T.muted }}>{tx(lang, "invPastLine").replace("{n}", localizedNumber(h.counted || 0))}</span>
+                        <span className="text-[12px] block" style={{ color: T.muted }}>{tx(lang, "invPastLine").replace("{n}", localizedNumber(h.counted || 0))}</span>
                       </span>
                       <span className="text-xs font-extrabold shrink-0" style={{ color: h.amount > 0 ? red : green }}>{h.amount > 0 ? "−" + fcfa(h.amount) : "✓"}</span>
                     </button>
                     {invPastOpen === h.id && (
                       (h.lines || []).length === 0 ? (
-                        <p className="text-[11px] mt-2" style={{ color: T.muted }}>✓ {tx(lang, "invNoDiff")}</p>
+                        <p className="text-[12px] mt-2" style={{ color: T.muted }}>✓ {tx(lang, "invNoDiff")}</p>
                       ) : (
                         <div className="mt-2">
                           {(h.lines || []).map((l, i) => (
-                            <div key={i} className="flex items-center justify-between gap-2 py-1 text-[11px]" style={{ borderTop: `1px solid ${T.border}` }}>
+                            <div key={i} className="flex items-center justify-between gap-2 py-1 text-[12px]" style={{ borderTop: `1px solid ${T.border}` }}>
                               <span className="min-w-0 truncate">{l.name} <span style={{ color: T.muted }}>({localizedQty(l.e)} {ARW} {localizedQty(l.q)})</span></span>
                               <span className="font-bold shrink-0" style={{ color: l.d < 0 ? red : green }}>{sign(l.d)}</span>
                             </div>
                           ))}
-                          {h.gain > 0 && <p className="text-[11px] mt-1" style={{ color: green }}>{tx(lang, "invExtra")} : +{fcfa(h.gain)}</p>}
+                          {h.gain > 0 && <p className="text-[12px] mt-1" style={{ color: green }}>{tx(lang, "invExtra")} : +{fcfa(h.gain)}</p>}
                         </div>
                       )
                     )}
@@ -25266,15 +25293,15 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <>
                 <div className="grid grid-cols-2 gap-2 mb-3">
                   <div className="rounded-2xl p-3" style={box}>
-                    <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "invMissing")}</p>
+                    <p className="text-[12px]" style={{ color: T.muted }}>{tx(lang, "invMissing")}</p>
                     <p className="text-base font-extrabold" style={{ color: lossV > 0 ? red : T.text }}>{lossV > 0 ? "−" : ""}{fcfa(Math.round(lossV))}</p>
                   </div>
                   <div className="rounded-2xl p-3" style={box}>
-                    <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "invExtra")}</p>
+                    <p className="text-[12px]" style={{ color: T.muted }}>{tx(lang, "invExtra")}</p>
                     <p className="text-base font-extrabold" style={{ color: gainV > 0 ? green : T.text }}>{gainV > 0 ? "+" : ""}{fcfa(Math.round(gainV))}</p>
                   </div>
                 </div>
-                {countable.length - nCounted > 0 && <p className="text-[11px] mb-3" style={{ color: T.muted }}>{tx(lang, "invNotCounted").replace("{n}", localizedNumber(countable.length - nCounted))}</p>}
+                {countable.length - nCounted > 0 && <p className="text-[12px] mb-3" style={{ color: T.muted }}>{tx(lang, "invNotCounted").replace("{n}", localizedNumber(countable.length - nCounted))}</p>}
                 {lines.length === 0 ? (
                   <p className="text-sm text-center py-6" style={{ color: T.muted }}>✓ {tx(lang, "invNoDiff")}</p>
                 ) : (
@@ -25283,11 +25310,11 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <div key={l.p.id} className="flex items-center justify-between gap-2 px-3 py-2.5" style={i ? { borderTop: `1px solid ${T.border}` } : null}>
                         <div className="min-w-0">
                           <p className="text-sm font-bold truncate">{l.p.name}</p>
-                          <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "invAppSays").replace("{n}", localizedQty(l.c.e))} {ARW} {localizedQty(l.c.q)} {invUnitLabel(l.p)}</p>
+                          <p className="text-[12px]" style={{ color: T.muted }}>{tx(lang, "invAppSays").replace("{n}", localizedQty(l.c.e))} {ARW} {localizedQty(l.c.q)} {invUnitLabel(l.p)}</p>
                         </div>
                         <div className="text-end shrink-0">
                           <p className="text-sm font-extrabold" style={{ color: l.d < 0 ? red : green }}>{sign(l.d)}</p>
-                          <p className="text-[10px]" style={{ color: T.muted }}>{l.d < 0 ? "−" : "+"}{fcfa(Math.round(Math.abs(l.v)))}</p>
+                          <p className="text-[11px]" style={{ color: T.muted }}>{l.d < 0 ? "−" : "+"}{fcfa(Math.round(Math.abs(l.v)))}</p>
                         </div>
                       </div>
                     ))}
@@ -25322,7 +25349,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   setInvInputs({});
                   setInvReview(true); setInvAbandonAsk(false);
                 }} disabled={nCounted === 0 && !pendingInputs} className="w-full py-3 rounded-xl text-white font-bold text-sm mb-2 disabled:opacity-40" style={{ background: violet }}>{tx(lang, "invReviewBtn")}</button>
-                {openCartsWithItems > 0 && <p className="text-[11px] mb-3 font-bold" style={{ color: red }}>⚠️ {tx(lang, "invOpenCartsWarn").replace("{n}", localizedNumber(openCartsWithItems))}</p>}
+                {openCartsWithItems > 0 && <p className="text-[12px] mb-3 font-bold" style={{ color: red }}>⚠️ {tx(lang, "invOpenCartsWarn").replace("{n}", localizedNumber(openCartsWithItems))}</p>}
                 {msg}
                 <div className="flex items-center gap-2 mb-2">
                   <div className="flex-1"><SearchBox compact value={invSearch} onChange={setInvSearch} placeholder={t(lang, "search")} darkMode={darkMode} /></div>
@@ -25338,7 +25365,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 {!q && (
                   <div className="flex flex-wrap gap-1.5 mb-3">
                     {[["todo", countable.length - nCounted], ["done", nCounted], ["diff", nDiff]].map(([k, n]) => (
-                      <button key={k} type="button" onClick={() => setInvFilter(k)} className="text-[11px] font-semibold px-2.5 py-1 rounded-full" style={{ background: invFilter === k ? violet : T.input, color: invFilter === k ? "white" : T.muted }}>
+                      <button key={k} type="button" onClick={() => setInvFilter(k)} className="text-[12px] font-semibold px-2.5 py-1 rounded-full" style={{ background: invFilter === k ? violet : T.input, color: invFilter === k ? "white" : T.muted }}>
                         {tx(lang, k === "todo" ? "invTabTodo" : k === "done" ? "invTabDone" : "invTabDiff")} ({localizedNumber(n)})
                       </button>
                     ))}
@@ -25355,14 +25382,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <div key={p.id} className="flex items-center gap-2 px-3 py-2.5" style={i ? { borderTop: `1px solid ${T.border}` } : null}>
                         <div className="flex-1 min-w-0">
                           <p className="text-sm font-bold truncate">{p.name}</p>
-                          <p className="text-[11px]" style={{ color: T.muted }}>
+                          <p className="text-[12px]" style={{ color: T.muted }}>
                             {tx(lang, "invAppSays").replace("{n}", localizedQty(c ? c.e : invUnitQty(p)))} {invUnitLabel(p)}{breakdown(p, c ? c.e : invUnitQty(p))}
                             {c ? <span style={{ fontWeight: 800, color: d < 0 ? red : green }}> · {d === 0 ? "✓" : sign(d)}</span> : null}
                             {c && r3q(invUnitQty(p) - c.e) !== 0 ? <span> · {tx(lang, "invNowInStock").replace("{n}", localizedQty(invUnitQty(p)))}</span> : null}
                           </p>
                         </div>
                         {!c && !frozenP && (
-                          <button type="button" onClick={() => setInvCount(p, String(invUnitQty(p)))} className="h-9 px-2.5 rounded-lg text-[11px] font-bold shrink-0 truncate" style={{ maxWidth: 96, background: darkMode ? "rgba(22,163,74,0.15)" : "#dcfce7", color: green }}>✓ {tx(lang, "invSame")}</button>
+                          <button type="button" onClick={() => setInvCount(p, String(invUnitQty(p)))} className="h-9 px-2.5 rounded-lg text-[12px] font-bold shrink-0 truncate" style={{ maxWidth: 96, background: darkMode ? "rgba(22,163,74,0.15)" : "#dcfce7", color: green }}>✓ {tx(lang, "invSame")}</button>
                         )}
                         <input
                           autoComplete="off" type="text" inputMode="decimal" disabled={frozenP} value={val} placeholder={p.sellByUnit ? t(lang, "sellUnit") : "?"}
@@ -25376,7 +25403,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       </div>
                     );
                   })}
-                  {rows.length > 150 && <p className="text-[11px] text-center p-3 font-semibold" style={{ color: T.muted, borderTop: `1px solid ${T.border}` }}>{tx(lang, "invMoreRows").replace("{n}", localizedNumber(rows.length - 150))}</p>}
+                  {rows.length > 150 && <p className="text-[12px] text-center p-3 font-semibold" style={{ color: T.muted, borderTop: `1px solid ${T.border}` }}>{tx(lang, "invMoreRows").replace("{n}", localizedNumber(rows.length - 150))}</p>}
                 </div>
                 <div className="mt-6">
                   {invAbandonAsk ? (
@@ -25442,7 +25469,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <p className="text-xs mb-2" style={{ color: T.muted }}>{lp.name}</p>
                 <p className="text-xs font-semibold" style={{ color: expired ? (darkMode ? "#fda4af" : "#e11d48") : T.text }}>📅 {tx(lang, "lotExpires").replace("{date}", fullDate(ref.date + "T12:00:00"))}</p>
                 <p className="text-xs font-semibold mb-3">{tx(lang, "lotInStock")} : {localizedQty(live ? live.remaining : 0)}</p>
-                <p className="text-[11px] font-bold mb-1" style={{ color: T.muted }}>{tx(lang, "lotSoldTo")}</p>
+                <p className="text-[12px] font-bold mb-1" style={{ color: T.muted }}>{tx(lang, "lotSoldTo")}</p>
                 {rows.length === 0 ? (
                   <p className="text-xs" style={{ color: T.muted }}>{tx(lang, "lotNoSales")}</p>
                 ) : rows.map(({ s, q }) => (
@@ -25457,7 +25484,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
         })()}
         {tab === "stock" && showAddProduct && (
           <div data-kbscroll="true" className="absolute inset-0 z-40" style={{ background: T.bg, overflowY: "auto", overscrollBehavior: "contain", WebkitOverflowScrolling: "touch" }}>
-            <div className="px-4" style={{ minHeight: "100%", paddingBottom: "calc(150px + env(safe-area-inset-bottom, 0px))", paddingTop: 20 }}>
+            <div className="px-4" style={{ minHeight: "100%", ...(isDesktop ? { maxWidth: 720, margin: "0 auto" } : {}), paddingBottom: "calc(150px + env(safe-area-inset-bottom, 0px))", paddingTop: 20 }}>
             <div className="flex items-center justify-between mb-4">
               <h3 className="font-bold text-base" style={{ color: T.text }}>{editingProductId ? (tx(lang, "editProductTitle")) : t(lang, "newProduct")}</h3>
               <button onClick={() => { if (isPhotoReturnGuardActive()) return; if (editingProductId) resetProductForm(); setShowAddProduct(false); setEditingProductId(null); }} className="w-8 h-8 rounded-full flex items-center justify-center" style={{ background: T.input, color: T.text }}><X size={18} /></button>
@@ -25468,7 +25495,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             )}
             {!creatingVariants && !kitFormActive && (NOSTOCK_SECTORS.includes(productSectorId) || !productSectorModes || showMoreProductOptions || pNoStock) && (
               <div className="mb-3">
-                <p className="text-[11px] font-semibold mb-1.5" style={{ color: T.muted }}>{tx(lang, "nsQuestion")}</p>
+                <p className="text-[12px] font-semibold mb-1.5" style={{ color: T.muted }}>{tx(lang, "nsQuestion")}</p>
                 <div className="grid grid-cols-2 gap-2">
                   {[[true, productSectorId === "restaurant" ? "nsPrepared" : productSectorId === "services" ? "nsService" : "nsGeneric", productSectorId === "restaurant" ? "nsPreparedHint" : productSectorId === "services" ? "nsServiceHint" : "nsGenericHint"], [false, "nsStocked", "nsStockedHint"]].map(([v, lbl, hint]) => (
                     <button key={String(v)} type="button" aria-pressed={pNoStock === v} onClick={() => setPNoStock(v)} className="rounded-xl px-3 py-2.5 text-left" style={{ background: pNoStock === v ? (darkMode ? "rgba(99,102,241,0.25)" : "#eef2ff") : T.input, border: `2px solid ${pNoStock === v ? INDIGO : T.border}`, color: T.text }}>
@@ -25487,10 +25514,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               if (!ph.length) return null;
               return (
                 <details className="mb-3 -mt-1.5 rounded-lg px-3 py-2" style={{ background: T.input }}>
-                  <summary className="text-[11px] font-semibold cursor-pointer" style={{ color: T.muted }}>📈 {tx(lang, "priceHistoryTitle")} ({localizedNumber(ph.length)})</summary>
+                  <summary className="text-[12px] font-semibold cursor-pointer" style={{ color: T.muted }}>📈 {tx(lang, "priceHistoryTitle")} ({localizedNumber(ph.length)})</summary>
                   <div className="mt-1.5 flex flex-col gap-1">
                     {ph.slice().reverse().map((h, i) => (
-                      <div key={i} className="flex items-center justify-between text-[11px]" style={{ color: T.text }}>
+                      <div key={i} className="flex items-center justify-between text-[12px]" style={{ color: T.text }}>
                         <span style={{ color: T.muted }}>{fullDate(h.at)}</span>
                         <span>{fcfa(h.from)} → <b style={{ color: h.to > h.from ? (darkMode ? "#fda4af" : "#e11d48") : (darkMode ? "#4ade80" : "#15803d") }}>{fcfa(h.to)}</b></span>
                       </div>
@@ -25595,12 +25622,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             </div>
             <div className="flex gap-2 mb-3">
               <div className="flex-1 min-w-0">
-                <label className="block text-[11px] font-semibold mb-1" style={{ color: T.muted }}>📍 {tx(lang, "productLocationLabel")}</label>
+                <label className="block text-[12px] font-semibold mb-1" style={{ color: T.muted }}>📍 {tx(lang, "productLocationLabel")}</label>
                 <input autoComplete="off" placeholder="B3" value={pLocation} onChange={(e) => setPLocation(e.target.value.slice(0, 40))} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.input, color: T.text, borderColor: T.border }} />
               </div>
               {(["autoparts", "hardware", "electronics", "pharmacy", "wholesale"].includes(productSectorId) || pPartRef) && (
                 <div className="flex-1 min-w-0">
-                  <label className="block text-[11px] font-semibold mb-1" style={{ color: T.muted }}>🔖 {tx(lang, "productPartRefLabel")}</label>
+                  <label className="block text-[12px] font-semibold mb-1" style={{ color: T.muted }}>🔖 {tx(lang, "productPartRefLabel")}</label>
                   <input autoComplete="off" placeholder="BP-1234" value={pPartRef} onChange={(e) => setPPartRef(e.target.value.slice(0, 40))} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                 </div>
               )}
@@ -25608,12 +25635,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             {/* Options conseillées pour le secteur de la boutique d'abord ; les autres sous
                 « Plus d'options » (toujours affichées si elles sont déjà utilisées). */}
             {!productSectorId && !activeEmployee && !isDemo && (
-              <button type="button" onClick={() => { setShowSettings(true); setSettingsView("account"); setSettingsField("sector"); }} className="w-full text-left text-[11px] font-semibold mb-2" style={{ color: darkMode ? "#7fb2ff" : "#2563eb", background: "transparent", border: "none", padding: 0 }}>
+              <button type="button" onClick={() => { setShowSettings(true); setSettingsView("account"); setSettingsField("sector"); }} className="w-full text-left text-[12px] font-semibold mb-2" style={{ color: darkMode ? "#7fb2ff" : "#2563eb", background: "transparent", border: "none", padding: 0 }}>
                 ⭐ {tx(lang, "sectorChooseHint")}
               </button>
             )}
             {productModeOrder.some((m) => modeShown(m)) && productSectorModes && productSectorModes.length > 0 && (
-              <p className="text-[11px] font-semibold mb-2" style={{ color: darkMode ? "#7fb2ff" : "#2563eb" }}>⭐ {tx(lang, "sectorRecommended").replace("{s}", sectorLabelOf(shopSector))}</p>
+              <p className="text-[12px] font-semibold mb-2" style={{ color: darkMode ? "#7fb2ff" : "#2563eb" }}>⭐ {tx(lang, "sectorRecommended").replace("{s}", sectorLabelOf(shopSector))}</p>
             )}
             {productModeOrder.map((m) => !modeShown(m) ? null : m === "barcode" ? (
               <React.Fragment key="barcode">
@@ -25639,7 +25666,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <label className="text-xs block mb-1" style={{ color: T.muted }}>📅 {tx(lang, "expDateLabel")}</label>
                 <input type="date" value={pExpiry} onChange={(e) => setPExpiry(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm mb-1" style={{ background: T.input, color: T.text, borderColor: T.border, colorScheme: darkMode ? "dark" : "light" }} />
                 {datePreview(pExpiry)}
-                <p className="text-[10px] mb-2" style={{ color: T.muted }}>{tx(lang, "expDateHint")}</p>
+                <p className="text-[11px] mb-2" style={{ color: T.muted }}>{tx(lang, "expDateHint")}</p>
                 <input autoComplete="off" value={pLotNo} onChange={(e) => setPLotNo(e.target.value)} placeholder={tx(lang, "lotNoLabel")} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                   </React.Fragment>
             ) : m === "unit" ? (
@@ -25671,7 +25698,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               {pSellByMeasure && (
                 <div className="mt-3">
                   <input autoComplete="off" placeholder={tx(lang, "measureUnitPlaceholder")} type="text" value={pMeasureUnit} onChange={(e) => setPMeasureUnit(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.input, color: T.text, borderColor: T.border }} />
-                  <p className="text-[11px] mt-2" style={{ color: T.muted }}>{tx(lang, "measureHint")}</p>
+                  <p className="text-[12px] mt-2" style={{ color: T.muted }}>{tx(lang, "measureHint")}</p>
                 </div>
               )}
             </div>
@@ -25680,7 +25707,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <p className="text-xs font-semibold mb-2" style={{ color: T.text }}>{tx(lang, "recipeTitle")}</p>
               <div className="grid grid-cols-2 gap-1.5 mb-2">
                 {[["sale", "🧺", "recipeModeSale"], ["production", "🍞", "recipeModeProduction"]].map(([k, ic, lbl]) => (
-                  <button key={k} type="button" onClick={() => setPCompMode(k)} className="py-2 px-2 rounded-xl text-[11px] font-bold leading-tight" style={{ background: pCompMode === k ? INDIGO : T.card, color: pCompMode === k ? "white" : T.text, border: `1px solid ${pCompMode === k ? INDIGO : T.border}` }}>{ic} {tx(lang, lbl)}</button>
+                  <button key={k} type="button" onClick={() => setPCompMode(k)} className="py-2 px-2 rounded-xl text-[12px] font-bold leading-tight" style={{ background: pCompMode === k ? INDIGO : T.card, color: pCompMode === k ? "white" : T.text, border: `1px solid ${pCompMode === k ? INDIGO : T.border}` }}>{ic} {tx(lang, lbl)}</button>
                 ))}
               </div>
               <p className="text-xs mb-2" style={{ color: T.muted }}>{tx(lang, pCompMode === "production" ? "recipeHintProduction" : "recipeHintSale")}</p>
@@ -25698,7 +25725,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <div key={c.productId} className="flex items-center gap-2 rounded-lg px-2.5 py-1.5" style={{ background: T.card }}>
                       <span className="flex-1 min-w-0 text-xs font-semibold truncate" style={{ color: T.text }}>{comp ? comp.name : "?"}</span>
                       <input autoComplete="off" type="text" inputMode="decimal" value={c.qty} onChange={(e) => setPComponents(pComponents.map((x, j) => (j === idx ? { ...x, qty: e.target.value.replace(/[^0-9.,]/g, "").slice(0, 7) } : x)))} className="w-16 border rounded-lg px-1.5 py-1 text-sm text-center" style={{ background: T.input, color: T.text, borderColor: T.border }} />
-                      {unitLbl && <span className="text-[10px] w-10 truncate" style={{ color: T.muted }}>{unitLbl}</span>}
+                      {unitLbl && <span className="text-[11px] w-10 truncate" style={{ color: T.muted }}>{unitLbl}</span>}
                       <button type="button" onClick={() => setPComponents(pComponents.filter((_, j) => j !== idx))}><X size={14} color={T.muted} /></button>
                     </div>
                   );
@@ -25708,7 +25735,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               {pCompSearch.trim() && (
                 <div className="flex flex-wrap gap-1.5 mt-1.5">
                   {products.filter((x) => x.id !== editingProductId && !hasNoOwnStock(x) && !pComponents.some((c) => c.productId === x.id) && String(x.name || "").toLowerCase().includes(pCompSearch.trim().toLowerCase())).slice(0, 6).map((x) => (
-                    <button key={x.id} type="button" onClick={() => { setPComponents([...pComponents, { productId: x.id, qty: "1" }]); setPCompSearch(""); }} className="px-2.5 py-1.5 rounded-full text-[11px] font-semibold" style={{ background: darkMode ? "rgba(37,99,235,0.18)" : "#dbeafe", color: darkMode ? "#93c5fd" : "#1d4ed8" }}>+ {x.name}</button>
+                    <button key={x.id} type="button" onClick={() => { setPComponents([...pComponents, { productId: x.id, qty: "1" }]); setPCompSearch(""); }} className="px-2.5 py-1.5 rounded-full text-[12px] font-semibold" style={{ background: darkMode ? "rgba(37,99,235,0.18)" : "#dbeafe", color: darkMode ? "#93c5fd" : "#1d4ed8" }}>+ {x.name}</button>
                   ))}
                 </div>
               )}
@@ -25719,9 +25746,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 return (
                   <div className="mt-2.5 rounded-lg px-2.5 py-2" style={{ background: T.card }}>
                     <p className="text-xs" style={{ color: T.text }}>{tx(lang, "recipeCostLabel")} <b>{fcfa(rc.cost)}</b>{price > 0 && rc.cost > 0 && <> · {tx(lang, "recipeMarginLabel")} <b style={{ color: margin >= 0 ? (darkMode ? "#4ade80" : "#15803d") : "#e11d48" }}>{fcfa(margin)} ({localizedNumber(Math.round((margin / price) * 100))} %)</b></>}</p>
-                    {rc.missing.length > 0 && <p className="text-[11px] mt-0.5" style={{ color: darkMode ? "#fbbf24" : "#b45309" }}>{tx(lang, "recipeCostMissing").replace("{names}", rc.missing.join(", "))}</p>}
+                    {rc.missing.length > 0 && <p className="text-[12px] mt-0.5" style={{ color: darkMode ? "#fbbf24" : "#b45309" }}>{tx(lang, "recipeCostMissing").replace("{names}", rc.missing.join(", "))}</p>}
                     {pCompMode === "production" && rc.cost > 0 && rc.missing.length === 0 && String(Math.round(rc.cost * 100) / 100) !== String(pCostPrice) && (
-                      <button type="button" onClick={() => setPCostPrice(String(Math.round(rc.cost * 100) / 100))} className="mt-1.5 text-[11px] font-bold px-2.5 py-1 rounded-lg" style={{ background: darkMode ? "rgba(37,99,235,0.2)" : "#dbeafe", color: darkMode ? "#93c5fd" : "#1d4ed8" }}>↳ {tx(lang, "recipeUseAsCost")}</button>
+                      <button type="button" onClick={() => setPCostPrice(String(Math.round(rc.cost * 100) / 100))} className="mt-1.5 text-[12px] font-bold px-2.5 py-1 rounded-lg" style={{ background: darkMode ? "rgba(37,99,235,0.2)" : "#dbeafe", color: darkMode ? "#93c5fd" : "#1d4ed8" }}>↳ {tx(lang, "recipeUseAsCost")}</button>
                     )}
                   </div>
                 );
@@ -25734,15 +25761,15 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <p className="text-xs font-semibold mb-2" style={{ color: T.text }}>{tx(lang, "tiersTitle")}</p>
               {[["semi", pSemiPrice, setPSemiPrice, pSemiMin, setPSemiMin], ["bulk", pBulkPrice, setPBulkPrice, pBulkMin, setPBulkMin]].map(([k, pr, setPr, mn, setMn]) => (
                 <div key={k} className="mb-2">
-                  <p className="text-[11px] font-semibold mb-1" style={{ color: T.muted }}>{tx(lang, "tierName_" + k)}</p>
+                  <p className="text-[12px] font-semibold mb-1" style={{ color: T.muted }}>{tx(lang, "tierName_" + k)}</p>
                   <div className="flex items-center gap-2">
                     <input autoComplete="off" type="text" inputMode="decimal" value={pr} onChange={(e) => setPr(e.target.value.replace(/[^0-9.,]/g, "").slice(0, 10))} placeholder={CURRENT_CURRENCY.symbol} className="flex-1 min-w-0 border rounded-lg px-3 py-2 text-sm" style={{ background: T.card, color: T.text, borderColor: T.border }} />
-                    <span className="text-[11px] flex-shrink-0" style={{ color: T.muted }}>{tx(lang, "tierFromQty")}</span>
+                    <span className="text-[12px] flex-shrink-0" style={{ color: T.muted }}>{tx(lang, "tierFromQty")}</span>
                     <input autoComplete="off" type="text" inputMode="decimal" value={mn} onChange={(e) => setMn(e.target.value.replace(/[^0-9.,]/g, "").slice(0, 7))} placeholder={tx(lang, "tierMinPlaceholder")} className="w-16 border rounded-lg px-2 py-2 text-sm text-center" style={{ background: T.card, color: T.text, borderColor: T.border }} />
                   </div>
                 </div>
               ))}
-              <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "tiersHint")}</p>
+              <p className="text-[12px]" style={{ color: T.muted }}>{tx(lang, "tiersHint")}</p>
             </div>
             ) : m === "variants" ? (
             /* Tailles / couleurs : à la création, on tape les tailles et les couleurs, l'app
@@ -25751,14 +25778,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             <div key="variants" className="rounded-lg p-3 mb-3" style={{ background: T.input }}>
               {editingVariant ? (
                 <>
-                  <p className="text-[11px]" style={{ color: T.muted }}>👕 {tx(lang, "variantPartOf").replace("{name}", editingVariant.groupName || "").replace("{n}", localizedNumber(variantSiblings.length))}</p>
-                  <label className="flex items-start gap-2 mt-2.5 text-[11px] font-semibold cursor-pointer" style={{ color: T.text }}>
+                  <p className="text-[12px]" style={{ color: T.muted }}>👕 {tx(lang, "variantPartOf").replace("{name}", editingVariant.groupName || "").replace("{n}", localizedNumber(variantSiblings.length))}</p>
+                  <label className="flex items-start gap-2 mt-2.5 text-[12px] font-semibold cursor-pointer" style={{ color: T.text }}>
                     <input type="checkbox" checked={pVariantApplyAll} onChange={(e) => setPVariantApplyAll(e.target.checked)} className="mt-0.5" />
                     <span>{tx(lang, "variantApplyAll")}</span>
                   </label>
                 </>
               ) : editingProductId ? (
-                <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "variantOnlyNew")}</p>
+                <p className="text-[12px]" style={{ color: T.muted }}>{tx(lang, "variantOnlyNew")}</p>
               ) : (
                 <>
                   <label className="flex items-center justify-between cursor-pointer gap-3">
@@ -25769,11 +25796,11 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   </label>
                   {pVariantsOn && (
                     <>
-                      <label className="text-[11px] font-semibold block mt-3 mb-1" style={{ color: T.muted }}>{tx(lang, "variantSizesLabel")}</label>
+                      <label className="text-[12px] font-semibold block mt-3 mb-1" style={{ color: T.muted }}>{tx(lang, "variantSizesLabel")}</label>
                       <input autoComplete="off" value={pVarA} onChange={(e) => setPVarA(e.target.value.slice(0, 200))} placeholder={tx(lang, "variantSizesPlaceholder")} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.card, color: T.text, borderColor: T.border }} />
-                      <label className="text-[11px] font-semibold block mt-2.5 mb-1" style={{ color: T.muted }}>{tx(lang, "variantColorsLabel")}</label>
+                      <label className="text-[12px] font-semibold block mt-2.5 mb-1" style={{ color: T.muted }}>{tx(lang, "variantColorsLabel")}</label>
                       <input autoComplete="off" value={pVarB} onChange={(e) => setPVarB(e.target.value.slice(0, 200))} placeholder={tx(lang, "variantColorsPlaceholder")} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.card, color: T.text, borderColor: T.border }} />
-                      <p className="text-[11px] mt-2" style={{ color: T.muted }}>{tx(lang, "variantHint")}</p>
+                      <p className="text-[12px] mt-2" style={{ color: T.muted }}>{tx(lang, "variantHint")}</p>
                       {variantCombos.length > 0 && (
                         <div className="mt-2 flex flex-col gap-1.5">
                           {variantCombos.map((label) => (
@@ -25800,16 +25827,16 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <span style={{ width: 16, height: 16, borderRadius: "50%", background: "white", display: "block" }} />
                 </button>
               </label>
-              {pTrackSerial && <p className="text-[11px] mt-2" style={{ color: T.muted }}>{tx(lang, "serialHint")}</p>}
-              <p className="text-[11px] font-semibold mt-3 mb-1.5" style={{ color: T.muted }}>{tx(lang, "conditionLabel")}</p>
+              {pTrackSerial && <p className="text-[12px] mt-2" style={{ color: T.muted }}>{tx(lang, "serialHint")}</p>}
+              <p className="text-[12px] font-semibold mt-3 mb-1.5" style={{ color: T.muted }}>{tx(lang, "conditionLabel")}</p>
               <div className="flex flex-wrap gap-1.5">
                 {PRODUCT_CONDITIONS.map((c) => (
-                  <button key={c} type="button" onClick={() => setPCondition(c)} className="px-2.5 py-1.5 rounded-full text-[11px] font-bold" style={{ background: pCondition === c ? INDIGO : T.card, color: pCondition === c ? "white" : T.text, border: `1px solid ${pCondition === c ? INDIGO : T.border}` }}>
+                  <button key={c} type="button" onClick={() => setPCondition(c)} className="px-2.5 py-1.5 rounded-full text-[12px] font-bold" style={{ background: pCondition === c ? INDIGO : T.card, color: pCondition === c ? "white" : T.text, border: `1px solid ${pCondition === c ? INDIGO : T.border}` }}>
                     {tx(lang, "cond_" + c)}
                   </button>
                 ))}
               </div>
-              <label className="text-[11px] font-semibold block mt-3 mb-1" style={{ color: T.muted }}>{tx(lang, "warrantyMonthsLabel")}</label>
+              <label className="text-[12px] font-semibold block mt-3 mb-1" style={{ color: T.muted }}>{tx(lang, "warrantyMonthsLabel")}</label>
               <input autoComplete="off" type="number" inputMode="numeric" min="0" placeholder="0" value={pWarrantyMonths} onChange={(e) => setPWarrantyMonths(e.target.value.replace(/[^0-9]/g, "").slice(0, 3))} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.card, color: T.text, borderColor: T.border }} />
             </div>
             ) : (
@@ -25826,7 +25853,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 </button>
               </label>
               {pDailyMode && (
-                <p className="text-[11px] mt-2" style={{ color: T.muted }}>{tx(lang, "dailyModeHint")}</p>
+                <p className="text-[12px] mt-2" style={{ color: T.muted }}>{tx(lang, "dailyModeHint")}</p>
               )}
             </div>
             ))}
@@ -25863,7 +25890,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   sur ordinateur. */}
               <input ref={productPhotoCameraInputRef} type="file" accept="image/*" capture="environment" onChange={handlePhotoChange} className="hidden" />
               <input ref={productPhotoInputRef} type="file" accept="image/*" onChange={handlePhotoChange} className="hidden" />
-              {photoBusy && <p className="text-[11px] mt-1" style={{ color: T.muted }}>{t(lang, "processing")}</p>}
+              {photoBusy && <p className="text-[12px] mt-1" style={{ color: T.muted }}>{t(lang, "processing")}</p>}
               {pPhoto && !photoBusy && (
                 <div style={{ position: "relative", display: "inline-block", marginTop: 8 }}>
                   <img
@@ -25925,15 +25952,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               </div>
             )}
             {hasPermission("editStock") && products.length > 0 && (
-              <div className="rounded-3xl p-5 text-center" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" }}>
-                <div style={{ animation: "floatSlow 2.3s ease-in-out infinite alternate" }}>
-                  <div style={{ fontSize: 40 }}>📦</div>
-                </div>
-                <p className="text-sm font-bold mt-2 mb-4" style={{ color: T.text }}>{t(lang, "addProductHeaderTitle")}</p>
-                <button onClick={() => setShowAddProduct(true)} className="w-full flex items-center justify-center gap-2 py-4 rounded-2xl text-white font-extrabold text-base" style={{ background: "linear-gradient(135deg, #2563eb, #1d4ed8)", boxShadow: "0 12px 22px rgba(37,99,235,0.38)" }}>
-                  <Plus size={20} /> {t(lang, "addProduct")}
-                </button>
-              </div>
+              // 2026-12-31 : quand il y a déjà des produits, un simple bouton (la grande carte reste pour la liste vide).
+              <button onClick={() => setShowAddProduct(true)} className="w-full flex items-center justify-center gap-2 rounded-xl text-white font-bold text-[15px] active:scale-[0.98] transition-transform" style={{ height: 46, background: "#2563EB", boxShadow: "0 4px 12px rgba(37,99,235,0.25)" }}>
+                <Plus size={19} /> {t(lang, "addProduct")}
+              </button>
             )}
             {products.length > 0 && invOpen && hasPermission("editStock") && !shopReadOnly && (
               // Inventaire en cours : bandeau bien visible pour le reprendre.
@@ -25945,20 +25967,20 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               // Outils du stock sur une seule rangée qu'on fait glisser : la liste des produits
               // remonte, et chaque outil a sa couleur.
               <div ref={(el) => { if (el) setEdgeFade(el, !isDesktop); }} onScroll={(e) => setEdgeFade(e.currentTarget, !isDesktop)} className="flex gap-2 overflow-x-auto -mx-4 px-4 pb-0.5" style={{ scrollbarWidth: "none", WebkitOverflowScrolling: "touch" }}>
-                <button onClick={openStatusMaker} className="shrink-0 min-h-[2.5rem] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-bold leading-tight whitespace-nowrap" style={{ background: darkMode ? "rgba(37,211,102,0.15)" : "#dcfce7", color: darkMode ? "#4ade80" : "#15803d" }}>
-                  <Megaphone size={15} /> {tx(lang, "stBtn")}
+                <button onClick={openStatusMaker} className="shrink-0 min-h-[2.5rem] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-bold leading-tight whitespace-nowrap" style={{ background: T.card, border: `1px solid ${darkMode ? "#2A354D" : "#E2E8F0"}`, color: T.text }}>
+                  <Megaphone size={15} color={darkMode ? "#4ADE80" : "#16A34A"} /> {tx(lang, "stBtn")}
                 </button>
-                <button onClick={openShopList} className="shrink-0 min-h-[2.5rem] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-bold leading-tight whitespace-nowrap" style={{ background: darkMode ? "rgba(14,165,233,0.15)" : "#e0f2fe", color: darkMode ? "#7dd3fc" : "#0369a1" }}>
-                  <ShoppingCart size={15} /> {tx(lang, "shopListBtn")}
+                <button onClick={openShopList} className="shrink-0 min-h-[2.5rem] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-bold leading-tight whitespace-nowrap" style={{ background: T.card, border: `1px solid ${darkMode ? "#2A354D" : "#E2E8F0"}`, color: T.text }}>
+                  <ShoppingCart size={15} color={darkMode ? "#60A5FA" : "#2563EB"} /> {tx(lang, "shopListBtn")}
                 </button>
                 {hasPermission("editStock") && !shopReadOnly && !invOpen && (
-                  <button onClick={() => { setShowInventory(true); setInvMsg(""); setInvReview(false); }} className="shrink-0 min-h-[2.5rem] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-bold leading-tight whitespace-nowrap" style={{ background: darkMode ? "rgba(124,58,237,0.16)" : "#ede9fe", color: darkMode ? "#c4b5fd" : "#6d28d9" }}>
-                    <ClipboardCheck size={15} /> {tx(lang, "invBtn")}
+                  <button onClick={() => { setShowInventory(true); setInvMsg(""); setInvReview(false); }} className="shrink-0 min-h-[2.5rem] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-bold leading-tight whitespace-nowrap" style={{ background: T.card, border: `1px solid ${darkMode ? "#2A354D" : "#E2E8F0"}`, color: T.text }}>
+                    <ClipboardCheck size={15} color={darkMode ? "#60A5FA" : "#2563EB"} /> {tx(lang, "invBtn")}
                   </button>
                 )}
                 {hasPermission("editStock") && !shopReadOnly && (
-                  <button onClick={openBulkPrice} className="shrink-0 min-h-[2.5rem] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-bold leading-tight whitespace-nowrap" style={{ background: darkMode ? "rgba(217,119,6,0.15)" : "#fef3c7", color: darkMode ? "#fbbf24" : "#b45309" }}>
-                    <Tag size={15} /> {tx(lang, "bulkPriceBtn")}
+                  <button onClick={openBulkPrice} className="shrink-0 min-h-[2.5rem] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-bold leading-tight whitespace-nowrap" style={{ background: T.card, border: `1px solid ${darkMode ? "#2A354D" : "#E2E8F0"}`, color: T.text }}>
+                    <Tag size={15} color={darkMode ? "#F59E0B" : "#D97706"} /> {tx(lang, "bulkPriceBtn")}
                   </button>
                 )}
               </div>
@@ -25996,12 +26018,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     )}
                     <div className="min-w-0">
                       <p className="font-bold text-sm truncate" style={{ color: T.text }}>{(row.all[0] && row.all[0].groupName) || ""}</p>
-                      <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "variantCount").replace("{n}", localizedNumber(row.all.length))} · {priceRangeLabel(row.all)}</p>
-                      <p className="text-[11px] font-semibold" style={{ color: T.text }}>{tx(lang, "variantTotalStock").replace("{n}", localizedQty(row.all.reduce((s, x) => s + (Number(x.quantity) || 0), 0)))}</p>
+                      <p className="text-[12px]" style={{ color: T.muted }}>{tx(lang, "variantCount").replace("{n}", localizedNumber(row.all.length))} · {priceRangeLabel(row.all)}</p>
+                      <p className="text-[12px] font-semibold" style={{ color: T.text }}>{tx(lang, "variantTotalStock").replace("{n}", localizedQty(row.all.reduce((s, x) => s + (Number(x.quantity) || 0), 0)))}</p>
                     </div>
                   </div>
                   {hasPermission("editStock") && !shopReadOnly && (
-                    <button onClick={() => { setAddVariantGid(row.gid); setAddVariantLabel(""); setAddVariantQty(""); setAddVariantErr(""); }} className="h-8 px-3 rounded-full flex items-center gap-1 text-[11px] font-bold flex-shrink-0" style={{ background: INDIGO, color: "white" }}>
+                    <button onClick={() => { setAddVariantGid(row.gid); setAddVariantLabel(""); setAddVariantQty(""); setAddVariantErr(""); }} className="h-8 px-3 rounded-full flex items-center gap-1 text-[12px] font-bold flex-shrink-0" style={{ background: INDIGO, color: "white" }}>
                       <Plus size={12} /> {tx(lang, "variantAddBtn")}
                     </button>
                   )}
@@ -26014,7 +26036,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <div className="flex items-center justify-between gap-2">
                   <div className="flex items-center gap-3 min-w-0" style={{ flex: 1 }}>
                     {p.photo ? <img src={p.photo} alt={p.name} className="w-11 h-11 rounded-xl object-cover flex-shrink-0" /> : (
-                      <div className="w-11 h-11 rounded-xl flex items-center justify-center flex-shrink-0" style={{ background: darkMode ? T.input : "#dbeafe" }}><Package size={17} color={darkMode ? "#a8a29e" : "#2563eb"} /></div>
+                      <ProductMonogram name={p.name} darkMode={darkMode} className="w-11 h-11 rounded-xl" />
                     )}
                     <div className="min-w-0">
                       <div className="flex items-center gap-1.5 flex-wrap">
@@ -26023,24 +26045,24 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                           style={{ color: T.text, display: "-webkit-box", WebkitLineClamp: 2, WebkitBoxOrient: "vertical", overflow: "hidden" }}
                         >{inGroup ? p.variantLabel : p.name}</p>
                         {frozen && (
-                          <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full flex items-center gap-0.5 flex-shrink-0" style={{ background: darkMode ? "rgba(184,86,47,0.15)" : "#fef3c7", color: darkMode ? CLAY : "#b45309" }}>
+                          <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full flex items-center gap-0.5 flex-shrink-0" style={{ background: darkMode ? "rgba(184,86,47,0.15)" : "#fef3c7", color: darkMode ? CLAY : "#b45309" }}>
                             <Lock size={9} /> {t(lang, "productFrozenBadge")}
                           </span>
                         )}
                         {p.dailyMode && (
-                          <span className="text-[9px] font-bold px-1.5 py-0.5 rounded-full flex items-center gap-0.5 flex-shrink-0" style={{ background: darkMode ? "rgba(217,119,6,0.15)" : "#fef3c7", color: darkMode ? "#fbbf24" : "#b45309" }}>
+                          <span className="text-[10px] font-bold px-1.5 py-0.5 rounded-full flex items-center gap-0.5 flex-shrink-0" style={{ background: darkMode ? "rgba(217,119,6,0.15)" : "#fef3c7", color: darkMode ? "#fbbf24" : "#b45309" }}>
                             🌅 {tx(lang, "dailyBadge")}
                           </span>
                         )}
                       </div>
-                      {productTagLine(p) && <p className="text-[11px] font-semibold" style={{ color: darkMode ? "#a5b4fc" : "#4338ca" }}>{productTagLine(p)}</p>}
+                      {productTagLine(p) && <p className="text-[12px] font-semibold" style={{ color: darkMode ? "#a5b4fc" : "#4338ca" }}>{productTagLine(p)}</p>}
                       <p className="text-xs" style={{ color: T.muted }}>{fcfa(p.price)} / {p.sellByMeasure ? (p.measureUnit || t(lang, "othUnite")) : t(lang, "othUnite")}</p>
                       {(() => {
                         const ex = expiryStatus(p, localDayKey(new Date()));
                         if (!ex) return null;
                         const expired = ex.status === "expired";
                         return (
-                          <p className="text-[10px] font-bold mt-0.5" style={{ color: expired ? (darkMode ? "#fda4af" : "#e11d48") : (darkMode ? "#f0c869" : "#c2410c") }}>
+                          <p className="text-[11px] font-bold mt-0.5" style={{ color: expired ? (darkMode ? "#fda4af" : "#e11d48") : (darkMode ? "#f0c869" : "#c2410c") }}>
                             📅 {tx(lang, expired ? "expExpired" : "expSoon").replace("{date}", fullDate(ex.date + "T12:00:00"))}
                           </p>
                         );
@@ -26056,7 +26078,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                               const soon = !exp && b.date <= localDayKey(new Date(Date.now() + 30 * 86400000));
                               const col = exp ? (darkMode ? "#fda4af" : "#be123c") : soon ? (darkMode ? "#fbbf24" : "#b45309") : T.text;
                               return (
-                                <button key={b.id} type="button" onClick={() => setLotView({ pid: p.id, id: b.id })} className="text-[11px] font-semibold px-2.5 py-1.5 rounded-lg inline-flex items-center gap-1" style={{ minHeight: 32, background: exp ? (darkMode ? "rgba(225,29,72,0.15)" : "#fff1f2") : soon ? (darkMode ? "rgba(245,158,11,0.12)" : "#fffbeb") : T.input, color: col, border: `1px solid ${exp || soon ? col + "55" : T.border}` }}>
+                                <button key={b.id} type="button" onClick={() => setLotView({ pid: p.id, id: b.id })} className="text-[12px] font-semibold px-2.5 py-1.5 rounded-lg inline-flex items-center gap-1" style={{ minHeight: 32, background: exp ? (darkMode ? "rgba(225,29,72,0.15)" : "#fff1f2") : soon ? (darkMode ? "rgba(245,158,11,0.12)" : "#fffbeb") : T.input, color: col, border: `1px solid ${exp || soon ? col + "55" : T.border}` }}>
                                   📦 {b.lotNo ? b.lotNo + " · " : ""}{(() => { const [y, m, d] = b.date.split("-"); return `${d}/${m}/${y.slice(2)}`; })()} ×{localizedQty(b.remaining)} <span style={{ opacity: 0.6 }}>›</span>
                                 </button>
                               );
@@ -26066,18 +26088,18 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       })()}
                       {/* Rupture prévue dans la semaine, au rythme de vente des 14 derniers jours */}
                       {forecastById[p.id] && p.quantity > 0 && forecastById[p.id].daysLeft <= 7 && (
-                        <p className="text-[10px] font-bold mt-0.5" style={{ color: forecastById[p.id].daysLeft <= 3 ? (darkMode ? "#fda4af" : "#e11d48") : (darkMode ? "#f0c869" : "#c2410c") }}>
+                        <p className="text-[11px] font-bold mt-0.5" style={{ color: forecastById[p.id].daysLeft <= 3 ? (darkMode ? "#fda4af" : "#e11d48") : (darkMode ? "#f0c869" : "#c2410c") }}>
                           ⏳ ≈ {localizedNumber(Math.max(1, Math.round(forecastById[p.id].daysLeft)))} {t(lang, "daysLeft")}
                         </p>
                       )}
                       {p.sellByUnit && (
-                        <p className="text-[10px] mt-0.5" style={{ color: T.muted }}>
+                        <p className="text-[11px] mt-0.5" style={{ color: T.muted }}>
                           {fcfa(p.unitPrice)} / {t(lang, "sellUnit")} · {localizedNumber((p.quantity || 0) * (p.unitsPerPack || 1) + (p.looseUnits || 0))} {t(lang, "unitsAvailable")}
                         </p>
                       )}
-                      {frozen && <p className="text-[10px] mt-0.5" style={{ color: darkMode ? CLAY : "#b45309" }}>{t(lang, "productFrozenMsg")}</p>}
+                      {frozen && <p className="text-[11px] mt-0.5" style={{ color: darkMode ? CLAY : "#b45309" }}>{t(lang, "productFrozenMsg")}</p>}
                       {Array.isArray(p.components) && p.components.length > 0 && (
-                        <p className="text-[10px] mt-0.5" style={{ color: T.muted }}>
+                        <p className="text-[11px] mt-0.5" style={{ color: T.muted }}>
                           {isKitProduct(p) ? "🧺" : "🍞"} {p.components.map((c) => { const comp = products.find((x) => x.id === c.productId); return comp ? `${comp.name} ${localizedQty(c.qty)}` : "?"; }).join(" + ")}{isRecipeProduct(p) && p.recipeYield > 1 ? ` ${ARW} ${localizedQty(p.recipeYield)}` : ""}
                         </p>
                       )}
@@ -26085,11 +26107,11 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   </div>
                   <div className="flex-shrink-0 text-center">
                     {isNoStock(p) ? (
-                      <span className="text-[11px] font-bold px-2.5 py-1 rounded-full inline-block whitespace-nowrap" style={{ background: darkMode ? "rgba(34,211,238,0.15)" : "#e0f2fe", color: darkMode ? "#67e8f9" : "#0369a1" }}>♾️ {noStockBadge}</span>
+                      <span className="text-[12px] font-bold px-2.5 py-1 rounded-full inline-block whitespace-nowrap" style={{ background: darkMode ? "rgba(34,211,238,0.15)" : "#e0f2fe", color: darkMode ? "#67e8f9" : "#0369a1" }}>♾️ {noStockBadge}</span>
                     ) : isKitProduct(p) ? (
                       <div>
                         <span className="text-sm font-extrabold block" style={{ color: kitAvailable(p) <= 0 ? (darkMode ? CLAY : "#e11d48") : T.text }}>{localizedNumber(kitAvailable(p))}</span>
-                        <p className="text-[9px] leading-tight text-center mx-auto" style={{ color: T.muted, maxWidth: 72 }}>{tx(lang, "kitPossible")}</p>
+                        <p className="text-[10px] leading-tight text-center mx-auto" style={{ color: T.muted, maxWidth: 72 }}>{tx(lang, "kitPossible")}</p>
                       </div>
                     ) : frozen ? (
                       <span className="text-sm font-extrabold min-w-[2.5rem] text-center block whitespace-nowrap" style={{ color: T.muted }}>{localizedQty(p.quantity)}</span>
@@ -26109,7 +26131,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         pour les produits aussi vendus à l'unité — d'où la question de savoir
                         comment le stock diminue quand on vend tantôt au paquet, tantôt à l'unité. */}
                     {p.sellByUnit && (
-                      <p className="text-[9px] mt-0.5" style={{ color: T.muted }}>{t(lang, "sellPack").toLowerCase()}(s)</p>
+                      <p className="text-[10px] mt-0.5" style={{ color: T.muted }}>{t(lang, "sellPack").toLowerCase()}(s)</p>
                     )}
                   </div>
                 </div>
@@ -26121,20 +26143,20 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       comprise par tout le monde). « Supprimer » est dans « Modifier ». */}
                   <button
                     onClick={() => { setShareIncludePhone(!!shopPhone); setShareBadge("none"); setShareOldPrice(""); setShareIncludeQty(false); setShareDialogStyleId(shareCardStyleId); setShareDialogProduct(p); }}
-                    className="h-8 px-3 rounded-full flex items-center gap-1.5 text-[11px] font-bold"
+                    className="h-8 px-3 rounded-full flex items-center gap-1.5 text-[12px] font-bold"
                     style={{ background: darkMode ? "rgba(37,99,235,0.15)" : "#dbeafe", color: darkMode ? "#60a5fa" : "#2563eb" }}
                   >
                     <Send size={12} /> {tx(lang, "stockActionShare")}
                   </button>
                   {isRecipeProduct(p) && hasPermission("editStock") && !frozen && !shopReadOnly && (
-                    <button onClick={() => { setProduceId(p.id); setProduceQty(p.recipeYield > 0 ? String(p.recipeYield) : ""); setProduceError(""); }} className="h-8 px-3 rounded-full flex items-center gap-1.5 text-[11px] font-bold" style={{ background: darkMode ? "rgba(217,119,6,0.18)" : "#fef3c7", color: darkMode ? "#fbbf24" : "#b45309" }}>
+                    <button onClick={() => { setProduceId(p.id); setProduceQty(p.recipeYield > 0 ? String(p.recipeYield) : ""); setProduceError(""); }} className="h-8 px-3 rounded-full flex items-center gap-1.5 text-[12px] font-bold" style={{ background: darkMode ? "rgba(217,119,6,0.18)" : "#fef3c7", color: darkMode ? "#fbbf24" : "#b45309" }}>
                       🍞 {tx(lang, "produceBtn")}
                     </button>
                   )}
                   {p.dailyMode && hasPermission("editStock") && !frozen && (
                     <button
                       onClick={() => { setNewDayTarget(p.id); setNewDayQty(""); }}
-                      className="h-8 px-3 rounded-full flex items-center gap-1.5 text-[11px] font-bold"
+                      className="h-8 px-3 rounded-full flex items-center gap-1.5 text-[12px] font-bold"
                       style={{ background: darkMode ? "rgba(217,119,6,0.12)" : "#fef3c7", color: darkMode ? "#fbbf24" : "#b45309" }}
                     >
                       <RotateCcw size={12} /> {tx(lang, "startNewDayBtn")}
@@ -26143,7 +26165,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {hasPermission("editStock") && (
                     <button
                       onClick={() => openEditProduct(p)}
-                      className="h-8 px-3 rounded-full flex items-center gap-1.5 text-[11px] font-bold"
+                      className="h-8 px-3 rounded-full flex items-center gap-1.5 text-[12px] font-bold"
                       style={{ background: darkMode ? "rgba(52,211,153,0.12)" : "#d1fae5", color: darkMode ? "#34d399" : "#059669" }}
                     >
                       <Edit3 size={12} /> {tx(lang, "stockActionEdit")}
@@ -26180,7 +26202,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               return (
                 <div className="px-1">
                   <div className="flex items-center justify-between mb-1">
-                    <span className="text-[11px]" style={{ color: nearLimit ? "#e11d48" : T.muted }}>
+                    <span className="text-[12px]" style={{ color: nearLimit ? "#e11d48" : T.muted }}>
                       {t(lang, "salesDailyQuotaLabel")} : {used}/{salesLimit}
                       {cancelledToday > 0 && <> · {tx(lang, "quotaCancelledPart").replace("{n}", localizedNumber(cancelledToday))}</>}
                     </span>
@@ -26188,7 +26210,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <div className="h-1.5 rounded-full overflow-hidden" style={{ background: T.input }}>
                     <div className="h-full rounded-full" style={{ width: `${ratio * 100}%`, background: nearLimit ? "#e11d48" : (darkMode ? "#34d399" : "#059669") }} />
                   </div>
-                  <p className="text-[10px] mt-1" style={{ color: T.muted }}>{tx(lang, "quotaLeftHint").replace("{n}", localizedNumber(left))}</p>
+                  <p className="text-[11px] mt-1" style={{ color: T.muted }}>{tx(lang, "quotaLeftHint").replace("{n}", localizedNumber(left))}</p>
                 </div>
               );
             })()}
@@ -26262,17 +26284,17 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <>
                 <div className="flex items-center justify-between rounded-2xl px-4 py-2.5" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}` }}>
                   <button type="button" onClick={() => openCartDetails(activeCart)} className="text-xs text-left min-w-0" style={{ color: T.muted }}>
-                    {t(lang, "othPanierDe")} <span className="font-bold" style={{ color: T.text }}>{activeCart.label}</span> <span className="inline-flex items-center gap-0.5 ml-1 px-2 py-0.5 rounded-full text-[10px] font-bold" style={{ background: darkMode ? "rgba(127,178,255,0.15)" : "#eff6ff", color: darkMode ? "#7fb2ff" : "#2563eb" }}>✏️ {tx(lang, "cartNameNoteBtn")}</span>
+                    {t(lang, "othPanierDe")} <span className="font-bold" style={{ color: T.text }}>{activeCart.label}</span> <span className="inline-flex items-center gap-0.5 ml-1 px-2 py-0.5 rounded-full text-[11px] font-bold" style={{ background: darkMode ? "rgba(127,178,255,0.15)" : "#eff6ff", color: darkMode ? "#7fb2ff" : "#2563eb" }}>✏️ {tx(lang, "cartNameNoteBtn")}</span>
                     {(activeCart.dueAt || activeCart.note) && (
-                      <span className="block text-[10px] truncate" style={{ color: darkMode ? "#fbbf24" : "#b45309" }}>{activeCart.dueAt ? `⏰ ${dueAtText(activeCart.dueAt)}` : ""}{activeCart.dueAt && activeCart.note ? " · " : ""}{activeCart.note || ""}</span>
+                      <span className="block text-[11px] truncate" style={{ color: darkMode ? "#fbbf24" : "#b45309" }}>{activeCart.dueAt ? `⏰ ${dueAtText(activeCart.dueAt)}` : ""}{activeCart.dueAt && activeCart.note ? " · " : ""}{activeCart.note || ""}</span>
                     )}
                   </button>
                   {canEditPrice && (
-                    <button onClick={() => { setShowMiscItem(true); setMiscError(""); }} className="text-[11px] font-semibold flex items-center gap-1 px-2.5 py-1.5 rounded-lg ml-auto mr-2" style={{ color: darkMode ? "#7fb2ff" : "#2563eb", border: `1px solid ${darkMode ? "#7fb2ff" : "#2563eb"}`, background: "transparent" }}>
+                    <button onClick={() => { setShowMiscItem(true); setMiscError(""); }} className="text-[12px] font-semibold flex items-center gap-1 px-2.5 py-1.5 rounded-lg ml-auto mr-2" style={{ color: darkMode ? "#7fb2ff" : "#2563eb", border: `1px solid ${darkMode ? "#7fb2ff" : "#2563eb"}`, background: "transparent" }}>
                       <Plus size={12} /> {tx(lang, "miscItemBtn")}
                     </button>
                   )}
-                  <button onClick={() => setConfirmModal({ message: t(lang, "abandonCartMsg"), onConfirm: () => deleteCart(activeCart.id) })} className="text-[11px] font-semibold flex items-center gap-1 px-2.5 py-1.5 rounded-lg" style={{ color: "#e11d48", border: "1px solid #e11d48", background: "transparent" }}>
+                  <button onClick={() => setConfirmModal({ message: t(lang, "abandonCartMsg"), onConfirm: () => deleteCart(activeCart.id) })} className="text-[12px] font-semibold flex items-center gap-1 px-2.5 py-1.5 rounded-lg" style={{ color: "#e11d48", border: "1px solid #e11d48", background: "transparent" }}>
                     <Trash2 size={12} /> {t(lang, "abandonCart")}
                   </button>
                 </div>
@@ -26291,13 +26313,13 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         </button>
                       )}
                       {(() => { const numbered = kitchenOrdersOfCart(activeCart.id).filter((o) => o.num); const num = numbered.length ? numbered[numbered.length - 1].num : null; return num ? <p className="text-sm font-extrabold" style={{ color: T.text }}>🔖 {tx(lang, "kitchenOrderNum").replace("{n}", String(num))}</p> : null; })()}
-                      {unsentQty === 0 && <p className="text-[11px] font-semibold" style={{ color: T.muted }}>✓ {tx(lang, "kitchenAllSent")}</p>}
+                      {unsentQty === 0 && <p className="text-[12px] font-semibold" style={{ color: T.muted }}>✓ {tx(lang, "kitchenAllSent")}</p>}
                       {cartOrders.map((o) => (
                         <div key={o.id} className="flex items-center gap-2">
                           <KitchenStatusBadge status={o.status} lang={lang} darkMode={darkMode} />
-                          <span className="text-[11px] flex-1 min-w-0 truncate" style={{ color: T.muted }}>{o.addition ? "➕ " : ""}{(o.items || []).map((it) => `${it.qty} × ${it.productName}`).join(", ")}</span>
+                          <span className="text-[12px] flex-1 min-w-0 truncate" style={{ color: T.muted }}>{o.addition ? "➕ " : ""}{(o.items || []).map((it) => `${it.qty} × ${it.productName}`).join(", ")}</span>
                           {o.status === "ready" && !shopReadOnly && (
-                            <button onClick={() => setKitchenStatus(o, "served")} className="shrink-0 px-2.5 py-1 rounded-lg text-[11px] font-bold text-white" style={{ background: "#16a34a" }}>{tx(lang, "kitchenMarkServed")}</button>
+                            <button onClick={() => setKitchenStatus(o, "served")} className="shrink-0 px-2.5 py-1 rounded-lg text-[12px] font-bold text-white" style={{ background: "#16a34a" }}>{tx(lang, "kitchenMarkServed")}</button>
                           )}
                         </div>
                       ))}
@@ -26309,8 +26331,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <div className="rounded-2xl p-3.5 relative" style={{ background: darkMode ? "rgba(37,99,235,0.1)" : "#eff6ff", border: `1px solid ${darkMode ? "rgba(37,99,235,0.3)" : "#bfdbfe"}` }}>
                     <button onClick={dismissNewSaleFeaturesTip} className="absolute top-2.5 right-2.5"><X size={14} color={T.muted} /></button>
                     <p className="text-xs font-bold pr-5 mb-1.5" style={{ color: T.text }}>{t(lang, "newSaleFeaturesTipTitle")}</p>
-                    <p className="text-[11px] mb-1" style={{ color: T.muted }}>🎙️ {t(lang, "newSaleFeaturesTipVoice")}</p>
-                    <p className="text-[11px]" style={{ color: T.muted }}>📷 {t(lang, "newSaleFeaturesTipCamera")}</p>
+                    <p className="text-[12px] mb-1" style={{ color: T.muted }}>🎙️ {t(lang, "newSaleFeaturesTipVoice")}</p>
+                    <p className="text-[12px]" style={{ color: T.muted }}>📷 {t(lang, "newSaleFeaturesTipCamera")}</p>
                   </div>
                 )}
                 {false && (
@@ -26327,7 +26349,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     {voiceCartResult && (
                       <div className="mt-3 space-y-2">
                         {voiceCartTranscript && (
-                          <p className="text-[11px] italic" style={{ color: T.muted }}>"{voiceCartTranscript}"</p>
+                          <p className="text-[12px] italic" style={{ color: T.muted }}>"{voiceCartTranscript}"</p>
                         )}
                         {voiceCartResult.matches.map((m, i) => (
                           <div key={i} className="flex items-center justify-between text-xs">
@@ -26339,7 +26361,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                           <p className="text-xs" style={{ color: T.text }}>👤 {voiceCartResult.customer.charAt(0).toUpperCase() + voiceCartResult.customer.slice(1)}</p>
                         )}
                         {voiceCartResult.unmatched.length > 0 && (
-                          <p className="text-[11px]" style={{ color: "#e11d48" }}>{t(lang, "voiceCartUnmatched")} : {voiceCartResult.unmatched.join(", ")}</p>
+                          <p className="text-[12px]" style={{ color: "#e11d48" }}>{t(lang, "voiceCartUnmatched")} : {voiceCartResult.unmatched.join(", ")}</p>
                         )}
                         {voiceCartResult.matches.length === 0 && voiceCartResult.unmatched.length === 0 && (
                           <p className="text-xs" style={{ color: T.muted }}>{t(lang, "voiceCartNothingHeard")}</p>
@@ -26379,7 +26401,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         <Camera size={16} /> {t(lang, "cameraCheckoutTakePhoto")}
                         <input type="file" accept="image/*" className="hidden" onChange={addCameraCheckoutPhoto} />
                       </label>
-                      {cameraCheckoutBusy && <p className="text-[11px] text-center mb-2" style={{ color: T.muted }}>{t(lang, "processing")}</p>}
+                      {cameraCheckoutBusy && <p className="text-[12px] text-center mb-2" style={{ color: T.muted }}>{t(lang, "processing")}</p>}
                       {cameraCheckoutPhotos.length > 0 && (
                         <div className="flex gap-2 mb-3 overflow-x-auto">
                           {cameraCheckoutPhotos.map((photo, i) => (
@@ -26399,7 +26421,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                             {products.map((p) => (
                               <label key={p.id} className="flex items-center gap-2.5 p-2 rounded-xl cursor-pointer" style={{ background: checkedCameraProductIds.includes(p.id) ? (darkMode ? "rgba(37,99,235,0.15)" : "#eff6ff") : T.card, border: darkMode ? "none" : `1px solid ${T.border}` }}>
                                 <input type="checkbox" checked={checkedCameraProductIds.includes(p.id)} onChange={() => toggleCameraCheckoutProduct(p.id)} className="w-4 h-4 shrink-0" />
-                                {p.photo ? <img src={p.photo} alt={p.name} className="w-10 h-10 rounded-lg object-cover shrink-0" /> : <div className="w-10 h-10 rounded-lg shrink-0 flex items-center justify-center" style={{ background: T.input }}><Package size={14} color={T.muted} /></div>}
+                                {p.photo ? <img src={p.photo} alt={p.name} className="w-10 h-10 rounded-lg object-cover shrink-0" /> : <ProductMonogram name={p.name} darkMode={darkMode} fontSize={13} className="w-10 h-10 rounded-lg" />}
                                 <span className="text-sm font-semibold flex-1 truncate" style={{ color: T.text }}>{p.name}</span>
                                 <span className="text-xs font-bold shrink-0" style={{ color: darkMode ? "#34d399" : "#059669" }}>{fcfa(p.price)}</span>
                               </label>
@@ -26493,7 +26515,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                                   {prod && prod.photo ? (
                                     <img src={prod.photo} alt="" className="w-9 h-9 rounded-lg object-cover shrink-0" />
                                   ) : (
-                                    <div className="w-9 h-9 rounded-lg flex items-center justify-center shrink-0" style={{ background: darkMode ? "rgba(37,99,235,0.15)" : "#dbeafe" }}><span style={{ fontSize: 16 }}>📦</span></div>
+                                    <ProductMonogram name={(prod && prod.name) || it.name} darkMode={darkMode} fontSize={13} className="w-9 h-9 rounded-lg" />
                                   )}
                                   <p className="flex-1 min-w-0 text-sm font-bold truncate" style={{ color: T.text }}>{it.productName}</p>
                                   {prod && !prod.sellByMeasure ? (
@@ -26634,17 +26656,15 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                               {p.photo ? (
                                 <img src={p.photo} alt={p.name} className="w-12 h-12 rounded-xl object-cover" />
                               ) : (
-                                <div className="rounded-xl flex items-center justify-center w-full h-full" style={{ background: darkMode ? "rgba(37,99,235,0.15)" : "#dbeafe" }}>
-                                  <span style={{ fontSize: 20 }}>📦</span>
-                                </div>
+                                <ProductMonogram name={p.name} darkMode={darkMode} fontSize={16} className="rounded-xl w-full h-full" />
                               )}
                             </div>
                             <div>
                               <p className="text-base font-bold">{p.name}</p>
-                              {productTagLine(p) && <p className="text-[11px] font-semibold" style={{ color: darkMode ? "#a5b4fc" : "#4338ca" }}>{productTagLine(p)}</p>}
+                              {productTagLine(p) && <p className="text-[12px] font-semibold" style={{ color: darkMode ? "#a5b4fc" : "#4338ca" }}>{productTagLine(p)}</p>}
                               <p className="text-xs" style={{ color: T.muted }}>{fcfa(p.price)}{p.sellByMeasure ? ` / ${p.measureUnit || ""}` : ""} {p.sellByUnit ? `(${t(lang, "sellPack")})` : ""} · {isNoStock(p) ? noStockBadge : <>{tx(lang, "measureAvailable")} {localizedQty(Math.max(0, r3q(dispo - expiredQtyOf(p))))} {p.sellByMeasure ? (p.measureUnit || "") : ""}</>}</p>
                               {productPriceTiers(p).length > 0 && (
-                                <p className="text-[10px] font-semibold" style={{ color: darkMode ? "#4ade80" : "#15803d" }}>
+                                <p className="text-[11px] font-semibold" style={{ color: darkMode ? "#4ade80" : "#15803d" }}>
                                   {productPriceTiers(p).map((x) => `${tx(lang, "tierName_" + x.kind)} ${fcfa(x.price)}${x.min > 0 ? " " + tx(lang, "tierFromN").replace("{n}", localizedQty(x.min)) : ""}`).join(" · ")}
                                 </p>
                               )}
@@ -26653,8 +26673,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                                 if (!f) return null;
                                 return (
                                   <>
-                                    {f.expiredQty > 0 && <p className="text-[11px] font-extrabold mt-0.5 inline-block px-1.5 py-0.5 rounded-md" style={{ background: darkMode ? "rgba(225,29,72,0.25)" : "#ffe4e6", color: darkMode ? "#fda4af" : "#be123c" }}>⚠️ {tx(lang, "fefoExpiredWarn").replace("{n}", localizedQty(f.expiredQty))}</p>}
-                                    {f.first && <p className="text-[10px] font-semibold" style={{ color: darkMode ? "#f0c869" : "#b45309" }}>👉 {(f.first.lotNo ? tx(lang, "fefoFirstLot").replace("{lot}", f.first.lotNo) : tx(lang, "fefoFirstDate")).replace("{date}", fullDate(f.first.date + "T12:00:00"))}</p>}
+                                    {f.expiredQty > 0 && <p className="text-[12px] font-extrabold mt-0.5 inline-block px-1.5 py-0.5 rounded-md" style={{ background: darkMode ? "rgba(225,29,72,0.25)" : "#ffe4e6", color: darkMode ? "#fda4af" : "#be123c" }}>⚠️ {tx(lang, "fefoExpiredWarn").replace("{n}", localizedQty(f.expiredQty))}</p>}
+                                    {f.first && <p className="text-[11px] font-semibold" style={{ color: darkMode ? "#f0c869" : "#b45309" }}>👉 {(f.first.lotNo ? tx(lang, "fefoFirstLot").replace("{lot}", f.first.lotNo) : tx(lang, "fefoFirstDate")).replace("{date}", fullDate(f.first.date + "T12:00:00"))}</p>}
                                   </>
                                 );
                               })()}
@@ -26752,29 +26772,29 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                           {p.photo ? (
                             <img src={p.photo} alt={p.name} className="w-full h-full object-cover" />
                           ) : (
-                            <div className="w-full h-full flex items-center justify-center"><Package size={22} color={darkMode ? "#a8a29e" : "#2563eb"} /></div>
+                            <ProductMonogram name={p.name} darkMode={darkMode} fontSize={30} className="w-full h-full" />
                           )}
                           {inCartPack && (
-                            <span className="absolute top-1.5 right-1.5 min-w-[20px] h-5 px-1 rounded-full text-[10px] font-extrabold text-white flex items-center justify-center" style={{ background: "#16a34a" }}>
+                            <span className="absolute top-1.5 right-1.5 min-w-[20px] h-5 px-1 rounded-full text-[11px] font-extrabold text-white flex items-center justify-center" style={{ background: "#16a34a" }}>
                               {inCartPack.qty}
                             </span>
                           )}
                           {dispo <= 0 && (
                             <div className="absolute inset-0 flex items-center justify-center" style={{ background: "rgba(0,0,0,0.45)" }}>
-                              <span className="text-[10px] font-bold text-white px-2 py-0.5 rounded-full" style={{ background: "rgba(0,0,0,0.4)" }}>{t(lang, "outOfStock")}</span>
+                              <span className="text-[11px] font-bold text-white px-2 py-0.5 rounded-full" style={{ background: "rgba(0,0,0,0.4)" }}>{t(lang, "outOfStock")}</span>
                             </div>
                           )}
                         </div>
                         <div className="p-2 flex-1 flex flex-col">
                           <p className="text-xs font-bold truncate" style={{ color: T.text }}>{p.name}</p>
-                          <p className="text-[10px] mb-1.5" style={{ color: T.muted }}>{fcfa(p.price)}{p.sellByMeasure ? ` / ${p.measureUnit || ""}` : ""}</p>
-                          {expiredQtyOf(p) > 0 && <p className="text-[10px] font-extrabold -mt-1 mb-1.5 inline-block px-1.5 py-0.5 rounded-md" style={{ background: darkMode ? "rgba(225,29,72,0.25)" : "#ffe4e6", color: darkMode ? "#fda4af" : "#be123c" }}>⚠️ {localizedQty(expiredQtyOf(p))} {tx(lang, "expiredShort")}</p>}
+                          <p className="text-[11px] mb-1.5" style={{ color: T.muted }}>{fcfa(p.price)}{p.sellByMeasure ? ` / ${p.measureUnit || ""}` : ""}</p>
+                          {expiredQtyOf(p) > 0 && <p className="text-[11px] font-extrabold -mt-1 mb-1.5 inline-block px-1.5 py-0.5 rounded-md" style={{ background: darkMode ? "rgba(225,29,72,0.25)" : "#ffe4e6", color: darkMode ? "#fda4af" : "#be123c" }}>⚠️ {localizedQty(expiredQtyOf(p))} {tx(lang, "expiredShort")}</p>}
                           <div className="mt-auto flex items-center gap-1.5">
                             {p.sellByMeasure ? (
                               <button
                                 onClick={() => { setMeasureTarget(p.id); setMeasureQty(inCartPack ? String(inCartPack.qty) : ""); }}
                                 disabled={dispo <= 0 && !inCartPack}
-                                className="flex-1 h-7 rounded-full flex items-center justify-center text-white text-[10px] font-bold disabled:opacity-30 active:scale-90 transition-transform"
+                                className="flex-1 h-7 rounded-full flex items-center justify-center text-white text-[11px] font-bold disabled:opacity-30 active:scale-90 transition-transform"
                                 style={{ background: "linear-gradient(145deg, #2563eb, #1d4ed8)" }}
                               >
                                 {inCartPack ? `${localizedQty(inCartPack.qty)} ${p.measureUnit || ""}`.trim() : tx(lang, "measureEnterBtn")}
@@ -26803,7 +26823,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                               <button
                                 onClick={(e) => { changeCartQty(activeCart.id, p, 1, "unit"); if (dispoUnits > 0) spawnFlyingToken(p, e.currentTarget); }}
                                 disabled={dispoUnits <= 0}
-                                className="flex-1 h-6 rounded-full flex items-center justify-center gap-0.5 text-white text-[10px] font-bold disabled:opacity-30 active:scale-90 transition-transform"
+                                className="flex-1 h-6 rounded-full flex items-center justify-center gap-0.5 text-white text-[11px] font-bold disabled:opacity-30 active:scale-90 transition-transform"
                                 style={{ background: "linear-gradient(145deg, #ea580c, #c2410c)" }}
                               >
                                 {inCartUnit ? inCartUnit.qty : 0} {t(lang, "sellUnit")} <Plus size={10} />
@@ -26820,7 +26840,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <div className="fixed inset-0 z-50 flex items-center justify-center px-6" style={{ background: "rgba(0,0,0,0.6)" }} onClick={() => setShowMiscItem(false)}>
                     <div className="w-full max-w-xs rounded-2xl p-5" style={{ background: T.card }} onClick={(e) => e.stopPropagation()}>
                       <p className="text-sm font-bold" style={{ color: T.text }}>🏷️ {tx(lang, "miscItemTitle")}</p>
-                      <p className="text-[11px] mt-1 mb-3" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "miscItemHint")}</p>
+                      <p className="text-[12px] mt-1 mb-3" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "miscItemHint")}</p>
                       <input autoComplete="off" value={miscLabel} onChange={(e) => setMiscLabel(e.target.value.slice(0, 60))} placeholder={tx(lang, "miscItemNamePlaceholder")} className="w-full border rounded-xl px-3 py-2.5 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                       <input autoComplete="off" autoFocus value={miscAmount} onChange={(e) => { setMiscAmount(e.target.value.replace(/[^0-9.,]/g, "")); setMiscError(""); }} onKeyDown={(e) => { if (e.key === "Enter") addMiscItem(); }} type="text" inputMode="decimal" placeholder={tx(lang, "miscItemAmountPlaceholder")} className="w-full border rounded-xl px-3 py-2.5 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                       {miscError && <p className="text-xs mb-2" style={{ color: "#e11d48" }}>{miscError}</p>}
@@ -26865,9 +26885,9 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                           return (
                           <div key={it.id}>
                           <div className="flex items-center justify-between gap-2 text-xs">
-                            <span style={{ color: it.mode === "return" ? (darkMode ? "#fda4af" : "#be123c") : T.text }}>{it.misc ? "🏷️ " : ""}{it.mode === "return" ? `↩️ ${tx(lang, "returnLineLabel")}${it.noRestock ? " (" + tx(lang, "removeReason_returnDamaged") + ")" : ""} · ` : ""}{it.productName} {it.mode === "return" ? `× ${localizedQty(-it.qty)}` : `x${localizedQty(it.qty)}`}{it.measureUnit ? ` ${it.measureUnit}` : ""} {it.mode === "unit" ? `(${t(lang, "sellUnit")})` : ""}{(it.tier === "semi" || it.tier === "bulk") && <span className="ml-1 px-1.5 py-0.5 rounded-full text-[9px] font-bold whitespace-nowrap" style={{ background: darkMode ? "rgba(22,163,74,0.2)" : "#dcfce7", color: darkMode ? "#4ade80" : "#15803d" }}>{tx(lang, "tierName_" + it.tier)}</span>}</span>
+                            <span style={{ color: it.mode === "return" ? (darkMode ? "#fda4af" : "#be123c") : T.text }}>{it.misc ? "🏷️ " : ""}{it.mode === "return" ? `↩️ ${tx(lang, "returnLineLabel")}${it.noRestock ? " (" + tx(lang, "removeReason_returnDamaged") + ")" : ""} · ` : ""}{it.productName} {it.mode === "return" ? `× ${localizedQty(-it.qty)}` : `x${localizedQty(it.qty)}`}{it.measureUnit ? ` ${it.measureUnit}` : ""} {it.mode === "unit" ? `(${t(lang, "sellUnit")})` : ""}{(it.tier === "semi" || it.tier === "bulk") && <span className="ml-1 px-1.5 py-0.5 rounded-full text-[10px] font-bold whitespace-nowrap" style={{ background: darkMode ? "rgba(22,163,74,0.2)" : "#dcfce7", color: darkMode ? "#4ade80" : "#15803d" }}>{tx(lang, "tierName_" + it.tier)}</span>}</span>
                             <span className="flex items-center gap-1.5 shrink-0">
-                              {negotiated && <span className="line-through text-[10px]" style={{ color: T.muted }}>{fcfa(it.qty * it.listPrice)}</span>}
+                              {negotiated && <span className="line-through text-[11px]" style={{ color: T.muted }}>{fcfa(it.qty * it.listPrice)}</span>}
                               <span className="font-bold" style={{ color: negotiated ? (darkMode ? "#f0c869" : "#b45309") : T.text }}>{fcfa(it.qty * it.unitPrice)}</span>
                               {canEditPrice && !editing && it.mode !== "return" && (
                                 <button type="button" aria-label={tx(lang, "priceEditLabel")} onClick={() => openPriceEdit(it)} className="w-6 h-6 rounded-full flex items-center justify-center active:scale-90" style={{ background: darkMode ? "rgba(255,255,255,0.08)" : "white", color: darkMode ? "#7fb2ff" : "#2563eb" }}>
@@ -26885,7 +26905,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                             const prod = it.productId != null ? products.find((p) => p.id === it.productId) : null;
                             if (!prod || !prod.trackSerial) return null;
                             // Ligne rendue : on affiche seulement le(s) n° de l'appareil rapporté.
-                            if (it.mode === "return") return it.serial ? <p className="text-[11px] mt-0.5" style={{ color: T.muted }}>📱 {it.serial}</p> : null;
+                            if (it.mode === "return") return it.serial ? <p className="text-[12px] mt-0.5" style={{ color: T.muted }}>📱 {it.serial}</p> : null;
                             // Un champ par appareil : 2 téléphones = 2 IMEI, pour savoir lequel revient en cas de retour.
                             const n = Math.min(20, Math.max(1, Math.round(Number(it.qty) || 1)));
                             const vals = lineSerials(it);
@@ -26905,21 +26925,21 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                                   </button>
                                   </div>
                                 ))}
-                                {(() => { const f = vals.slice(0, n).map((x) => String(x || "").trim()).filter(Boolean); return new Set(f).size < f.length ? <p className="text-[11px] font-semibold" style={{ color: "#e11d48" }}>⚠️ {tx(lang, "serialDuplicate")}</p> : null; })()}
+                                {(() => { const f = vals.slice(0, n).map((x) => String(x || "").trim()).filter(Boolean); return new Set(f).size < f.length ? <p className="text-[12px] font-semibold" style={{ color: "#e11d48" }}>⚠️ {tx(lang, "serialDuplicate")}</p> : null; })()}
                               </div>
                             );
                           })()}
                           {editing && (
                             <div className="mt-1.5 mb-1 rounded-xl p-2.5" style={{ background: darkMode ? "rgba(255,255,255,0.05)" : "white" }}>
-                              <label className="text-[11px] font-semibold" style={{ color: T.muted }}>{tx(lang, "priceEditLabel")}{it.mode === "unit" ? ` (${t(lang, "sellUnit")})` : ""}</label>
+                              <label className="text-[12px] font-semibold" style={{ color: T.muted }}>{tx(lang, "priceEditLabel")}{it.mode === "unit" ? ` (${t(lang, "sellUnit")})` : ""}</label>
                               <div className="flex items-center gap-1.5 mt-1">
                                 <input autoComplete="off" autoFocus type="text" inputMode="decimal" value={priceEditInput} onChange={(e) => { setPriceEditInput(e.target.value.replace(/[^0-9.,]/g, "")); setPriceEditError(""); }} onKeyDown={(e) => { if (e.key === "Enter") confirmPriceEdit(activeCart.id); }} className="flex-1 min-w-0 border rounded-lg px-2.5 py-2 text-sm" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                                 <button type="button" onClick={() => confirmPriceEdit(activeCart.id)} className="px-3 py-2 rounded-lg text-xs font-bold text-white" style={{ background: INDIGO }}>{t(lang, "confirmBtn")}</button>
                                 <button type="button" onClick={() => { setPriceEditLine(null); setPriceEditError(""); }} className="px-2.5 py-2 rounded-lg text-xs font-semibold" style={{ background: T.input, color: T.text }}>{t(lang, "cancel")}</button>
                               </div>
-                              {it.qty !== 1 && typed > 0 && <p className="text-[10px] mt-1" style={{ color: T.muted }}>= {fcfa(typed * it.qty)}</p>}
-                              {!activeEmployee && floor != null && typed > 0 && typed < floor && <p className="text-[10px] mt-1 font-semibold" style={{ color: darkMode ? "#f0c869" : "#b45309" }}>⚠️ {tx(lang, "priceBelowCostWarn").replace("{p}", fcfa(floor))}</p>}
-                              {priceEditError && <p className="text-[10px] mt-1 font-semibold" style={{ color: "#e11d48" }}>{priceEditError}</p>}
+                              {it.qty !== 1 && typed > 0 && <p className="text-[11px] mt-1" style={{ color: T.muted }}>= {fcfa(typed * it.qty)}</p>}
+                              {!activeEmployee && floor != null && typed > 0 && typed < floor && <p className="text-[11px] mt-1 font-semibold" style={{ color: darkMode ? "#f0c869" : "#b45309" }}>⚠️ {tx(lang, "priceBelowCostWarn").replace("{p}", fcfa(floor))}</p>}
+                              {priceEditError && <p className="text-[11px] mt-1 font-semibold" style={{ color: "#e11d48" }}>{priceEditError}</p>}
                             </div>
                           )}
                           </div>
@@ -26962,7 +26982,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       </label>
                       {activeCart.pickupLater && (
                         <>
-                          <label className="text-[11px] font-semibold block mt-2.5 mb-1" style={{ color: T.muted }}>{tx(lang, "pickupDateLabel")}</label>
+                          <label className="text-[12px] font-semibold block mt-2.5 mb-1" style={{ color: T.muted }}>{tx(lang, "pickupDateLabel")}</label>
                           <input type="date" value={activeCart.pickupDate || ""} min={localDayKey(new Date())} onChange={(e) => updateCartMeta(activeCart.id, "pickupDate", e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm" style={{ background: T.card, color: T.text, borderColor: T.border }} />
                           <p className="text-xs mt-1.5" style={{ color: T.muted }}>{tx(lang, "pickupLaterHint")}</p>
                         </>
@@ -26980,12 +27000,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                           <label className="text-xs font-semibold" style={{ color: T.muted }}>{tx(lang, "tariffLabel")}</label>
                           <div className="grid grid-cols-3 gap-1.5 mt-1">
                             {["retail", "semi", "bulk"].map((k) => (
-                              <button key={k} type="button" disabled={!canEditPrice && k !== cur} onClick={() => updateCartMeta(activeCart.id, "tariff", k === "retail" ? null : k)} className="py-2 rounded-xl text-[11px] font-bold disabled:opacity-40" style={{ background: cur === k ? "#15803d" : (darkMode ? T.input : "#f0fdf4"), color: cur === k ? "white" : (darkMode ? T.text : "#15803d") }}>
+                              <button key={k} type="button" disabled={!canEditPrice && k !== cur} onClick={() => updateCartMeta(activeCart.id, "tariff", k === "retail" ? null : k)} className="py-2 rounded-xl text-[12px] font-bold disabled:opacity-40" style={{ background: cur === k ? "#15803d" : (darkMode ? T.input : "#f0fdf4"), color: cur === k ? "white" : (darkMode ? T.text : "#15803d") }}>
                                 {tx(lang, "tierName_" + k)}
                               </button>
                             ))}
                           </div>
-                          {activeCart.tariffAuto && <p className="text-[10px] mt-1" style={{ color: T.muted }}>{tx(lang, "tariffRemembered")}</p>}
+                          {activeCart.tariffAuto && <p className="text-[11px] mt-1" style={{ color: T.muted }}>{tx(lang, "tariffRemembered")}</p>}
                         </div>
                       );
                     })()}
@@ -27003,7 +27023,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         return (
                           <div className="flex flex-wrap gap-1.5 mt-1.5">
                             {matches.map((c) => (
-                              <button key={c.name} type="button" onClick={() => { updateCartFields(activeCart.id, { customer: c.name, ...(c.phone && !normalizePhoneForWhatsApp(activeCart.phone) ? { phone: c.phone } : {}) }); }} className="px-2.5 py-1 rounded-full text-[11px] font-semibold active:scale-95 transition-transform" style={{ background: darkMode ? "rgba(95,178,255,0.14)" : "#eff6ff", color: darkMode ? "#7fb2ff" : "#1d4ed8", border: "none" }}>
+                              <button key={c.name} type="button" onClick={() => { updateCartFields(activeCart.id, { customer: c.name, ...(c.phone && !normalizePhoneForWhatsApp(activeCart.phone) ? { phone: c.phone } : {}) }); }} className="px-2.5 py-1 rounded-full text-[12px] font-semibold active:scale-95 transition-transform" style={{ background: darkMode ? "rgba(95,178,255,0.14)" : "#eff6ff", color: darkMode ? "#7fb2ff" : "#1d4ed8", border: "none" }}>
                                 👤 {c.name}
                               </button>
                             ))}
@@ -27078,7 +27098,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         }[trust.level];
                         if (!cfg) return null;
                         return (
-                          <div className="flex items-center gap-1.5 mt-2 text-[11px] font-bold px-3 py-2 rounded-xl" style={{ background: cfg.bg, color: cfg.color }}>
+                          <div className="flex items-center gap-1.5 mt-2 text-[12px] font-bold px-3 py-2 rounded-xl" style={{ background: cfg.bg, color: cfg.color }}>
                             <span style={{ fontSize: 13 }}>👤</span>
                             <span>{cfg.label} — {localizedNumber(trust.paidCount)} {t(lang, "trustHistory")} {localizedNumber(trust.totalDebts)}{trust.stillOwing > 0 ? ` (${localizedNumber(trust.stillOwing)} ${t(lang, "othEncoreDus")})` : ""}</span>
                           </div>
@@ -27099,7 +27119,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         // achat atteint le seuil, pour que le propriétaire décide lui-même.
                         const manualRewardHint = loyaltyRewardEnabled && loyaltyRewardMode === "manual" && nextCount % threshold === 0;
                         return (
-                          <p className="text-[11px] mt-1.5" style={{ color: manualRewardHint ? "#92400e" : T.muted, fontWeight: manualRewardHint ? 700 : 400 }}>
+                          <p className="text-[12px] mt-1.5" style={{ color: manualRewardHint ? "#92400e" : T.muted, fontWeight: manualRewardHint ? 700 : 400 }}>
                             🎖️ {tx(lang, "loyaltyPurchaseCount").replace("{n}", nextCount)}
                             {manualRewardHint && ` · ${tx(lang, "loyaltyRewardManualHint")}`}
                           </p>
@@ -27225,7 +27245,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     // Un employé peut annuler sa propre vente (erreur de caisse) mais pas celle d'un autre.
                     const canCancel = !activeEmployee || txn.actorId === activeEmployee.id;
                     const confirming = cancelSaleConfirmId === txn.id;
-                    const cancelColor = darkMode ? CLAY : "#e11d48";
+                    const cancelColor = darkMode ? CLAY : "#B91C1C";
                     return (
                       <div key={txn.id} className="rounded-2xl p-3 mb-2" style={{ background: T.card, color: T.text, border: darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" }}>
                         <div className="flex justify-between text-sm">
@@ -27235,10 +27255,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         {!confirming && (
                         <div className="mt-2 flex flex-wrap items-start gap-2">
                         {!confirming && canDoReturns && returnableLines(txn.id).some((r) => r.max > 0) && (
-                          <div><button onClick={() => openReturn(txn.id)} className="text-[11px] font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg border" style={{ color: darkMode ? "#7fb2ff" : "#2563eb", borderColor: darkMode ? "rgba(127,178,255,0.4)" : "#bfdbfe" }}>↩️ {tx(lang, "returnBtn")}</button></div>
+                          <div><button onClick={() => openReturn(txn.id)} className="text-[12px] font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg border" style={{ color: darkMode ? "#7fb2ff" : "#2563eb", borderColor: darkMode ? "rgba(127,178,255,0.4)" : "#bfdbfe" }}>↩️ {tx(lang, "returnBtn")}</button></div>
                         )}
                         {canCancel && !confirming && (
-                          <button onClick={() => { setCancelSaleConfirmId(txn.id); setCancelSaleError(""); }} className="text-[11px] font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg border" style={{ color: cancelColor, borderColor: cancelColor }}>
+                          <button onClick={() => { setCancelSaleConfirmId(txn.id); setCancelSaleError(""); }} className="text-[12px] font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg" style={{ color: cancelColor, background: darkMode ? "rgba(248,113,113,0.10)" : "#FEF2F2" }}>
                             <X size={12} /> {tx(lang, "cancelSaleBtn")}
                           </button>
                         )}
@@ -27246,11 +27266,11 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         )}
                         {confirming && (
                           <div className="mt-2 rounded-xl p-2.5" style={{ background: T.input }}>
-                            <p className="text-[11px] mb-2" style={{ color: T.text }}>{tx(lang, "cancelSaleConfirmMsg")}</p>
-                            {cancelSaleError && <p className="text-[11px] mb-2" style={{ color: CLAY }}>{cancelSaleError}</p>}
+                            <p className="text-[12px] mb-2" style={{ color: T.text }}>{tx(lang, "cancelSaleConfirmMsg")}</p>
+                            {cancelSaleError && <p className="text-[12px] mb-2" style={{ color: CLAY }}>{cancelSaleError}</p>}
                             <div className="flex gap-2">
-                              <button onClick={() => { setCancelSaleConfirmId(null); setCancelSaleError(""); }} className="flex-1 py-2 rounded-lg text-[11px] font-semibold border" style={{ borderColor: T.border, color: T.text }}>{tx(lang, "cancelSaleKeep")}</button>
-                              <button onClick={() => cancelSale(txn.id)} className="flex-1 py-2 rounded-lg text-[11px] font-bold text-white" style={{ background: "#e11d48" }}>{tx(lang, "cancelSaleConfirmYes")}</button>
+                              <button onClick={() => { setCancelSaleConfirmId(null); setCancelSaleError(""); }} className="flex-1 py-2 rounded-lg text-[12px] font-semibold border" style={{ borderColor: T.border, color: T.text }}>{tx(lang, "cancelSaleKeep")}</button>
+                              <button onClick={() => cancelSale(txn.id)} className="flex-1 py-2 rounded-lg text-[12px] font-bold text-white" style={{ background: "#e11d48" }}>{tx(lang, "cancelSaleConfirmYes")}</button>
                             </div>
                           </div>
                         )}
@@ -27316,7 +27336,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <div className="rounded-3xl p-5" style={box}>
                 <p className="text-xs font-semibold" style={{ color: T.muted }}>{tx(lang, "supTotalOwed")}</p>
                 <p className="text-2xl font-black mt-0.5" style={{ color: supTotalOwed > 0 ? red : T.text }}>{fcfa(supTotalOwed)}</p>
-                {supOverdueCount > 0 && <p className="text-[11px] font-bold mt-1" style={{ color: red }}>⚠️ {tx(lang, "supOverdueCount").replace("{n}", localizedNumber(supOverdueCount))}</p>}
+                {supOverdueCount > 0 && <p className="text-[12px] font-bold mt-1" style={{ color: red }}>⚠️ {tx(lang, "supOverdueCount").replace("{n}", localizedNumber(supOverdueCount))}</p>}
                 {canEdit && (
                   <button onClick={openAddSup} className="w-full mt-4 flex items-center justify-center gap-2 py-3.5 rounded-2xl text-white font-extrabold text-sm active:scale-[0.98] transition-transform" style={{ background: "linear-gradient(135deg, #2563eb, #1d4ed8)", boxShadow: "0 10px 20px rgba(37,99,235,0.3)" }}>
                     <Plus size={18} /> {tx(lang, "supAddBtn")}
@@ -27334,7 +27354,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <div className="flex items-start justify-between gap-2">
                       <button type="button" onClick={() => setSupOpen(supOpen === g.key ? null : g.key)} className="min-w-0 flex-1 text-start">
                         <p className="text-sm font-extrabold truncate">🚚 {g.name}</p>
-                        <p className="text-[11px]" style={{ color: g.due && g.due < today ? red : T.muted }}>{tx(lang, "supDebtsCount").replace("{n}", localizedNumber(g.debts.length))}{g.due ? ` · ${dueText(g.due)}` : ""}</p>
+                        <p className="text-[12px]" style={{ color: g.due && g.due < today ? red : T.muted }}>{tx(lang, "supDebtsCount").replace("{n}", localizedNumber(g.debts.length))}{g.due ? ` · ${dueText(g.due)}` : ""}</p>
                       </button>
                       <span className="text-sm font-black shrink-0" style={{ color: red }}>{fcfa(g.total)}</span>
                     </div>
@@ -27346,14 +27366,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     {supOpen === g.key && (
                       <div className="mt-2.5">
                         {[...g.debts].sort((a, b) => (String(a.date) < String(b.date) ? -1 : 1)).map((d) => (
-                          <div key={d.id} className="py-2 text-[11px]" style={{ borderTop: `1px solid ${T.border}` }}>
+                          <div key={d.id} className="py-2 text-[12px]" style={{ borderTop: `1px solid ${T.border}` }}>
                             <div className="flex justify-between gap-2">
                               <span className="min-w-0">{fullDate(d.date)}{d.note ? ` · ${d.note}` : ""}</span>
                               <span className="font-bold shrink-0">{fcfa(supRemaining(d))}{supRemaining(d) < d.amount ? <span style={{ color: T.muted, fontWeight: 500 }}> / {fcfa(d.amount)}</span> : null}</span>
                             </div>
                             {d.dueDate && <p style={{ color: d.dueDate < today ? red : T.muted }}>{dueText(d.dueDate)}</p>}
                             {(d.payments || []).filter((p) => p && !p.void).map((p) => <p key={p.id} style={{ color: green }}>✓ {fullDate(p.date)} · {fcfa(p.amount)} {p.method === "mobile" ? "📱" : "💵"}</p>)}
-                            {canEdit && !(d.payments || []).some((p) => p && !p.void) && <button type="button" onClick={() => deleteSupDebt(d.id)} className="text-[11px] font-bold mt-1.5 px-3 py-2 rounded-lg" style={{ color: red, background: darkMode ? "rgba(225,29,72,0.12)" : "#fff1f2" }}>{supDelAsk === d.id ? tx(lang, "supDeleteConfirm") : tx(lang, "supDelete")}</button>}
+                            {canEdit && !(d.payments || []).some((p) => p && !p.void) && <button type="button" onClick={() => deleteSupDebt(d.id)} className="text-[12px] font-bold mt-1.5 px-3 py-2 rounded-lg" style={{ color: red, background: darkMode ? "rgba(225,29,72,0.12)" : "#fff1f2" }}>{supDelAsk === d.id ? tx(lang, "supDeleteConfirm") : tx(lang, "supDelete")}</button>}
                           </div>
                         ))}
                       </div>
@@ -27367,7 +27387,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {supShowSettled && (
                     <div className="rounded-2xl p-3" style={box}>
                       {settled.map((d, i) => (
-                        <div key={d.id} className="flex justify-between gap-2 py-1.5 text-[11px]" style={i ? { borderTop: `1px solid ${T.border}` } : null}>
+                        <div key={d.id} className="flex justify-between gap-2 py-1.5 text-[12px]" style={i ? { borderTop: `1px solid ${T.border}` } : null}>
                           <span className="min-w-0 truncate">✓ {d.supplier}{d.note ? ` · ${d.note}` : ""} <span style={{ color: T.muted }}>({fullDate(d.date)})</span></span>
                           <span className="font-bold shrink-0" style={{ color: green }}>{fcfa(d.amount)}</span>
                         </div>
@@ -27388,12 +27408,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               </div>
               {[["supplier", "supNameLabel", "text", "👤"], ["amount", "supAmountLabel", "decimal", "💰"], ["note", "supNoteLabel", "text", "📦"], ["phone", "supPhoneLabel", "tel", "📞"]].map(([k, key, mode, ic]) => (
                 <React.Fragment key={k}>
-                <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{ic} {tx(lang, key)}</label>
+                <label className="text-[12px] font-semibold block mb-1" style={{ color: T.muted }}>{ic} {tx(lang, key)}</label>
                 <input autoComplete="off" list={k === "supplier" ? "sup-names-add" : undefined} type={mode === "tel" ? "tel" : "text"} inputMode={mode === "decimal" ? "decimal" : mode === "tel" ? "tel" : undefined} value={supForm[k]} onChange={(e) => { const v = mode === "decimal" ? e.target.value.replace(/[^0-9.,]/g, "") : e.target.value; setSupForm((f) => ({ ...f, [k]: v })); setSupError(""); }} placeholder={tx(lang, key)} className="w-full border rounded-lg px-3 py-2 text-sm mb-2" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                 </React.Fragment>
               ))}
               <datalist id="sup-names-add">{supKnownNames.map((n) => <option key={n} value={n} />)}</datalist>
-              <label className="text-[11px] block mb-1" style={{ color: T.muted }}>{tx(lang, "supDueLabel")}</label>
+              <label className="text-[12px] block mb-1" style={{ color: T.muted }}>{tx(lang, "supDueLabel")}</label>
               <input type="date" value={supForm.dueDate} onChange={(e) => setSupForm((f) => ({ ...f, dueDate: e.target.value }))} className="w-full border rounded-lg px-3 py-2 text-sm mb-3" style={{ background: T.input, color: T.text, borderColor: T.border, colorScheme: darkMode ? "dark" : "light" }} />
               {datePreview(supForm.dueDate)}
               {supError && <p className="text-xs font-semibold mb-2" style={{ color: "#e11d48" }}>{supError}</p>}
@@ -27415,7 +27435,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <button key={m} type="button" onClick={() => setSupPayMethod(m)} className="flex-1 py-2.5 rounded-xl text-xs font-bold leading-tight" style={{ background: supPayMethod === m ? INDIGO : T.input, color: supPayMethod === m ? "white" : T.text }}>{m === "cash" ? "💵 " : "📱 "}{m === "cash" ? t(lang, key) : tx(lang, key)}</button>
                 ))}
               </div>
-              {supPayMethod === "cash" && <p className="text-[11px] -mt-2 mb-3" style={{ color: T.muted }}>{tx(lang, "supPayCash")}</p>}
+              {supPayMethod === "cash" && <p className="text-[12px] -mt-2 mb-3" style={{ color: T.muted }}>{tx(lang, "supPayCash")}</p>}
               {supError && <p className="text-xs font-semibold mb-2" style={{ color: "#e11d48" }}>{supError}</p>}
               <button type="button" onClick={paySupplier} className="w-full py-3 rounded-xl text-white font-bold text-sm" style={{ background: "#16a34a" }}>{tx(lang, "supPayConfirm")}</button>
             </div>
@@ -27444,15 +27464,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               </div>
             )}
             {hasPermission("editDebts") && unpaidDebts.length > 0 && (
-              <div className="rounded-3xl p-5 text-center" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" }}>
-                <div style={{ animation: "floatSlow 2.3s ease-in-out infinite alternate" }}>
-                  <div style={{ fontSize: 40 }}>🧾</div>
-                </div>
-                <p className="text-sm font-bold mt-2 mb-4" style={{ color: T.text }}>{t(lang, "debtAddHeaderTitle")}</p>
-                <button onClick={() => { setShowAddDebtModal(true); setNewDebtError(""); setNewDebtPhone(shopCountry && COUNTRY_DIAL_CODE[shopCountry] ? COUNTRY_DIAL_CODE[shopCountry] + " " : ""); }} className="w-full flex items-center justify-center gap-2 py-4 rounded-2xl text-white font-extrabold text-base active:scale-[0.98] transition-transform" style={{ background: "linear-gradient(135deg, #2563eb, #1d4ed8)", boxShadow: "0 12px 22px rgba(37,99,235,0.38)" }}>
-                  <Plus size={20} /> {t(lang, "debtAddBtn")}
-                </button>
-              </div>
+              // 2026-12-31 : quand il y a déjà des dettes, un simple bouton (la grande carte reste pour la liste vide).
+              <button onClick={() => { setShowAddDebtModal(true); setNewDebtError(""); setNewDebtPhone(shopCountry && COUNTRY_DIAL_CODE[shopCountry] ? COUNTRY_DIAL_CODE[shopCountry] + " " : ""); }} className="w-full flex items-center justify-center gap-2 rounded-xl text-white font-bold text-[15px] active:scale-[0.98] transition-transform" style={{ height: 46, background: "#2563EB", boxShadow: "0 4px 12px rgba(37,99,235,0.25)" }}>
+                <Plus size={19} /> {t(lang, "debtAddBtn")}
+              </button>
             )}
             {unpaidDebts.length > 0 && <SearchBox value={debtsSearch} onChange={setDebtsSearch} placeholder={t(lang, "searchClient")} darkMode={darkMode} />}
             {/* Qui doit combien, tous crédits confondus : la liste ci-dessous montre une carte
@@ -27471,15 +27486,15 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               if (list.length < 2) return null;
               return (
                 <div>
-                  <p className="text-[11px] font-bold mb-1.5" style={{ color: T.muted }}>{tx(lang, "debtsByCustomer")} <span className="font-normal">· {tx(lang, "debtsByCustomerHint")}</span></p>
+                  <p className="text-[12px] font-bold mb-1.5" style={{ color: T.muted }}>{tx(lang, "debtsByCustomer")} <span className="font-normal">· {tx(lang, "debtsByCustomerHint")}</span></p>
                   <div className="flex gap-2 overflow-x-auto pb-1" style={{ scrollbarWidth: "none", WebkitOverflowScrolling: "touch" }}>
                     {list.slice(0, 12).map((c) => {
                       const active = debtsSearch.trim().toLowerCase() === c.name.toLowerCase();
                       return (
                         <button key={c.name} onClick={() => setDebtsSearch(active ? "" : c.name)} className="flex-shrink-0 rounded-2xl px-3 py-2 text-start active:scale-95 transition-transform" style={{ background: active ? (darkMode ? "#3b5b8a" : INDIGO) : T.card, border: active || darkMode ? "none" : `1px solid ${T.border}`, minWidth: 104 }}>
-                          <p className="text-[11px] font-bold truncate" style={{ color: active ? "white" : T.text, maxWidth: 130 }}>{c.name}</p>
+                          <p className="text-[12px] font-bold truncate" style={{ color: active ? "white" : T.text, maxWidth: 130 }}>{c.name}</p>
                           <p className="text-xs font-extrabold" style={{ color: active ? "white" : "#e11d48" }}>{fcfa(c.total)}</p>
-                          {c.count > 1 && <p className="text-[9px]" style={{ color: active ? "rgba(255,255,255,0.75)" : T.muted }}>× {localizedNumber(c.count)}</p>}
+                          {c.count > 1 && <p className="text-[10px]" style={{ color: active ? "rgba(255,255,255,0.75)" : T.muted }}>× {localizedNumber(c.count)}</p>}
                         </button>
                       );
                     })}
@@ -27501,7 +27516,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <a href={buildStatementWhatsAppUrl(mine[0].customer.trim(), mine)} target="_blank" rel="noopener noreferrer" className="mt-2 w-full py-2.5 rounded-xl text-xs font-bold flex items-center justify-center gap-1.5 text-white" style={{ background: "#16a34a" }}>
                     💬 {tx(lang, "stmtSendBtn")}
                   </a>
-                  {!hasPhone && <p className="text-[10px] mt-1.5" style={{ color: T.muted }}>{tx(lang, "stmtNoPhone")}</p>}
+                  {!hasPhone && <p className="text-[11px] mt-1.5" style={{ color: T.muted }}>{tx(lang, "stmtNoPhone")}</p>}
                 </div>
               );
             })()}
@@ -27515,21 +27530,23 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               const reminderNeeded = debtReminderAutoMode && !!d.dueDate && d.dueDate <= todayKey() && !!reminderPhone;
               return (
               <div key={d.id} className="rounded-2xl p-3" style={{ background: T.card, color: T.text, border: overdue ? `1px solid ${CLAY}` : darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" }}>
-                <div className="flex items-center justify-between">
-                  <div>
-                    <p className="font-bold text-sm">
-                      {d.customer}
-                      {overdue && <span className="ml-2 text-[10px] font-bold px-1.5 py-0.5 rounded-full" style={{ color: "#dc2626", background: "#fee2e2" }}>⏰ {tx(lang, "debtOverdueBadge")}</span>}
-                    </p>
-                    <p className="text-xs" style={{ color: T.muted }}>{d.product} — {fcfa(d.amount)}</p>
-                    <p className="text-[11px] mt-0.5" style={{ color: T.muted }}>
-                      {t(lang, "debtSinceLabel")} {fullDate(d.date)} · {d.source === "manual" ? t(lang, "debtSourceManual") : t(lang, "debtSourceSale")}
-                    </p>
-                    {d.paidAmount > 0 && (
-                      <p className="text-[11px] mt-0.5" style={{ color: GREEN }}>{t(lang, "alreadyPaid")}: {fcfa(d.paidAmount)} · {t(lang, "remainingToPay")}: {fcfa(remainingDebt(d))}</p>
-                    )}
-                    {hasPermission("editDebts") && (
-                      debtEditingId === d.id ? (
+                {/* 2026-12-31 : fiche plus claire — nom et reste dû en haut, échéance et téléphone en petites
+                    pastilles seulement s'ils sont renseignés, boutons côte à côte en bas. */}
+                <div className="flex items-start justify-between gap-2">
+                  <p className="font-bold text-sm min-w-0">
+                    {d.customer}
+                    {overdue && <span className="ml-2 text-[11px] font-bold px-1.5 py-0.5 rounded-full" style={{ color: "#dc2626", background: "#fee2e2" }}>⏰ {tx(lang, "debtOverdueBadge")}</span>}
+                  </p>
+                  <p className="font-extrabold text-base shrink-0" style={{ color: darkMode ? "#fb7185" : "#e11d48", fontVariantNumeric: "tabular-nums" }}>{fcfa(remainingDebt(d))}</p>
+                </div>
+                <p className="text-xs mt-0.5" style={{ color: T.muted }}>{d.product} — {fcfa(d.amount)}</p>
+                <p className="text-[12px] mt-0.5" style={{ color: T.muted }}>
+                  {t(lang, "debtSinceLabel")} {fullDate(d.date)} · {d.source === "manual" ? t(lang, "debtSourceManual") : t(lang, "debtSourceSale")}
+                </p>
+                {d.paidAmount > 0 && (
+                  <p className="text-[12px] mt-0.5" style={{ color: GREEN }}>{t(lang, "alreadyPaid")}: {fcfa(d.paidAmount)} · {t(lang, "remainingToPay")}: {fcfa(remainingDebt(d))}</p>
+                )}
+                {hasPermission("editDebts") && debtEditingId === d.id ? (
                         <div className="mt-2 flex flex-col gap-1.5" data-no-swipe>
                           <input autoComplete="off" type="tel" inputMode="tel" value={debtEditPhone} onChange={(e) => setDebtEditPhone(e.target.value)}
                             placeholder={shopCountry && COUNTRY_DIAL_CODE[shopCountry] ? `${COUNTRY_DIAL_CODE[shopCountry]} ...` : tx(lang, "debtPhoneShort")}
@@ -27537,25 +27554,27 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                           <input autoComplete="off" type="date" min={todayKey()} value={debtEditDueDate} onChange={(e) => setDebtEditDueDate(e.target.value)}
                             className="w-full border rounded-lg px-2.5 py-1.5 text-xs" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                           <div className="flex gap-1.5">
-                            <button onClick={() => setDebtEditingId(null)} className="flex-1 py-1.5 rounded-lg text-[11px] font-semibold" style={{ background: T.input, color: T.text }}>{t(lang, "cancel")}</button>
+                            <button onClick={() => setDebtEditingId(null)} className="flex-1 py-1.5 rounded-lg text-[12px] font-semibold" style={{ background: T.input, color: T.text }}>{t(lang, "cancel")}</button>
                             <button onClick={() => {
                               saveAll({ debts: debts.map((x) => (x.id === d.id ? { ...x, phone: debtEditPhone.trim(), dueDate: debtEditDueDate || null } : x)) });
                               setDebtEditingId(null);
-                            }} className="flex-1 py-1.5 rounded-lg text-[11px] font-semibold text-white" style={{ background: INDIGO }}>{t(lang, "confirmBtn")}</button>
+                            }} className="flex-1 py-1.5 rounded-lg text-[12px] font-semibold text-white" style={{ background: INDIGO }}>{t(lang, "confirmBtn")}</button>
                           </div>
                         </div>
-                      ) : (
-                        <button onClick={() => { setDebtEditingId(d.id); setDebtEditPhone(d.phone || (shopCountry && COUNTRY_DIAL_CODE[shopCountry] ? COUNTRY_DIAL_CODE[shopCountry] + " " : "")); setDebtEditDueDate(d.dueDate || ""); }}
-                          className="text-[11px] mt-1 underline" style={{ color: T.muted }}>
-                          {tx(lang, "debtDueDateShort")} : {d.dueDate ? fullDate(d.dueDate) : tx(lang, "debtSetDueDate")}
-                          {" · "}{tx(lang, "debtPhoneShort")} : {d.phone ? d.phone : tx(lang, "debtSetPhone")}
-                        </button>
-                      )
+                ) : (d.dueDate || d.phone || hasPermission("editDebts")) && (
+                  <div className="flex flex-wrap items-center gap-1.5 mt-2">
+                    {d.dueDate && <span className="text-[12px] font-semibold px-2 py-0.5 rounded-full" style={{ background: T.input, color: overdue ? "#dc2626" : T.text }}>📅 {fullDate(d.dueDate)}</span>}
+                    {d.phone && <span className="text-[12px] font-semibold px-2 py-0.5 rounded-full" style={{ background: T.input, color: T.text }}>📞 {d.phone}</span>}
+                    {hasPermission("editDebts") && (
+                      <button onClick={() => { setDebtEditingId(d.id); setDebtEditPhone(d.phone || (shopCountry && COUNTRY_DIAL_CODE[shopCountry] ? COUNTRY_DIAL_CODE[shopCountry] + " " : "")); setDebtEditDueDate(d.dueDate || ""); }} className="flex items-center gap-1 text-[12px] font-semibold px-2 py-0.5 rounded-full" style={{ background: "transparent", color: T.muted, border: `1px dashed ${T.border}` }} title={`${tx(lang, "debtDueDateShort")} · ${tx(lang, "debtPhoneShort")}`}>
+                        <Edit3 size={12} /> {d.dueDate && d.phone ? t(lang, "empEdit") : !d.dueDate ? tx(lang, "debtSetDueDate") : tx(lang, "debtSetPhone")}
+                      </button>
                     )}
                   </div>
-                  <div className="flex flex-col gap-1.5 shrink-0">
+                )}
+                <div className="flex gap-2 mt-2.5">
                     {reminderPhone && (
-                      <a href={buildDebtReminderWhatsAppUrl(d)} target="_blank" rel="noreferrer" className="flex items-center gap-1 text-xs font-bold px-3 py-2 rounded-xl text-white" style={{ background: "#25D366", boxShadow: reminderNeeded ? "0 0 0 3px #fbbf2466" : "none" }}>
+                      <a href={buildDebtReminderWhatsAppUrl(d)} target="_blank" rel="noreferrer" className="flex-1 flex items-center justify-center gap-1 text-xs font-bold px-3 rounded-xl text-white" style={{ minHeight: 38, background: "#25D366", boxShadow: reminderNeeded ? "0 0 0 3px #fbbf2466" : "none" }}>
                         <MessageSquare size={14} /> {tx(lang, "debtSendReminder")}
                       </a>
                     )}
@@ -27566,7 +27585,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         const openConfirm = () => { setPartialPayDebt(d); setPartialPayInput(String(remainingDebt(d))); setPartialPayMethod("cash"); setPartialPayFull(true); setPartialPayError(""); };
                         setPendingLockAction(() => openConfirm);
                         setShowLockPinModal(true);
-                      }} className="flex items-center gap-1 text-xs font-bold px-3 py-2 rounded-xl text-white" style={{ background: GREEN }}>
+                      }} className="flex-1 flex items-center justify-center gap-1 text-xs font-bold px-3 rounded-xl text-white" style={{ minHeight: 38, background: GREEN }}>
                         <Check size={14} /> {tx(lang, "debtMarkPaidBtn")}
                       </button>
                     )}
@@ -27575,11 +27594,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         const openPartial = () => { setPartialPayDebt(d); setPartialPayInput(""); setPartialPayError(""); };
                         setPendingLockAction(() => openPartial);
                         setShowLockPinModal(true);
-                      }} className="flex items-center gap-1 text-xs font-bold px-3 py-2 rounded-xl" style={{ background: darkMode ? "rgba(95,178,255,0.15)" : "rgba(27,58,92,0.08)", color: darkMode ? "#7fb2ff" : INDIGO }}>
+                      }} className="flex-1 flex items-center justify-center gap-1 text-xs font-bold px-3 rounded-xl" style={{ minHeight: 38, background: darkMode ? "rgba(95,178,255,0.15)" : "rgba(27,58,92,0.08)", color: darkMode ? "#7fb2ff" : INDIGO }}>
                         <Wallet size={14} /> {t(lang, "payInstallmentBtn")}
                       </button>
                     )}
-                  </div>
                 </div>
               </div>
               );
@@ -27615,14 +27633,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 {!benchmarkLoading && benchmarkAvg !== null && (
                   <div className="flex gap-2.5">
                     <div className="flex-1 rounded-xl p-2.5" style={{ background: darkMode ? "rgba(95,178,255,0.1)" : "#dbeafe" }}>
-                      <p className="text-[10px]" style={{ color: T.muted }}>{t(lang, "benchmarkYourShop")}</p>
+                      <p className="text-[11px]" style={{ color: T.muted }}>{t(lang, "benchmarkYourShop")}</p>
                       <p className="text-sm font-bold mt-0.5" style={{ color: darkMode ? "#7fb2ff" : "#2563eb" }}>{fcfa(sales.filter((s) => last30Days().slice(-7).includes(dayKeyOf(s.date))).reduce((sum, s) => sum + s.total, 0) / 7)}</p>
-                      <p className="text-[10px]" style={{ color: T.muted }}>{t(lang, "avgDailySales")}</p>
+                      <p className="text-[11px]" style={{ color: T.muted }}>{t(lang, "avgDailySales")}</p>
                     </div>
                     <div className="flex-1 rounded-xl p-2.5" style={{ background: T.input }}>
-                      <p className="text-[10px]" style={{ color: T.muted }}>{t(lang, "benchmarkAverage")} ({localizedNumber(benchmarkCount)})</p>
+                      <p className="text-[11px]" style={{ color: T.muted }}>{t(lang, "benchmarkAverage")} ({localizedNumber(benchmarkCount)})</p>
                       <p className="text-sm font-bold mt-0.5" style={{ color: T.text }}>{fcfa(benchmarkAvg)}</p>
-                      <p className="text-[10px]" style={{ color: T.muted }}>{t(lang, "avgDailySales")}</p>
+                      <p className="text-[11px]" style={{ color: T.muted }}>{t(lang, "avgDailySales")}</p>
                     </div>
                   </div>
                 )}
@@ -27632,7 +27650,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 rentabilité, clients) suit ce choix. */}
             <div className="flex gap-1.5">
               {[["7", tx(lang, "cashPeriod7")], ["30", tx(lang, "cashPeriod30")], ["90", tx(lang, "statsPeriod90")]].map(([pid, label]) => (
-                <button key={pid} onClick={() => { setStatsPeriod(pid); setHeatSel(null); }} className="flex-1 py-2 rounded-xl text-[11px] font-bold" style={{ background: statsPeriod === pid ? (darkMode ? "#3b5b8a" : INDIGO) : T.card, color: statsPeriod === pid ? "white" : T.text, border: statsPeriod === pid || darkMode ? "none" : `1px solid ${T.border}` }}>
+                <button key={pid} onClick={() => { setStatsPeriod(pid); setHeatSel(null); }} className="flex-1 py-2 rounded-xl text-[12px] font-bold" style={{ background: statsPeriod === pid ? (darkMode ? "#3b5b8a" : INDIGO) : T.card, color: statsPeriod === pid ? "white" : T.text, border: statsPeriod === pid || darkMode ? "none" : `1px solid ${T.border}` }}>
                   {label}
                 </button>
               ))}
@@ -27641,7 +27659,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <div className="grid grid-cols-2 gap-2">
                 {statsView.kpis.map((k) => (
                   <div key={k.id} className="rounded-2xl p-3" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" }}>
-                    <p className="text-[11px] font-bold" style={{ color: darkMode ? "#e2e4ee" : T.muted, lineHeight: 1.25 }}>{k.label}</p>
+                    <p className="text-[12px] font-bold" style={{ color: darkMode ? "#e2e4ee" : T.muted, lineHeight: 1.25 }}>{k.label}</p>
                     <p
                       onClick={() => { if (k.money && amountsHidden) setShowLockPinModal(true); }}
                       className="font-black tracking-tight mt-1"
@@ -27650,22 +27668,22 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       {k.money ? maskAmount(k.value) : k.value}
                     </p>
                     {k.missing ? (
-                      <p className="text-[9px] mt-1" style={{ color: T.muted, lineHeight: 1.3 }}>{tx(lang, "cashProfitNoCostPeriod")}</p>
+                      <p className="text-[10px] mt-1" style={{ color: T.muted, lineHeight: 1.3 }}>{tx(lang, "cashProfitNoCostPeriod")}</p>
                     ) : k.coverage != null && k.coverage < 100 ? (
-                      <p className="text-[9px] mt-1 font-semibold" style={{ color: darkMode ? "#f0c869" : "#b45309", lineHeight: 1.3 }}>{tx(lang, "profitCoverage").replace("{p}", localizedNumber(k.coverage))}</p>
+                      <p className="text-[10px] mt-1 font-semibold" style={{ color: darkMode ? "#f0c869" : "#b45309", lineHeight: 1.3 }}>{tx(lang, "profitCoverage").replace("{p}", localizedNumber(k.coverage))}</p>
                     ) : k.delta !== null && !(k.money && amountsHidden) ? (
-                      <span dir="ltr" className="inline-block text-[10px] font-bold px-1.5 py-0.5 rounded-full mt-1.5" style={{ color: k.delta >= 0 ? (darkMode ? "#4ade80" : "#16a34a") : (darkMode ? "#f87171" : "#dc2626"), background: k.delta >= 0 ? (darkMode ? "rgba(22,163,74,0.18)" : "#dcfce7") : (darkMode ? "rgba(220,38,38,0.18)" : "#fee2e2") }}>
+                      <span dir="ltr" className="inline-block text-[11px] font-bold px-1.5 py-0.5 rounded-full mt-1.5" style={{ color: k.delta >= 0 ? (darkMode ? "#4ade80" : "#16a34a") : (darkMode ? "#f87171" : "#dc2626"), background: k.delta >= 0 ? (darkMode ? "rgba(22,163,74,0.18)" : "#dcfce7") : (darkMode ? "rgba(220,38,38,0.18)" : "#fee2e2") }}>
                         {k.delta >= 0 ? "▲" : "▼"} {localizedNumber(Math.abs(k.delta))}%
                       </span>
                     ) : null}
                   </div>
                 ))}
               </div>
-              {statsView.hasFullPrev && <p className="text-[10px] mt-1.5 px-0.5" style={{ color: T.muted }}>▲▼ {tx(lang, "statsVsPrev")}</p>}
+              {statsView.hasFullPrev && <p className="text-[11px] mt-1.5 px-0.5" style={{ color: T.muted }}>▲▼ {tx(lang, "statsVsPrev")}</p>}
             </div>
             <div className="rounded-2xl p-3.5" style={{ background: T.card, color: T.text, border: darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" }}>
               <p className="text-xs font-bold mb-0.5" style={{ color: T.text }}>{t(lang, "accountingRevenueChartTitle")}</p>
-              <p className="text-[10px] mb-2" style={{ color: T.muted }}>{stripTrailingCurrencyParen(t(lang, "amountAxis"))} ({CURRENT_CURRENCY.symbol})</p>
+              <p className="text-[11px] mb-2" style={{ color: T.muted }}>{stripTrailingCurrencyParen(t(lang, "amountAxis"))} ({CURRENT_CURRENCY.symbol})</p>
               {statsView.series.length === 0 ? (
                 <p className="text-xs py-4 text-center" style={{ color: T.muted }}>{t(lang, "noSalesYet")}</p>
               ) : (
@@ -27710,14 +27728,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <p className="text-xs py-3 text-center" style={{ color: T.muted }}>{t(lang, "noSalesYet")}</p>
                   ) : (
                     <>
-                      <p className="text-[10px] mb-2.5" style={{ color: T.muted }}>{tx(lang, "statsBestMomentsHint")}</p>
+                      <p className="text-[11px] mb-2.5" style={{ color: T.muted }}>{tx(lang, "statsBestMomentsHint")}</p>
                       <div className="flex gap-2 mb-3">
                         <div className="flex-1 rounded-xl px-2.5 py-2" style={{ background: darkMode ? "rgba(95,178,255,0.1)" : "#eff6ff" }}>
-                          <p className="text-[10px]" style={{ color: T.muted }}>{tx(lang, "statsBestDay")}</p>
+                          <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "statsBestDay")}</p>
                           <p className="text-sm font-extrabold" style={{ color: darkMode ? "#7fb2ff" : "#1d4ed8" }}>{weekdayLabel(lang, h.bestDay)}</p>
                         </div>
                         <div className="flex-1 rounded-xl px-2.5 py-2" style={{ background: darkMode ? "rgba(95,178,255,0.1)" : "#eff6ff" }}>
-                          <p className="text-[10px]" style={{ color: T.muted }}>{tx(lang, "statsBestHour")}</p>
+                          <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "statsBestHour")}</p>
                           <p dir="ltr" className="text-sm font-extrabold" style={{ color: darkMode ? "#7fb2ff" : "#1d4ed8", textAlign: "start" }}>{hourText(h.bestHour)} – {hourText((h.bestHour + 1) % 24)}</p>
                         </div>
                       </div>
@@ -27727,7 +27745,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <div dir="ltr" style={{ display: "grid", gridTemplateColumns: `max-content repeat(${hoursList.length}, minmax(0, 1fr))`, gap: 2, alignItems: "center" }}>
                         {[1, 2, 3, 4, 5, 6, 0].map((dayIdx) => (
                           <React.Fragment key={dayIdx}>
-                            <span className="text-[9px] font-semibold" style={{ color: T.muted, paddingRight: 4, whiteSpace: "nowrap" }}>{shortDay(dayIdx)}</span>
+                            <span className="text-[10px] font-semibold" style={{ color: T.muted, paddingRight: 4, whiteSpace: "nowrap" }}>{shortDay(dayIdx)}</span>
                             {hoursList.map((x) => {
                               const v = h.grid[dayIdx][x];
                               const selected = heatSel && heatSel.day === dayIdx && heatSel.hour === x;
@@ -27749,8 +27767,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       </div>
                       {heatSel && (
                         <div className="flex items-center justify-between rounded-lg px-2.5 py-1.5 mt-2.5" style={{ background: T.input }}>
-                          <span className="text-[11px] font-semibold" style={{ color: T.text }}>{weekdayLabel(lang, heatSel.day)} · <span dir="ltr">{hourText(heatSel.hour)}</span></span>
-                          <span className="text-[11px] font-extrabold" style={{ color: darkMode ? "#7fb2ff" : "#1d4ed8" }}>{fcfa(h.grid[heatSel.day][heatSel.hour])}</span>
+                          <span className="text-[12px] font-semibold" style={{ color: T.text }}>{weekdayLabel(lang, heatSel.day)} · <span dir="ltr">{hourText(heatSel.hour)}</span></span>
+                          <span className="text-[12px] font-extrabold" style={{ color: darkMode ? "#7fb2ff" : "#1d4ed8" }}>{fcfa(h.grid[heatSel.day][heatSel.hour])}</span>
                         </div>
                       )}
                     </>
@@ -27773,12 +27791,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <div aria-hidden="true" className="space-y-2 mb-3" style={{ filter: "blur(3px)", opacity: 0.7, pointerEvents: "none", userSelect: "none" }}>
                     {[["██████ ████", 82, "32 %"], ["████ █████", 64, "27 %"], ["███████", 45, "19 %"]].map(([n, w, pc], i) => (
                       <div key={i}>
-                        <div className="flex justify-between text-[11px] mb-1" style={{ color: T.text }}><span>{n}</span><span>{pc}</span></div>
+                        <div className="flex justify-between text-[12px] mb-1" style={{ color: T.text }}><span>{n}</span><span>{pc}</span></div>
                         <div className="h-2 rounded-full" style={{ background: T.input }}><div className="h-2 rounded-full" style={{ width: w + "%", background: "#16a34a" }} /></div>
                       </div>
                     ))}
                   </div>
-                  <p className="text-[11px] mb-2" style={{ color: T.muted, lineHeight: 1.4 }}>{tx(lang, "feat_shopProfitabilityReport")}</p>
+                  <p className="text-[12px] mb-2" style={{ color: T.muted, lineHeight: 1.4 }}>{tx(lang, "feat_shopProfitabilityReport")}</p>
                   {!activeEmployee && (
                     <button onClick={() => { setShowSettings(true); setSettingsView("subscription"); }} className="w-full py-2.5 rounded-xl text-xs font-bold text-white flex items-center justify-center gap-1.5" style={{ background: "#16a34a" }}>
                       <Lock size={12} /> {tx(lang, "upProfitBtn")}
@@ -27786,20 +27804,20 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   )}
                 </div>
               ) : statsView.topProfit.length === 0 ? (
-                <p className="text-[11px]" style={{ color: T.muted, lineHeight: 1.4 }}>{tx(lang, "cashProfitNoCostPeriod")}</p>
+                <p className="text-[12px]" style={{ color: T.muted, lineHeight: 1.4 }}>{tx(lang, "cashProfitNoCostPeriod")}</p>
               ) : (
                 <div className="flex flex-col gap-2.5">
                   {statsView.topProfit.map((r, i) => (
                     <div key={i}>
                       <div className="flex items-center justify-between gap-2 mb-1">
-                        <p className="text-[11px] font-semibold truncate" style={{ color: T.text }}>{r.name}</p>
-                        <span className="text-[11px] font-extrabold flex-shrink-0" style={{ color: darkMode ? "#8fd6a3" : "#16a34a" }}>{maskAmount(fcfa(r.margin))}</span>
+                        <p className="text-[12px] font-semibold truncate" style={{ color: T.text }}>{r.name}</p>
+                        <span className="text-[12px] font-extrabold flex-shrink-0" style={{ color: darkMode ? "#8fd6a3" : "#16a34a" }}>{maskAmount(fcfa(r.margin))}</span>
                       </div>
                       <div className="flex items-center gap-2">
                         <div className="flex-1 rounded-full overflow-hidden" style={{ height: 6, background: T.input }}>
                           <div style={{ width: `${Math.max(4, Math.round((r.margin / statsView.topProfit[0].margin) * 100))}%`, height: "100%", borderRadius: 999, background: "linear-gradient(90deg, #22c55e, #16a34a)" }} />
                         </div>
-                        <span dir="ltr" className="text-[10px] font-bold flex-shrink-0" style={{ color: T.muted, minWidth: 30, textAlign: "end" }}>{localizedNumber(Math.round((r.margin / r.revenue) * 100))}%</span>
+                        <span dir="ltr" className="text-[11px] font-bold flex-shrink-0" style={{ color: T.muted, minWidth: 30, textAlign: "end" }}>{localizedNumber(Math.round((r.margin / r.revenue) * 100))}%</span>
                       </div>
                     </div>
                   ))}
@@ -27815,12 +27833,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <div className="flex flex-col gap-1.5">
                   {statsView.topCustomers.map((c, i) => (
                     <div key={i} className="flex items-center gap-2.5 rounded-lg px-2.5 py-1.5" style={{ background: T.input }}>
-                      <span className="flex items-center justify-center text-[10px] font-extrabold flex-shrink-0" style={{ width: 22, height: 22, borderRadius: 11, background: i === 0 ? "#fbbf24" : (darkMode ? "rgba(255,255,255,0.1)" : "#e2e8f0"), color: i === 0 ? "#78350f" : T.muted }}>{localizedNumber(i + 1)}</span>
+                      <span className="flex items-center justify-center text-[11px] font-extrabold flex-shrink-0" style={{ width: 22, height: 22, borderRadius: 11, background: i === 0 ? "#fbbf24" : (darkMode ? "rgba(255,255,255,0.1)" : "#e2e8f0"), color: i === 0 ? "#78350f" : T.muted }}>{localizedNumber(i + 1)}</span>
                       <div className="min-w-0 flex-1">
-                        <p className="text-[11px] font-semibold truncate" style={{ color: T.text }}>{c.name}</p>
-                        <p className="text-[10px]" style={{ color: T.muted }}>{tx(lang, "statsPurchases").replace("{n}", localizedNumber(c.count))}</p>
+                        <p className="text-[12px] font-semibold truncate" style={{ color: T.text }}>{c.name}</p>
+                        <p className="text-[11px]" style={{ color: T.muted }}>{tx(lang, "statsPurchases").replace("{n}", localizedNumber(c.count))}</p>
                       </div>
-                      <span className="text-[11px] font-extrabold flex-shrink-0" style={{ color: T.text }}>{fcfa(c.total)}</span>
+                      <span className="text-[12px] font-extrabold flex-shrink-0" style={{ color: T.text }}>{fcfa(c.total)}</span>
                     </div>
                   ))}
                 </div>
@@ -27838,12 +27856,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   </div>
                   <span className="text-xs font-extrabold" style={{ color: darkMode ? "#f0c869" : "#c2410c" }}>{fcfa(statsView.deadValue)}</span>
                 </div>
-                <p className="text-[10px] mb-2.5" style={{ color: T.muted }}>{tx(lang, "statsDeadStockHint")}</p>
+                <p className="text-[11px] mb-2.5" style={{ color: T.muted }}>{tx(lang, "statsDeadStockHint")}</p>
                 <div className="flex flex-col gap-1.5">
                   {statsView.dead.slice(0, 6).map((p) => (
                     <div key={p.id} className="flex items-center justify-between gap-2 rounded-lg px-2.5 py-1.5" style={{ background: T.input }}>
-                      <p className="text-[11px] font-semibold truncate min-w-0" style={{ color: T.text }}>{p.name} <span style={{ color: T.muted, fontWeight: 500 }}>× {localizedQty(p.quantity)}{p.unit ? ` ${p.unit}` : ""}</span></p>
-                      <span className="text-[11px] font-bold flex-shrink-0" style={{ color: darkMode ? "#f0c869" : "#c2410c" }}>{fcfa(p.value)}</span>
+                      <p className="text-[12px] font-semibold truncate min-w-0" style={{ color: T.text }}>{p.name} <span style={{ color: T.muted, fontWeight: 500 }}>× {localizedQty(p.quantity)}{p.unit ? ` ${p.unit}` : ""}</span></p>
+                      <span className="text-[12px] font-bold flex-shrink-0" style={{ color: darkMode ? "#f0c869" : "#c2410c" }}>{fcfa(p.value)}</span>
                     </div>
                   ))}
                 </div>
@@ -27886,11 +27904,11 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <p className="text-xs font-bold" style={{ color: T.text }}>{tx(lang, "lossesTitle")}</p>
                     <span className="text-xs font-extrabold" style={{ color: CLAY }}>{maskAmount(fcfa(totalValue))}</span>
                   </div>
-                  <p className="text-[10px] mb-2" style={{ color: T.muted }}>{tx(lang, "bakeUnsoldHint")}</p>
+                  <p className="text-[11px] mb-2" style={{ color: T.muted }}>{tx(lang, "bakeUnsoldHint")}</p>
                   {reasonList.length > 0 && !(reasonList.length === 1 && reasonList[0][0] === "unsold") && (
                     <div className="flex flex-wrap gap-1.5 mb-2.5">
                       {reasonList.map(([r, v]) => (
-                        <span key={r} className="text-[10px] font-semibold px-2 py-0.5 rounded-full" style={{ background: darkMode ? "rgba(184,86,47,0.15)" : "#fef2f2", color: darkMode ? "#f0a98a" : "#9a3412" }}>
+                        <span key={r} className="text-[11px] font-semibold px-2 py-0.5 rounded-full" style={{ background: darkMode ? "rgba(184,86,47,0.15)" : "#fef2f2", color: darkMode ? "#f0a98a" : "#9a3412" }}>
                           {tx(lang, "removeReason_" + r)} · {maskAmount(fcfa(v))}
                         </span>
                       ))}
@@ -27900,10 +27918,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     {list.slice(0, 8).map((r, i) => (
                       <div key={i} className="flex items-center justify-between gap-2 rounded-lg px-2.5 py-1.5" style={{ background: T.input }}>
                         <div className="min-w-0">
-                          <p className="text-[11px] font-semibold truncate" style={{ color: T.text }}>{r.name}</p>
-                          <p className="text-[10px]" style={{ color: T.muted }}>{localizedNumber(r.qty)} · {localizedNumber(r.days)} {tx(lang, "bakeUnsoldDays")}</p>
+                          <p className="text-[12px] font-semibold truncate" style={{ color: T.text }}>{r.name}</p>
+                          <p className="text-[11px]" style={{ color: T.muted }}>{localizedNumber(r.qty)} · {localizedNumber(r.days)} {tx(lang, "bakeUnsoldDays")}</p>
                         </div>
-                        <span className="text-[11px] font-bold flex-shrink-0" style={{ color: CLAY }}>{maskAmount(fcfa(r.value))}</span>
+                        <span className="text-[12px] font-bold flex-shrink-0" style={{ color: CLAY }}>{maskAmount(fcfa(r.value))}</span>
                       </div>
                     ))}
                   </div>
@@ -27950,7 +27968,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {(planInfo.maxEmployees === 0 ? tx(lang, "empNotInPlan") : t(lang, "empLimitReached").replace("{n}", planInfo.maxEmployees)).replace("{plan}", t(lang, planInfo.nameKey))}
                 </p>
                 {planInfo.maxEmployees === 0 && (
-                  <div className="text-[11px] mb-3 space-y-1" style={{ color: T.muted, textAlign: "start", display: "inline-block" }}>
+                  <div className="text-[12px] mb-3 space-y-1" style={{ color: T.muted, textAlign: "start", display: "inline-block" }}>
                     <p>✅ {tx(lang, "upStaffBenefit1")}</p>
                     <p>✅ {tx(lang, "upStaffBenefit2")}</p>
                   </div>
@@ -27973,14 +27991,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             ) : (
               <>
                 <div className="flex items-center gap-2 mb-3">
-                  <div className="flex-1">
+                  <div className="flex-1 min-w-0">
                     <SearchBox value={empSearch} onChange={setEmpSearch} placeholder={tx(lang, "empSearchPlaceholder")} compact darkMode={darkMode} />
                   </div>
                   <select
                     value={empSortBy}
                     onChange={(e) => setEmpSortBy(e.target.value)}
-                    className="text-xs font-semibold rounded-lg px-2 py-2"
-                    style={{ background: T.input, color: T.text, border: darkMode ? "none" : `1px solid ${T.border}` }}
+                    className="text-xs font-semibold rounded-lg px-2 py-2 shrink-0"
+                    style={{ background: T.input, color: T.text, border: darkMode ? "none" : `1px solid ${T.border}`, maxWidth: 120 }}
                     title={tx(lang, "empSortLabel")}
                   >
                     <option value="name">{tx(lang, "empSortName")}</option>
@@ -28033,7 +28051,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                                 <div>
                                   <p className="font-bold text-sm">{emp.name}</p>
                                   <span
-                                    className="text-[10px] font-bold px-2 py-0.5 rounded-full inline-block mt-0.5"
+                                    className="text-[11px] font-bold px-2 py-0.5 rounded-full inline-block mt-0.5"
                                     style={{ background: `${roleColor}1a`, color: roleColor }}
                                   >
                                     {EMPLOYEE_ROLES[emp.role] ? t(lang, EMPLOYEE_ROLES[emp.role].labelKey) : emp.role}
@@ -28052,14 +28070,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                                 </div>
                               </div>
                               <span
-                                className="text-[10px] font-bold px-2 py-1 rounded-full"
+                                className="text-[11px] font-bold px-2 py-1 rounded-full"
                                 style={{ background: emp.active ? "#e5f0e8" : "#fbe9e2", color: emp.active ? GREEN : CLAY }}
                               >
                                 {emp.active ? t(lang, "empActive") : t(lang, "empSuspended")}
                               </span>
                             </div>
                             <div className="flex items-center justify-between mt-3 px-3 py-2 rounded-xl" style={{ background: T.input }}>
-                              <span className="text-[11px] font-semibold" style={{ color: T.muted }}>{tx(lang, "empTodaySalesLabel")}</span>
+                              <span className="text-[12px] font-semibold" style={{ color: T.muted }}>{tx(lang, "empTodaySalesLabel")}</span>
                               <span className="text-xs font-bold" style={{ color: T.text }}>
                                 {stat.count} · {fcfa(stat.total)}
                               </span>
@@ -28077,7 +28095,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                               <button onClick={() => toggleEmployeeActive(emp.id)} className="flex-1 py-2 rounded-lg text-xs font-semibold" style={{ background: T.input, color: emp.active ? CLAY : GREEN }}>
                                 {emp.active ? t(lang, "empSuspend") : t(lang, "empReactivate")}
                               </button>
-                              <button onClick={() => removeEmployee(emp.id)} className="px-3 py-2 rounded-lg" style={{ background: T.input, color: CLAY }}>
+                              <button onClick={() => askRemoveEmployee(emp)} className="px-3 py-2 rounded-lg" style={{ background: T.input, color: CLAY }}>
                                 <Trash2 size={14} />
                               </button>
                             </div>
@@ -28094,7 +28112,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               className="w-full flex items-center justify-between mt-6 mb-2"
             >
               <span className="text-xs font-bold" style={{ color: T.text }}>{t(lang, "empActionLogTitle")}</span>
-              <span className="text-[11px] font-semibold flex items-center gap-1" style={{ color: T.accent }}>
+              <span className="text-[12px] font-semibold flex items-center gap-1" style={{ color: T.accent }}>
                 {showActionLog ? tx(lang, "empActionLogHide") : tx(lang, "empActionLogShow")}
                 {showActionLog ? <ChevronUp size={14} /> : <ChevronDown size={14} />}
               </span>
@@ -28182,7 +28200,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <div key={s.id} className="rounded-2xl p-4 mb-3" style={{ background: T.card, color: T.text, border: darkMode ? "none" : `1px solid ${T.border}`, boxShadow: darkMode ? "none" : "0 4px 14px rgba(0,0,0,0.06)" }}>
                   <div className="flex items-center gap-2 mb-3">
                     {showRanking && (
-                      <span className="text-[10px] font-extrabold rounded-full flex items-center justify-center" style={{ width: 20, height: 20, background: idx === 0 ? "#16a34a" : T.input, color: idx === 0 ? "white" : T.muted }}>
+                      <span className="text-[11px] font-extrabold rounded-full flex items-center justify-center" style={{ width: 20, height: 20, background: idx === 0 ? "#16a34a" : T.input, color: idx === 0 ? "white" : T.muted }}>
                         {idx + 1}
                       </span>
                     )}
@@ -28190,21 +28208,21 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   </div>
                   <div className="grid grid-cols-3 gap-2 text-center">
                     <div>
-                      <p className="text-[10px]" style={{ color: T.muted }}>{t(lang, "shopCompareRevenue")}</p>
+                      <p className="text-[11px]" style={{ color: T.muted }}>{t(lang, "shopCompareRevenue")}</p>
                       <p className="text-sm font-extrabold" style={{ color: darkMode ? "#8fd6a3" : "#16a34a" }}>{fcfa(stats.revenue)}</p>
                     </div>
                     <div>
-                      <p className="text-[10px]" style={{ color: T.muted }}>{t(lang, "shopCompareStock")}</p>
+                      <p className="text-[11px]" style={{ color: T.muted }}>{t(lang, "shopCompareStock")}</p>
                       <p className="text-sm font-extrabold">{localizedNumber(stats.stockCount)}</p>
                     </div>
                     <div>
-                      <p className="text-[10px]" style={{ color: T.muted }}>{t(lang, "shopCompareDebts")}</p>
+                      <p className="text-[11px]" style={{ color: T.muted }}>{t(lang, "shopCompareDebts")}</p>
                       <p className="text-sm font-extrabold" style={{ color: darkMode ? CLAY : "#e11d48" }}>{fcfa(stats.unpaidDebts)}</p>
                     </div>
                   </div>
                   {hasFeatureAccess("shopProfitabilityReport") && (
                     <div className="mt-2 pt-2 flex items-center justify-between" style={{ borderTop: `1px solid ${T.border}` }}>
-                      <span className="text-[10px]" style={{ color: T.muted }}>{t(lang, "accountingNetProfit")}</span>
+                      <span className="text-[11px]" style={{ color: T.muted }}>{t(lang, "accountingNetProfit")}</span>
                       <span className="text-sm font-extrabold" style={{ color: stats.netProfit >= 0 ? (darkMode ? "#8fd6a3" : "#16a34a") : (darkMode ? CLAY : "#e11d48") }}>{fcfa(stats.netProfit)}</span>
                     </div>
                   )}
@@ -28213,21 +28231,21 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       {editingGoalShopId === s.id ? (
                         <div className="flex items-center gap-2">
                           <input autoComplete="off" type="number" value={goalInput} onChange={(e) => setGoalInput(e.target.value)} className="flex-1 border rounded-lg px-2 py-1 text-xs" style={{ background: T.input, borderColor: T.border, color: T.text }} />
-                          <button onClick={() => saveSalesGoal(s.id, parseFloat(goalInput) || 0)} className="text-[11px] font-semibold" style={{ color: T.accent }}>{t(lang, "empSave")}</button>
+                          <button onClick={() => saveSalesGoal(s.id, parseFloat(goalInput) || 0)} className="text-[12px] font-semibold" style={{ color: T.accent }}>{t(lang, "empSave")}</button>
                         </div>
                       ) : salesGoals[s.id] ? (
                         <div>
                           <div className="flex items-center justify-between mb-1">
-                            <span className="text-[10px]" style={{ color: T.muted }}>{t(lang, "salesGoalLabel")}</span>
-                            <button onClick={() => { setEditingGoalShopId(s.id); setGoalInput(String(salesGoals[s.id])); }} className="text-[10px] underline" style={{ color: T.accent }}>{t(lang, "empEdit")}</button>
+                            <span className="text-[11px]" style={{ color: T.muted }}>{t(lang, "salesGoalLabel")}</span>
+                            <button onClick={() => { setEditingGoalShopId(s.id); setGoalInput(String(salesGoals[s.id])); }} className="text-[11px] underline" style={{ color: T.accent }}>{t(lang, "empEdit")}</button>
                           </div>
                           <div className="w-full rounded-full h-2" style={{ background: T.input }}>
                             <div className="h-2 rounded-full" style={{ width: `${Math.min(100, (stats.revenue / salesGoals[s.id]) * 100)}%`, background: stats.revenue >= salesGoals[s.id] ? "#16a34a" : INDIGO }} />
                           </div>
-                          <p className="text-[10px] mt-1" style={{ color: T.muted }}>{fcfa(stats.revenue)} / {fcfa(salesGoals[s.id])}</p>
+                          <p className="text-[11px] mt-1" style={{ color: T.muted }}>{fcfa(stats.revenue)} / {fcfa(salesGoals[s.id])}</p>
                         </div>
                       ) : (
-                        <button onClick={() => { setEditingGoalShopId(s.id); setGoalInput(""); }} className="text-[11px] font-semibold underline" style={{ color: T.accent }}>{t(lang, "salesGoalSetBtn")}</button>
+                        <button onClick={() => { setEditingGoalShopId(s.id); setGoalInput(""); }} className="text-[12px] font-semibold underline" style={{ color: T.accent }}>{t(lang, "salesGoalSetBtn")}</button>
                       )}
                     </div>
                   )}
@@ -28260,7 +28278,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <span style={{ fontSize: 26 }}>🪙</span>
                   </div>
                 </div>
-                <p onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-[10px] mt-2" style={{ color: "rgba(255,255,255,0.65)", lineHeight: 1.4, cursor: amountsHidden ? "pointer" : "default" }}>{(() => { const raw = t(lang, "othFondDeCaisseFcfacashfundVentes"); const i = raw.indexOf("{cashFund}"); return (lastClosure || cashResetAdjust !== 0) && i >= 0 ? tx(lang, "zOpeningBalance") + " " + raw.slice(i) : raw; })().replace("{cashFund}", maskAmount(fcfa((lastClosure || cashResetAdjust !== 0) ? openingBalance + cashResetAdjust : cashFund))).replace("{totalCashSales}", maskAmount(fcfa(totalCashSales))).replace("{totalExpenses}", maskAmount(fcfa(totalExpenses)))}{totalDebtCollected > 0 ? ` · ${t(lang, "cashReportDebtPayments")} +${maskAmount(fcfa(totalDebtCollected))}` : ""}</p>
+                <p onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-[12px] mt-2" style={{ color: "rgba(255,255,255,0.88)", lineHeight: 1.4, cursor: amountsHidden ? "pointer" : "default" }}>{(() => { const raw = t(lang, "othFondDeCaisseFcfacashfundVentes"); const i = raw.indexOf("{cashFund}"); return (lastClosure || cashResetAdjust !== 0) && i >= 0 ? tx(lang, "zOpeningBalance") + " " + raw.slice(i) : raw; })().replace("{cashFund}", maskAmount(fcfa((lastClosure || cashResetAdjust !== 0) ? openingBalance + cashResetAdjust : cashFund))).replace("{totalCashSales}", maskAmount(fcfa(totalCashSales))).replace("{totalExpenses}", maskAmount(fcfa(totalExpenses)))}{totalDebtCollected > 0 ? ` · ${t(lang, "cashReportDebtPayments")} +${maskAmount(fcfa(totalDebtCollected))}` : ""}</p>
                 {hasPermission("editCash") && (
                   <div className="grid grid-cols-2 gap-2 mt-3 pt-3" style={{ borderTop: "1px solid rgba(255,255,255,0.15)" }}>
                     <button onClick={() => requireUnlock(openEditFund, "editFund")} className="flex flex-col items-center justify-center gap-1 py-2.5 rounded-xl" style={{ background: "rgba(255,255,255,0.12)" }}>
@@ -28295,7 +28313,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               if (!mmSales && !mmDebts && !mmOut) return null;
               const net = mmSales + mmDebts - mmOut;
               const row = (label, v, color, sign) => (
-                <div className="flex items-center justify-between text-[11px] py-0.5"><span style={{ color: T.muted }}>{label}</span><span className="font-bold" style={{ color: color || T.text }}>{amountsHidden ? "" : (sign || "+")}{maskAmount(fcfa(v))}</span></div>
+                <div className="flex items-center justify-between text-[12px] py-0.5"><span style={{ color: T.muted }}>{label}</span><span className="font-bold" style={{ color: color || T.text }}>{amountsHidden ? "" : (sign || "+")}{maskAmount(fcfa(v))}</span></div>
               );
               return (
                 <div className="rounded-2xl p-3.5" style={cashCardStyle}>
@@ -28306,7 +28324,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {row(tx(lang, "mmNetSales"), mmSales)}
                   {mmDebts > 0 && row(tx(lang, "mmNetDebts"), mmDebts)}
                   {mmOut > 0 && row(tx(lang, "mmNetOut"), mmOut, CLAY, "−")}
-                  <p className="text-[10px] mt-1.5" style={{ color: T.muted, lineHeight: 1.4 }}>{tx(lang, lastClosure ? "mmNetHintClosure" : "mmNetHint")}</p>
+                  <p className="text-[11px] mt-1.5" style={{ color: T.muted, lineHeight: 1.4 }}>{tx(lang, lastClosure ? "mmNetHintClosure" : "mmNetHint")}</p>
                 </div>
               );
             })()}
@@ -28323,35 +28341,35 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               return (
                 <div className="rounded-2xl p-3.5" style={{ ...cashCardStyle, border: `1px solid ${darkMode ? "rgba(245,158,11,0.45)" : "#fcd34d"}`, background: darkMode ? "rgba(245,158,11,0.10)" : "#fffbeb" }}>
                   <p className="text-[12px] font-bold" style={{ color: darkMode ? "#fbbf24" : "#92400e" }}>🤖 {tx(lang, "autoCloseBanner").replace("{d}", new Date(last.date).toLocaleString(getAppLocale(), { weekday: "short", hour: "2-digit", minute: "2-digit" }))}</p>
-                  {uncounted.length >= 3 && <p className="text-[11px] mt-1" style={{ color: darkMode ? "#fde68a" : "#92400e" }}>{tx(lang, "autoCloseStreak").replace("{n}", localizedNumber(uncounted.length))}</p>}
+                  {uncounted.length >= 3 && <p className="text-[12px] mt-1" style={{ color: darkMode ? "#fde68a" : "#92400e" }}>{tx(lang, "autoCloseStreak").replace("{n}", localizedNumber(uncounted.length))}</p>}
                   {hasPermission("editCash") && <button onClick={() => setShowCashCount(true)} className="mt-2 px-3 py-1.5 rounded-lg text-xs font-bold text-white" style={{ background: INDIGO }}>{tx(lang, "autoCloseCountNow")}</button>}
                 </div>
               );
             })()}
             {cashClosures.length > 0 && (
               <div className="rounded-2xl p-3.5" style={cashCardStyle}>
-                <p className="text-[11px] font-bold mb-2" style={{ color: T.muted }}>{tx(lang, "zHistoryTitle")}</p>
+                <p className="text-[12px] font-bold mb-2" style={{ color: T.muted }}>{tx(lang, "zHistoryTitle")}</p>
                 <div className="flex flex-col gap-1.5">
                   {[...checkedClosures].slice(-6).reverse().map((z) => (
                     <button key={z.id} onClick={() => shareZReport(z)} className="flex items-center justify-between gap-2 rounded-xl px-2.5 py-2 text-left" style={{ background: T.input }}>
                       <div className="min-w-0">
-                        <p className="text-[11px] font-bold truncate" style={{ color: T.text }}>
+                        <p className="text-[12px] font-bold truncate" style={{ color: T.text }}>
                           {tx(lang, "zNumber")}{z.number} · {new Date(z.date).toLocaleDateString(getAppLocale(), { day: "2-digit", month: "2-digit", year: "numeric" })}
                         </p>
-                        <p className="text-[10px]" style={{ color: z.gap === 0 || z.gap == null ? T.muted : CLAY }}>
+                        <p className="text-[11px]" style={{ color: z.gap === 0 || z.gap == null ? T.muted : CLAY }}>
                           {z.counted == null ? `🤖 ${tx(lang, "autoCloseUncounted")}` : <>{z.auto ? `🤖 ${tx(lang, "autoCloseShort")} · ` : ""}{tx(lang, "cashCountedLabel")} {maskAmount(fcfa(z.counted))}</>}
                           {z.gap != null && z.gap !== 0 ? ` · ${tx(lang, "cashGapLabel")} ${z.gap > 0 ? "+" : "-"}${maskAmount(fcfa(Math.abs(z.gap)))}` : ""}
                           {z.actorName ? ` · ${z.actorName}` : ""}
                         </p>
                       </div>
-                      <span className="text-[10px] font-bold flex-shrink-0" style={{ color: darkMode ? "#7fb2ff" : INDIGO }}>{tx(lang, "zReportBtn")}</span>
+                      <span className="text-[11px] font-bold flex-shrink-0" style={{ color: darkMode ? "#7fb2ff" : INDIGO }}>{tx(lang, "zReportBtn")}</span>
                     </button>
                   ))}
                 </div>
               </div>
             )}
             <div className="rounded-2xl p-3.5" style={cashCardStyle}>
-              <p className="text-[11px] font-bold mb-2" style={{ color: T.muted }}>{tx(lang, "cashTrend")}</p>
+              <p className="text-[12px] font-bold mb-2" style={{ color: T.muted }}>{tx(lang, "cashTrend")}</p>
               <div className="flex items-end gap-1.5" style={{ height: 56 }}>
                 {(() => {
                   const maxAbs = Math.max(1, ...cashView.trend7.map((d) => Math.abs(d.net)));
@@ -28368,18 +28386,18 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               </div>
               <div className="flex justify-between mt-1">
                 {cashView.trend7.map((d, di) => (
-                  <span key={di} className="flex-1 text-center text-[9px]" style={{ color: T.muted }}>{fmtDateCached(parseDayOrIso(d.day), { weekday: "narrow" }, "date")}</span>
+                  <span key={di} className="flex-1 text-center text-[10px]" style={{ color: T.muted }}>{fmtDateCached(parseDayOrIso(d.day), { weekday: "narrow" }, "date")}</span>
                 ))}
               </div>
             </div>
             <div className="flex gap-1.5">
               {[["today", "cashPeriodToday"], ["7", "cashPeriod7"], ["30", "cashPeriod30"], ["all", "cashPeriodAll"]].map(([pid, pkey]) => (
-                <button key={pid} onClick={() => { setCashPeriod(pid); setCashJournalLimit(20); }} className="flex-1 py-2 rounded-xl text-[11px] font-bold" style={{ background: cashPeriod === pid ? (darkMode ? "#3b5b8a" : INDIGO) : T.card, color: cashPeriod === pid ? "white" : T.text, border: cashPeriod === pid ? "1px solid transparent" : `1px solid ${T.border}` }}>
+                <button key={pid} onClick={() => { setCashPeriod(pid); setCashJournalLimit(20); }} className="flex-1 py-2 rounded-xl text-[12px] font-bold" style={{ background: cashPeriod === pid ? (darkMode ? "#3b5b8a" : INDIGO) : T.card, color: cashPeriod === pid ? "white" : T.text, border: cashPeriod === pid ? "1px solid transparent" : `1px solid ${T.border}` }}>
                   {tx(lang, pkey)}
                 </button>
               ))}
             </div>
-            <p className="text-[11px] font-bold px-0.5" style={{ color: T.muted }}>{tx(lang, "cashOverview")}</p>
+            <p className="text-[12px] font-bold px-0.5" style={{ color: T.muted }}>{tx(lang, "cashOverview")}</p>
             <div className="grid grid-cols-3 gap-2">
               {[
                 { label: tx(lang, "cashIn"), value: cashView.cashIn, sign: "+", color: darkMode ? "#8fd6a3" : "#16a34a" },
@@ -28387,21 +28405,21 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 { label: tx(lang, "cashNet"), value: cashView.cashIn - cashView.out, sign: "", color: (cashView.cashIn - cashView.out) < 0 ? CLAY : (darkMode ? "#8fd6a3" : "#16a34a") },
               ].map((tile, ti) => (
                 <div key={ti} className="rounded-2xl p-2.5" style={cashCardStyle}>
-                  <p className="text-[10px] font-semibold" style={{ color: T.muted, lineHeight: 1.25 }}>{tile.label}</p>
+                  <p className="text-[11px] font-semibold" style={{ color: T.muted, lineHeight: 1.25 }}>{tile.label}</p>
                   <p onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-[13px] font-extrabold mt-1" style={{ color: amountsHidden ? T.muted : tile.color, wordBreak: "break-word", cursor: amountsHidden ? "pointer" : "default" }}>{amountsHidden ? "•••••" : `${tile.value < 0 ? "-" : tile.sign}${fcfa(Math.abs(tile.value))}`}</p>
                 </div>
               ))}
             </div>
             <div className="rounded-2xl p-3" style={cashCardStyle}>
-              <p className="text-[10px] font-semibold" style={{ color: T.muted }}>{tx(lang, "cashProfitPeriod")}</p>
+              <p className="text-[11px] font-semibold" style={{ color: T.muted }}>{tx(lang, "cashProfitPeriod")}</p>
               {cashView.profit.costed > 0 ? (
                 <p onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-[15px] font-extrabold mt-1" style={{ color: amountsHidden ? T.muted : (cashView.profit.net < 0 ? CLAY : (darkMode ? "#8fd6a3" : "#16a34a")), cursor: amountsHidden ? "pointer" : "default" }}>{amountsHidden ? "•••••" : fcfa(cashView.profit.net)}</p>
               ) : null}
               {cashView.profit.costed > 0 && cashView.profit.coverage < 100 ? (
-                <p className="text-[10px] mt-0.5 font-semibold" style={{ color: darkMode ? "#f0c869" : "#b45309", lineHeight: 1.35 }}>{tx(lang, "profitCoverage").replace("{p}", localizedNumber(cashView.profit.coverage))}</p>
+                <p className="text-[11px] mt-0.5 font-semibold" style={{ color: darkMode ? "#f0c869" : "#b45309", lineHeight: 1.35 }}>{tx(lang, "profitCoverage").replace("{p}", localizedNumber(cashView.profit.coverage))}</p>
               ) : null}
               {cashView.profit.costed > 0 ? null : (
-                <p className="text-[10px] mt-1.5" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "cashProfitNoCostPeriod")}</p>
+                <p className="text-[11px] mt-1.5" style={{ color: T.muted, lineHeight: 1.35 }}>{tx(lang, "cashProfitNoCostPeriod")}</p>
               )}
             </div>
             {(cashView.salesTotal > 0 || cashView.debtIn > 0) && (
@@ -28418,7 +28436,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                             <span style={{ fontSize: 13 }}>{m.id === "cash" ? "💵" : m.id === "mobile" ? "📱" : m.id === "card" ? "💳" : "📋"}</span>
                             <span className="text-xs font-semibold">{m.label}</span>
                           </div>
-                          <span onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-xs font-extrabold" style={{ cursor: amountsHidden ? "pointer" : "default" }}>{maskAmount(fcfa(m.total))} <span className="text-[10px] font-semibold" style={{ color: T.muted }}>· {localizedNumber(pct)}%</span></span>
+                          <span onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-xs font-extrabold" style={{ cursor: amountsHidden ? "pointer" : "default" }}>{maskAmount(fcfa(m.total))} <span className="text-[11px] font-semibold" style={{ color: T.muted }}>· {localizedNumber(pct)}%</span></span>
                         </div>
                         <div style={{ height: 5, borderRadius: 3, background: T.input }}>
                           <div style={{ width: `${pct}%`, height: 5, borderRadius: 3, background: mcolor }} />
@@ -28428,13 +28446,13 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   })}
                 </div>
                 {cashView.suppliers > 0 && (
-                  <div className="flex items-center justify-between text-[11px] mt-1.5">
+                  <div className="flex items-center justify-between text-[12px] mt-1.5">
                     <span style={{ color: T.muted }}>🚚 {tx(lang, "supPaymentsLine")}</span>
                     <span className="font-bold" style={{ color: T.muted }}>-{maskAmount(fcfa(cashView.suppliers))}</span>
                   </div>
                 )}
                 {cashView.withdrawals > 0 && (
-                  <div className="flex items-center justify-between text-[11px] mt-1.5">
+                  <div className="flex items-center justify-between text-[12px] mt-1.5">
                     <span style={{ color: T.muted }}>🏦 {tx(lang, "cashWithdrawalsLine")}</span>
                     <span className="font-bold" style={{ color: T.muted }}>-{maskAmount(fcfa(cashView.withdrawals))}</span>
                   </div>
@@ -28482,7 +28500,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     return (
                       <React.Fragment key={m.id}>
                         {showDay && (
-                          <p className="text-[10px] font-bold pt-1.5" style={{ color: T.muted }}>{dayKey === todayKey() ? tx(lang, "cashPeriodToday") : fullDate(m.date)}</p>
+                          <p className="text-[11px] font-bold pt-1.5" style={{ color: T.muted }}>{dayKey === todayKey() ? tx(lang, "cashPeriodToday") : fullDate(m.date)}</p>
                         )}
                         <div className="flex items-center justify-between rounded-xl p-2 gap-2" style={{ background: T.input }}>
                           <div className="flex items-center gap-2 min-w-0">
@@ -28490,17 +28508,17 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                               <span style={{ fontSize: 13 }}>{isCount ? "🔎" : isDebt ? "🤝" : isSale ? "💵" : m.isSupplier ? "🚚" : m.isWithdrawal ? "🏦" : "🧾"}</span>
                             </div>
                             <div className="min-w-0">
-                              <p className="text-[11px] font-semibold truncate">{isCount ? tx(lang, "cashCountBtn") : isDebt ? `${t(lang, "cashReportDebtPayments")}${m.label ? ` · ${m.label}` : ""}` : isSale ? (m.names.length ? m.names.join(", ") : t(lang, "navSale")) : m.label}</p>
-                              <p className="text-[10px]" style={{ color: T.muted }}>{fullTime(m.date)}{m.actorName ? ` · ${m.actorName}` : ""}</p>
+                              <p className="text-[12px] font-semibold truncate">{isCount ? tx(lang, "cashCountBtn") : isDebt ? `${t(lang, "cashReportDebtPayments")}${m.label ? ` · ${m.label}` : ""}` : isSale ? (m.names.length ? m.names.join(", ") : t(lang, "navSale")) : m.label}</p>
+                              <p className="text-[11px]" style={{ color: T.muted }}>{fullTime(m.date)}{m.actorName ? ` · ${m.actorName}` : ""}</p>
                             </div>
                           </div>
                           <div className="flex items-center gap-2 flex-shrink-0">
                             {isCount ? (
-                              <span onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-[11px] font-extrabold" style={{ color: amountsHidden ? T.muted : (m.gap === 0 ? (darkMode ? "#8fd6a3" : "#16a34a") : CLAY), cursor: amountsHidden ? "pointer" : "default" }}>
+                              <span onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-[12px] font-extrabold" style={{ color: amountsHidden ? T.muted : (m.gap === 0 ? (darkMode ? "#8fd6a3" : "#16a34a") : CLAY), cursor: amountsHidden ? "pointer" : "default" }}>
                                 {amountsHidden ? "•••••" : (m.gap === 0 ? tx(lang, "cashGapOk") : `${m.gap > 0 ? "+" : "-"}${fcfa(Math.abs(m.gap))}`)}
                               </span>
                             ) : (
-                              <span onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-[11px] font-extrabold" style={{ color: amountsHidden ? T.muted : (isIn ? (darkMode ? "#8fd6a3" : "#16a34a") : CLAY), cursor: amountsHidden ? "pointer" : "default" }}>{amountsHidden ? "•••••" : `${isIn ? "+" : "-"}${fcfa(m.amount)}`}</span>
+                              <span onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-[12px] font-extrabold" style={{ color: amountsHidden ? T.muted : (isIn ? (darkMode ? "#8fd6a3" : "#16a34a") : CLAY), cursor: amountsHidden ? "pointer" : "default" }}>{amountsHidden ? "•••••" : `${isIn ? "+" : "-"}${fcfa(m.amount)}`}</span>
                             )}
                             {!isIn && !isCount && hasPermission("editCash") && (
                               <button onClick={() => requireUnlock(() => setConfirmModal({ message: `Supprimer cette dépense de ${fcfa(m.amount)} ?`, onConfirm: () => deleteExpense(m.expenseId) }))}><Trash2 size={13} color={T.muted} /></button>
@@ -28518,6 +28536,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 </div>
               )}
             </div>
+            {/* 2026-12-31 : place en bas pour que le bouton rond 👁 ne cache pas la dernière ligne. */}
+            {!isDesktop && <div aria-hidden="true" style={{ height: 56 }} />}
           </div>
         )}
         {tab === "cash" && hasPermission("viewCash") && cashView && !showLockPinModal && !showMoreMenu && !showSettings && !showTabHelp && typeof document !== "undefined" && createPortal(
@@ -28535,7 +28555,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               // 96px ne suffisait toujours pas quand l'icône active de la barre est en version
               // "élevée" (52px + translateY(-6px) au lieu de 44px) : on remonte encore un peu
               // pour garder un vrai espace visible au-dessus de la barre dans tous les cas.
-              bottom: "calc(112px + env(safe-area-inset-bottom, 0px))",
+              // 2026-12-31 : la barre du bas n'a plus d'icône surélevée : 100px suffisent.
+              bottom: "calc(100px + env(safe-area-inset-bottom, 0px))",
               zIndex: 9999,
               // Bouton rond compact (icône seule) : la version avec texte cachait une partie des
               // cartes « Vue d'ensemble » (ex. « Net ») de la Caisse. Le texte reste en
@@ -28618,7 +28639,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             <div>
               <div className="rounded-2xl p-4 mb-3" style={{ background: T.card, color: T.text, border: darkMode ? "none" : `1px solid ${T.border}` }}>
                 <p className="text-sm font-bold mb-1">{t(lang, "cashReportTabLabel")}</p>
-                <p className="text-[11px] mb-3" style={{ color: T.muted }}>{tx(lang, "cashReportIntro")}</p>
+                <p className="text-[12px] mb-3" style={{ color: T.muted }}>{tx(lang, "cashReportIntro")}</p>
                 <div className="flex gap-1.5">
                   {[["today", "cashPeriodToday"], ["7", "cashPeriod7"], ["30", "cashPeriod30"], ["all", "cashPeriodAll"]].map(([id, key]) => (
                     <button key={id} onClick={() => setCashReportPeriod(id)} className="flex-1 text-[10.5px] font-semibold py-1.5 rounded-lg" style={{ background: cashReportPeriod === id ? INDIGO : T.input, color: cashReportPeriod === id ? "white" : T.text }}>
@@ -28672,45 +28693,45 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <div className="rounded-2xl p-3 space-y-2.5" style={{ background: T.card, border: darkMode ? "none" : `1px solid ${T.border}` }}>
                 <div className="flex items-center gap-2 flex-wrap">
                   {hasPermission("viewStock") || hasPermission("sell") ? (
-                    <button onClick={() => setHistFilterKinds({ ...histFilterKinds, sale: !histFilterKinds.sale })} className="text-[11px] font-semibold px-2.5 py-1 rounded-full" style={{ background: histFilterKinds.sale ? INDIGO : T.input, color: histFilterKinds.sale ? "white" : T.muted }}>{t(lang, "histTypeSale")}</button>
+                    <button onClick={() => setHistFilterKinds({ ...histFilterKinds, sale: !histFilterKinds.sale })} className="text-[12px] font-semibold px-2.5 py-1 rounded-full" style={{ background: histFilterKinds.sale ? INDIGO : T.input, color: histFilterKinds.sale ? "white" : T.muted }}>{t(lang, "histTypeSale")}</button>
                   ) : null}
                   {hasPermission("viewDebts") ? (
-                    <button onClick={() => setHistFilterKinds({ ...histFilterKinds, debt: !histFilterKinds.debt })} className="text-[11px] font-semibold px-2.5 py-1 rounded-full" style={{ background: histFilterKinds.debt ? INDIGO : T.input, color: histFilterKinds.debt ? "white" : T.muted }}>{t(lang, "histTypeDebt")}</button>
+                    <button onClick={() => setHistFilterKinds({ ...histFilterKinds, debt: !histFilterKinds.debt })} className="text-[12px] font-semibold px-2.5 py-1 rounded-full" style={{ background: histFilterKinds.debt ? INDIGO : T.input, color: histFilterKinds.debt ? "white" : T.muted }}>{t(lang, "histTypeDebt")}</button>
                   ) : null}
                   {hasPermission("viewCash") ? (
-                    <button onClick={() => setHistFilterKinds({ ...histFilterKinds, expense: !histFilterKinds.expense })} className="text-[11px] font-semibold px-2.5 py-1 rounded-full" style={{ background: histFilterKinds.expense ? INDIGO : T.input, color: histFilterKinds.expense ? "white" : T.muted }}>{t(lang, "histTypeExpense")}</button>
+                    <button onClick={() => setHistFilterKinds({ ...histFilterKinds, expense: !histFilterKinds.expense })} className="text-[12px] font-semibold px-2.5 py-1 rounded-full" style={{ background: histFilterKinds.expense ? INDIGO : T.input, color: histFilterKinds.expense ? "white" : T.muted }}>{t(lang, "histTypeExpense")}</button>
                   ) : null}
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <div>
-                    <label className="text-[10px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterFromLabel")}</label>
+                    <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterFromLabel")}</label>
                     <input autoComplete="off" type="date" value={histFilterFrom} onChange={(e) => setHistFilterFrom(e.target.value)} className="w-full border rounded-lg px-2 py-1.5 text-xs" style={{ background: T.input, borderColor: T.border, color: T.text }} />
                   </div>
                   <div>
-                    <label className="text-[10px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterToLabel")}</label>
+                    <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterToLabel")}</label>
                     <input autoComplete="off" type="date" value={histFilterTo} onChange={(e) => setHistFilterTo(e.target.value)} className="w-full border rounded-lg px-2 py-1.5 text-xs" style={{ background: T.input, borderColor: T.border, color: T.text }} />
                   </div>
                 </div>
                 <div>
-                  <label className="text-[10px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterProductLabel")}</label>
+                  <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterProductLabel")}</label>
                   <textarea autoComplete="off" rows={1} value={histFilterProduct} onChange={(e) => setHistFilterProduct(e.target.value.replace(/\n/g, ""))} onKeyDown={(e) => { if (e.key === "Enter") e.preventDefault(); }} className="w-full border rounded-lg px-2 py-1.5 text-xs" style={{ background: T.input, borderColor: T.border, color: T.text, resize: "none", overflow: "hidden" }} />
                 </div>
                 <div>
-                  <label className="text-[10px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterCustomerLabel")}</label>
+                  <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterCustomerLabel")}</label>
                   <textarea autoComplete="off" rows={1} value={histFilterCustomer} onChange={(e) => setHistFilterCustomer(e.target.value.replace(/\n/g, ""))} onKeyDown={(e) => { if (e.key === "Enter") e.preventDefault(); }} className="w-full border rounded-lg px-2 py-1.5 text-xs" style={{ background: T.input, borderColor: T.border, color: T.text, resize: "none", overflow: "hidden" }} />
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <div>
-                    <label className="text-[10px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterMinAmountLabel")}</label>
+                    <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterMinAmountLabel")}</label>
                     <input autoComplete="off" type="number" value={histFilterMinAmount} onChange={(e) => setHistFilterMinAmount(e.target.value)} className="w-full border rounded-lg px-2 py-1.5 text-xs" style={{ background: T.input, borderColor: T.border, color: T.text }} />
                   </div>
                   <div>
-                    <label className="text-[10px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterMaxAmountLabel")}</label>
+                    <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "histFilterMaxAmountLabel")}</label>
                     <input autoComplete="off" type="number" value={histFilterMaxAmount} onChange={(e) => setHistFilterMaxAmount(e.target.value)} className="w-full border rounded-lg px-2 py-1.5 text-xs" style={{ background: T.input, borderColor: T.border, color: T.text }} />
                   </div>
                 </div>
                 {historyFiltersActive && (
-                  <button onClick={() => { setHistFilterKinds({ sale: true, debt: true, expense: true }); setHistFilterFrom(""); setHistFilterTo(""); setHistFilterProduct(""); setHistFilterCustomer(""); setHistFilterMinAmount(""); setHistFilterMaxAmount(""); }} className="text-[11px] font-semibold underline" style={{ color: CLAY }}>
+                  <button onClick={() => { setHistFilterKinds({ sale: true, debt: true, expense: true }); setHistFilterFrom(""); setHistFilterTo(""); setHistFilterProduct(""); setHistFilterCustomer(""); setHistFilterMinAmount(""); setHistFilterMaxAmount(""); }} className="text-[12px] font-semibold underline" style={{ color: CLAY }}>
                     {t(lang, "histFilterReset")}
                   </button>
                 )}
@@ -28719,7 +28740,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             {historyEntries.length === 0 && !historyFiltersActive && <p className="text-sm text-center mt-8" style={{ color: T.muted }}>{t(lang, "noHistory")}</p>}
             {historyEntries.length === 0 && historyFiltersActive && <p className="text-sm text-center mt-4" style={{ color: T.muted }}>{t(lang, "noResultsFilters")}</p>}
             {historyEntries.length > 0 && (
-              <p className="text-[10px] flex items-center justify-center gap-1 pt-1" style={{ color: T.muted }}>
+              <p className="text-[11px] flex items-center justify-center gap-1 pt-1" style={{ color: T.muted }}>
                 <Lock size={10} /> {tx(lang, "histPermanentNote")}
               </p>
             )}
@@ -28770,7 +28791,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     </span>
                     <div className="flex-1">
                       <p className="text-xs font-bold">{evLabel} — {h.customer}</p>
-                      <p className="text-[10px]" style={{ color: T.muted }}>{subtitle}</p>
+                      <p className="text-[11px]" style={{ color: T.muted }}>{subtitle}</p>
                     </div>
                     <span className="font-extrabold text-xs" style={{ color: evColor }}>{fcfa(h.amount)}</span>
                   </div>
@@ -28790,7 +28811,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     </span>
                     <div className="flex-1">
                       <p className="text-xs font-bold">{deleted ? tx(lang, "histExpenseDeleted") : t(lang, "histTypeExpense")} — {h.label}</p>
-                      <p className="text-[10px]" style={{ color: T.muted }}>{subtitle}</p>
+                      <p className="text-[11px]" style={{ color: T.muted }}>{subtitle}</p>
                     </div>
                     <span className="font-extrabold text-xs" style={{ color: deleted ? T.muted : (darkMode ? CLAY : "#e11d48") }}>{deleted ? "" : "-"}{fcfa(h.amount)}</span>
                   </div>
@@ -28800,12 +28821,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               const wasCancelled = h.type === "sale" && cancelledSaleRefs.has(h.refId);
               const isCancelled = isCancelledEntry || wasCancelled;
               const methodLabel = h.payment ? (getPaymentMethods(lang).find((m) => m.id === h.payment)?.label || h.payment) : "";
-              const cancelColor = darkMode ? CLAY : "#e11d48";
+              const cancelColor = darkMode ? CLAY : "#B91C1C";
               return (
                 <div key={h.id} className="rounded-2xl p-3" style={cardStyle}>
                   {isCancelled && (
                     <p className="mb-2">
-                      <span className="inline-flex items-center gap-1.5 text-[11px] font-bold px-2.5 py-1 rounded-full" style={{ color: darkMode ? "#f29a76" : "#be123c", background: darkMode ? "rgba(184,86,47,0.18)" : "#fff1f2", border: `1px solid ${darkMode ? "rgba(242,154,118,0.55)" : "#fda4af"}` }}>
+                      <span className="inline-flex items-center gap-1.5 text-[12px] font-bold px-2.5 py-1 rounded-full" style={{ color: darkMode ? "#f29a76" : "#be123c", background: darkMode ? "rgba(184,86,47,0.18)" : "#fff1f2", border: `1px solid ${darkMode ? "rgba(242,154,118,0.55)" : "#fda4af"}` }}>
                         <X size={13} /> {tx(lang, "histSaleCancelled")}
                       </span>
                     </p>
@@ -28815,25 +28836,25 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <div key={idx}>
                         <div className="flex items-center justify-between text-xs">
                           <span>{it.productName} x{it.qty}</span>
-                          <span className="text-[10px]" style={{ color: T.muted }}>{fcfa(it.unitPrice)} / u</span>
+                          <span className="text-[11px]" style={{ color: T.muted }}>{fcfa(it.unitPrice)} / u</span>
                         </div>
-                        {it.serial && <p className="text-[10px]" style={{ color: T.muted }}>📱 {tx(lang, "serialShort")} {it.serial}</p>}
-                        {Array.isArray(it.lots) && it.lots.some((l) => l.lotNo) && <p className="text-[10px]" style={{ color: T.muted }}>📦 {it.lots.filter((l) => l.lotNo).map((l) => `${tx(lang, "lotLabel")} ${l.lotNo} ×${localizedQty(l.qty)}`).join(", ")}</p>}
+                        {it.serial && <p className="text-[11px]" style={{ color: T.muted }}>📱 {tx(lang, "serialShort")} {it.serial}</p>}
+                        {Array.isArray(it.lots) && it.lots.some((l) => l.lotNo) && <p className="text-[11px]" style={{ color: T.muted }}>📦 {it.lots.filter((l) => l.lotNo).map((l) => `${tx(lang, "lotLabel")} ${l.lotNo} ×${localizedQty(l.qty)}`).join(", ")}</p>}
                       </div>
                     ))}
-                    {h.receiptNo && <p className="text-[10px] mt-0.5" style={{ color: T.muted }}>🔖 {tx(lang, "receiptNoLabel")} {h.receiptNo}</p>}
-                    {h.pickupDue && <p className="text-[10px] mt-0.5 font-semibold" style={{ color: deliveredOrderRefs.has(h.refId) ? (darkMode ? "#4ade80" : "#15803d") : (darkMode ? "#fbbf24" : "#b45309") }}>📦 {deliveredOrderRefs.has(h.refId) ? tx(lang, "orderDeliveredLabel") : pickupDueText(h.pickupDue)}</p>}
+                    {h.receiptNo && <p className="text-[11px] mt-0.5" style={{ color: T.muted }}>🔖 {tx(lang, "receiptNoLabel")} {h.receiptNo}</p>}
+                    {h.pickupDue && <p className="text-[11px] mt-0.5 font-semibold" style={{ color: deliveredOrderRefs.has(h.refId) ? (darkMode ? "#4ade80" : "#15803d") : (darkMode ? "#fbbf24" : "#b45309") }}>📦 {deliveredOrderRefs.has(h.refId) ? tx(lang, "orderDeliveredLabel") : pickupDueText(h.pickupDue)}</p>}
                   </div>
-                  <div className="flex items-center justify-between text-[10px] mt-1" style={{ color: T.muted }}>
+                  <div className="flex items-center justify-between text-[11px] mt-1" style={{ color: T.muted }}>
                     <span>{fullDate(h.date)} à {fullTime(h.date)}{actorLabel ? ` · ${actorLabel}` : ""}{isCancelledEntry && h.originalDate ? ` · ${t(lang, "histColDate")} : ${fullDate(h.originalDate)}` : ""}</span>
                     <span className="font-extrabold text-xs" style={{ color: isCancelled ? cancelColor : (darkMode ? "#8fb4e8" : INDIGO), textDecoration: isCancelled ? "line-through" : "none" }}>{fcfa(h.amount)}</span>
                   </div>
                   <div className="flex items-center gap-2 mt-2 flex-wrap">
-                    {methodLabel && <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full" style={{ background: T.input, color: T.text }}>{methodLabel}</span>}
-                    {h.customer && <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full" style={{ background: darkMode ? "rgba(76,122,90,0.25)" : "#dcfce7", color: darkMode ? "#8fd6a3" : "#16a34a" }}>{h.customer}</span>}
-                    {isCancelledEntry && h.restocked && <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full" style={{ background: darkMode ? "rgba(76,122,90,0.25)" : "#dcfce7", color: darkMode ? "#8fd6a3" : "#16a34a" }}>{tx(lang, "histStockRestored")}</span>}
-                    {isCancelledEntry && h.debtCancelled && <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full" style={{ background: darkMode ? "rgba(212,160,23,0.2)" : "#ffedd5", color: darkMode ? "#f0c869" : "#ea580c" }}>{tx(lang, "histDebtRemoved")}</span>}
-                    {!isCancelled && h.change != null && h.change >= 0 && <span className="text-[10px] font-semibold px-2 py-0.5 rounded-full" style={{ background: darkMode ? "rgba(212,160,23,0.2)" : "#ffedd5", color: darkMode ? "#f0c869" : "#ea580c" }}>{t(lang, "othRendu")} {fcfa(h.change)}</span>}
+                    {methodLabel && <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full" style={{ background: T.input, color: T.text }}>{methodLabel}</span>}
+                    {h.customer && <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full" style={{ background: darkMode ? "rgba(76,122,90,0.25)" : "#dcfce7", color: darkMode ? "#8fd6a3" : "#16a34a" }}>{h.customer}</span>}
+                    {isCancelledEntry && h.restocked && <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full" style={{ background: darkMode ? "rgba(76,122,90,0.25)" : "#dcfce7", color: darkMode ? "#8fd6a3" : "#16a34a" }}>{tx(lang, "histStockRestored")}</span>}
+                    {isCancelledEntry && h.debtCancelled && <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full" style={{ background: darkMode ? "rgba(212,160,23,0.2)" : "#ffedd5", color: darkMode ? "#f0c869" : "#ea580c" }}>{tx(lang, "histDebtRemoved")}</span>}
+                    {!isCancelled && h.change != null && h.change >= 0 && <span className="text-[11px] font-semibold px-2 py-0.5 rounded-full" style={{ background: darkMode ? "rgba(212,160,23,0.2)" : "#ffedd5", color: darkMode ? "#f0c869" : "#ea580c" }}>{t(lang, "othRendu")} {fcfa(h.change)}</span>}
                   </div>
                   {/* Annulation toujours possible depuis l'Historique, même au-delà de la fenêtre de
                       2h affichée dans l'onglet Vente > Ventes récentes (qui ne montre que le plus
@@ -28844,24 +28865,24 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     if (!canCancel && !canReturn) return null;
                     const confirming = cancelSaleConfirmId === h.refId;
                     if (!canCancel) return (
-                      <div className="mt-2"><button onClick={() => openReturn(h.refId)} className="text-[11px] font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg border" style={{ color: darkMode ? "#7fb2ff" : "#2563eb", borderColor: darkMode ? "rgba(127,178,255,0.4)" : "#bfdbfe" }}>↩️ {tx(lang, "returnBtn")}</button></div>
+                      <div className="mt-2"><button onClick={() => openReturn(h.refId)} className="text-[12px] font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg border" style={{ color: darkMode ? "#7fb2ff" : "#2563eb", borderColor: darkMode ? "rgba(127,178,255,0.4)" : "#bfdbfe" }}>↩️ {tx(lang, "returnBtn")}</button></div>
                     );
                     return (
                       <div className="mt-2 flex flex-wrap items-start gap-2">
                         {!confirming && canReturn && (
-                          <div><button onClick={() => openReturn(h.refId)} className="text-[11px] font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg border" style={{ color: darkMode ? "#7fb2ff" : "#2563eb", borderColor: darkMode ? "rgba(127,178,255,0.4)" : "#bfdbfe" }}>↩️ {tx(lang, "returnBtn")}</button></div>
+                          <div><button onClick={() => openReturn(h.refId)} className="text-[12px] font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg border" style={{ color: darkMode ? "#7fb2ff" : "#2563eb", borderColor: darkMode ? "rgba(127,178,255,0.4)" : "#bfdbfe" }}>↩️ {tx(lang, "returnBtn")}</button></div>
                         )}
                         {!confirming ? (
-                          <button onClick={() => { setCancelSaleConfirmId(h.refId); setCancelSaleError(""); }} className="text-[11px] font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg border" style={{ color: cancelColor, borderColor: cancelColor }}>
+                          <button onClick={() => { setCancelSaleConfirmId(h.refId); setCancelSaleError(""); }} className="text-[12px] font-semibold flex items-center gap-1.5 px-3 py-1.5 rounded-lg" style={{ color: cancelColor, background: darkMode ? "rgba(248,113,113,0.10)" : "#FEF2F2" }}>
                             <X size={12} /> {tx(lang, "cancelSaleBtn")}
                           </button>
                         ) : (
                           <div className="rounded-xl p-2.5 w-full" style={{ background: T.input }}>
-                            <p className="text-[11px] mb-2" style={{ color: T.text }}>{tx(lang, "cancelSaleConfirmMsg")}</p>
-                            {cancelSaleError && <p className="text-[11px] mb-2" style={{ color: CLAY }}>{cancelSaleError}</p>}
+                            <p className="text-[12px] mb-2" style={{ color: T.text }}>{tx(lang, "cancelSaleConfirmMsg")}</p>
+                            {cancelSaleError && <p className="text-[12px] mb-2" style={{ color: CLAY }}>{cancelSaleError}</p>}
                             <div className="flex gap-2">
-                              <button onClick={() => { setCancelSaleConfirmId(null); setCancelSaleError(""); }} className="flex-1 py-2 rounded-lg text-[11px] font-semibold border" style={{ borderColor: T.border, color: T.text }}>{tx(lang, "cancelSaleKeep")}</button>
-                              <button onClick={() => cancelSale(h.refId)} className="flex-1 py-2 rounded-lg text-[11px] font-bold text-white" style={{ background: "#e11d48" }}>{tx(lang, "cancelSaleConfirmYes")}</button>
+                              <button onClick={() => { setCancelSaleConfirmId(null); setCancelSaleError(""); }} className="flex-1 py-2 rounded-lg text-[12px] font-semibold border" style={{ borderColor: T.border, color: T.text }}>{tx(lang, "cancelSaleKeep")}</button>
+                              <button onClick={() => cancelSale(h.refId)} className="flex-1 py-2 rounded-lg text-[12px] font-bold text-white" style={{ background: "#e11d48" }}>{tx(lang, "cancelSaleConfirmYes")}</button>
                             </div>
                           </div>
                         )}
@@ -28882,14 +28903,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
           </div>
         )}
         {tab === "ai" && (!aiDisabled && hasPermission("useAI")) && (
-          <div style={{ paddingBottom: isDesktop ? 12 : "calc(160px + env(safe-area-inset-bottom, 0px))" }}>
+          <div style={{ ...(isDesktop ? { maxWidth: 860, margin: "0 auto", width: "100%" } : {}), paddingBottom: isDesktop ? 12 : "calc(160px + env(safe-area-inset-bottom, 0px))" }}>
             <div className="flex items-center gap-2 mb-3">
               <span className="w-8 h-8 rounded-full flex items-center justify-center" style={{ background: darkMode ? "rgba(95,178,255,0.2)" : "rgba(27,58,92,0.1)" }}>
                 <Sparkles size={16} color={darkMode ? "#7fb2ff" : INDIGO} />
               </span>
               <div className="flex-1">
                 <p className="text-sm font-bold" style={{ color: T.text }}>{t(lang, "aiTitle")}</p>
-                <p className="text-[11px]" style={{ color: T.muted }}>{shopName}</p>
+                <p className="text-[12px]" style={{ color: T.muted }}>{shopName}</p>
               </div>
               <button onClick={() => setShowAiHistory(true)} className="w-8 h-8 rounded-full flex items-center justify-center" style={{ background: darkMode ? "rgba(255,255,255,0.08)" : "rgba(0,0,0,0.05)" }}>
                 <History size={15} color={T.text} />
@@ -28909,7 +28930,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               return (
                 <div className="px-1 mb-3">
                   <div className="flex items-center justify-between mb-1">
-                    <span className="text-[11px]" style={{ color: nearLimit ? "#e11d48" : T.muted }}>
+                    <span className="text-[12px]" style={{ color: nearLimit ? "#e11d48" : T.muted }}>
                       {t(lang, "planLimitedAi").replace("{n}", effectiveAiQuota)} : {used}/{effectiveAiQuota}
                     </span>
                   </div>
@@ -28949,7 +28970,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <button
                         key={i}
                         onClick={() => setAiInput(suggestion)}
-                        className="text-[11px] font-semibold px-3 py-1.5 rounded-full"
+                        className="text-[12px] font-semibold px-3 py-1.5 rounded-full"
                         style={{ background: darkMode ? "#1c2c3e" : "#dbeafe", color: darkMode ? "#7fb2ff" : "#2563eb" }}
                       >
                         {suggestion}
@@ -28983,7 +29004,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {msg.role === "assistant" && (
                     <button
                       onClick={() => copyAiMessage(msg.content, i)}
-                      className="ml-8 mt-1 flex items-center gap-1 text-[10px] px-2 py-1 rounded-full"
+                      className="ml-8 mt-1 flex items-center gap-1 text-[11px] px-2 py-1 rounded-full"
                       style={{ color: T.muted }}
                     >
                       {copiedMsgIdx === i ? <><Check size={11} color="#4C7A5A" /> {t(lang, "copied")}</> : <><Copy size={11} /> {t(lang, "copyMsg")}</>}
@@ -29041,8 +29062,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                                     />
                                     {product && product.sellByUnit && (
                                       <div className="flex rounded-lg overflow-hidden shrink-0" style={{ border: `1px solid ${T.border}` }}>
-                                        <button onClick={() => updateSaleDraftItem(i, 0, itIdx, { mode: "pack" })} className="px-2 py-1.5 text-[10px] font-semibold" style={{ background: item.mode !== "unit" ? INDIGO : "transparent", color: item.mode !== "unit" ? "white" : T.text }}>{t(lang, "sellPack")}</button>
-                                        <button onClick={() => updateSaleDraftItem(i, 0, itIdx, { mode: "unit" })} className="px-2 py-1.5 text-[10px] font-semibold" style={{ background: item.mode === "unit" ? INDIGO : "transparent", color: item.mode === "unit" ? "white" : T.text }}>{t(lang, "sellUnit")}</button>
+                                        <button onClick={() => updateSaleDraftItem(i, 0, itIdx, { mode: "pack" })} className="px-2 py-1.5 text-[11px] font-semibold" style={{ background: item.mode !== "unit" ? INDIGO : "transparent", color: item.mode !== "unit" ? "white" : T.text }}>{t(lang, "sellPack")}</button>
+                                        <button onClick={() => updateSaleDraftItem(i, 0, itIdx, { mode: "unit" })} className="px-2 py-1.5 text-[11px] font-semibold" style={{ background: item.mode === "unit" ? INDIGO : "transparent", color: item.mode === "unit" ? "white" : T.text }}>{t(lang, "sellUnit")}</button>
                                       </div>
                                     )}
                                     <button onClick={() => removeSaleDraftItem(i, 0, itIdx)} className="w-7 h-7 rounded-lg flex items-center justify-center shrink-0" style={{ background: T.input }}>
@@ -29056,7 +29077,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                                           key={sp.id}
                                           onMouseDown={(e) => e.preventDefault()}
                                           onClick={() => updateSaleDraftItem(i, 0, itIdx, { productId: sp.id, mode: "pack", searchText: sp.name })}
-                                          className="text-[11px] px-2 py-1 rounded-full"
+                                          className="text-[12px] px-2 py-1 rounded-full"
                                           style={{ background: T.input, color: T.text }}
                                         >
                                           {sp.name}
@@ -29067,12 +29088,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                                 </div>
                               );
                             })}
-                            <button onClick={() => addSaleDraftItem(i, 0)} className="self-start flex items-center gap-1 text-[11px] font-semibold px-2 py-1 rounded-lg" style={{ color: darkMode ? "#7fb2ff" : INDIGO }}>
+                            <button onClick={() => addSaleDraftItem(i, 0)} className="self-start flex items-center gap-1 text-[12px] font-semibold px-2 py-1 rounded-lg" style={{ color: darkMode ? "#7fb2ff" : INDIGO }}>
                               <Plus size={12} /> {t(lang, "addProduct")}
                             </button>
                             <div className="flex gap-1.5 flex-wrap mt-0.5">
                               {["cash", "mobile", "card", "credit"].map((pm) => (
-                                <button key={pm} onClick={() => updateSaleDraft(i, 0, { payment: pm })} className="px-2.5 py-1.5 rounded-lg text-[11px] font-semibold" style={{ background: act.draft.payment === pm ? INDIGO : T.input, color: act.draft.payment === pm ? "white" : T.text }}>
+                                <button key={pm} onClick={() => updateSaleDraft(i, 0, { payment: pm })} className="px-2.5 py-1.5 rounded-lg text-[12px] font-semibold" style={{ background: act.draft.payment === pm ? INDIGO : T.input, color: act.draft.payment === pm ? "white" : T.text }}>
                                   {pm === "cash" ? t(lang, "cash") : pm === "mobile" ? t(lang, "mobilePayment") : pm === "card" ? t(lang, "card") : t(lang, "credit")}
                                 </button>
                               ))}
@@ -29133,7 +29154,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <button
                       key={i}
                       onClick={() => sendAiMessage(q)}
-                      className="text-[11px] px-3 py-1.5 rounded-full text-left"
+                      className="text-[12px] px-3 py-1.5 rounded-full text-left"
                       style={{ background: darkMode ? "#1c2c3e" : "rgba(27,58,92,0.08)", color: darkMode ? "#7fb2ff" : INDIGO }}
                     >
                       {q}
@@ -29281,7 +29302,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     {conv.pinned && <Pin size={11} color={OCHRE} className="shrink-0" />}
                     <p className="text-sm font-semibold truncate" style={{ color: T.text }}>{conv.title}</p>
                   </div>
-                  <p className="text-[11px] mt-0.5" style={{ color: T.muted }}>{fullDate(conv.updatedAt)}</p>
+                  <p className="text-[12px] mt-0.5" style={{ color: T.muted }}>{fullDate(conv.updatedAt)}</p>
                 </button>
                 <button onClick={() => togglePinConv(conv.id)} className="w-8 h-8 rounded-full flex items-center justify-center shrink-0" style={{ color: T.muted }}>
                   {conv.pinned ? <PinOff size={14} /> : <Pin size={14} />}
@@ -29395,7 +29416,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   style={{ background: empRole === id ? INDIGO : T.input, border: `1px solid ${empRole === id ? INDIGO : T.border}` }}
                 >
                   <p className="text-sm font-semibold" style={{ color: empRole === id ? "white" : T.text }}>{t(lang, role.labelKey)}</p>
-                  <p className="text-[11px]" style={{ color: empRole === id ? "rgba(255,255,255,0.75)" : T.muted }}>{t(lang, role.descKey)}</p>
+                  <p className="text-[12px]" style={{ color: empRole === id ? "rgba(255,255,255,0.75)" : T.muted }}>{t(lang, role.descKey)}</p>
                 </button>
               ))}
             </div>
@@ -29435,7 +29456,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <label className="text-xs font-semibold" style={{ color: T.muted }}>{t(lang, "empShiftLabel")}</label>
                   <button
                     onClick={() => setEmpShiftSchedule(empShiftSchedule ? null : { mon: [], tue: [], wed: [], thu: [], fri: [], sat: [], sun: [] })}
-                    className="text-[11px] font-semibold underline"
+                    className="text-[12px] font-semibold underline"
                     style={{ color: T.accent }}
                   >
                     {empShiftSchedule ? t(lang, "empShiftDisable") : t(lang, "empShiftEnable")}
@@ -29446,7 +29467,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   <div className="space-y-2">
                     {[["mon", "empDayMon"], ["tue", "empDayTue"], ["wed", "empDayWed"], ["thu", "empDayThu"], ["fri", "empDayFri"], ["sat", "empDaySat"], ["sun", "empDaySun"]].map(([dayKey, dayLabelKey]) => (
                       <div key={dayKey} className="rounded-lg p-2" style={{ background: T.input, border: `1px solid ${T.border}` }}>
-                        <p className="text-[11px] font-semibold mb-1" style={{ color: T.text }}>{t(lang, dayLabelKey)}</p>
+                        <p className="text-[12px] font-semibold mb-1" style={{ color: T.text }}>{t(lang, dayLabelKey)}</p>
                         {(empShiftSchedule[dayKey] || []).map((slot, idx) => (
                           <div key={idx} className="flex items-center gap-1.5 mb-1">
                             <input autoComplete="off"
@@ -29457,10 +29478,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                                 next[dayKey] = next[dayKey].map((s, i) => (i === idx ? { ...s, from: e.target.value } : s));
                                 setEmpShiftSchedule(next);
                               }}
-                              className="flex-1 border rounded px-1.5 py-1 text-[11px]"
+                              className="flex-1 border rounded px-1.5 py-1 text-[12px]"
                               style={{ background: T.card, borderColor: T.border, color: T.text }}
                             />
-                            <span className="text-[10px]" style={{ color: T.muted }}>-</span>
+                            <span className="text-[11px]" style={{ color: T.muted }}>-</span>
                             <input autoComplete="off"
                               type="time"
                               value={slot.to}
@@ -29469,7 +29490,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                                 next[dayKey] = next[dayKey].map((s, i) => (i === idx ? { ...s, to: e.target.value } : s));
                                 setEmpShiftSchedule(next);
                               }}
-                              className="flex-1 border rounded px-1.5 py-1 text-[11px]"
+                              className="flex-1 border rounded px-1.5 py-1 text-[12px]"
                               style={{ background: T.card, borderColor: T.border, color: T.text }}
                             />
                             <button onClick={() => { const next = { ...empShiftSchedule }; next[dayKey] = next[dayKey].filter((_, i) => i !== idx); setEmpShiftSchedule(next); }} style={{ color: CLAY }}>
@@ -29479,7 +29500,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         ))}
                         <button
                           onClick={() => { const next = { ...empShiftSchedule }; next[dayKey] = [...(next[dayKey] || []), { from: "08:00", to: "18:00" }]; setEmpShiftSchedule(next); }}
-                          className="text-[10px] font-semibold underline"
+                          className="text-[11px] font-semibold underline"
                           style={{ color: T.accent }}
                         >
                           + {t(lang, "empShiftAddSlot")}
@@ -29599,7 +29620,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <div className="flex items-center justify-center p-4 rounded-xl mb-4" style={{ background: "#ffffff" }}>
                   <QRCodeSVG value={qrInvite.code} size={200} level="M" includeMargin={false} />
                 </div>
-                <p className="text-[10px] mb-1" style={{ color: T.muted }}>{t(lang, "empManualCodeLabel")}</p>
+                <p className="text-[11px] mb-1" style={{ color: T.muted }}>{t(lang, "empManualCodeLabel")}</p>
                 <p className="text-2xl font-bold tracking-[0.3em] mb-2" style={{ color: T.text }}>{qrInvite.code}</p>
                 {(() => {
                   const left = Math.max(0, Math.floor((new Date(qrInvite.expiresAt).getTime() - qrNow) / 1000));
@@ -29609,7 +29630,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <button onClick={() => generateEmployeeInvite(qrEmployee)} className="mb-3 px-4 py-2 rounded-xl text-xs font-bold text-white" style={{ background: INDIGO }}>{tx(lang, "empQrNewCode")}</button>
                   );
                 })()}
-                <p className="text-[11px] mb-4" style={{ color: T.muted, lineHeight: 1.45 }}>{t(lang, "empQrModalDesc").replace("{btn}", t(lang, "loginAsEmployee"))}</p>
+                <p className="text-[12px] mb-4" style={{ color: T.muted, lineHeight: 1.45 }}>{t(lang, "empQrModalDesc").replace("{btn}", t(lang, "loginAsEmployee"))}</p>
               </>
             )}
             <button onClick={() => { setQrEmployee(null); setQrInvite(null); }} className="w-full py-2.5 rounded-xl text-sm font-semibold" style={{ background: T.input, color: T.text }}>
@@ -29675,7 +29696,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               return (
                 <div className="flex flex-wrap gap-1.5 -mt-1 mb-2">
                   {matches.map((c) => (
-                    <button key={c.name} type="button" onClick={() => { setNewDebtCustomer(c.name); if (c.phone && dialOnly(newDebtPhone)) setNewDebtPhone(c.phone); }} className="px-2.5 py-1 rounded-full text-[11px] font-semibold active:scale-95 transition-transform" style={{ background: darkMode ? "rgba(95,178,255,0.14)" : "#eff6ff", color: darkMode ? "#7fb2ff" : "#1d4ed8", border: "none" }}>
+                    <button key={c.name} type="button" onClick={() => { setNewDebtCustomer(c.name); if (c.phone && dialOnly(newDebtPhone)) setNewDebtPhone(c.phone); }} className="px-2.5 py-1 rounded-full text-[12px] font-semibold active:scale-95 transition-transform" style={{ background: darkMode ? "rgba(95,178,255,0.14)" : "#eff6ff", color: darkMode ? "#7fb2ff" : "#1d4ed8", border: "none" }}>
                       👤 {c.name}
                     </button>
                   ))}
@@ -29699,7 +29720,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               className="w-full border rounded-xl px-3 py-2.5 text-sm mb-2"
               style={{ background: T.input, color: T.text, borderColor: T.border, resize: "none", overflow: "hidden" }}
             />
-            <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "debtDateLabel")}</label>
+            <label className="text-[12px] font-semibold block mb-1" style={{ color: T.muted }}>{t(lang, "debtDateLabel")}</label>
             <input autoComplete="off"
               value={newDebtDate}
               onChange={(e) => setNewDebtDate(e.target.value)}
@@ -29708,7 +29729,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               className="w-full border rounded-xl px-3 py-2.5 text-sm mb-2"
               style={{ background: T.input, color: T.text, borderColor: T.border }}
             />
-            <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "debtPhoneFieldLabel")}</label>
+            <label className="text-[12px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "debtPhoneFieldLabel")}</label>
             <input autoComplete="off"
               value={newDebtPhone}
               onChange={(e) => setNewDebtPhone(e.target.value)}
@@ -29718,7 +29739,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               className="w-full border rounded-xl px-3 py-2.5 text-sm mb-2"
               style={{ background: T.input, color: T.text, borderColor: T.border }}
             />
-            <label className="text-[11px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "debtDueDateFieldLabel")}</label>
+            <label className="text-[12px] font-semibold block mb-1" style={{ color: T.muted }}>{tx(lang, "debtDueDateFieldLabel")}</label>
             <input autoComplete="off"
               value={newDebtDueDate}
               onChange={(e) => setNewDebtDueDate(e.target.value)}
@@ -30078,7 +30099,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               );})}
               {settingsView === "employees" && !settingsField && (
                 <div>
-                  <p className="text-[11px] mb-4 rounded-lg p-2.5" style={{ background: T.input, color: T.muted, border: `1px solid ${T.border}` }}>
+                  <p className="text-[12px] mb-4 rounded-lg p-2.5" style={{ background: T.input, color: T.muted, border: `1px solid ${T.border}` }}>
                     {t(lang, "empIntro")}
                   </p>
                   {planInfo.maxEmployees !== null && employees.length >= planInfo.maxEmployees ? (
@@ -30111,7 +30132,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                             <p style={{ color: T.muted, fontSize: 12 }}>{EMPLOYEE_ROLES[emp.role] ? t(lang, EMPLOYEE_ROLES[emp.role].labelKey) : emp.role}</p>
                           </div>
                           <span
-                            className="text-[10px] font-bold px-2 py-1 rounded-full"
+                            className="text-[11px] font-bold px-2 py-1 rounded-full"
                             style={{ background: emp.active ? (darkMode ? "#16341f" : "rgba(74,222,128,0.14)") : (darkMode ? "#331414" : "rgba(248,113,113,0.12)"), color: emp.active ? "#4ade80" : "#f87171" }}
                           >
                             {emp.active ? t(lang, "empActive") : t(lang, "empSuspended")}
@@ -30130,7 +30151,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                           <button onClick={() => toggleEmployeeActive(emp.id)} className="flex-1 py-2 rounded-lg text-xs font-semibold" style={{ background: T.border, color: emp.active ? "#f87171" : "#4ade80" }}>
                             {emp.active ? t(lang, "empSuspend") : t(lang, "empReactivate")}
                           </button>
-                          <button onClick={() => removeEmployee(emp.id)} className="px-3 py-2 rounded-lg" style={{ background: T.border, color: "#f87171" }}>
+                          <button onClick={() => askRemoveEmployee(emp)} className="px-3 py-2 rounded-lg" style={{ background: T.border, color: "#f87171" }}>
                             <Trash2 size={14} />
                           </button>
                         </div>
@@ -30162,8 +30183,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   </div>
                   {!paymentProviderReady(resolvePaymentProvider(pricingZone)) && (
                     <div style={{ background: T.input, border: `1px solid ${T.border}`, borderRadius: 16, padding: "22px 18px", marginBottom: 16, textAlign: "center" }}>
-                      <div style={{ width: 64, height: 64, borderRadius: 32, margin: "0 auto 12px", background: "#c084fc1f", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                        <CreditCard size={32} color="#c084fc" />
+                      <div style={{ width: 64, height: 64, borderRadius: 32, margin: "0 auto 12px", background: darkMode ? "rgba(59,130,246,0.16)" : "#EFF6FF", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                        <CreditCard size={32} color={darkMode ? "#60A5FA" : "#2563EB"} />
                       </div>
                       <p style={{ color: T.text, fontSize: 17, fontWeight: 800, marginBottom: 6 }}>{tx(lang, "paymentSoonTitle")}</p>
                       <p style={{ color: T.muted, fontSize: 13, lineHeight: 1.5 }}>{tx(lang, "paymentSoonBody")}</p>
@@ -30172,11 +30193,13 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {SUBSCRIPTION_PLAN_ORDER.map((planId) => {
                     const plan = SUBSCRIPTION_PLANS[planId];
                     const isCurrent = planId === currentPlan;
+                    // 2026-12-31 : bleu de l'app pour Gratuit et Pro, violet gardé seulement pour Business.
+                    const pc = planId === "business" ? "#c084fc" : (darkMode ? "#60A5FA" : "#2563EB");
                     return (
-                      <div key={planId} style={{ background: T.input, border: isCurrent ? "2px solid #c084fc" : `1px solid ${T.border}`, borderRadius: 16, padding: 16, marginBottom: 12 }}>
+                      <div key={planId} style={{ background: T.card, border: isCurrent ? `2px solid ${pc}` : `1px solid ${T.border}`, borderRadius: 16, padding: 16, marginBottom: 12 }}>
                         <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 8 }}>
                           <p style={{ color: T.text, fontSize: 15, fontWeight: 700 }}>{t(lang, plan.nameKey)}</p>
-                          <p style={{ color: "#c084fc", fontSize: 15, fontWeight: 800 }}>
+                          <p style={{ color: pc, fontSize: 15, fontWeight: 800 }}>
                             {(() => {
                               // Prix adapté à la zone du pays de la boutique, dans sa
                               // devise (voir PRICING_ZONES en haut du fichier).
@@ -30214,7 +30237,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                               )}
                               {feats.map((f) => (
                                 <div key={f} style={{ display: "flex", alignItems: "flex-start", gap: 8, marginBottom: 6 }}>
-                                  <Check size={14} color="#c084fc" style={{ flexShrink: 0, marginTop: 1 }} />
+                                  <Check size={14} color={pc} style={{ flexShrink: 0, marginTop: 1 }} />
                                   <p style={{ color: T.text, fontSize: 12.5, lineHeight: 1.4 }}>{tx(lang, "feat_" + f)}</p>
                                 </div>
                               ))}
@@ -30222,12 +30245,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                           );
                         })()}
                         {isCurrent ? (
-                          <div style={{ marginTop: 10, textAlign: "center", color: "#c084fc", fontSize: 12, fontWeight: 700 }}>{t(lang, "planCurrentBadge")}</div>
+                          <div style={{ marginTop: 10, textAlign: "center", color: pc, fontSize: 12, fontWeight: 700 }}>{t(lang, "planCurrentBadge")}</div>
                         ) : (
                           <button
                             onClick={() => startCheckout(planId)}
                             disabled={checkoutBusyPlanId !== null}
-                            style={{ marginTop: 10, width: "100%", background: "#c084fc1a", color: "#c084fc", border: "1px solid #c084fc33", borderRadius: 10, padding: "10px 14px", fontSize: 13, fontWeight: 700, cursor: "pointer", opacity: checkoutBusyPlanId !== null ? 0.6 : 1 }}
+                            style={{ marginTop: 10, width: "100%", background: `${pc}1a`, color: pc, border: `1px solid ${pc}33`, borderRadius: 10, padding: "10px 14px", fontSize: 13, fontWeight: 700, cursor: "pointer", opacity: checkoutBusyPlanId !== null ? 0.6 : 1 }}
                           >
                             {checkoutBusyPlanId === planId ? t(lang, "stripeCheckoutLoading") : t(lang, "planChooseBtn")}
                           </button>
@@ -30487,7 +30510,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <input inputMode="numeric" value={linkCodeInput} onChange={(e) => setLinkCodeInput(e.target.value.replace(/\D/g, "").slice(0, 6))} placeholder={t(lang, "otpCodePlaceholder")} className="w-full border rounded-xl px-3 py-2.5 text-sm text-center tracking-[0.3em] font-semibold" style={{ background: T.input, color: T.text, borderColor: T.border }} />
                       {linkMsg && <p className="text-xs mt-2" style={{ color: CLAY }}>{linkMsg}</p>}
                       <button disabled={linkBusy || linkCodeInput.length < 6} onClick={verifyLinkPhone} className="w-full py-3 rounded-xl text-white font-semibold text-sm mt-3" style={{ background: INDIGO, opacity: linkBusy || linkCodeInput.length < 6 ? 0.6 : 1 }}>{linkBusy ? t(lang, "wait") : t(lang, "otpVerifyBtn")}</button>
-                      <button onClick={() => { setLinkStep("input"); setLinkMsg(""); }} className="block w-full text-center text-[11px] mt-3 underline" style={{ color: darkMode ? "#8B85F2" : INDIGO }}>{tx(lang, "authChangePhone")}</button>
+                      <button onClick={() => { setLinkStep("input"); setLinkMsg(""); }} className="block w-full text-center text-[12px] mt-3 underline" style={{ color: darkMode ? "#8B85F2" : INDIGO }}>{tx(lang, "authChangePhone")}</button>
                     </>
                   ) : (
                     <>
@@ -30504,7 +30527,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               {settingsField === "sharecard" && (
                 <div>
                   <p className="text-xs mb-1" style={{ color: T.muted }}>{tx(lang, "shareCardPreview")}</p>
-                  <p className="text-[11px] mb-3" style={{ color: T.muted }}>✨ {tx(lang, "shareAutoHint")}</p>
+                  <p className="text-[12px] mb-3" style={{ color: T.muted }}>✨ {tx(lang, "shareAutoHint")}</p>
                   <div
                     className="rounded-2xl p-4 mb-5 relative overflow-hidden"
                     style={{ background: `linear-gradient(160deg, ${shareCardStyleById(shareCardStyleId).colors[0]}, ${shareCardStyleById(shareCardStyleId).colors[1]})` }}
@@ -30522,7 +30545,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <div className="rounded-xl flex items-center justify-center mb-3" style={{ position: "relative", width: "100%", aspectRatio: "1 / 1", background: "rgba(0,0,0,0.25)", fontSize: 40, overflow: "hidden" }}>📦</div>
                     <div className="text-white font-bold text-sm" style={{ position: "relative" }}>{tx(lang, "shareCardSamplePname")}</div>
                     <div className="font-bold text-base mb-2" style={{ position: "relative", background: "linear-gradient(90deg,#34d399,#6ee7b7)", WebkitBackgroundClip: "text", color: "transparent" }}>{tx(lang, "shareCardSamplePrice")}</div>
-                    {shopName && <div className="text-[11px] mb-3" style={{ position: "relative", color: "rgba(255,255,255,0.72)" }}>{tx(lang, "shareSoldBy").replace("{name}", shopName)}</div>}
+                    {shopName && <div className="text-[12px] mb-3" style={{ position: "relative", color: "rgba(255,255,255,0.72)" }}>{tx(lang, "shareSoldBy").replace("{name}", shopName)}</div>}
                     <div className="rounded-lg p-2 flex items-center justify-between gap-2" style={{ position: "relative", background: "rgba(255,255,255,0.08)" }}>
                       <div className="flex items-center gap-2">
                         <img
@@ -30531,11 +30554,11 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                           style={{ width: 34, height: 34, background: "#fff", borderRadius: 6 }}
                         />
                         <div>
-                          <div className="text-white font-bold text-[10px]">📲 {tx(lang, "shareGetApp")} Boutipro</div>
-                          <div className="text-[9px]" style={{ color: "rgba(255,255,255,0.65)" }}>{tx(lang, "shareScanQr")}</div>
+                          <div className="text-white font-bold text-[11px]">📲 {tx(lang, "shareGetApp")} Boutipro</div>
+                          <div className="text-[10px]" style={{ color: "rgba(255,255,255,0.65)" }}>{tx(lang, "shareScanQr")}</div>
                         </div>
                       </div>
-                      <div className="text-right text-[9px] font-bold leading-tight" style={{ color: "#fbbf24" }}>
+                      <div className="text-right text-[10px] font-bold leading-tight" style={{ color: "#fbbf24" }}>
                         📦 {tx(lang, "shareAvailQty").replace("{n}", localizedNumber(12))}
                         {shopPhone && <><br /><span style={{ color: "#fff" }}>📞 {shopPhone}</span></>}
                       </div>
@@ -30564,7 +30587,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <input type="checkbox" checked={shareCardAskEachTime} onChange={(e) => saveAll({ shareCardAskEachTime: e.target.checked })} className="w-5 h-5" />
                   </label>
                   {!shareCardAskEachTime && (
-                    <p className="text-[11px] mt-2" style={{ color: T.muted }}>{tx(lang, "shareCardKeepAll")}</p>
+                    <p className="text-[12px] mt-2" style={{ color: T.muted }}>{tx(lang, "shareCardKeepAll")}</p>
                   )}
                 </div>
               )}
@@ -30783,7 +30806,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                             <div>
                               <div style={{ color: T.text, fontSize: 13, fontWeight: 600 }}>{fullDate(b.created_at)} {fullTime(b.created_at)}</div>
                               <span
-                                className="text-[10px] font-bold px-2 py-0.5 rounded-full inline-block mt-1"
+                                className="text-[11px] font-bold px-2 py-0.5 rounded-full inline-block mt-1"
                                 style={{ background: b.kind === "manual" ? "#60a5fa1a" : "#a78bfa1a", color: b.kind === "manual" ? "#60a5fa" : "#a78bfa" }}
                               >
                                 {b.kind === "manual" ? tx(lang, "backupKindManual") : tx(lang, "backupKindAuto")}
@@ -31517,7 +31540,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
           <div className="w-full max-w-xs rounded-2xl p-5" style={{ background: darkMode ? "#1a1a24" : "white", color: darkMode ? "#eceef5" : CHARCOAL }}>
             <p className="text-center text-2xl mb-1">✅</p>
             <p className={`text-center font-bold text-sm ${pendingReceipt.receiptNo ? "mb-0.5" : "mb-3"}`}>{tx(lang, "receiptModalTitle")}</p>
-            {pendingReceipt.receiptNo && <p className={`text-center text-[11px] ${pendingReceipt.pickupDue ? "" : "mb-3"}`} style={{ color: darkMode ? "#a1a1aa" : "#6b7280" }}>{tx(lang, "receiptNoLabel")} {pendingReceipt.receiptNo}</p>}
+            {pendingReceipt.receiptNo && <p className={`text-center text-[12px] ${pendingReceipt.pickupDue ? "" : "mb-3"}`} style={{ color: darkMode ? "#a1a1aa" : "#6b7280" }}>{tx(lang, "receiptNoLabel")} {pendingReceipt.receiptNo}</p>}
             {pendingReceipt.pickupDue && <p className="text-center text-xs font-bold mb-3" style={{ color: darkMode ? "#fbbf24" : "#b45309" }}>📦 {pickupDueText(pendingReceipt.pickupDue)}</p>}
             <div className="rounded-xl px-3 py-2.5 mb-4" style={{ background: darkMode ? "rgba(255,255,255,0.06)" : "rgba(0,0,0,0.04)" }}>
               {pendingReceipt.items.map((it, idx) => (
@@ -31526,7 +31549,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <span>{it.qty} × {it.name}</span>
                     <span className="font-semibold">{localizedNumber(it.total)} {CURRENT_CURRENCY.symbol}</span>
                   </div>
-                  {receiptItemExtra(it) && <p className="text-[10px]" style={{ color: darkMode ? "#a1a1aa" : "#6b7280" }}>{receiptItemExtra(it)}</p>}
+                  {receiptItemExtra(it) && <p className="text-[11px]" style={{ color: darkMode ? "#a1a1aa" : "#6b7280" }}>{receiptItemExtra(it)}</p>}
                 </div>
               ))}
               <div className="flex justify-between text-sm font-bold mt-2 pt-2" style={{ borderTop: `1px solid ${darkMode ? "rgba(255,255,255,0.1)" : "rgba(0,0,0,0.08)"}` }}>
@@ -31598,7 +31621,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <>
                   {!salePhoneOk && receiptAskingPhone && (
                     <div className="flex flex-col gap-1 mb-2">
-                      <p className="text-[11px] font-semibold" style={{ color: receiptPhoneError && !phoneOk ? "#e11d48" : T.muted }}>{tx(lang, "receiptPhoneNeeded")}</p>
+                      <p className="text-[12px] font-semibold" style={{ color: receiptPhoneError && !phoneOk ? "#e11d48" : T.muted }}>{tx(lang, "receiptPhoneNeeded")}</p>
                       <input
                         type="tel"
                         autoFocus
@@ -31678,28 +31701,25 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
         style={{
           background: darkMode
             ? "linear-gradient(180deg, rgba(10,10,20,0) 0%, rgba(10,10,20,0.98) 30%)"
-            : "linear-gradient(180deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.98) 30%)",
+            : "linear-gradient(180deg, rgba(244,246,250,0) 0%, rgba(244,246,250,0.98) 30%)",
           zIndex: 2,
         }}
       >
         <div
-          className="flex w-full justify-around items-center rounded-2xl px-2 py-2 gap-1"
+          className="flex w-full justify-around items-center rounded-2xl px-1 py-1.5 gap-0.5"
           style={{
-            background: darkMode
-              ? "linear-gradient(145deg, #1a1a2e, #16213e)"
-              : "linear-gradient(145deg, #ffffff, #f0f4ff)",
-            boxShadow: darkMode
-              ? "0 -2px 20px rgba(0,255,255,0.15), 0 8px 32px rgba(0,0,0,0.5), inset 0 1px 0 rgba(255,255,255,0.05)"
-              : "0 -2px 20px rgba(27,58,92,0.1), 0 8px 32px rgba(27,58,92,0.15), inset 0 1px 0 rgba(255,255,255,0.9)",
-            border: darkMode ? "1px solid rgba(0,255,255,0.1)" : "1px solid rgba(27,58,92,0.08)",
+            // 2026-12-31 : barre unie et sobre, une seule couleur pour l'onglet actif (plus d'arc-en-ciel).
+            background: darkMode ? "#131A2A" : "#FFFFFF",
+            boxShadow: darkMode ? "0 8px 24px rgba(0,0,0,0.45)" : "0 6px 20px rgba(15,37,68,0.10)",
+            border: darkMode ? "1px solid #232D42" : "1px solid #E2E8F0",
           }}
         >
           {[
-            { id: "dashboard", label: t(lang, "navDashboard"), emoji: "🏪", grad: ["#4f46e5","#7c3aed"] },
-            { id: "sale", label: t(lang, "navSale"), emoji: "🛒", grad: ["#2563eb","#1d4ed8"], hidden: !hasBasePermission("sell") },
-            { id: "kitchen", label: tx(lang, "kitchenTab"), emoji: "🍳", grad: ["#ea580c","#c2410c"], hidden: !kitchenEnabled || kitchenInMoreMenu },
-            { id: "stock", label: t(lang, "navStock"), emoji: "📦", grad: ["#0891b2","#0e7490"], hidden: !hasPermission("viewStock") },
-            { id: "debts", label: t(lang, "navDebts"), emoji: "👥", grad: ["#dc2626","#b91c1c"], hidden: !hasPermission("viewDebts") },
+            { id: "dashboard", label: t(lang, "navDashboard"), Icon: Home },
+            { id: "sale", label: t(lang, "navSale"), Icon: ShoppingCart, hidden: !hasBasePermission("sell") },
+            { id: "kitchen", label: tx(lang, "kitchenTab"), Icon: ChefHat, hidden: !kitchenEnabled || kitchenInMoreMenu },
+            { id: "stock", label: t(lang, "navStock"), Icon: Package, hidden: !hasPermission("viewStock") },
+            { id: "debts", label: t(lang, "navDebts"), Icon: Users, hidden: !hasPermission("viewDebts") },
           ].filter((navItem) => !navItem.hidden).map((navItem) => {
             const active = tab === navItem.id;
             return (
@@ -31712,30 +31732,20 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 <div
                   ref={navItem.id === "sale" ? saleNavIconRef : undefined}
                   key={navItem.id === "sale" ? `sale-${cartIconPulse}` : navItem.id}
-                  className="flex items-center justify-center rounded-2xl transition-all"
+                  className="flex items-center justify-center transition-all"
                   style={{
-                    width: active ? 52 : 44,
-                    height: active ? 52 : 44,
-                    background: active
-                      ? `linear-gradient(145deg, ${navItem.grad[0]}, ${navItem.grad[1]})`
-                      : darkMode ? "rgba(255,255,255,0.05)" : "#f1f5f9",
-                    boxShadow: active
-                      ? `0 6px 14px ${navItem.grad[0]}55, inset 0 1px 0 rgba(255,255,255,0.3)`
-                      : "none",
-                    transform: active ? "translateY(-6px)" : "none",
-                    transition: "all 0.2s cubic-bezier(0.34,1.56,0.64,1)",
+                    padding: "5px 16px",
+                    borderRadius: 999,
+                    background: active ? NAV_ACTIVE_BG(darkMode) : "transparent",
+                    transition: "background 0.2s ease",
                     animation: navItem.id === "sale" && cartIconPulse ? "navCartPulse 0.4s ease-out" : "none",
                   }}
                 >
-                  <span style={{ fontSize: active ? 24 : 20, filter: active ? "grayscale(0) brightness(1.15)" : "grayscale(0.15)" }}>{navItem.emoji}</span>
+                  <navItem.Icon size={22} strokeWidth={active ? 2.4 : 2} color={active ? NAV_ACTIVE(darkMode) : NAV_IDLE(darkMode)} />
                 </div>
                 <span
-                  className="font-bold transition-all"
-                  style={{
-                    fontSize: active ? 10 : 9,
-                    color: active ? (darkMode ? "#b4bcff" : navItem.grad[0]) : T.text,
-                    marginTop: active ? 2 : 0,
-                  }}
+                  className="transition-all"
+                  style={{ fontSize: 11, fontWeight: active ? 700 : 600, color: active ? NAV_ACTIVE(darkMode) : NAV_IDLE(darkMode) }}
                 >
                   {navItem.label}
                 </span>
@@ -31751,21 +31761,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 style={{ minWidth: 50 }}
               >
                 <div
-                  className="flex items-center justify-center rounded-2xl transition-all"
-                  style={{
-                    width: moreActive ? 52 : 44,
-                    height: moreActive ? 52 : 44,
-                    background: moreActive
-                      ? "linear-gradient(145deg, #64748b, #475569)"
-                      : darkMode ? "rgba(255,255,255,0.05)" : "#f1f5f9",
-                    boxShadow: moreActive ? "0 6px 14px #64748b55, inset 0 1px 0 rgba(255,255,255,0.3)" : "none",
-                    transform: moreActive ? "translateY(-6px)" : "none",
-                    transition: "all 0.2s cubic-bezier(0.34,1.56,0.64,1)",
-                  }}
+                  className="flex items-center justify-center transition-all"
+                  style={{ padding: "5px 16px", borderRadius: 999, background: moreActive ? NAV_ACTIVE_BG(darkMode) : "transparent", transition: "background 0.2s ease" }}
                 >
-                  <span style={{ fontSize: moreActive ? 22 : 18, color: moreActive ? "white" : darkMode ? "#c4c7da" : "#94a3b8" }}>⋯</span>
+                  <MoreHorizontal size={22} strokeWidth={moreActive ? 2.4 : 2} color={moreActive ? NAV_ACTIVE(darkMode) : NAV_IDLE(darkMode)} />
                 </div>
-                <span className="font-bold transition-all" style={{ fontSize: moreActive ? 10 : 9, color: moreActive ? (darkMode ? "#b4bcff" : "#64748b") : T.text, marginTop: moreActive ? 2 : 0 }}>
+                <span style={{ fontSize: 11, fontWeight: moreActive ? 700 : 600, color: moreActive ? NAV_ACTIVE(darkMode) : NAV_IDLE(darkMode) }}>
                   {t(lang, "navMore")}
                 </span>
               </button>
@@ -31789,7 +31790,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             </div>
             <button type="button" onClick={() => answerNotifPrompt(true)} className="w-full py-3.5 rounded-2xl text-white font-bold text-sm mb-2" style={{ background: "#4F46E5" }}>{tx(lang, "notifPromptBtn")}</button>
             <button type="button" onClick={() => answerNotifPrompt(false)} className="w-full py-2.5 text-sm font-semibold" style={{ color: T.muted }}>{tx(lang, "installBannerLater")}</button>
-            <p className="text-center text-[11px] mt-1" style={{ color: T.muted }}>{tx(lang, "notifPromptFooter")}</p>
+            <p className="text-center text-[12px] mt-1" style={{ color: T.muted }}>{tx(lang, "notifPromptFooter")}</p>
           </div>
         </div>,
         document.body
