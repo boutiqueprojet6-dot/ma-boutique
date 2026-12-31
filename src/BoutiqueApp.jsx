@@ -8985,6 +8985,14 @@ function phoneClockLooksWrong() {
 function isKitProduct(p) { return !!(p && Array.isArray(p.components) && p.components.length && p.compMode !== "production"); }
 // Produit « sans suivi de stock » (plat préparé, boisson faite à la demande, service) :
 // jamais en rupture, rien n'est compté. Un kit l'emporte (ses composants sont comptés).
+// 2026-12-31 : fondu à droite d'une rangée qu'on fait glisser, seulement s'il reste quelque chose
+// à voir à droite. Arrivé au bout, le dernier bouton s'affiche en entier (plus de blanc dessus).
+function setEdgeFade(el, enabled) {
+  if (!el) return;
+  const more = enabled && el.scrollLeft + el.clientWidth < el.scrollWidth - 4;
+  const v = more ? "linear-gradient(to right, #000 82%, transparent)" : "none";
+  if (el.style.maskImage !== v) { el.style.webkitMaskImage = v; el.style.maskImage = v; }
+}
 function isNoStock(p) { return !!(p && p.noStock && !isKitProduct(p)); }
 // Pas de stock propre à compter (kit ou sans stock).
 function hasNoOwnStock(p) { return isKitProduct(p) || isNoStock(p); }
@@ -25925,7 +25933,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             {products.length > 0 && (
               // Outils du stock sur une seule rangée qu'on fait glisser : la liste des produits
               // remonte, et chaque outil a sa couleur.
-              <div className="flex gap-2 overflow-x-auto -mx-4 px-4 pb-0.5" style={{ scrollbarWidth: "none", WebkitOverflowScrolling: "touch", ...(isDesktop ? {} : { WebkitMaskImage: "linear-gradient(to right, #000 82%, transparent)", maskImage: "linear-gradient(to right, #000 82%, transparent)" }) }}>
+              <div ref={(el) => { if (el) setEdgeFade(el, !isDesktop); }} onScroll={(e) => setEdgeFade(e.currentTarget, !isDesktop)} className="flex gap-2 overflow-x-auto -mx-4 px-4 pb-0.5" style={{ scrollbarWidth: "none", WebkitOverflowScrolling: "touch" }}>
                 <button onClick={openStatusMaker} className="shrink-0 min-h-[2.5rem] px-3 py-1.5 rounded-xl flex items-center gap-1.5 text-xs font-bold leading-tight whitespace-nowrap" style={{ background: darkMode ? "rgba(37,211,102,0.15)" : "#dcfce7", color: darkMode ? "#4ade80" : "#15803d" }}>
                   <Megaphone size={15} /> {tx(lang, "stBtn")}
                 </button>
