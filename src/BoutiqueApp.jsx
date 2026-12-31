@@ -6046,6 +6046,7 @@ EXTRA_UI.zCarriedHint = { am: "ባዶ ከሆነ ሁሉም በካዝና ይቀራ
 EXTRA_UI.zDeposited = { am: "ከካዝና የወጣ", ar: "المسحوب من الصندوق", bm: "Min bɔra kɛsu la", bn: "ক্যাশ থেকে তোলা", de: "Aus der Kasse entnommen", en: "Taken out of the drawer", es: "Retirado de la caja", fr: "Sorti de la caisse", ha: "An fitar daga akwatin kuɗi", hi: "गल्ले से निकाला गया", id: "Diambil dari laci", it: "Prelevato dalla cassa", ja: "レジから持ち出し", ko: "금고에서 반출", nl: "Uit de kassa gehaald", pl: "Wyjęte z kasy", pt: "Retirado da caixa", ru: "Изъято из кассы", sw: "Zilizotolewa kwenye kasha", ta: "கல்லாவிலிருந்து எடுத்தது", te: "గల్లా నుంచి తీసినది", th: "นำออกจากลิ้นชัก", tl: "Kinuha sa kaha", tr: "Kasadan çıkarılan", ur: "گلے سے نکالی گئی رقم", vi: "Rút khỏi quỹ", wo: "Li génn ci kes bi", yo: "Owó tí a mú jáde", zh: "从钱箱取出", zu: "Okukhishwe ebhokisini" };
 EXTRA_UI.zHistoryTitle = { am: "ቀደምት መዝጊያዎች", ar: "الإقفالات السابقة", bm: "Datuguli tɛmɛnenw", bn: "আগের সমাপ্তিগুলো", de: "Frühere Abschlüsse", en: "Previous closings", es: "Cierres anteriores", fr: "Clôtures précédentes", ha: "Rufewar da ta gabata", hi: "पिछली समाप्तियाँ", id: "Penutupan sebelumnya", it: "Chiusure precedenti", ja: "過去の日次締め", ko: "이전 마감", nl: "Eerdere afsluitingen", pl: "Poprzednie zamknięcia", pt: "Fechos anteriores", ru: "Предыдущие закрытия", sw: "Kufunga kwa awali", ta: "முந்தைய முடிவுகள்", te: "గత ముగింపులు", th: "การปิดยอดก่อนหน้า", tl: "Mga nakaraang pagsasara", tr: "Önceki kapanışlar", ur: "پچھلی بندشیں", vi: "Các lần chốt trước", wo: "Tëj yu jiitu", yo: "Àwọn ìparí tẹ́lẹ̀", zh: "历史日结", zu: "Ukuvala kwangaphambilini" };
 EXTRA_UI.zNumber = { am: "መዝጊያ ቁ. ", ar: "إقفال رقم ", bm: "Datuguli nim. ", bn: "সমাপ্তি নং ", de: "Abschluss Nr. ", en: "Closing no. ", es: "Cierre n.º ", fr: "Clôture n°", ha: "Rufewa lamba ", hi: "समाप्ति सं. ", id: "Penutupan no. ", it: "Chiusura n. ", ja: "締め No.", ko: "마감 제", nl: "Afsluiting nr. ", pl: "Zamknięcie nr ", pt: "Fecho n.º ", ru: "Закрытие № ", sw: "Kufunga na. ", ta: "முடிவு எண் ", te: "ముగింపు నం. ", th: "ปิดยอดครั้งที่ ", tl: "Pagsasara blg. ", tr: "Kapanış no ", ur: "بندش نمبر ", vi: "Lần chốt số ", wo: "Tëj nu. ", yo: "Ìparí nọ́ńbà ", zh: "日结 第", zu: "Ukuvala no. " };
+EXTRA_UI.zBalanceCorrection = { am: "የቀሪ ሂሳብ እርማት (ቆጠራ)", ar: "تصحيح الرصيد (عدّ)", bm: "Wari jate latilenni (jatebɔ)", bn: "ব্যালেন্স সংশোধন (গণনা)", de: "Saldokorrektur (Zählung)", en: "Balance correction (count)", es: "Corrección del saldo (recuento)", fr: "Correction du solde (comptage)", ha: "Gyaran ma'auni (ƙidaya)", hi: "शेष सुधार (गिनती)", id: "Koreksi saldo (hitung)", it: "Correzione del saldo (conteggio)", ja: "残高の修正（計数）", ko: "잔액 수정 (계수)", nl: "Saldocorrectie (telling)", pl: "Korekta salda (liczenie)", pt: "Correção do saldo (contagem)", ru: "Корректировка остатка (пересчёт)", sw: "Marekebisho ya salio (hesabu)", ta: "இருப்புத் திருத்தம் (எண்ணிக்கை)", te: "నిల్వ సవరణ (లెక్కింపు)", th: "ปรับยอดคงเหลือ (นับเงิน)", tl: "Pagwawasto ng balanse (bilang)", tr: "Bakiye düzeltmesi (sayım)", ur: "بیلنس کی درستی (گنتی)", vi: "Điều chỉnh số dư (kiểm đếm)", wo: "Jubbanti xaalis bi des (lim)", yo: "Àtúnṣe iye tó kù (kíkà)", zh: "余额修正（清点）", zu: "Ukulungiswa kwebhalansi (ukubala)" };
 EXTRA_UI.zReportBtn = { am: "Z ሪፖርት", ar: "تقرير Z", bm: "Z rapɔr", bn: "Z রিপোর্ট", de: "Z-Bericht", en: "Z report", es: "Informe Z", fr: "Rapport Z", ha: "Rahoton Z", hi: "Z रिपोर्ट", id: "Laporan Z", it: "Rapporto Z", ja: "Zレポート", ko: "Z 보고서", nl: "Z-rapport", pl: "Raport Z", pt: "Relatório Z", ru: "Z-отчёт", sw: "Ripoti Z", ta: "Z அறிக்கை", te: "Z నివేదిక", th: "รายงาน Z", tl: "Z report", tr: "Z raporu", ur: "Z رپورٹ", vi: "Báo cáo Z", wo: "Rapoor Z", yo: "Ìròyìn Z", zh: "Z 报表", zu: "Umbiko we-Z" };
 EXTRA_UI.zSalesUnit = { am: "ሽያጮች", ar: "عملية بيع", bm: "feereli", bn: "বিক্রি", de: "Verkäufe", en: "sales", es: "ventas", fr: "ventes", ha: "sayarwa", hi: "बिक्री", id: "penjualan", it: "vendite", ja: "件の販売", ko: "건 판매", nl: "verkopen", pl: "sprzedaży", pt: "vendas", ru: "продаж", sw: "mauzo", ta: "விற்பனைகள்", te: "అమ్మకాలు", th: "รายการขาย", tl: "benta", tr: "satış", ur: "فروخت", vi: "lượt bán", wo: "njaay", yo: "títà", zh: "笔销售", zu: "ukuthengisa" };
 EXTRA_UI.zSinceOpening = { am: "ከተከፈተ ጀምሮ", ar: "منذ الافتتاح", bm: "Kabini a dayɛlɛla", bn: "খোলার পর থেকে", de: "Seit Eröffnung", en: "Since opening", es: "Desde la apertura", fr: "Depuis l'ouverture", ha: "Tun buɗewa", hi: "शुरुआत से", id: "Sejak dibuka", it: "Dall'apertura", ja: "開店以来", ko: "개점 이후", nl: "Sinds de opening", pl: "Od otwarcia", pt: "Desde a abertura", ru: "С начала работы", sw: "Tangu kufunguliwa", ta: "திறந்தது முதல்", te: "ప్రారంభం నుంచి", th: "ตั้งแต่เปิดร้าน", tl: "Mula nang magbukas", tr: "Açılıştan beri", ur: "کھلنے کے بعد سے", vi: "Từ khi mở cửa", wo: "Dale ci ubbite bi", yo: "Láti ìgbà tí a ti ṣí", zh: "自开店以来", zu: "Kusukela ekuvulweni" };
@@ -13679,6 +13680,9 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     row(tx(lang, "cashOutKindExpense"), -z.expenses, { color: CLAY_RGB });
     if (z.suppliers > 0) row(tx(lang, "supPaymentsLine"), -z.suppliers, { color: CLAY_RGB });
     row(tx(lang, "cashOutKindWithdrawal"), -z.withdrawals, { color: CLAY_RGB });
+    // 2026-12-31 : correction du solde faite par le propriétaire pendant la période (comptage).
+    const zCorr = Number(z.balanceCorrection) || 0;
+    if (Math.abs(zCorr) >= 0.5) row(tx(lang, "zBalanceCorrection"), zCorr, { sign: "+", color: zCorr < 0 ? CLAY_RGB : undefined });
     rule();
     row(t(lang, "cashBalance"), z.expected, { strong: true });
     if (z.counted == null) {
@@ -21156,7 +21160,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       + (unpaidDebts.length > debtsShown.length ? `\n(+ ${unpaidDebts.length - debtsShown.length} autres dettes plus petites, ${debtsHiddenTotal} ${CURRENT_CURRENCY.symbol} au total — ${unpaidDebts.length} dettes impayées en tout.)` : "")) || "Aucune";
     // Même calcul que l'écran Caisse (depuis la dernière clôture, remboursements de dettes
     // compris) : sinon l'assistant annonçait un autre solde que celui affiché.
-    const cashSummary = `Solde de caisse estimé (comme à l'écran Caisse): ${cashBalance} ${CURRENT_CURRENCY.symbol} = départ ${openingBalance} (${lastClosure ? "laissé en caisse à la dernière clôture" : "fond de caisse"}) + ventes en espèces ${totalCashSales} + remboursements de dettes encaissés ${totalDebtCollected} - sorties (dépenses et retraits) ${totalExpenses}${lastClosure ? `, depuis la clôture du ${String(lastClosure.date).slice(0, 10)}` : ""}.`;
+    const cashSummary = `Solde de caisse estimé (comme à l'écran Caisse): ${cashBalance} ${CURRENT_CURRENCY.symbol} = départ ${openingBalance} (${lastClosure ? "laissé en caisse à la dernière clôture" : "fond de caisse"}) + ventes en espèces ${totalCashSales} + remboursements de dettes encaissés ${totalDebtCollected} - sorties (dépenses et retraits) ${totalExpenses}${cashResetAdjust !== 0 ? ` + correction de solde faite par le commerçant après la dernière clôture ${cashResetAdjust}` : ""}${lastClosure ? `, depuis la clôture du ${String(lastClosure.date).slice(0, 10)}` : ""}.`;
     const last7 = last30Days().slice(-7).map((d) => `${d}: ${sales.filter((s) => dayKeyOf(s.date) === d).reduce((sum, s) => sum + s.total, 0)} ${CURRENT_CURRENCY.symbol}`).join(" | ");
     const memoryNotesText = activeEmployee ? "Aucune pour l'instant." : (aiMemoryNotes.length > 0
       ? aiMemoryNotes.map((n) => `- ${n.text}`).join("\n")
@@ -22344,15 +22348,19 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
       // remplace par le montant compté (les mouvements faits jusqu'à l'heure du comptage sont
       // déjà dans ce montant).
       let running = opening;
+      // 2026-12-31 : somme des corrections de solde de la période (compté − solde juste avant),
+      // pour que le rapport Z affiche une ligne qui fait tomber le total sur le solde.
+      let balanceCorrection = 0;
       while (r < cashResets.length && cashResets[r].ms <= zMs) {
         while (i < flows.length && flows[i][0] <= cashResets[r].ms) { if (flows[i][0] <= nowLimit) running += flows[i][1]; i++; }
+        balanceCorrection += cashResets[r].counted - running;
         running = cashResets[r].counted; r++;
       }
       while (i < flows.length && flows[i][0] <= zMs) { if (flows[i][0] <= nowLimit) running += flows[i][1]; i++; }
       const expected = running;
       const counted = z.counted == null || z.counted === "" || isNaN(Number(z.counted)) ? null : Number(z.counted);
       const carried = counted == null ? expected : Math.max(0, Math.min(counted, Number(z.carried) || 0));
-      const out = { ...z, openingBalance: opening, expected, counted, gap: counted == null ? null : counted - expected, carried, deposited: counted == null ? 0 : counted - carried };
+      const out = { ...z, openingBalance: opening, balanceCorrection, expected, counted, gap: counted == null ? null : counted - expected, carried, deposited: counted == null ? 0 : counted - carried };
       opening = carried;
       return out;
     });
@@ -28207,7 +28215,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     <span style={{ fontSize: 26 }}>🪙</span>
                   </div>
                 </div>
-                <p onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-[10px] mt-2" style={{ color: "rgba(255,255,255,0.65)", lineHeight: 1.4, cursor: amountsHidden ? "pointer" : "default" }}>{t(lang, "othFondDeCaisseFcfacashfundVentes").replace("{cashFund}", maskAmount(fcfa(cashFund))).replace("{totalCashSales}", maskAmount(fcfa(totalCashSales))).replace("{totalExpenses}", maskAmount(fcfa(totalExpenses)))}{totalDebtCollected > 0 ? ` · ${t(lang, "cashReportDebtPayments")} +${maskAmount(fcfa(totalDebtCollected))}` : ""}</p>
+                <p onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="text-[10px] mt-2" style={{ color: "rgba(255,255,255,0.65)", lineHeight: 1.4, cursor: amountsHidden ? "pointer" : "default" }}>{(() => { const raw = t(lang, "othFondDeCaisseFcfacashfundVentes"); const i = raw.indexOf("{cashFund}"); return (lastClosure || cashResetAdjust !== 0) && i >= 0 ? tx(lang, "zOpeningBalance") + " " + raw.slice(i) : raw; })().replace("{cashFund}", maskAmount(fcfa((lastClosure || cashResetAdjust !== 0) ? openingBalance + cashResetAdjust : cashFund))).replace("{totalCashSales}", maskAmount(fcfa(totalCashSales))).replace("{totalExpenses}", maskAmount(fcfa(totalExpenses)))}{totalDebtCollected > 0 ? ` · ${t(lang, "cashReportDebtPayments")} +${maskAmount(fcfa(totalDebtCollected))}` : ""}</p>
                 {hasPermission("editCash") && (
                   <div className="grid grid-cols-2 gap-2 mt-3 pt-3" style={{ borderTop: "1px solid rgba(255,255,255,0.15)" }}>
                     <button onClick={() => requireUnlock(openEditFund, "editFund")} className="flex flex-col items-center justify-center gap-1 py-2.5 rounded-xl" style={{ background: "rgba(255,255,255,0.12)" }}>
