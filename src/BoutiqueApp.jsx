@@ -6047,6 +6047,7 @@ EXTRA_UI.zDeposited = { am: "ከካዝና የወጣ", ar: "المسحوب من �
 EXTRA_UI.zHistoryTitle = { am: "ቀደምት መዝጊያዎች", ar: "الإقفالات السابقة", bm: "Datuguli tɛmɛnenw", bn: "আগের সমাপ্তিগুলো", de: "Frühere Abschlüsse", en: "Previous closings", es: "Cierres anteriores", fr: "Clôtures précédentes", ha: "Rufewar da ta gabata", hi: "पिछली समाप्तियाँ", id: "Penutupan sebelumnya", it: "Chiusure precedenti", ja: "過去の日次締め", ko: "이전 마감", nl: "Eerdere afsluitingen", pl: "Poprzednie zamknięcia", pt: "Fechos anteriores", ru: "Предыдущие закрытия", sw: "Kufunga kwa awali", ta: "முந்தைய முடிவுகள்", te: "గత ముగింపులు", th: "การปิดยอดก่อนหน้า", tl: "Mga nakaraang pagsasara", tr: "Önceki kapanışlar", ur: "پچھلی بندشیں", vi: "Các lần chốt trước", wo: "Tëj yu jiitu", yo: "Àwọn ìparí tẹ́lẹ̀", zh: "历史日结", zu: "Ukuvala kwangaphambilini" };
 EXTRA_UI.zNumber = { am: "መዝጊያ ቁ. ", ar: "إقفال رقم ", bm: "Datuguli nim. ", bn: "সমাপ্তি নং ", de: "Abschluss Nr. ", en: "Closing no. ", es: "Cierre n.º ", fr: "Clôture n°", ha: "Rufewa lamba ", hi: "समाप्ति सं. ", id: "Penutupan no. ", it: "Chiusura n. ", ja: "締め No.", ko: "마감 제", nl: "Afsluiting nr. ", pl: "Zamknięcie nr ", pt: "Fecho n.º ", ru: "Закрытие № ", sw: "Kufunga na. ", ta: "முடிவு எண் ", te: "ముగింపు నం. ", th: "ปิดยอดครั้งที่ ", tl: "Pagsasara blg. ", tr: "Kapanış no ", ur: "بندش نمبر ", vi: "Lần chốt số ", wo: "Tëj nu. ", yo: "Ìparí nọ́ńbà ", zh: "日结 第", zu: "Ukuvala no. " };
 EXTRA_UI.zBalanceCorrection = { am: "የቀሪ ሂሳብ እርማት (ቆጠራ)", ar: "تصحيح الرصيد (عدّ)", bm: "Wari jate latilenni (jatebɔ)", bn: "ব্যালেন্স সংশোধন (গণনা)", de: "Saldokorrektur (Zählung)", en: "Balance correction (count)", es: "Corrección del saldo (recuento)", fr: "Correction du solde (comptage)", ha: "Gyaran ma'auni (ƙidaya)", hi: "शेष सुधार (गिनती)", id: "Koreksi saldo (hitung)", it: "Correzione del saldo (conteggio)", ja: "残高の修正（計数）", ko: "잔액 수정 (계수)", nl: "Saldocorrectie (telling)", pl: "Korekta salda (liczenie)", pt: "Correção do saldo (contagem)", ru: "Корректировка остатка (пересчёт)", sw: "Marekebisho ya salio (hesabu)", ta: "இருப்புத் திருத்தம் (எண்ணிக்கை)", te: "నిల్వ సవరణ (లెక్కింపు)", th: "ปรับยอดคงเหลือ (นับเงิน)", tl: "Pagwawasto ng balanse (bilang)", tr: "Bakiye düzeltmesi (sayım)", ur: "بیلنس کی درستی (گنتی)", vi: "Điều chỉnh số dư (kiểm đếm)", wo: "Jubbanti xaalis bi des (lim)", yo: "Àtúnṣe iye tó kù (kíkà)", zh: "余额修正（清点）", zu: "Ukulungiswa kwebhalansi (ukubala)" };
+EXTRA_UI.zNonCashOut = { am: "ከጥሬ ገንዘብ ውጭ የተከፈሉ ወጪዎች", ar: "مصاريف مدفوعة بغير النقد", bm: "Musaka minnu ma sara ni wari ye", bn: "নগদ ছাড়া পরিশোধিত খরচ", de: "Nicht bar bezahlte Ausgaben", en: "Expenses not paid in cash", es: "Gastos no pagados en efectivo", fr: "Sorties payées hors espèces", ha: "Kashe-kashen da ba a biya da tsabar kuɗi ba", hi: "नकद के अलावा चुकाए गए खर्च", id: "Pengeluaran non-tunai", it: "Uscite non pagate in contanti", ja: "現金以外で支払った支出", ko: "현금 외 결제 지출", nl: "Niet contant betaalde uitgaven", pl: "Wydatki opłacone bezgotówkowo", pt: "Saídas pagas sem ser em dinheiro", ru: "Расходы, оплаченные не наличными", sw: "Matumizi yaliyolipwa bila pesa taslimu", ta: "ரொக்கமில்லாமல் செலுத்திய செலவுகள்", te: "నగదు కాకుండా చెల్లించిన ఖర్చులు", th: "รายจ่ายที่ไม่ได้จ่ายเป็นเงินสด", tl: "Gastos na hindi binayaran ng cash", tr: "Nakit dışı ödenen giderler", ur: "نقد کے علاوہ ادا کیے گئے اخراجات", vi: "Khoản chi không trả bằng tiền mặt", wo: "Génn yu ñu fey ci lu dul xaalis bu ñu ëmb", yo: "Ìnáwó tí a kò san ní owó ọwọ́", zh: "非现金支付的支出", zu: "Izindleko ezingakhokhelwanga ngokheshi" };
 EXTRA_UI.zReportBtn = { am: "Z ሪፖርት", ar: "تقرير Z", bm: "Z rapɔr", bn: "Z রিপোর্ট", de: "Z-Bericht", en: "Z report", es: "Informe Z", fr: "Rapport Z", ha: "Rahoton Z", hi: "Z रिपोर्ट", id: "Laporan Z", it: "Rapporto Z", ja: "Zレポート", ko: "Z 보고서", nl: "Z-rapport", pl: "Raport Z", pt: "Relatório Z", ru: "Z-отчёт", sw: "Ripoti Z", ta: "Z அறிக்கை", te: "Z నివేదిక", th: "รายงาน Z", tl: "Z report", tr: "Z raporu", ur: "Z رپورٹ", vi: "Báo cáo Z", wo: "Rapoor Z", yo: "Ìròyìn Z", zh: "Z 报表", zu: "Umbiko we-Z" };
 EXTRA_UI.zSalesUnit = { am: "ሽያጮች", ar: "عملية بيع", bm: "feereli", bn: "বিক্রি", de: "Verkäufe", en: "sales", es: "ventas", fr: "ventes", ha: "sayarwa", hi: "बिक्री", id: "penjualan", it: "vendite", ja: "件の販売", ko: "건 판매", nl: "verkopen", pl: "sprzedaży", pt: "vendas", ru: "продаж", sw: "mauzo", ta: "விற்பனைகள்", te: "అమ్మకాలు", th: "รายการขาย", tl: "benta", tr: "satış", ur: "فروخت", vi: "lượt bán", wo: "njaay", yo: "títà", zh: "笔销售", zu: "ukuthengisa" };
 EXTRA_UI.zSinceOpening = { am: "ከተከፈተ ጀምሮ", ar: "منذ الافتتاح", bm: "Kabini a dayɛlɛla", bn: "খোলার পর থেকে", de: "Seit Eröffnung", en: "Since opening", es: "Desde la apertura", fr: "Depuis l'ouverture", ha: "Tun buɗewa", hi: "शुरुआत से", id: "Sejak dibuka", it: "Dall'apertura", ja: "開店以来", ko: "개점 이후", nl: "Sinds de opening", pl: "Od otwarcia", pt: "Desde a abertura", ru: "С начала работы", sw: "Tangu kufunguliwa", ta: "திறந்தது முதல்", te: "ప్రారంభం నుంచి", th: "ตั้งแต่เปิดร้าน", tl: "Mula nang magbukas", tr: "Açılıştan beri", ur: "کھلنے کے بعد سے", vi: "Từ khi mở cửa", wo: "Dale ci ubbite bi", yo: "Láti ìgbà tí a ti ṣí", zh: "自开店以来", zu: "Kusukela ekuvulweni" };
@@ -9478,6 +9479,20 @@ function isCashMove(x) { return !x || !x.method || x.method === "cash"; }
 // Libellés du graphique « Produits les plus vendus » : plus longs sur ordinateur (place disponible).
 const STATS_LABEL_MAX = typeof window !== "undefined" && window.innerWidth >= 1024 ? 30 : 18;
 function isChargeExpense(e) { return !!e && ["withdrawal", "supplier"].indexOf(e.kind) === -1; }
+// 2026-12-31 : sorties d'une journée de caisse séparées entre espèces (elles sortent du tiroir et
+// entrent dans le solde) et autres moyens (Mobile Money...), affichées à part dans le rapport Z.
+function cashOutSplit(rows) {
+  const out = { cashExpenses: 0, cashSuppliers: 0, cashWithdrawals: 0, nonCashOut: 0 };
+  (rows || []).forEach((x) => {
+    if (!x) return;
+    const a = Number(x.amount) || 0;
+    if (!isCashMove(x)) { out.nonCashOut += a; return; }
+    if (x.kind === "withdrawal") out.cashWithdrawals += a;
+    else if (x.kind === "supplier") out.cashSuppliers += a;
+    else out.cashExpenses += a;
+  });
+  return out;
+}
 // Paiement mixte : une vente "cash" peut avoir une part réglée en Mobile Money (mobilePart,
 // répartie sur chaque ligne). payPart donne le montant d'une ligne pour un moyen donné.
 function payPart(s, m) {
@@ -13677,9 +13692,12 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     rule();
     row(`${t(lang, "cash")} (${localizedNumber(z.salesCount)} ${tx(lang, "zSalesUnit")})`, z.cashSales, { sign: "+" });
     if (z.debtCollected > 0) row(t(lang, "cashReportDebtPayments"), z.debtCollected, { sign: "+" });
-    row(tx(lang, "cashOutKindExpense"), -z.expenses, { color: CLAY_RGB });
-    if (z.suppliers > 0) row(tx(lang, "supPaymentsLine"), -z.suppliers, { color: CLAY_RGB });
-    row(tx(lang, "cashOutKindWithdrawal"), -z.withdrawals, { color: CLAY_RGB });
+    // 2026-12-31 : seules les sorties en espèces sont dans le tiroir (comme le solde) ; celles
+    // payées autrement (Mobile Money...) vont dans la partie « hors tiroir » plus bas.
+    const zOut = z.cashExpenses != null ? z : { cashExpenses: z.expenses || 0, cashSuppliers: z.suppliers || 0, cashWithdrawals: z.withdrawals || 0, nonCashOut: 0 };
+    row(tx(lang, "cashOutKindExpense"), -zOut.cashExpenses, { color: CLAY_RGB });
+    if (zOut.cashSuppliers > 0) row(tx(lang, "supPaymentsLine"), -zOut.cashSuppliers, { color: CLAY_RGB });
+    row(tx(lang, "cashOutKindWithdrawal"), -zOut.cashWithdrawals, { color: CLAY_RGB });
     // 2026-12-31 : correction du solde faite par le propriétaire pendant la période (comptage).
     const zCorr = Number(z.balanceCorrection) || 0;
     if (Math.abs(zCorr) >= 0.5) row(tx(lang, "zBalanceCorrection"), zCorr, { sign: "+", color: zCorr < 0 ? CLAY_RGB : undefined });
@@ -13712,7 +13730,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
 
     // Ventes encaissées autrement que par le tiroir : elles ne touchent pas la caisse mais
     // font partie de la journée, donc elles figurent sur le rapport, à part.
-    if (z.mobileSales || z.cardSales || z.creditSales) {
+    if (z.mobileSales || z.cardSales || z.creditSales || zOut.nonCashOut > 0) {
       doc.setFont("helvetica", "bold");
       doc.setFontSize(9.5);
       doc.setTextColor(...MUTED_RGB);
@@ -13721,6 +13739,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       if (z.mobileSales) row(t(lang, "mobilePayment"), z.mobileSales);
       if (z.cardSales) row(t(lang, "card"), z.cardSales);
       if (z.creditSales) row(t(lang, "credit"), z.creditSales);
+      if (zOut.nonCashOut > 0) row(tx(lang, "zNonCashOut"), -zOut.nonCashOut, { color: CLAY_RGB });
     }
 
     // Pied de page
@@ -22341,9 +22360,11 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     flows.sort((a, b) => a[0] - b[0]);
     const nowLimit = Date.now() + 10 * 60 * 1000;
     const list = cashClosures.filter((z) => z && okMs(z.date) != null).slice().sort((a, b) => okMs(a.date) - okMs(b.date));
-    let i = 0, r = 0, opening = cashFund;
+    let i = 0, r = 0, opening = cashFund, prevMs = -Infinity;
     return list.map((z) => {
       const zMs = okMs(z.date);
+      const periodOut = cashOutSplit(expenses.filter((x) => { const t = x ? okMs(x.date) : null; return t != null && t > prevMs && t <= zMs && t <= nowLimit; }));
+      prevMs = zMs;
       // Solde courant depuis la clôture précédente ; un comptage corrigé du propriétaire le
       // remplace par le montant compté (les mouvements faits jusqu'à l'heure du comptage sont
       // déjà dans ce montant).
@@ -22360,7 +22381,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
       const expected = running;
       const counted = z.counted == null || z.counted === "" || isNaN(Number(z.counted)) ? null : Number(z.counted);
       const carried = counted == null ? expected : Math.max(0, Math.min(counted, Number(z.carried) || 0));
-      const out = { ...z, openingBalance: opening, balanceCorrection, expected, counted, gap: counted == null ? null : counted - expected, carried, deposited: counted == null ? 0 : counted - carried };
+      const out = { ...z, ...periodOut, openingBalance: opening, balanceCorrection, expected, counted, gap: counted == null ? null : counted - expected, carried, deposited: counted == null ? 0 : counted - carried };
       opening = carried;
       return out;
     });
@@ -22428,6 +22449,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
       expenses: eS.filter((x) => isChargeExpense(x)).reduce((sum, x) => sum + x.amount, 0),
       withdrawals: eS.filter((x) => x.kind === "withdrawal").reduce((sum, x) => sum + x.amount, 0),
       suppliers: eS.filter((x) => x.kind === "supplier").reduce((sum, x) => sum + x.amount, 0),
+      ...cashOutSplit(eS),
+      balanceCorrection: resetAdjustUntil(cutoffMs),
       expected: openingBalance + cashS + debtS - outS + resetAdjustUntil(cutoffMs),
     };
   };
@@ -22445,6 +22468,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     expenses: sessionExpenseRows.filter((e) => isChargeExpense(e)).reduce((sum, e) => sum + e.amount, 0),
     withdrawals: sessionExpenseRows.filter((e) => e.kind === "withdrawal").reduce((sum, e) => sum + e.amount, 0),
     suppliers: sessionExpenseRows.filter((e) => e.kind === "supplier").reduce((sum, e) => sum + e.amount, 0),
+    ...cashOutSplit(sessionExpenseRows),
+    balanceCorrection: cashResetAdjust,
     expected: cashBalance,
   };
   const todayExpenses = expenses.filter((e) => dayKeyOf(e.date) === todayKey());
@@ -24560,9 +24585,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                     {line(tx(lang, "zOpeningBalance"), sessionSummary.openingBalance)}
                     {line(`${t(lang, "cash")} (${localizedNumber(sessionSummary.salesCount)} ${tx(lang, "zSalesUnit")})`, sessionSummary.cashSales, { sign: true })}
                     {sessionSummary.debtCollected > 0 && line(t(lang, "cashReportDebtPayments"), sessionSummary.debtCollected, { sign: true })}
-                    {sessionSummary.expenses > 0 && line(tx(lang, "cashOutKindExpense"), -sessionSummary.expenses, { color: CLAY })}
-                    {sessionSummary.suppliers > 0 && line("🚚 " + tx(lang, "supPaymentsLine"), -sessionSummary.suppliers, { color: CLAY })}
-                    {sessionSummary.withdrawals > 0 && line(tx(lang, "cashOutKindWithdrawal"), -sessionSummary.withdrawals, { color: CLAY })}
+                    {sessionSummary.cashExpenses > 0 && line(tx(lang, "cashOutKindExpense"), -sessionSummary.cashExpenses, { color: CLAY })}
+                    {sessionSummary.cashSuppliers > 0 && line("🚚 " + tx(lang, "supPaymentsLine"), -sessionSummary.cashSuppliers, { color: CLAY })}
+                    {sessionSummary.cashWithdrawals > 0 && line(tx(lang, "cashOutKindWithdrawal"), -sessionSummary.cashWithdrawals, { color: CLAY })}
+                    {Math.abs(sessionSummary.balanceCorrection || 0) >= 0.5 && line(tx(lang, "zBalanceCorrection"), sessionSummary.balanceCorrection, { sign: true, color: sessionSummary.balanceCorrection < 0 ? CLAY : undefined })}
                     <div className="mt-1.5 pt-1.5 flex items-center justify-between text-xs" style={{ borderTop: `1px solid ${T.border}` }}>
                       <span className="font-semibold" style={{ color: T.muted }}>{t(lang, "cashBalance")}</span>
                       <span className="font-extrabold">{fcfa(sessionSummary.expected)}</span>
