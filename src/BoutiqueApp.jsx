@@ -28254,7 +28254,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                         {amountsHidden ? "🙈" : "👁️"}
                       </button>
                     </div>
-                    <p onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="font-black tracking-tight" style={{ fontSize: 30, color: "white", letterSpacing: amountsHidden ? 2 : -0.8, marginTop: 2, cursor: amountsHidden ? "pointer" : "default" }}>{maskAmount(fcfa(cashBalance))}</p>
+                    <p onClick={() => { if (amountsHidden) setShowLockPinModal(true); }} className="font-black tracking-tight" style={{ fontSize: 30, color: "white", letterSpacing: amountsHidden ? 2 : -0.2, marginTop: 2, cursor: amountsHidden ? "pointer" : "default" }}>{maskAmount(fcfa(cashBalance).replace(/\u202F/g, "\u00A0"))}</p>
                   </div>
                   <div className="rounded-2xl flex items-center justify-center" style={{ width: 52, height: 52, background: "rgba(255,255,255,0.15)", animation: "floatSlow 2.4s ease-in-out infinite alternate" }}>
                     <span style={{ fontSize: 26 }}>🪙</span>
