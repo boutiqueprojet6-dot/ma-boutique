@@ -7033,6 +7033,10 @@ EXTRA_UI.empRevokeBody = { fr: "Son téléphone sera déconnecté de la boutique
 EXTRA_UI.empRevokeYes = { fr: "Oui, déconnecter", en: "Yes, sign out", es: "Sí, desconectar", pt: "Sim, desconectar", de: "Ja, abmelden", it: "Sì, disconnetti", nl: "Ja, afmelden", pl: "Tak, wyloguj", ru: "Да, отключить", tr: "Evet, oturumu kapat", ar: "نعم، تسجيل الخروج", hi: "हाँ, लॉग आउट करें", bn: "হ্যাঁ, লগ আউট করুন", ur: "جی ہاں، لاگ آؤٹ کریں", ta: "ஆம், வெளியேற்று", te: "అవును, లాగ్ అవుట్ చేయండి", th: "ใช่ ออกจากระบบ", zh: "是，退出登录", ja: "はい、ログアウト", ko: "네, 로그아웃", id: "Ya, keluarkan", vi: "Có, đăng xuất", tl: "Oo, i-sign out", sw: "Ndiyo, ondoa", ha: "Eh, fitar", yo: "Bẹ́ẹ̀ni, jáde", zu: "Yebo, khipha", am: "አዎ፣ ይውጣ", bm: "Ɔwɔ, a bɔ", wo: "Waaw, génne ko" };
 EXTRA_UI.empRemoveTitle = { fr: "Supprimer {name} ?", en: "Delete {name}?", es: "¿Eliminar a {name}?", pt: "Excluir {name}?", de: "{name} löschen?", it: "Eliminare {name}?", nl: "{name} verwijderen?", pl: "Usunąć {name}?", ru: "Удалить сотрудника {name}?", tr: "{name} silinsin mi?", ar: "حذف {name}؟", hi: "{name} को हटाएँ?", bn: "{name}-কে মুছবেন?", ur: "{name} کو حذف کریں؟", ta: "{name} அவர்களை நீக்கவா?", te: "{name}ను తొలగించాలా?", th: "ลบ {name} หรือไม่?", zh: "要删除 {name} 吗？", ja: "{name} さんを削除しますか？", ko: "{name}님을 삭제할까요?", id: "Hapus {name}?", vi: "Xóa {name}?", tl: "Burahin si {name}?", sw: "Futa {name}?", ha: "Goge {name}?", yo: "Ṣé kí a pa {name} rẹ́?", zu: "Susa u-{name}?", am: "{name}ን ይሰረዝ?", bm: "{name} bɔ yen wa?", wo: "Ndax nu far {name}?" };
 EXTRA_UI.empRemoveBody = { fr: "Ce membre du personnel ne pourra plus se connecter. Ses ventes passées restent dans l'historique et les rapports. Pour l'arrêter seulement un moment, utilisez plutôt « Suspendre ».", en: "This staff member will no longer be able to sign in. Their past sales stay in the history and reports. To stop them only for a while, use “Suspend” instead.", es: "Este miembro del personal ya no podrá conectarse. Sus ventas pasadas quedan en el historial y los informes. Para detenerlo solo un tiempo, use mejor «Suspender».", pt: "Este membro da equipe não poderá mais entrar. As vendas anteriores dele continuam no histórico e nos relatórios. Para pausá-lo só por um tempo, use «Suspender».", de: "Dieses Personalmitglied kann sich nicht mehr anmelden. Seine bisherigen Verkäufe bleiben im Verlauf und in den Berichten. Um es nur vorübergehend zu stoppen, nutzen Sie lieber „Sperren“.", it: "Questo membro del personale non potrà più accedere. Le sue vendite passate restano nella cronologia e nei rapporti. Per fermarlo solo per un po', usate piuttosto «Sospendi».", nl: "Dit personeelslid kan niet meer inloggen. Eerdere verkopen blijven in de geschiedenis en rapporten. Om alleen tijdelijk te stoppen, gebruikt u liever „Opschorten”.", pl: "Ten pracownik nie będzie mógł się już logować. Jego wcześniejsza sprzedaż zostaje w historii i raportach. Aby zatrzymać go tylko na chwilę, użyj raczej „Zawieś”.", ru: "Этот сотрудник больше не сможет входить. Его прошлые продажи остаются в истории и отчётах. Чтобы остановить его лишь на время, лучше используйте «Приостановить».", tr: "Bu personel artık giriş yapamaz. Geçmiş satışları geçmişte ve raporlarda kalır. Yalnızca bir süreliğine durdurmak için «Askıya al»ı kullanın.", ar: "لن يتمكن هذا الموظف من تسجيل الدخول بعد الآن. تبقى مبيعاته السابقة في السجل والتقارير. لإيقافه مؤقتًا فقط، استخدموا «تعليق» بدلًا من ذلك.", hi: "यह स्टाफ़ सदस्य अब लॉग इन नहीं कर पाएगा। उसकी पिछली बिक्री इतिहास और रिपोर्ट में रहेगी। उसे केवल कुछ समय के लिए रोकने हेतु «निलंबित करें» का उपयोग करें।", bn: "এই কর্মী আর লগ ইন করতে পারবেন না। তাঁর আগের বিক্রি ইতিহাস ও রিপোর্টে থাকবে। শুধু কিছুদিন থামাতে চাইলে «স্থগিত করুন» ব্যবহার করুন।", ur: "یہ عملہ رکن اب لاگ ان نہیں کر سکے گا۔ اس کی پچھلی فروخت تاریخ اور رپورٹس میں رہے گی۔ صرف کچھ دیر روکنے کے لیے «معطل کریں» استعمال کریں۔", ta: "இந்த ஊழியர் இனி உள்நுழைய முடியாது. அவரது முந்தைய விற்பனைகள் வரலாறு மற்றும் அறிக்கைகளில் இருக்கும். சிறிது காலம் மட்டும் நிறுத்த «இடைநிறுத்து» பயன்படுத்துங்கள்.", te: "ఈ సిబ్బంది ఇక లాగిన్ కాలేరు. వారి గత అమ్మకాలు చరిత్రలో, నివేదికల్లో ఉంటాయి. కొంతకాలం మాత్రమే ఆపాలంటే «నిలిపివేయి» వాడండి.", th: "พนักงานคนนี้จะเข้าสู่ระบบไม่ได้อีก ยอดขายที่ผ่านมายังอยู่ในประวัติและรายงาน หากต้องการหยุดชั่วคราว ให้ใช้ «ระงับ» แทน", zh: "该员工将无法再登录。其过去的销售仍保留在历史记录和报表中。如只想暂时停用，请改用「暂停」。", ja: "このスタッフはログインできなくなります。過去の売上は履歴とレポートに残ります。一時的に止めるだけなら「一時停止」を使ってください。", ko: "이 직원은 더 이상 로그인할 수 없습니다. 지난 판매 기록은 기록과 보고서에 남습니다. 잠시만 멈추려면 「일시 정지」를 사용하세요.", id: "Anggota staf ini tidak bisa masuk lagi. Penjualannya yang lalu tetap ada di riwayat dan laporan. Untuk menghentikannya sementara saja, gunakan «Tangguhkan».", vi: "Nhân viên này sẽ không thể đăng nhập nữa. Doanh số trước đây vẫn còn trong lịch sử và báo cáo. Nếu chỉ muốn tạm dừng, hãy dùng «Tạm ngưng».", tl: "Hindi na makakapag-sign in ang staff na ito. Mananatili sa kasaysayan at mga ulat ang mga nakaraang benta niya. Para pansamantala lang siyang ihinto, gamitin ang «Suspindihin».", sw: "Mfanyakazi huyu hataweza kuingia tena. Mauzo yake ya zamani yanabaki kwenye historia na ripoti. Kumsimamisha kwa muda tu, tumieni «Simamisha».", ha: "Wannan ma'aikaci ba zai iya shiga ba kuma. Tallace-tallacensa na baya suna nan a tarihi da rahotanni. Don dakatar da shi na ɗan lokaci kawai, ku yi amfani da «Dakatar».", yo: "Òṣìṣẹ́ yìí kò ní lè wọlé mọ́. Àwọn títà rẹ̀ àtẹ̀yìnwá wà nínú ìtàn àti ìjábọ̀. Láti dá a dúró fún ìgbà díẹ̀ nìkan, ẹ lo «Dá dúró».", zu: "Lesi sisebenzi ngeke esakwazi ukungena. Ukuthengisa kwaso kwangaphambili kuhlala emlandweni nasemibikweni. Ukusimisa okwesikhashana nje, sebenzisani «Misa okwesikhashana».", am: "ይህ ሠራተኛ ከእንግዲህ መግባት አይችልም። ያለፉት ሽያጮቹ በታሪክና በሪፖርቶች ውስጥ ይቆያሉ። ለጊዜው ብቻ ለማቆም «አግድ»ን ይጠቀሙ።", bm: "Baarakɛla nin tɛna se ka don tugun. A ka feereli tɛmɛnenw bɛ to tariku ni rapɔrw kɔnɔ. Walasa k'a lajɔ waati dɔɔnin dɔrɔn, aw ka «Lajɔ» ta.", wo: "Liggéeykat bii du mënati duggu. Ay jaayam yu weesu dinañ des ci jaar-jaar bi ak ay rapoor. Ngir taxawal ko ab diir rekk, jëfandikool «Taxawal»." };
+EXTRA_UI.devPinWhy = { fr: "Pour votre sécurité, tapez le code PIN du commerce pour déconnecter un appareil.", en: "For your security, enter the shop PIN to sign out a device.", es: "Por su seguridad, escriba el código PIN del comercio para desconectar un dispositivo.", pt: "Para sua segurança, digite o código PIN da loja para desconectar um aparelho.", de: "Zu Ihrer Sicherheit geben Sie die PIN des Geschäfts ein, um ein Gerät abzumelden.", it: "Per la vostra sicurezza, digitate il codice PIN del negozio per disconnettere un dispositivo.", nl: "Voor uw veiligheid: voer de pincode van de winkel in om een apparaat af te melden.", pl: "Dla bezpieczeństwa wpisz kod PIN sklepu, aby wylogować urządzenie.", ru: "Для вашей безопасности введите PIN-код магазина, чтобы отключить устройство.", tr: "Güvenliğiniz için bir cihazın oturumunu kapatmak üzere dükkânın PIN kodunu girin.", ar: "لأمانكم، أدخلوا رمز PIN الخاص بالمتجر لتسجيل خروج جهاز.", hi: "आपकी सुरक्षा के लिए, किसी डिवाइस को लॉग आउट करने हेतु दुकान का PIN कोड डालें।", bn: "আপনার নিরাপত্তার জন্য, কোনো ডিভাইস লগ আউট করতে দোকানের PIN কোড দিন।", ur: "آپ کی حفاظت کے لیے، کسی آلے کو لاگ آؤٹ کرنے کے لیے دکان کا PIN کوڈ درج کریں۔", ta: "உங்கள் பாதுகாப்புக்காக, ஒரு சாதனத்தை வெளியேற்ற கடையின் PIN குறியீட்டை உள்ளிடவும்.", te: "మీ భద్రత కోసం, పరికరాన్ని లాగ్ అవుట్ చేయడానికి దుకాణం PIN కోడ్ నమోదు చేయండి.", th: "เพื่อความปลอดภัย กรุณาใส่รหัส PIN ของร้านเพื่อออกจากระบบอุปกรณ์", zh: "为了您的安全，请输入店铺 PIN 码以让设备退出登录。", ja: "安全のため、端末をログアウトさせるには店舗の PIN コードを入力してください。", ko: "보안을 위해 기기를 로그아웃하려면 매장 PIN 코드를 입력하세요.", id: "Demi keamanan Anda, masukkan kode PIN toko untuk mengeluarkan perangkat.", vi: "Vì an toàn, hãy nhập mã PIN của cửa hàng để đăng xuất một thiết bị.", tl: "Para sa inyong seguridad, ilagay ang PIN code ng tindahan para i-sign out ang isang device.", sw: "Kwa usalama wenu, andikeni PIN ya duka ili kuondoa kifaa.", ha: "Don tsaron ku, ku shigar da lambar PIN ta shago don fitar da na'ura.", yo: "Fún ààbò yín, ẹ tẹ kóòdù PIN ṣọ́ọ̀bù láti jáde kúrò lórí ẹ̀rọ kan.", zu: "Ukuze uphephe, faka i-PIN yesitolo ukuze ukhiphe idivayisi.", am: "ለደህንነትዎ፣ መሣሪያን ለማስወጣት የሱቁን PIN ኮድ ያስገቡ።", bm: "Aw ka lakana kama, aw ka butiki ka PIN kɔdi sɛbɛn walasa ka minɛn bɔ.", wo: "Ngir sa kaaraange, bindal kood PIN bu bitig bi ngir génne benn masin." };
+EXTRA_UI.devPinLabel = { fr: "Code PIN du commerce", en: "Shop PIN", es: "Código PIN del comercio", pt: "Código PIN da loja", de: "PIN des Geschäfts", it: "Codice PIN del negozio", nl: "Pincode van de winkel", pl: "Kod PIN sklepu", ru: "PIN-код магазина", tr: "Dükkân PIN kodu", ar: "رمز PIN للمتجر", hi: "दुकान का PIN कोड", bn: "দোকানের PIN কোড", ur: "دکان کا PIN کوڈ", ta: "கடையின் PIN குறியீடு", te: "దుకాణం PIN కోడ్", th: "รหัส PIN ของร้าน", zh: "店铺 PIN 码", ja: "店舗の PIN コード", ko: "매장 PIN 코드", id: "Kode PIN toko", vi: "Mã PIN cửa hàng", tl: "PIN code ng tindahan", sw: "PIN ya duka", ha: "Lambar PIN ta shago", yo: "Kóòdù PIN ṣọ́ọ̀bù", zu: "I-PIN yesitolo", am: "የሱቅ PIN ኮድ", bm: "Butiki ka PIN kɔdi", wo: "Kood PIN bu bitig bi" };
+EXTRA_UI.devPinWrong = { fr: "Code PIN incorrect.", en: "Wrong PIN.", es: "Código PIN incorrecto.", pt: "Código PIN incorreto.", de: "Falsche PIN.", it: "Codice PIN errato.", nl: "Onjuiste pincode.", pl: "Nieprawidłowy kod PIN.", ru: "Неверный PIN-код.", tr: "PIN kodu yanlış.", ar: "رمز PIN غير صحيح.", hi: "PIN कोड गलत है।", bn: "PIN কোড ভুল।", ur: "PIN کوڈ غلط ہے۔", ta: "PIN குறியீடு தவறு.", te: "PIN కోడ్ తప్పు.", th: "รหัส PIN ไม่ถูกต้อง", zh: "PIN 码错误。", ja: "PIN コードが違います。", ko: "PIN 코드가 올바르지 않습니다.", id: "Kode PIN salah.", vi: "Mã PIN không đúng.", tl: "Mali ang PIN code.", sw: "PIN si sahihi.", ha: "Lambar PIN ba daidai ba ce.", yo: "Kóòdù PIN kò tọ̀nà.", zu: "I-PIN ayilungile.", am: "PIN ኮዱ ትክክል አይደለም።", bm: "PIN kɔdi tɛ tiɲɛ ye.", wo: "Kood PIN bi baaxul." };
+EXTRA_UI.devPinLocked = { fr: "Trop d'essais. Réessayez dans {m} min.", en: "Too many attempts. Try again in {m} min.", es: "Demasiados intentos. Vuelva a intentarlo en {m} min.", pt: "Tentativas demais. Tente novamente em {m} min.", de: "Zu viele Versuche. Versuchen Sie es in {m} Min. erneut.", it: "Troppi tentativi. Riprovate tra {m} min.", nl: "Te veel pogingen. Probeer het over {m} min opnieuw.", pl: "Zbyt wiele prób. Spróbuj ponownie za {m} min.", ru: "Слишком много попыток. Повторите через {m} мин.", tr: "Çok fazla deneme. {m} dk sonra tekrar deneyin.", ar: "محاولات كثيرة جدًا. أعيدوا المحاولة بعد {m} دقيقة.", hi: "बहुत अधिक प्रयास। {m} मिनट बाद फिर कोशिश करें।", bn: "অনেকবার চেষ্টা করা হয়েছে। {m} মিনিট পরে আবার চেষ্টা করুন।", ur: "بہت زیادہ کوششیں۔ {m} منٹ بعد دوبارہ کوشش کریں۔", ta: "அதிக முயற்சிகள். {m} நிமிடம் கழித்து மீண்டும் முயலவும்.", te: "చాలా ప్రయత్నాలు. {m} నిమిషాల తర్వాత మళ్లీ ప్రయత్నించండి.", th: "ลองหลายครั้งเกินไป กรุณาลองใหม่ใน {m} นาที", zh: "尝试次数过多。请在 {m} 分钟后重试。", ja: "試行回数が多すぎます。{m} 分後にもう一度お試しください。", ko: "시도 횟수가 너무 많습니다. {m}분 후에 다시 시도하세요.", id: "Terlalu banyak percobaan. Coba lagi dalam {m} menit.", vi: "Quá nhiều lần thử. Hãy thử lại sau {m} phút.", tl: "Sobrang daming subok. Subukan ulit pagkalipas ng {m} min.", sw: "Majaribio mengi mno. Jaribuni tena baada ya dakika {m}.", ha: "Ƙoƙari ya yi yawa. Ku sake gwadawa bayan minti {m}.", yo: "Ìgbìyànjú ti pọ̀ jù. Ẹ tún gbìyànjú lẹ́yìn ìṣẹ́jú {m}.", zu: "Imizamo iningi kakhulu. Zama futhi emizuzwini engu-{m}.", am: "ብዙ ሙከራዎች። ከ{m} ደቂቃ በኋላ እንደገና ይሞክሩ።", bm: "Ɲinini ka ca. Aw ka segin a kan miniti {m} kɔfɛ.", wo: "Jéem yi bari na lool. Jéemaatal ci {m} simili." };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -12449,44 +12453,82 @@ function relTimeLocalized(iso, lang) {
   if (abs < 86400 * 30) return rtf.format(Math.round(diff / 86400), "day");
   return rtf.format(Math.round(diff / (86400 * 30)), "month");
 }
-function ConnectedDevicesCard({ lang, T, darkMode, isDemo }) {
+function ConnectedDevicesCard({ lang, T, darkMode, isDemo, onForgotPin }) {
   const [list, setList] = useState(null);
   const [err, setErr] = useState(false);
   const [busy, setBusy] = useState(null);
-  const [confirmId, setConfirmId] = useState(null);
+  const [confirmId, setConfirmId] = useState(null); // id d'un appareil, ou "others"
   const [msg, setMsg] = useState("");
+  // 2026-12-31 : le code PIN du commerce est demandé pour déconnecter un autre appareil
+  // (vérifié par le serveur, avec limite d'essais). Ainsi, quelqu'un qui aurait accès à
+  // l'e-mail du propriétaire ne peut pas l'expulser de ses propres appareils.
+  const [hasPin, setHasPin] = useState(false);
+  const [pin, setPin] = useState("");
+  const [pinErr, setPinErr] = useState("");
   const load = async () => {
     if (isDemo) {
+      setHasPin(true);
       setList([
         { id: "d1", user_agent: navigator.userAgent, last_active: new Date().toISOString(), created_at: new Date(Date.now() - 86400000 * 3).toISOString(), is_current: true },
-        { id: "d2", user_agent: "Mozilla/5.0 (Linux; Android 14; SM-A155F Build/UP1A; wv) AppleWebKit/537.36 Chrome/158.0 Mobile Safari/537.36", last_active: new Date(Date.now() - 7200000).toISOString(), created_at: new Date(Date.now() - 86400000 * 12).toISOString(), is_current: false },
+        { id: "d2", user_agent: "Mozilla/5.0 (Linux; Android 14; SM-A155F Build/UP1A; wv) AppleWebKit/537.36 Chrome/158.0 Mobile Safari/537.36", last_active: new Date(Date.now() - 7200000).toISOString(), created_at: new Date(Date.now() - 86400000 * 10).toISOString(), is_current: false },
       ]);
       return;
     }
     setErr(false);
-    const { data, error } = await supabase.rpc("my_sessions");
+    const [{ data, error }, st] = await Promise.all([supabase.rpc("my_sessions"), supabase.rpc("my_pin_status")]);
     if (error) { setErr(true); return; }
+    setHasPin(!st.error && st.data === true);
     setList(data || []);
   };
   useEffect(() => { load(); /* eslint-disable-next-line react-hooks/exhaustive-deps */ }, []);
-  const revoke = async (id) => {
-    setBusy(id); setMsg("");
-    if (!isDemo) {
-      const { error } = await supabase.rpc("revoke_my_session", { p_id: id });
-      if (error) { setBusy(null); setMsg(tx(lang, "devError")); return; }
-    }
-    setList((l) => (l || []).filter((d) => d.id !== id));
-    setBusy(null); setConfirmId(null); setMsg(tx(lang, "devDone"));
+  const askConfirm = (id) => { setConfirmId(id); setPin(""); setPinErr(""); setMsg(""); };
+  const failText = (code) => {
+    const c = String(code || "");
+    if (c === "wrong") return tx(lang, "devPinWrong");
+    if (c.startsWith("locked:")) return tx(lang, "devPinLocked").replace("{m}", c.split(":")[1] || "15");
+    return tx(lang, "devError");
   };
-  const revokeOthers = async () => {
-    setBusy("others"); setMsg("");
+  const run = async (id) => {
+    if (hasPin && !/^\d{4}$/.test(pin)) { setPinErr(tx(lang, "devPinWrong")); return; }
+    setBusy(id); setPinErr(""); setMsg("");
     if (!isDemo) {
-      const { error } = await supabase.auth.signOut({ scope: "others" });
-      if (error) { setBusy(null); setMsg(tx(lang, "devError")); return; }
+      const { data, error } = id === "others"
+        ? await supabase.rpc("revoke_other_sessions", { p_pin: hasPin ? pin : null })
+        : await supabase.rpc("revoke_my_session", { p_id: id, p_pin: hasPin ? pin : null });
+      if (error || !data || data.ok === false) {
+        setBusy(null);
+        const code = data && data.error;
+        if (code === "wrong" || String(code || "").startsWith("locked:")) setPinErr(failText(code)); else setMsg(failText(code));
+        return;
+      }
     }
-    setList((l) => (l || []).filter((d) => d.is_current));
-    setBusy(null); setMsg(tx(lang, "devOthersDone"));
+    if (id === "others") setList((l) => (l || []).filter((d) => d.is_current));
+    else setList((l) => (l || []).filter((d) => d.id !== id));
+    setBusy(null); setConfirmId(null); setPin("");
+    setMsg(tx(lang, id === "others" ? "devOthersDone" : "devDone"));
   };
+  const confirmPanel = (id) => (
+    <div style={{ flexBasis: "100%", marginTop: 8, padding: 10, borderRadius: 10, background: darkMode ? "rgba(220,38,38,0.08)" : "#FEF2F2" }}>
+      {hasPin && (
+        <>
+          <div style={{ color: T.text, fontSize: 12, lineHeight: 1.45, marginBottom: 6 }}>{tx(lang, "devPinWhy")}</div>
+          <input
+            autoComplete="off" type="password" inputMode="numeric" maxLength={4} value={pin}
+            onChange={(e) => { setPin(e.target.value.replace(/\D/g, "").slice(0, 4)); setPinErr(""); }}
+            onKeyDown={(e) => { if (e.key === "Enter") run(id); }}
+            placeholder={tx(lang, "devPinLabel")}
+            style={{ width: "100%", boxSizing: "border-box", padding: "9px 12px", borderRadius: 10, border: `1px solid ${pinErr ? "#dc2626" : T.border}`, background: darkMode ? "rgba(255,255,255,0.06)" : "white", color: T.text, fontSize: 16, letterSpacing: 6, textAlign: "center" }}
+          />
+          {pinErr && <div style={{ color: "#dc2626", fontSize: 12, marginTop: 6 }}>{pinErr}</div>}
+          {onForgotPin && <button onClick={onForgotPin} style={{ background: "none", border: "none", color: T.muted, fontSize: 12, textDecoration: "underline", padding: 0, marginTop: 6, cursor: "pointer" }}>{t(lang, "forgotPinLink")}</button>}
+        </>
+      )}
+      <div style={{ display: "flex", gap: 8, marginTop: 8 }}>
+        <button onClick={() => setConfirmId(null)} style={{ flex: 1, background: "transparent", color: T.text, border: `1px solid ${T.border}`, borderRadius: 10, padding: "9px", fontSize: 13, fontWeight: 600, cursor: "pointer" }}>{t(lang, "cancel")}</button>
+        <button disabled={busy === id} onClick={() => run(id)} style={{ flex: 1, background: "#dc2626", color: "white", border: "none", borderRadius: 10, padding: "9px", fontSize: 13, fontWeight: 700, cursor: "pointer", opacity: busy === id ? 0.6 : 1 }}>{busy === id ? "…" : tx(lang, "devLogout")}</button>
+      </div>
+    </div>
+  );
   const others = (list || []).filter((d) => !d.is_current);
   const sorted = [...(list || [])].sort((a, b) => (b.is_current ? 1 : 0) - (a.is_current ? 1 : 0));
   return (
@@ -12499,7 +12541,7 @@ function ConnectedDevicesCard({ lang, T, darkMode, isDemo }) {
         {sorted.map((d) => {
           const info = describeDevice(d.user_agent, lang);
           return (
-            <div key={d.id} style={{ display: "flex", alignItems: "center", gap: 10, padding: "10px 12px", borderRadius: 12, background: darkMode ? "rgba(255,255,255,0.04)" : "white", border: `1px solid ${d.is_current ? "#22d3ee" : T.border}` }}>
+            <div key={d.id} style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: 10, padding: "10px 12px", borderRadius: 12, background: darkMode ? "rgba(255,255,255,0.04)" : "white", border: `1px solid ${d.is_current ? "#22d3ee" : T.border}` }}>
               <span style={{ fontSize: 22 }}>{info.icon}</span>
               <div style={{ flex: 1, minWidth: 0 }}>
                 <div style={{ color: T.text, fontSize: 13, fontWeight: 600, lineHeight: 1.35, overflowWrap: "anywhere" }}>
@@ -12510,24 +12552,21 @@ function ConnectedDevicesCard({ lang, T, darkMode, isDemo }) {
                   {d.is_current ? `✓ ${tx(lang, "devThis")}` : tx(lang, "devLastActive").replace("{t}", relTimeLocalized(d.last_active, lang))}
                 </div>
               </div>
-              {!d.is_current && (confirmId === d.id ? (
-                <div style={{ display: "flex", gap: 6 }}>
-                  <button disabled={busy === d.id} onClick={() => revoke(d.id)} style={{ background: "#dc2626", color: "white", border: "none", borderRadius: 8, padding: "6px 10px", fontSize: 12, fontWeight: 700, cursor: "pointer" }}>{busy === d.id ? "…" : tx(lang, "devLogout")}</button>
-                  <button onClick={() => setConfirmId(null)} style={{ background: "transparent", color: T.muted, border: `1px solid ${T.border}`, borderRadius: 8, padding: "6px 8px", fontSize: 12, cursor: "pointer" }}>✕</button>
-                </div>
-              ) : (
-                <button onClick={() => setConfirmId(d.id)} style={{ background: "transparent", color: "#dc2626", border: "1px solid rgba(220,38,38,0.4)", borderRadius: 8, padding: "6px 10px", fontSize: 12, fontWeight: 600, cursor: "pointer", flexShrink: 0 }}>{tx(lang, "devLogout")}</button>
-              ))}
+              {!d.is_current && confirmId !== d.id && (
+                <button onClick={() => askConfirm(d.id)} style={{ background: "transparent", color: "#dc2626", border: "1px solid rgba(220,38,38,0.4)", borderRadius: 8, padding: "6px 10px", fontSize: 12, fontWeight: 600, cursor: "pointer" }}>{tx(lang, "devLogout")}</button>
+              )}
+              {!d.is_current && confirmId === d.id && confirmPanel(d.id)}
             </div>
           );
         })}
       </div>
       {list && others.length === 0 && <div style={{ color: T.muted, fontSize: 12, marginTop: 8 }}>{tx(lang, "devNone")}</div>}
-      {others.length > 1 && (
-        <button disabled={busy === "others"} onClick={revokeOthers} style={{ width: "100%", marginTop: 10, background: "transparent", color: "#dc2626", border: "1px solid rgba(220,38,38,0.4)", borderRadius: 10, padding: "10px", fontSize: 13, fontWeight: 700, cursor: "pointer" }}>
-          {busy === "others" ? "…" : tx(lang, "devLogoutOthers")}
+      {others.length > 1 && confirmId !== "others" && (
+        <button onClick={() => askConfirm("others")} style={{ width: "100%", marginTop: 10, background: "transparent", color: "#dc2626", border: "1px solid rgba(220,38,38,0.4)", borderRadius: 10, padding: "10px", fontSize: 13, fontWeight: 700, cursor: "pointer" }}>
+          {tx(lang, "devLogoutOthers")}
         </button>
       )}
+      {others.length > 1 && confirmId === "others" && <div style={{ display: "flex", flexWrap: "wrap", marginTop: 10 }}>{confirmPanel("others")}</div>}
       {msg && <div style={{ color: T.muted, fontSize: 12, marginTop: 8 }}>{msg}</div>}
     </div>
   );
@@ -30027,7 +30066,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 </div>
               )}
               {settingsView === "account" && !settingsField && !activeEmployee && (
-                <ConnectedDevicesCard lang={lang} T={T} darkMode={darkMode} isDemo={isDemo} />
+                <ConnectedDevicesCard lang={lang} T={T} darkMode={darkMode} isDemo={isDemo} onForgotPin={openForgotPin} />
               )}
               {settingsView === "account" && !settingsField && !activeEmployee && (
                 <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "14px 16px", borderRadius: 14, background: T.input, border: `1px solid ${T.border}`, marginTop: 8 }}>
