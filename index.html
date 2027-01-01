@@ -38,6 +38,27 @@
     <!-- Données structurées (Schema.org) : aide Google à comprendre ce qu'est
          Boutipro (une application de gestion, avec ses tarifs) et peut
          permettre un affichage enrichi dans les résultats de recherche. -->
+    <!-- Retour de la connexion Google sur la mauvaise adresse : quand Supabase ne reconnaît pas
+         l'adresse de retour demandée (www.boutipro.com/app), il renvoie vers son « Site URL »
+         (ma-boutique-tawny.vercel.app/?code=…). Le code ne peut être échangé que sur le site où
+         la connexion a commencé (la clé secrète PKCE est rangée dans le navigateur de CE site).
+         Si la connexion n'a pas commencé ici, on renvoie le code vers www.boutipro.com/app, qui
+         a la clé et termine la connexion. Doit tourner AVANT le script de l'app (qui essaierait
+         sinon d'échanger le code ici et échouerait). Ne concerne ni l'APK ni auth-callback.html. -->
+    <script>
+      (function () {
+        try {
+          if (location.hostname !== "ma-boutique-tawny.vercel.app") return;
+          var params = new URLSearchParams(location.search);
+          if (!params.get("code")) return;
+          var started = null;
+          try { started = JSON.parse(localStorage.getItem("mb_oauth_started") || "null"); } catch (e) {}
+          var startedHere = started && started.host === location.hostname && (Date.now() - Number(started.at || 0)) < 15 * 60 * 1000;
+          if (startedHere) { try { localStorage.removeItem("mb_oauth_started"); } catch (e) {} return; }
+          location.replace("https://www.boutipro.com/app" + location.search + location.hash);
+        } catch (e) {}
+      })();
+    </script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",

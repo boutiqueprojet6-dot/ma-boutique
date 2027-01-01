@@ -10236,6 +10236,10 @@ function AuthScreen({ onLogin, onAdminLogin, onDemo, lang, setLang, startInGoogl
         // fenêtre du navigateur (FedCM/One Tap). prompt=select_account force l'affichage
         // de la liste des comptes même si un seul est connecté.
         {
+          // Note le site où la connexion commence : si Supabase renvoie le code sur une autre
+          // adresse (voir le script au début d'index.html), cette autre adresse sait qu'elle
+          // doit le renvoyer ici au lieu d'essayer de l'échanger elle-même.
+          try { window.localStorage.setItem("mb_oauth_started", JSON.stringify({ host: window.location.hostname, at: Date.now() })); } catch (e) {}
           const { error: oauthError } = await supabase.auth.signInWithOAuth({
             provider: "google",
             // "/" est désormais la page d'accueil PUBLIQUE (exigée par Google OAuth,
@@ -33245,6 +33249,9 @@ export function BoutiqueAppSafe() {
   if (
     typeof window !== "undefined" &&
     window.location.pathname === "/" &&
+    // Retour de connexion Google (?code=…) : on affiche l'app, qui termine la connexion,
+    // et jamais la vitrine (qui laissait la personne sur la page d'accueil).
+    !/[?&]code=/.test(window.location.search) &&
     !isNativePlatformNow() &&
     !hasExistingWebSession()
   ) {
