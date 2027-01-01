@@ -7037,6 +7037,12 @@ EXTRA_UI.devPinWhy = { fr: "Pour votre sécurité, tapez le code PIN du commerce
 EXTRA_UI.devPinLabel = { fr: "Code PIN du commerce", en: "Shop PIN", es: "Código PIN del comercio", pt: "Código PIN da loja", de: "PIN des Geschäfts", it: "Codice PIN del negozio", nl: "Pincode van de winkel", pl: "Kod PIN sklepu", ru: "PIN-код магазина", tr: "Dükkân PIN kodu", ar: "رمز PIN للمتجر", hi: "दुकान का PIN कोड", bn: "দোকানের PIN কোড", ur: "دکان کا PIN کوڈ", ta: "கடையின் PIN குறியீடு", te: "దుకాణం PIN కోడ్", th: "รหัส PIN ของร้าน", zh: "店铺 PIN 码", ja: "店舗の PIN コード", ko: "매장 PIN 코드", id: "Kode PIN toko", vi: "Mã PIN cửa hàng", tl: "PIN code ng tindahan", sw: "PIN ya duka", ha: "Lambar PIN ta shago", yo: "Kóòdù PIN ṣọ́ọ̀bù", zu: "I-PIN yesitolo", am: "የሱቅ PIN ኮድ", bm: "Butiki ka PIN kɔdi", wo: "Kood PIN bu bitig bi" };
 EXTRA_UI.devPinWrong = { fr: "Code PIN incorrect.", en: "Wrong PIN.", es: "Código PIN incorrecto.", pt: "Código PIN incorreto.", de: "Falsche PIN.", it: "Codice PIN errato.", nl: "Onjuiste pincode.", pl: "Nieprawidłowy kod PIN.", ru: "Неверный PIN-код.", tr: "PIN kodu yanlış.", ar: "رمز PIN غير صحيح.", hi: "PIN कोड गलत है।", bn: "PIN কোড ভুল।", ur: "PIN کوڈ غلط ہے۔", ta: "PIN குறியீடு தவறு.", te: "PIN కోడ్ తప్పు.", th: "รหัส PIN ไม่ถูกต้อง", zh: "PIN 码错误。", ja: "PIN コードが違います。", ko: "PIN 코드가 올바르지 않습니다.", id: "Kode PIN salah.", vi: "Mã PIN không đúng.", tl: "Mali ang PIN code.", sw: "PIN si sahihi.", ha: "Lambar PIN ba daidai ba ce.", yo: "Kóòdù PIN kò tọ̀nà.", zu: "I-PIN ayilungile.", am: "PIN ኮዱ ትክክል አይደለም።", bm: "PIN kɔdi tɛ tiɲɛ ye.", wo: "Kood PIN bi baaxul." };
 EXTRA_UI.devPinLocked = { fr: "Trop d'essais. Réessayez dans {m} min.", en: "Too many attempts. Try again in {m} min.", es: "Demasiados intentos. Vuelva a intentarlo en {m} min.", pt: "Tentativas demais. Tente novamente em {m} min.", de: "Zu viele Versuche. Versuchen Sie es in {m} Min. erneut.", it: "Troppi tentativi. Riprovate tra {m} min.", nl: "Te veel pogingen. Probeer het over {m} min opnieuw.", pl: "Zbyt wiele prób. Spróbuj ponownie za {m} min.", ru: "Слишком много попыток. Повторите через {m} мин.", tr: "Çok fazla deneme. {m} dk sonra tekrar deneyin.", ar: "محاولات كثيرة جدًا. أعيدوا المحاولة بعد {m} دقيقة.", hi: "बहुत अधिक प्रयास। {m} मिनट बाद फिर कोशिश करें।", bn: "অনেকবার চেষ্টা করা হয়েছে। {m} মিনিট পরে আবার চেষ্টা করুন।", ur: "بہت زیادہ کوششیں۔ {m} منٹ بعد دوبارہ کوشش کریں۔", ta: "அதிக முயற்சிகள். {m} நிமிடம் கழித்து மீண்டும் முயலவும்.", te: "చాలా ప్రయత్నాలు. {m} నిమిషాల తర్వాత మళ్లీ ప్రయత్నించండి.", th: "ลองหลายครั้งเกินไป กรุณาลองใหม่ใน {m} นาที", zh: "尝试次数过多。请在 {m} 分钟后重试。", ja: "試行回数が多すぎます。{m} 分後にもう一度お試しください。", ko: "시도 횟수가 너무 많습니다. {m}분 후에 다시 시도하세요.", id: "Terlalu banyak percobaan. Coba lagi dalam {m} menit.", vi: "Quá nhiều lần thử. Hãy thử lại sau {m} phút.", tl: "Sobrang daming subok. Subukan ulit pagkalipas ng {m} min.", sw: "Majaribio mengi mno. Jaribuni tena baada ya dakika {m}.", ha: "Ƙoƙari ya yi yawa. Ku sake gwadawa bayan minti {m}.", yo: "Ìgbìyànjú ti pọ̀ jù. Ẹ tún gbìyànjú lẹ́yìn ìṣẹ́jú {m}.", zu: "Imizamo iningi kakhulu. Zama futhi emizuzwini engu-{m}.", am: "ብዙ ሙከራዎች። ከ{m} ደቂቃ በኋላ እንደገና ይሞክሩ።", bm: "Ɲinini ka ca. Aw ka segin a kan miniti {m} kɔfɛ.", wo: "Jéem yi bari na lool. Jéemaatal ci {m} simili." };
+EXTRA_UI.sumEmailLabel = { fr: "E-mail de résumé", en: "Summary email", es: "Correo de resumen", pt: "E-mail de resumo", de: "Zusammenfassung per E-Mail", it: "E-mail di riepilogo", nl: "Samenvattingsmail", pl: "E-mail z podsumowaniem", ru: "Письмо со сводкой", tr: "Özet e-postası", ar: "بريد الملخص", hi: "सारांश ईमेल", bn: "সারাংশ ই-মেইল", ur: "خلاصہ ای میل", ta: "சுருக்க மின்னஞ்சல்", te: "సారాంశ ఇమెయిల్", th: "อีเมลสรุป", zh: "摘要邮件", ja: "まとめメール", ko: "요약 이메일", id: "Email ringkasan", vi: "Email tóm tắt", tl: "Email ng buod", sw: "Barua pepe ya muhtasari", ha: "Imel na taƙaitawa", yo: "Ímeèlì àkópọ̀", zu: "I-imeyili yesifinyezo", am: "የማጠቃለያ ኢሜይል", bm: "Kuma surunyalen imɛli", wo: "Email bu gàttal" };
+EXTRA_UI.sumEmailDesc = { fr: "À quelle fréquence recevoir le résumé de votre commerce par e-mail (ventes, stock bas, dettes). Les notifications sur le téléphone ne changent pas.", en: "How often to receive your shop summary by email (sales, low stock, debts). Phone notifications don't change.", es: "Con qué frecuencia recibir el resumen de su comercio por correo (ventas, stock bajo, deudas). Las notificaciones del teléfono no cambian.", pt: "Com que frequência receber o resumo da sua loja por e-mail (vendas, estoque baixo, dívidas). As notificações do telefone não mudam.", de: "Wie oft Sie die Zusammenfassung Ihres Geschäfts per E-Mail erhalten (Verkäufe, niedriger Bestand, Schulden). Die Benachrichtigungen auf dem Telefon bleiben gleich.", it: "Con quale frequenza ricevere il riepilogo del negozio via e-mail (vendite, scorte basse, debiti). Le notifiche sul telefono non cambiano.", nl: "Hoe vaak u de samenvatting van uw winkel per e-mail ontvangt (verkopen, lage voorraad, schulden). Meldingen op de telefoon veranderen niet.", pl: "Jak często otrzymywać e-mailem podsumowanie sklepu (sprzedaż, niski stan, długi). Powiadomienia w telefonie się nie zmieniają.", ru: "Как часто получать сводку по магазину на почту (продажи, малый остаток, долги). Уведомления на телефоне не меняются.", tr: "Dükkânınızın özetini (satışlar, düşük stok, borçlar) e-postayla ne sıklıkla alacağınız. Telefon bildirimleri değişmez.", ar: "كم مرة تتلقون ملخص متجركم بالبريد الإلكتروني (المبيعات، المخزون المنخفض، الديون). إشعارات الهاتف لا تتغير.", hi: "अपनी दुकान का सारांश (बिक्री, कम स्टॉक, उधार) ईमेल से कितनी बार पाना है। फ़ोन की सूचनाएँ नहीं बदलतीं।", bn: "দোকানের সারাংশ (বিক্রি, কম স্টক, বাকি) কত ঘন ঘন ই-মেইলে পাবেন। ফোনের নোটিফিকেশন বদলায় না।", ur: "اپنی دکان کا خلاصہ (فروخت، کم اسٹاک، ادھار) ای میل پر کتنی بار ملے۔ فون کی اطلاعات نہیں بدلتیں۔", ta: "உங்கள் கடையின் சுருக்கத்தை (விற்பனை, குறைந்த இருப்பு, கடன்கள்) மின்னஞ்சலில் எவ்வளவு அடிக்கடி பெற வேண்டும். தொலைபேசி அறிவிப்புகள் மாறாது.", te: "మీ దుకాణం సారాంశం (అమ్మకాలు, తక్కువ స్టాక్, అప్పులు) ఇమెయిల్‌లో ఎంత తరచుగా రావాలి. ఫోన్ నోటిఫికేషన్లు మారవు.", th: "ความถี่ในการรับสรุปร้านทางอีเมล (ยอดขาย สต็อกต่ำ หนี้) การแจ้งเตือนบนโทรศัพท์ไม่เปลี่ยน", zh: "多久通过邮件收到一次店铺摘要（销售、低库存、欠款）。手机通知不变。", ja: "店舗のまとめ（売上・在庫少・つけ）をメールで受け取る頻度です。スマホの通知は変わりません。", ko: "매장 요약(판매, 재고 부족, 외상)을 이메일로 받을 빈도입니다. 휴대폰 알림은 바뀌지 않습니다.", id: "Seberapa sering menerima ringkasan toko lewat email (penjualan, stok menipis, utang). Notifikasi ponsel tidak berubah.", vi: "Tần suất nhận bản tóm tắt cửa hàng qua email (doanh số, hàng sắp hết, nợ). Thông báo trên điện thoại không thay đổi.", tl: "Gaano kadalas matatanggap ang buod ng tindahan sa email (benta, paubos na stock, utang). Hindi nagbabago ang mga notification sa telepono.", sw: "Mara ngapi kupokea muhtasari wa duka kwa barua pepe (mauzo, bidhaa chache, madeni). Arifa za simu hazibadiliki.", ha: "Sau nawa za a karɓi taƙaitawar shago ta imel (tallace-tallace, ƙarancin kaya, basussuka). Sanarwar waya ba ta canzawa.", yo: "Ìgbà mélòó ni ẹ fẹ́ gba àkópọ̀ ṣọ́ọ̀bù yín lórí ímeèlì (títà, ọjà tó ń tán, gbèsè). Ìfitónilétí fóònù kò yí padà.", zu: "Kangaki ukuthola isifinyezo sesitolo nge-imeyili (ukuthengisa, isitoko esiphansi, izikweletu). Izaziso zefoni azishintshi.", am: "የሱቅዎን ማጠቃለያ (ሽያጭ፣ ያነሰ ክምችት፣ ዕዳ) በኢሜይል በምን ያህል ጊዜ እንደሚቀበሉ። የስልክ ማሳወቂያዎች አይቀየሩም።", bm: "Aw bɛ aw ka butiki surunyalen (feereliw, fɛn dɔgɔyalenw, juruw) sɔrɔ imɛli la siɲɛ joli. Telefɔni kunnafoniw tɛ yɛlɛma.", wo: "Ñaata yoon ngay bëgg jot gàttal bitig bi ci email (jaay, marsandiis yu bari-wul, bor). Yëgle yi ci telefoon bi du soppiku." };
+EXTRA_UI.sumEmailDaily = { fr: "Chaque jour", en: "Every day", es: "Cada día", pt: "Todos os dias", de: "Jeden Tag", it: "Ogni giorno", nl: "Elke dag", pl: "Codziennie", ru: "Каждый день", tr: "Her gün", ar: "كل يوم", hi: "हर दिन", bn: "প্রতিদিন", ur: "ہر روز", ta: "ஒவ்வொரு நாளும்", te: "ప్రతి రోజు", th: "ทุกวัน", zh: "每天", ja: "毎日", ko: "매일", id: "Setiap hari", vi: "Mỗi ngày", tl: "Araw-araw", sw: "Kila siku", ha: "Kowace rana", yo: "Ojoojúmọ́", zu: "Nsuku zonke", am: "በየቀኑ", bm: "Don o don", wo: "Bés bu nekk" };
+EXTRA_UI.sumEmailWeekly = { fr: "Chaque semaine", en: "Every week", es: "Cada semana", pt: "Toda semana", de: "Jede Woche", it: "Ogni settimana", nl: "Elke week", pl: "Co tydzień", ru: "Каждую неделю", tr: "Her hafta", ar: "كل أسبوع", hi: "हर सप्ताह", bn: "প্রতি সপ্তাহে", ur: "ہر ہفتے", ta: "ஒவ்வொரு வாரமும்", te: "ప్రతి వారం", th: "ทุกสัปดาห์", zh: "每周", ja: "毎週", ko: "매주", id: "Setiap minggu", vi: "Mỗi tuần", tl: "Linggu-linggo", sw: "Kila wiki", ha: "Kowane mako", yo: "Ọ̀sọ̀ọ̀sẹ̀", zu: "Masonto onke", am: "በየሳምንቱ", bm: "Dɔgɔkun o dɔgɔkun", wo: "Ayu-bés bu nekk" };
+EXTRA_UI.sumEmailMonthly = { fr: "Chaque mois (le 1er)", en: "Every month (on the 1st)", es: "Cada mes (el día 1)", pt: "Todo mês (no dia 1)", de: "Jeden Monat (am 1.)", it: "Ogni mese (il 1°)", nl: "Elke maand (op de 1e)", pl: "Co miesiąc (1. dnia)", ru: "Каждый месяц (1-го числа)", tr: "Her ay (ayın 1'i)", ar: "كل شهر (في اليوم الأول)", hi: "हर महीने (1 तारीख को)", bn: "প্রতি মাসে (১ তারিখে)", ur: "ہر مہینے (پہلی تاریخ کو)", ta: "ஒவ்வொரு மாதமும் (1ஆம் தேதி)", te: "ప్రతి నెల (1వ తేదీన)", th: "ทุกเดือน (วันที่ 1)", zh: "每月（1 号）", ja: "毎月（1日）", ko: "매월 (1일)", id: "Setiap bulan (tanggal 1)", vi: "Mỗi tháng (ngày 1)", tl: "Buwan-buwan (tuwing ika-1)", sw: "Kila mwezi (tarehe 1)", ha: "Kowane wata (ranar 1)", yo: "Oṣooṣù (ọjọ́ kìíní)", zu: "Njalo ngenyanga (ngomhla woku-1)", am: "በየወሩ (በ1ኛው ቀን)", bm: "Kalo o kalo (tile fɔlɔ)", wo: "Weer wu nekk (ci 1 bi)" };
+EXTRA_UI.sumEmailOff = { fr: "Aucun e-mail", en: "No email", es: "Ningún correo", pt: "Nenhum e-mail", de: "Keine E-Mail", it: "Nessuna e-mail", nl: "Geen e-mail", pl: "Bez e-maili", ru: "Без писем", tr: "E-posta yok", ar: "بدون بريد", hi: "कोई ईमेल नहीं", bn: "কোনো ই-মেইল নয়", ur: "کوئی ای میل نہیں", ta: "மின்னஞ்சல் வேண்டாம்", te: "ఇమెయిల్ వద్దు", th: "ไม่ต้องส่งอีเมล", zh: "不发邮件", ja: "メールなし", ko: "이메일 안 받음", id: "Tanpa email", vi: "Không gửi email", tl: "Walang email", sw: "Hakuna barua pepe", ha: "Babu imel", yo: "Kò sí ímeèlì", zu: "Ayikho i-imeyili", am: "ኢሜይል የለም", bm: "Imɛli si tɛ", wo: "Amul email" };
 
 const TAB_HELP_CONTENT = {
   stock: { titleKey: "tabHelpStockTitle", itemKeys: ["tabHelpStock1", "tabHelpStock2", "hStock9", "tabHelpStock3", "tabHelpStock4", "tabHelpStock5", "hStock8", "tabHelpStock6", "tabHelpStock7"] },
@@ -8793,7 +8799,7 @@ function stripShopLevelKeys(blob) {
   });
   return out;
 }
-const SETTINGS_KEYS = ["cashFund", "lowStockThreshold", "expiryAlertDays", "dailySummaryHour", "dailySummaryUtcOffsetMinutes", "dailySummaryEnabled", "weeklySummaryEnabled", "weeklySummaryDay", "whatsappSummaryEnabled", "darkMode", "themeMode", "showBalls", "ballColor", "currency", "benchmarkOptIn", "arabicDigits", "shareCardStyleId", "shareCardAskEachTime", "phone", "soundsEnabled", "hapticsEnabled", "soundChoice", "categories", "loyaltyRewardEnabled", "loyaltyRewardThreshold", "loyaltyRewardMode", "debtReminderAutoMode", "defaultPaymentMethod", "aiDisabled", "autoCloseTime"];
+const SETTINGS_KEYS = ["cashFund", "lowStockThreshold", "expiryAlertDays", "dailySummaryHour", "dailySummaryUtcOffsetMinutes", "dailySummaryEnabled", "weeklySummaryEnabled", "weeklySummaryDay", "summaryEmailFreq", "whatsappSummaryEnabled", "darkMode", "themeMode", "showBalls", "ballColor", "currency", "benchmarkOptIn", "arabicDigits", "shareCardStyleId", "shareCardAskEachTime", "phone", "soundsEnabled", "hapticsEnabled", "soundChoice", "categories", "loyaltyRewardEnabled", "loyaltyRewardThreshold", "loyaltyRewardMode", "debtReminderAutoMode", "defaultPaymentMethod", "aiDisabled", "autoCloseTime"];
 // ---- Thème (clair/sombre) en dehors d'un compte connecté (écran de connexion, onboarding) ----
 // On se souvient du dernier choix fait à l'intérieur d'un compte (localStorage "app-theme-mode" :
 // "light" / "dark" / "system"), pour que l'écran de connexion garde la même ambiance. Pour un
@@ -9441,6 +9447,7 @@ function mergeSettings(baseShop, localShop, remoteShop) {
     // Résumés aussi par WhatsApp (payant à l'envoi) : désactivé tant que le boutiquier ne l'active pas.
     whatsappSummaryEnabled: winner.whatsappSummaryEnabled === true,
     weeklySummaryDay: winner.weeklySummaryDay ?? 1,
+    summaryEmailFreq: winner.summaryEmailFreq || "daily",
     darkMode: !!winner.darkMode,
     themeMode: winner.themeMode || (winner.darkMode ? "dark" : "system"),
     showBalls: winner.showBalls !== false,
@@ -12860,6 +12867,8 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const [weeklySummaryEnabled, setWeeklySummaryEnabled] = useState(true);
   const [whatsappSummaryEnabled, setWhatsappSummaryEnabled] = useState(false);
   const [weeklySummaryDay, setWeeklySummaryDay] = useState(1);
+  // 2027-01-01 : fréquence de l'e-mail de résumé (daily | weekly | monthly | off).
+  const [summaryEmailFreq, setSummaryEmailFreq] = useState("daily");
   const [darkMode, setDarkMode] = useState(getInitialDarkPreference);
   useEffect(() => { try { document.documentElement.setAttribute("data-theme", darkMode ? "dark" : "light"); } catch (e) {} }, [darkMode]);
   // "system" (suit le téléphone), "light" ou "dark" (choix figé par l'utilisateur).
@@ -16085,6 +16094,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setWeeklySummaryEnabled(shop.weeklySummaryEnabled !== false);
     setWhatsappSummaryEnabled(shop.whatsappSummaryEnabled === true);
     setWeeklySummaryDay(shop.weeklySummaryDay ?? 1);
+    setSummaryEmailFreq(shop.summaryEmailFreq || "daily");
     setThemeMode(shop.themeMode || (shop.darkMode ? "dark" : "system"));
     setShowBalls(shop.showBalls !== false);
     setSoundsEnabled(shop.soundsEnabled !== false);
@@ -17178,6 +17188,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
       weeklySummaryEnabled: overrides.weeklySummaryEnabled ?? weeklySummaryEnabled,
       whatsappSummaryEnabled: overrides.whatsappSummaryEnabled ?? whatsappSummaryEnabled,
       weeklySummaryDay: overrides.weeklySummaryDay ?? weeklySummaryDay,
+      summaryEmailFreq: overrides.summaryEmailFreq ?? summaryEmailFreq,
       // Recalculé à chaque sauvegarde de ce réglage à partir du fuseau horaire ACTUEL
       // de l'appareil (voir le commentaire sur le state dailySummaryHour) : c'est la
       // fonction Supabase daily-summary qui en a besoin pour convertir l'heure locale
@@ -17239,6 +17250,7 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
     setWeeklySummaryEnabled(next.weeklySummaryEnabled);
     setWhatsappSummaryEnabled(next.whatsappSummaryEnabled === true);
     setWeeklySummaryDay(next.weeklySummaryDay);
+    setSummaryEmailFreq(next.summaryEmailFreq || "daily");
     setDarkMode(next.darkMode);
     setThemeMode(next.themeMode);
     setShowBalls(next.showBalls);
@@ -29945,6 +29957,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   {settingsField === "export" && (t(lang, "setExporterLesDonnees"))}
                   {settingsField === "backup" && tx(lang, "backupTitle")}
                   {settingsField === "weeklysummary" && tx(lang, "weeklySummaryLabel")}
+                  {settingsField === "summaryemail" && tx(lang, "sumEmailLabel")}
                   {settingsField === "resetdata" && (t(lang, "setReinitialiser"))}
                   {settingsField === "aiprefs" && (t(lang, "setPreferencesAssistant"))}
                   {settingsField === "alerts" && (t(lang, "setAlertes"))}
@@ -30100,6 +30113,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                 { id: "threshold", label: t(lang, "stockAlert"), right: lowStockThreshold },
                 { id: "dailysummary", label: tx(lang, "dailySummaryTimeLabel"), right: dailySummaryEnabled ? `${String(dailySummaryHour).padStart(2, "0")}:00` : t(lang, "setDesactive") },
                 { id: "weeklysummary", label: tx(lang, "weeklySummaryLabel"), right: weeklySummaryEnabled ? weekdayLabel(lang, weeklySummaryDay) : t(lang, "setDesactive") },
+                { id: "summaryemail", label: tx(lang, "sumEmailLabel"), right: tx(lang, { daily: "sumEmailDaily", weekly: "sumEmailWeekly", monthly: "sumEmailMonthly", off: "sumEmailOff" }[summaryEmailFreq] || "sumEmailDaily") },
                 { id: "currency", label: t(lang, "setDevise"), right: `${CURRENT_CURRENCY.symbol} ${currency}` },
                 ...(lang === "ar" ? [{ id: "digits", label: "الأرقام", right: arabicDigits ? "١٢٣" : "123" }] : []),
               ].map((item) => (
@@ -30523,6 +30537,22 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                       <p style={{ color: T.muted, fontSize: 11, marginTop: 10 }}>{tx(lang, "weeklySummaryTimeNote").replace("{time}", `${String(dailySummaryHour).padStart(2, "0")}:00`)}</p>
                     </div>
                   )}
+                </div>
+              )}
+              {/* 2027-01-01 : fréquence de l'e-mail de résumé (les notifications du téléphone ne changent pas). */}
+              {settingsField === "summaryemail" && (
+                <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
+                  <p style={{ color: T.muted, fontSize: 12, lineHeight: 1.5, marginBottom: 4 }}>{tx(lang, "sumEmailDesc")}</p>
+                  {[["daily", "sumEmailDaily"], ["weekly", "sumEmailWeekly"], ["monthly", "sumEmailMonthly"], ["off", "sumEmailOff"]].map(([id, k]) => (
+                    <button key={id} onClick={() => { saveAll({ summaryEmailFreq: id }); setTimeout(() => setSettingsField(null), 300); }} style={{ display: "flex", alignItems: "center", justifyContent: "space-between", padding: "14px 16px", borderRadius: 14, background: T.input, border: `1px solid ${summaryEmailFreq === id ? "#22d3ee" : T.border}`, textAlign: "start" }}>
+                      <span style={{ color: summaryEmailFreq === id ? "#22d3ee" : T.text, fontSize: 14, fontWeight: 600 }}>
+                        {tx(lang, k)}
+                        {id === "weekly" && <span style={{ color: T.muted, fontWeight: 400 }}> · {weekdayLabel(lang, weeklySummaryDay)}</span>}
+                      </span>
+                      {summaryEmailFreq === id && <Check size={16} color="#22d3ee" />}
+                    </button>
+                  ))}
+                  <p style={{ color: T.muted, fontSize: 11, marginTop: 4 }}>{tx(lang, "weeklySummaryTimeNote").replace("{time}", `${String(dailySummaryHour).padStart(2, "0")}:00`)}</p>
                 </div>
               )}
               {settingsField === "linkemail" && (
