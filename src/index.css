@@ -39,3 +39,9 @@ html[data-theme="light"] textarea,
 html[data-theme="light"] select { border-color: #CBD5E1 !important; }
 html[data-theme="light"] :is(input, textarea, select)[style*="rgb(241, 245, 249)"] { background-color: #FFFFFF !important; }
 html[data-theme="light"] :is(input, textarea, select):focus { border-color: #2563EB !important; }
+
+/* Barre de saisie de l'Assistant IA : plus visible en thème clair */
+.ai-pill textarea:focus { box-shadow: none; }
+html:not([data-theme="dark"]) .ai-pill textarea::placeholder { color: #5b6678; opacity: 1; }
+html:not([data-theme="dark"]) .ai-pill:focus-within { border-color: #1B3A5C !important; }
+html[data-theme="dark"] .ai-pill:focus-within { border-color: #7fb2ff !important; }

@@ -29462,10 +29462,12 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               micro/envoi regroupés dans le même fond arrondi, au lieu de trois
               éléments séparés. Le padding-bottom s'ajuste avec la hauteur du
               textarea pour garder les boutons collés en bas même quand il grandit. */}
-          <div className="flex items-end gap-1" style={{
-            background: darkMode ? "rgba(255,255,255,0.08)" : "#f0f4f9",
+          <div className="ai-pill flex items-end gap-1" style={{
+            background: darkMode ? "rgba(255,255,255,0.08)" : "#ffffff",
+            border: darkMode ? "1.5px solid rgba(255,255,255,0.18)" : "1.5px solid #aebbcc",
+            boxShadow: darkMode ? "none" : "0 2px 10px rgba(15,23,42,0.10)",
             borderRadius: 28,
-            padding: "6px 6px 6px 18px",
+            padding: "5px 5px 5px 17px",
           }}>
             <textarea
               ref={aiTextareaRef}
@@ -29493,10 +29495,10 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               <button
                 onClick={() => sendAiMessage()}
                 disabled={!aiInput.trim() || aiLoading}
-                className="w-10 h-10 rounded-full flex items-center justify-center shrink-0 disabled:opacity-40"
-                style={{ background: aiInput.trim() ? INDIGO : (darkMode ? "rgba(255,255,255,0.12)" : "#e3e3e3") }}
+                className="w-10 h-10 rounded-full flex items-center justify-center shrink-0 disabled:opacity-70"
+                style={{ background: aiInput.trim() ? INDIGO : (darkMode ? "rgba(255,255,255,0.12)" : "#dde5ef") }}
               >
-                <Send size={16} color={aiInput.trim() ? "white" : T.text} />
+                <Send size={16} color={aiInput.trim() ? "white" : (darkMode ? T.text : INDIGO)} />
               </button>
             </div>
           </div>
