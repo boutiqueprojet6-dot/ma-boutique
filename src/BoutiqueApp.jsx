@@ -25523,7 +25523,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
           );
         })()}
         {tab === "stock" && showAddProduct && (
-          <div data-kbscroll="true" className="absolute inset-0 z-40" style={{ background: T.bg, overflowY: "auto", overscrollBehavior: "contain", WebkitOverflowScrolling: "touch" }}>
+          <div data-kbscroll="true" className="absolute inset-0 z-40" style={{ background: darkMode ? T.bg : "#FFFFFF", /* 2027-01-01 : fond blanc pour que les champs et options se détachent */ overflowY: "auto", overscrollBehavior: "contain", WebkitOverflowScrolling: "touch" }}>
             <div className="px-4" style={{ minHeight: "100%", ...(isDesktop ? { maxWidth: 720, margin: "0 auto" } : {}), paddingBottom: "calc(150px + env(safe-area-inset-bottom, 0px))", paddingTop: 20 }}>
             <div className="flex items-center justify-between mb-4">
               <h3 className="font-bold text-base" style={{ color: T.text }}>{editingProductId ? (tx(lang, "editProductTitle")) : t(lang, "newProduct")}</h3>

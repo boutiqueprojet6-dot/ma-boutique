@@ -31,3 +31,11 @@ textarea:focus, select:focus { box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.45); }
 /* Flèches de navigation retournées en droite à gauche */
 [dir="rtl"] svg.lucide-chevron-right, [dir="rtl"] svg.lucide-chevron-left,
 [dir="rtl"] svg.lucide-arrow-right, [dir="rtl"] svg.lucide-arrow-left { transform: scaleX(-1); }
+
+/* 2027-01-01 : champs de saisie bien visibles en thème clair (cadre plus foncé, fond blanc
+   quand le champ utilise le gris clair habituel #f1f5f9). */
+html[data-theme="light"] input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=color]):not([type=file]),
+html[data-theme="light"] textarea,
+html[data-theme="light"] select { border-color: #CBD5E1 !important; }
+html[data-theme="light"] :is(input, textarea, select)[style*="rgb(241, 245, 249)"] { background-color: #FFFFFF !important; }
+html[data-theme="light"] :is(input, textarea, select):focus { border-color: #2563EB !important; }
