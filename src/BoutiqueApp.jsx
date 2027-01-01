@@ -15436,8 +15436,10 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const [ckMore, setCkMore] = useState(false);
   useEffect(() => { setCkMore(false); }, [activeCartId]);
   const [winW, setWinW] = useState(() => (typeof window !== "undefined" ? window.innerWidth : 0));
+  // Hauteur de la fenêtre : sert à resserrer la barre latérale sur un écran peu haut (sbTight).
+  const [winH, setWinH] = useState(() => (typeof window !== "undefined" ? window.innerHeight : 0));
   useEffect(() => {
-    const onR = () => setWinW(window.innerWidth);
+    const onR = () => { setWinW(window.innerWidth); setWinH(window.innerHeight); };
     window.addEventListener("resize", onR);
     return () => window.removeEventListener("resize", onR);
   }, []);
@@ -23717,7 +23719,8 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
   };
   const activeCart = draftCarts.find((c) => c.id === activeCartId) || draftCarts[0] || null;
   // Barre latérale resserrée quand l'écran est peu haut (PC portable) : tout tient sans défiler.
-  const sbTight = false;
+  // Sous 900 px de haut, onglets plus petits et marges réduites pour voir 5 à 6 onglets au moins.
+  const sbTight = isDesktop && winH > 0 && winH < 900;
   const wideLayout = isDesktop && winW >= 1100 && deskLayout !== "classic";
   const wideFor = (k) => wideLayout && deskWideTabs[k] !== false;
   const splitCheckout = wideFor("sale") && tab === "sale" && hasPermission("sell") && !!activeCart;
@@ -24058,7 +24061,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             aria-label={sidebarCollapsed ? tx(lang, "sidebarExpand") : tx(lang, "sidebarCollapse")}
             className="flex items-center justify-center shrink-0"
             style={{
-              width: 26, height: 26, borderRadius: 8, marginBottom: 14,
+              width: 26, height: 26, borderRadius: 8, marginBottom: sbTight ? 6 : 14,
               background: "rgba(255,255,255,0.08)", color: "rgba(255,255,255,0.75)",
               alignSelf: sidebarCollapsed ? "center" : "flex-end", marginRight: sidebarCollapsed ? 0 : 2,
             }}
@@ -24138,14 +24141,14 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
                   )}
                   <div
                     className="flex items-center justify-center rounded-lg shrink-0"
-                    style={{ width: 36, height: 36, borderRadius: 12, background: active ? `linear-gradient(145deg, ${item.grad[0]}, ${item.grad[1]})` : "rgba(255,255,255,0.08)", boxShadow: active ? `0 4px 12px ${item.grad[0]}66, inset 0 1px 0 rgba(255,255,255,0.3)` : "none", transition: "all 0.2s ease", opacity: item.locked ? 0.55 : 1 }}
+                    style={{ width: sbTight ? 30 : 36, height: sbTight ? 30 : 36, borderRadius: sbTight ? 10 : 12, background: active ? `linear-gradient(145deg, ${item.grad[0]}, ${item.grad[1]})` : "rgba(255,255,255,0.08)", boxShadow: active ? `0 4px 12px ${item.grad[0]}66, inset 0 1px 0 rgba(255,255,255,0.3)` : "none", transition: "all 0.2s ease", opacity: item.locked ? 0.55 : 1 }}
                   >
                     {item.locked ? (
                       <Lock size={12} color="white" strokeWidth={2.5} />
                     ) : item.emoji ? (
-                      <span style={{ fontSize: 20 }}>{item.emoji}</span>
+                      <span style={{ fontSize: sbTight ? 17 : 20 }}>{item.emoji}</span>
                     ) : (
-                      <Icon size={19} color="white" strokeWidth={2.25} />
+                      <Icon size={sbTight ? 17 : 19} color="white" strokeWidth={2.25} />
                     )}
                   </div>
                   {!sidebarCollapsed && <span className="truncate" style={{ opacity: item.locked ? 0.6 : 1, minWidth: 0, textAlign: "start", flex: 1 }}>{item.label}</span>}
@@ -24167,7 +24170,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
             </button>
             <button onClick={() => setShowKbHelp(true)} title={sidebarCollapsed ? tx(lang, "kbTitle") : ""} className={"flex items-center gap-3 rounded-xl text-sm font-semibold w-full" + (sbTight ? " py-1.5" : " py-2.5") + " transition-all" + (sidebarCollapsed ? " justify-center px-0" : " px-3")} style={{ color: "rgba(255,255,255,0.65)" }}>
               <span style={{ fontSize: 16, width: 17, textAlign: "center" }}>⌨️</span>
-              {!sidebarCollapsed && <span style={{ flex: 1, textAlign: "start" }}>{tx(lang, "kbTitle")}</span>}
+              {!sidebarCollapsed && <span style={sbTight ? { flex: 1, textAlign: "start", minWidth: 0, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" } : { flex: 1, textAlign: "start" }}>{tx(lang, "kbTitle")}</span>}
               {!sidebarCollapsed && <span aria-hidden="true" style={{ fontSize: 10, fontWeight: 800, minWidth: 18, height: 18, lineHeight: "16px", textAlign: "center", borderRadius: 5, border: "1px solid rgba(255,255,255,0.22)", color: "rgba(255,255,255,0.5)" }}>?</span>}
             </button>
             <button onClick={() => { if (window.confirm(t(lang, "logoutConfirm"))) handleLogoutClean(); }} title={sidebarCollapsed ? t(lang, "othDeconnexion") : ""} className={"flex items-center gap-3 rounded-xl text-sm font-semibold w-full" + (sbTight ? " py-1.5" : " py-2.5") + "" + (sidebarCollapsed ? " justify-center px-0" : " px-3")} style={{ color: "rgba(255,255,255,0.5)" }}>
