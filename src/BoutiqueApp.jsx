@@ -10042,6 +10042,13 @@ const desktopInstallBrowser = () => {
     return "other";
   } catch (e) { return "other"; }
 };
+// Barre latérale : le bouton ne doit jamais prendre la place des onglets. On ne l'affiche
+// que si la liste des onglets tient entière même avec lui (sinon il reste dans Paramètres).
+// Le résultat ne dépend pas de l'état affiché/caché du bouton : pas de clignotement.
+function sidebarInstallFits(listClientH, contentH, btnShownH, btnH) {
+  if (!(listClientH > 0) || !(contentH > 0) || !(btnH > 0)) return false;
+  return listClientH + (btnShownH || 0) - btnH >= contentH - 1;
+}
 function usePcInstall(isDesktopNow) {
   const { canInstall, install } = useInstallPrompt();
   const [hint, setHint] = useState(null);
@@ -10090,15 +10097,15 @@ function PcInstallCard({ lang, T, isDesktopNow }) {
     </>
   );
 }
-function PcInstallSidebarButton({ lang, T, isDesktopNow, collapsed, tight }) {
+function PcInstallSidebarButton({ lang, T, isDesktopNow, collapsed, tight, show, btnRef }) {
   const { available, start, hint, closeHint } = usePcInstall(isDesktopNow);
-  if (!available) return null;
+  if (!available || (!show && !hint)) return null;
   return (
     <>
-      <button onClick={start} title={collapsed ? tx(lang, "installPcBtn") : ""} className={"flex items-center gap-3 rounded-xl text-sm font-semibold w-full" + (tight ? " py-1.5" : " py-2.5") + " transition-all" + (collapsed ? " justify-center px-0" : " px-3")} style={{ color: "rgba(255,255,255,0.65)" }}>
+      {show && <button ref={btnRef} onClick={start} title={collapsed ? tx(lang, "installPcBtn") : ""} className={"flex items-center gap-3 rounded-xl text-sm font-semibold w-full" + (tight ? " py-1.5" : " py-2.5") + " transition-all" + (collapsed ? " justify-center px-0" : " px-3")} style={{ color: "rgba(255,255,255,0.65)" }}>
         <Monitor size={17} strokeWidth={2.25} />
         {!collapsed && <span style={{ flex: 1, textAlign: "start" }}>{tx(lang, "installPcBtn")}</span>}
-      </button>
+      </button>}
       <PcInstallHintModal lang={lang} T={T} hint={hint} onClose={closeHint} />
     </>
   );
@@ -14798,6 +14805,11 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   }, [qrInvite]);
   const [showKbHelp, setShowKbHelp] = useState(false);
   const sidebarNavScrollTab = useRef(null);
+  // Bouton « Installer sur PC » de la barre latérale : affiché seulement s'il reste de la place.
+  const sbNavListRef = useRef(null);
+  const sbInstallBtnRef = useRef(null);
+  const sbInstallBtnH = useRef(40);
+  const [sbInstallFits, setSbInstallFits] = useState(false);
   const kbActionRef = useRef(null);
   useEffect(() => {
     // Une douchette (lecteur de code-barres) tape plusieurs caractères en quelques
@@ -15404,7 +15416,10 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   const [ckSlot, setCkSlot] = useState(null);
   // Disposition sur ordinateur : « large » (colonnes, Vente en 2 parties) ou « classique »
   // (une colonne, comme sur téléphone). Choix propre à cet appareil.
-  const [deskLayout, setDeskLayout] = useState(() => { try { return window.localStorage.getItem("boutipro_desk_layout") === "classic" ? "classic" : "wide"; } catch (e) { return "wide"; } });
+  // Disposition sur ordinateur : « Classique » (une colonne) par défaut, y compris à la
+  // première ouverture ; « Large (colonnes) » seulement si on l'a choisie dans les Paramètres
+  // (le choix enregistré sur l'appareil est gardé).
+  const [deskLayout, setDeskLayout] = useState(() => { try { return window.localStorage.getItem("boutipro_desk_layout") === "wide" ? "wide" : "classic"; } catch (e) { return "classic"; } });
   const [deskWideTabs, setDeskWideTabs] = useState(() => { try { return JSON.parse(window.localStorage.getItem("boutipro_desk_wide_tabs") || "{}") || {}; } catch (e) { return {}; } });
   const toggleDeskWideTab = (k) => setDeskWideTabs((prev) => { const next = { ...prev, [k]: prev[k] === false }; try { window.localStorage.setItem("boutipro_desk_wide_tabs", JSON.stringify(next)); } catch (e) { /* ignoré */ } return next; });
   const [ckPanelW, setCkPanelW] = useState(() => { try { const v = parseInt(window.localStorage.getItem("boutipro_ck_w"), 10); return v >= 260 && v <= 560 ? v : 330; } catch (e) { return 330; } });
@@ -22324,6 +22339,30 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
     setConfirmRestoreId(null);
     if (settingsField === "backup") loadShopBackups();
   }, [settingsField, blobShopId, primaryShopId]);
+  // ⚠️ Doit rester AVANT le « if (loading) return » plus bas (règle des Hooks React :
+  // même nombre de hooks à chaque affichage), sinon l'app plante (erreur React #310).
+  useEffect(() => {
+    if (!isDesktop || loading) return;
+    const list = sbNavListRef.current;
+    if (!list) return;
+    const check = () => {
+      const kids = list.children;
+      if (!kids.length) return;
+      const first = kids[0], last = kids[kids.length - 1];
+      const contentH = last.offsetTop + last.offsetHeight - first.offsetTop;
+      const btn = sbInstallBtnRef.current;
+      const shownH = btn && btn.offsetHeight ? btn.offsetHeight : 0;
+      if (shownH) sbInstallBtnH.current = shownH;
+      const fits = sidebarInstallFits(list.clientHeight, contentH, shownH, sbInstallBtnH.current);
+      setSbInstallFits((prev) => (prev === fits ? prev : fits));
+    };
+    check();
+    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(check) : null;
+    if (ro) ro.observe(list);
+    window.addEventListener("resize", check);
+    const tmr = setTimeout(check, 300);
+    return () => { if (ro) ro.disconnect(); window.removeEventListener("resize", check); clearTimeout(tmr); };
+  }, [isDesktop, sidebarCollapsed, lang, loading]);
   // Mémoïsation des gros calculs dérivés (historique, transactions, prévisions...). Ils étaient
   // refaits à CHAQUE affichage — donc à chaque appui sur « + » dans un panier — alors qu'ils
   // ne dépendent que des ventes/dettes/dépenses. Les hooks ne peuvent pas être appelés après
@@ -24053,7 +24092,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               où la place manque) : sur ordinateur, autant tout afficher directement.
               Cette zone scrolle seule si la liste dépasse la hauteur de l'écran, pour que
               Paramètres et Déconnexion, juste en dessous, restent toujours visibles. */}
-          <div data-kbscroll="true" className={"flex flex-col flex-1 overflow-y-auto" + (sbTight ? " gap-0" : " gap-1")} style={{ minHeight: 0 }}>
+          <div ref={sbNavListRef} data-kbscroll="true" className={"flex flex-col flex-1 overflow-y-auto" + (sbTight ? " gap-0" : " gap-1")} style={{ minHeight: 0 }}>
             {[
               // emoji + grad : mêmes couleurs que les badges de la barre de navigation mobile
               // (et du menu "Plus" mobile pour les onglets secondaires), pour que le menu
@@ -24120,7 +24159,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
           </div>
           <div className="shrink-0">
             <div style={{ height: 1, background: "rgba(255,255,255,0.1)", margin: sidebarCollapsed ? "4px 2px 10px" : "4px 10px 10px" }} />
-            <PcInstallSidebarButton lang={lang} T={T} isDesktopNow={isDesktop} collapsed={sidebarCollapsed} tight={sbTight} />
+            <PcInstallSidebarButton lang={lang} T={T} isDesktopNow={isDesktop} collapsed={sidebarCollapsed} tight={sbTight} show={sbInstallFits} btnRef={sbInstallBtnRef} />
             <button onClick={() => setShowSettings(true)} title={sidebarCollapsed ? t(lang, "settingsTitle") : ""} className={"flex items-center gap-3 rounded-xl text-sm font-semibold w-full" + (sbTight ? " py-1.5" : " py-2.5") + " transition-all" + (sidebarCollapsed ? " justify-center px-0" : " px-3")} style={{ background: showSettings ? "rgba(255,255,255,0.15)" : "transparent", color: showSettings ? "white" : "rgba(255,255,255,0.65)" }}>
               <Settings size={17} strokeWidth={2.25} />
               {!sidebarCollapsed && <span style={{ flex: 1, textAlign: "start" }}>{t(lang, "settingsTitle")}</span>}
@@ -31314,7 +31353,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
               {settingsField === "desklayout" && (
                 <div style={{ display: "flex", flexDirection: "column", gap: 10 }}>
                   <p style={{ color: T.muted, fontSize: 12, lineHeight: 1.5, margin: "0 0 4px" }}>{tx(lang, "deskLayoutDesc")}</p>
-                  {[["wide", "deskLayoutWide", "deskLayoutWideDesc"], ["classic", "deskLayoutClassic", "deskLayoutClassicDesc"]].map(([id, lk, dk]) => {
+                  {[["classic", "deskLayoutClassic", "deskLayoutClassicDesc"], ["wide", "deskLayoutWide", "deskLayoutWideDesc"]].map(([id, lk, dk]) => {
                     const on = deskLayout === id;
                     return (
                       <button key={id} onClick={() => chooseDeskLayout(id)} style={{ display: "flex", alignItems: "center", gap: 14, padding: 14, borderRadius: 14, background: T.input, border: `2px solid ${on ? "#2563eb" : T.border}`, textAlign: "start" }}>
