@@ -29452,6 +29452,7 @@ Réponds par défaut en ${langLabel}, sauf si l'utilisateur a écrit sa question
         <div className="px-4" style={{
           background: T.bg,
           paddingTop: 8,
+          paddingBottom: isDesktop ? 10 : 0,
           position: isDesktop ? "sticky" : "fixed",
           bottom: isDesktop ? 0 : (keyboardOpen ? `${keyboardHeightPx + 8}px` : "calc(112px + env(safe-area-inset-bottom, 0px))"),
           left: isDesktop ? "auto" : 0,
