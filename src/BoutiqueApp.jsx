@@ -230,6 +230,38 @@ function isPwaStandaloneNow() {
     (typeof document !== "undefined" && document.referrer.startsWith("android-app://"))
   );
 }
+// ---- Compte des appareils qui utilisent Boutipro installé (pour l'app admin) ----
+// PC ou téléphone avec l'app web installée, ou APK. Un identifiant au hasard, propre à
+// cet appareil, est gardé dans le stockage local ; aucune donnée du commerce n'est envoyée.
+// Un envoi au plus toutes les 12 h par appareil ; rien dans un simple onglet du navigateur.
+function installPlatformNow() {
+  try {
+    if (isNativePlatformNow()) return "apk";
+    if (isPwaStandaloneNow()) return detectIsDesktop() ? "pc" : "phone";
+  } catch (e) { /* ignoré */ }
+  return null;
+}
+async function reportAppInstall() {
+  const platform = installPlatformNow();
+  if (!platform) return;
+  try {
+    let id = window.localStorage.getItem("bp_install_device");
+    if (!id || !/^[A-Za-z0-9-]{8,64}$/.test(id)) {
+      id = (window.crypto && typeof window.crypto.randomUUID === "function")
+        ? window.crypto.randomUUID()
+        : "d" + Date.now().toString(36) + "-" + Math.random().toString(36).slice(2, 12);
+      window.localStorage.setItem("bp_install_device", id);
+    }
+    const last = Number(window.localStorage.getItem("bp_install_sent") || 0);
+    const lastPf = window.localStorage.getItem("bp_install_pf");
+    if (lastPf === platform && Date.now() - last < 12 * 3600 * 1000) return;
+    const { data, error } = await supabase.rpc("record_app_install", { p_device: id, p_platform: platform });
+    if (!error && data === true) {
+      window.localStorage.setItem("bp_install_sent", String(Date.now()));
+      window.localStorage.setItem("bp_install_pf", platform);
+    }
+  } catch (e) { /* best-effort : jamais bloquant */ }
+}
 // ---- Effets sonores (clic, vente réussie, erreur) — plusieurs variantes au choix ----
 // Générés directement via l'API Web Audio (oscillateurs), sans aucun fichier audio à
 // héberger ni à télécharger — ça marche à l'identique sur le web et dans l'app Capacitor.
@@ -14706,6 +14738,12 @@ function ShopApp({ username, shopName, loginAsEmployee, onLogout, onRenameShop, 
   // 3 minutes au plus, sans nouvelle connexion par code. Si la fonction n'existe pas
   // (ancien serveur) ou si le réseau manque, on garde les droits connus.
   const activeEmployeeId = activeEmployee ? activeEmployee.id : null;
+  // Compte de l'appareil dans les installations de Boutipro (app admin), une fois connecté.
+  useEffect(() => {
+    if (isDemo) return;
+    const timer = setTimeout(() => { reportAppInstall(); }, 4000);
+    return () => clearTimeout(timer);
+  }, [isDemo, username, activeEmployeeId]);
   useEffect(() => {
     if (isDemo || !activeEmployeeId || !activeShopId) return;
     let cancelled = false;
